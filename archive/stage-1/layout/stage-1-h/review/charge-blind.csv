@@ -1,0 +1,7 @@
+true stop,healthy sink,shared line stuck high sink,CE short sink
+HOT_OK,0,1,1
+COLD_OK,0,1,1
+HOT2_OK,0,1,1
+COLD2_OK,0,1,1
+RESET_N,0,1,1
+CHG_REQ,0,1,1

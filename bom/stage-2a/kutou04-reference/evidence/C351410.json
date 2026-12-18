@@ -1,0 +1,57 @@
+{
+  "key": "C351410",
+  "timestamp": "2026-12-18T12:48:20-08:00",
+  "status": 200,
+  "success": null,
+  "code": 200,
+  "message": null,
+  "total": 1,
+  "rows": [
+    {
+      "componentCode": "C351410",
+      "componentModelEn": "DW01A",
+      "componentBrandEn": "PUOLOP",
+      "componentSpecificationEn": "SOT-23-6L",
+      "componentProductType": 0,
+      "componentLibraryType": "expand",
+      "componentPrices": [
+        {
+          "startNumber": 1,
+          "endNumber": 199,
+          "productPrice": 0.0516
+        },
+        {
+          "startNumber": 200,
+          "endNumber": 599,
+          "productPrice": 0.0399
+        },
+        {
+          "startNumber": 600,
+          "endNumber": 2999,
+          "productPrice": 0.0334
+        },
+        {
+          "startNumber": 3000,
+          "endNumber": 8999,
+          "productPrice": 0.0261
+        },
+        {
+          "startNumber": 9000,
+          "endNumber": 20999,
+          "productPrice": 0.0227
+        },
+        {
+          "startNumber": 21000,
+          "endNumber": -1,
+          "productPrice": 0.0209
+        }
+      ],
+      "preferredComponentFlag": false,
+      "stockCount": 53565,
+      "lossNumber": 4,
+      "leastPatchNumber": 5,
+      "minPurchaseNum": 1,
+      "componentNameEn": null
+    }
+  ]
+}

@@ -1,0 +1,670 @@
+[
+  {
+    "id": 1,
+    "url": "https://www.wch-ic.com/products/CH32X035.html",
+    "title": "wch · CH32X035 family",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "supports USB Host and USB Device functions",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://ch32-riscv-ug.github.io/CH32X035/datasheet_en/CH32X035DS0.PDF",
+    "title": "wch · CH32X035/X033 v2.3, model table, §§1.4 and 2.2, table 3-8 (mirror)",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "CH32X035G8U6 | 62K | 20K | 27",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "PC17 is the BOOT detection pin",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "PB1 and PB5 pins are shorted",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "The core comes with a 2-wire serial debug interface",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "PC10 and PC17 pins are short-joined inside the chip",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "Table 3-8 Typical current consumption in Stop and Standby mode",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "|\n| CH32X035G8R6 | 62K | 20K | 26 | 2",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "The RST function on pin PC3 is only available for the CH32X035 in the QSOP28 package and TSSOP20 package",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "PA12 and PC14 pins are shorted and sealed inside the chip",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "D | Independent watchdog enabled | | | 530 | u",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "Independent watchdog and AWU status disabled | | | 51",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "ADC's channel 3, channel 7, channel 11, and channel 15 functions are not applicable",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/3d258abe49220ff38286044402639ba5.pdf?productCode=C7437027",
+    "title": "wch · v2.0, model table for C7437027",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "CH32X035G8U6 62K 20K 27",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "DC的通道3、通道7、通道11、通道15和I2C功能不适用于批号倒数第5位为0的产品； 2.PC3引脚的RST功能仅适用于QSOP28封装和TSSOP20封装的CH32X035。 3.PB7引脚的RST功能仅适用于TSSOP20封装的CH32X033。\n\nV2.0 2",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/f936c55aee08c3207f95fca216b5f4c3.pdf?productCode=C47325383",
+    "title": "everanalog · EA3301 v.02, §§1, 5, 8",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "保护 ＊ 集成放电过流保护 ＊ 支持放电超时保护 \n• 其他 ＊ 超低待机功耗",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "容 | TMAX TOCP ILED CSNS | |",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "| 4 | LED | 接 led | 状态指示灯 |",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "| 序号 1 | 名称 SW | 接咪头 | 功能描",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2506041705_WXNSIC-NSL0100_C49023247.pdf",
+    "title": "nsic · NSL0100 v2.0, §§1–2, 6–8",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "流、恒流、恒压三段式充电管理， 符合锂电池充电规范，充电输入可直接从USB口取电， 充电电流默认650mA；芯片只需外接一个LED灯，即 可指示丰富的充放电状态，以及点烟时渐亮和渐灭效 果；",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "| 420 30 | 500 40 | 580 50 |",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "TMAX | 放电保护时间 | 8 | 10 | 12",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "|\n| 7 | LED | 工作指示灯的驱动端，与 相",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "--- | --- |\n| 1 | SEN | 与咪头传感器相连 信号的输入端, |\n| 2",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://item.szlcsc.com/51382269.html",
+    "title": "szlcsc · NSL2020B catalog description",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "# NSL2020B\n\n集成咪头传感的气动控制芯片\n\n描述\n\nNSL2020B是一款电子烟专用芯片，该芯片内部集成了气动检测、逻辑控制、充电管理、LED显示、功率驱动输出等模块。芯片接受并处理外部传感器输入的气动信号，高可靠的检测技术避免了误触发现象，同时优化的逻辑控制方法解",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://www.gdzhianxin.com/uploadfile/file/20260319/1773912825758545.pdf",
+    "title": "AK1081 · manufacturer-hosted manual, §6.13 / p. 27",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "支持 1/32、1/64、1/128 和其他分辨率 硬件恒压、恒有效、恒功率加热算法，支持各种有效值设定，支持外扩PMOS 做功率扩展控",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "| 6 | TMOMUX | 吸烟超时的模式选择 1：软件实",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "现吸烟超时 0：硬件实现吸烟超时 | R/W | 0 |",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "根据KEYIF或者CAPSTARTIF中断标志，启动吸烟灯效处理； \n根据SMKOVIF中断标志，启动吸烟结束灯效处理；根据SMKTMOIF中断标志，启动吸烟超时灯效处理。 \n若用户选择按键吸烟，需将对应PB口IO设置为输入，打开对应PB中断(WUBn=1)。检测到按键按下 \n时，令SOFTKEY=1，启动吸烟；检测到按键松开时，令SOFTKEY=0，停止吸烟。 \nS",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "| VAVG | 输出平均电压 | VBAT=3.7V to 4.2V,RLOAD=1kΩ | 3.54 | 3.60 | 3.66 | V |",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://www.gdzhianxin.com/index.php?a=show&c=index&catid=106&id=253&m=content",
+    "title": "智安芯 · AK1081 product page",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "## AK1081 \n\n 硬件恒压、恒有效、恒功率算法，多种软件设定功率点，支持持续输出最大电流 6A,支持最小负载 0.6，支持",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "## AK1081 \n\n 硬件恒压、恒有效、恒功率算法，多种软件设定功率点，支持持续输出最大电流 6A,支持最小负载 0.6，支持硬件烟弹插拔检测，支持边充边吸设定，支持咪头启动中断、吸烟完成中断、超时中断、烟弹插、拔中断、充电插入、充满和拔出中断，支持吸烟前短路/低阻中断、吸烟中短路/低阻中断和欠压中断...",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/807dcbf9c79aa4342e14a0dd341bda8f.pdf?productCode=C42443494",
+    "title": "BT8929DB · operating modes",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "## Ver1.1\n\n分时边充边放\n\n充电时如果抽烟，先关断充电，再切换到抽烟状态，停止吸烟后自动切换到充电状态。\n\n烟弹",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/96880486073e1067a2e980af8ff0be4e.pdf?productCode=C42443495",
+    "title": "BT909DB · v1.1, operating modes",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "分时边充边放\n\n## Ver1.1\n\n充电时如果抽烟，先关断充电，切换到抽烟状态，停止吸烟后自动切换到充电状态。\n\n烟弹",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "url": "https://www.evolvapor.com/products/dnago",
+    "title": "evolv · DNA Go product restrictions",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "It is not intended to be used with replaceable batteries",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "url": "https://www.ccell.com/battery/palm-pro",
+    "title": "ccell · Palm Pro features",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "heat\n\n3 voltage settings (2.8/",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "nnection\n\nInhale activated\n\nType-C c",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "read\n\n10-second preheat\n\n3 vo",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "url": "https://www.ccell.com/cartridge/th2-evo",
+    "title": "ccell · TH2-EVO specifications",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "0 (in)\n\nResistance: 1.4Ω\n\nApertu",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "ss\n\nStandard 510 thread\n\nTa",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "url": "https://www.ti.com/lit/ds/symlink/mspm0c1104.pdf",
+    "title": "ti · MSPM0C110x datasheet, device comparison, §9.1",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "| MSPM0C1104SDGS20R MSPM0C1103SDGS20R | 16 / 1 8",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "2-pin serial wire debug (SWD)",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "s – Up to 18 GPIOs – Two 5V-",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "url": "https://file.icallin.com/static/lcsc/documents/2026-01-22/fa2eb09bb983524a9b942efd66802ecb.pdf",
+    "title": "ytl · YLLCGQ-01-2718-DA1, pp. 1–4",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "1-2718-DA1\n\nYLLCGQ-01-2718-DA1采用2.7×1.8mm封装，体积小、可过回流焊，满足SMT 贴 片作业可实现高效率自动化生产。适用于需要检测空气微压差的设备中，比如：电子 烟",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "C 输入端电路检测电容变化量信号判断用户操作行为，并输出相应触发高低电平信号。 采用ASIC 设计，不会有目前MCU 方案的死机",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "|\n| 过吸保护 | TMAX | 12 | | s |\n| 输",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "url": "https://www.ti.com/lit/ds/symlink/bq24079.pdf",
+    "title": "ti · BQ2407x, table 7-2",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "|\n\nTable 7-2. EN1/EN2 Settings\n\n|",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "1 | Standby (USB suspend mode) |",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "url": "https://www.ul.com/services/e-cig-and-vape-mod-battery-and-electrical-certification",
+    "title": "ul solutions · scope of UL 8139",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "evaluate the safety of the electrical, heating, battery and charging systems",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "url": "https://wch.cn/bbs/thread-153955-1.html",
+    "title": "wch community · accepted answer (family-level lead only)",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "月前 \n\n 已采纳\n\n您好，若是使用我司评估板，参考下步骤下载即可。若是自己做的板子，注意PC17接VCC上电后再断开连接，ISP工具可识别到对应设备。EVT PUB文件夹下有评估板说明，包含下载说明。EVT下载链接如下：\n\n https://www.wch.cn/down",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "url": "https://www.st.com/resource/en/application_note/an2606-STM32-microcontroller-system-memory-boot-mode-stmicroelectronics.pdf",
+    "title": "st · AN2606, STM32C071xx boot mode",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "STM32C071xx | USART1/USART2 I2C1/I2C2 SPI1/SPI2 USB DFU",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "url": "https://www.st.com/en/microcontrollers-microprocessors/stm32c071f8.html",
+    "title": "st · STM32C071F8 features",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "STM32C071F8 | Product - STMicroelectronics\n\n Mainstream A",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "url": "https://www.champic.com.cn/qlcgqasic",
+    "title": "champic · JSC0850 and JSC7850 comparison rows",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "| JSC0850 | DFN10-3×3 | 恒定平均值电压可选输出 | ≥0.8Ω | 可选 | 不可 | 可选 | 外有管脚控制 | 输出有效气流检测信号 |",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "| JSC7850 | DFN10-3×3 | 恒定平均值电压可选输出 | ≥0.8Ω | 可选 | 不可 | 可选 | 外有管脚控制 | 输出有效气流检测信号 |",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "url": "https://www.hotchip.com.cn/ec0051h",
+    "title": "hotchip · EC0051H, function and pin descriptions",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "，10秒自动停吸功能，10秒内松开按键自动停止，超时需要松开按键再按才能再吸；\n- 有传统2V 充电端口和新型的USB 5V",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "url": "https://www.ccell.com/battery/sandwave",
+    "title": "ccell · Sandwave features",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "e 3 different voltage settings (",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "rtridges\n\nInhale activated\n\nUSB-C ch",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "url": "https://jlcpcb.com/partdetail/C49023247",
+    "title": "jlcpcb · NSL0100 / C49023247",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "MFR.Part # NSL0100 JLCPCB Part # C49023247 Package DFN-8(2x3)",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "Assembly Type Wave Soldering PCBA Type Economic and Standard",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "url": "https://jlcpcb.com/partdetail/C53463335",
+    "title": "jlcpcb · NSL0100 / C53463335",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "MFR.Part # NSL0100 JLCPCB Part # C53463335 Package DFN-8(2x3)",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "Assembly Type Wave Soldering PCBA Type Economic and Standard",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "url": "https://jlcpcb.com/partdetail/C41936040",
+    "title": "jlcpcb · MSPM0C1104SDGS20R / C41936040",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "MFR.Part # MSPM0C1104SDGS20R JLCPCB Part # C41936040 Package VSSOP-20",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "Assembly Type SMT Assembly PCBA Type Economic and Standard",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "url": "https://jlcpcb.com/partdetail/C5456198",
+    "title": "jlcpcb · STM32C011F6P6 / C5456198",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "MFR.Part # STM32C011F6P6 JLCPCB Part # C5456198 Package TSSOP-20",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "Assembly Type SMT Assembly PCBA Type Economic and Standard",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "url": "https://jlcpcb.com/partdetail/C49230424",
+    "title": "jlcpcb · YLLCGQ-01-2718-DA1 / C49230424",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "MFR.Part # YLLCGQ-01-2718-DA1 JLCPCB Part # C49230424 Package SMD-4P,2.7x1.8mm",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "Assembly Type Wave Soldering PCBA Type Economic and Standard",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "url": "https://jlcpcb.com/partdetail/C5187096",
+    "title": "jlcpcb · CH32V003F4P6 / C5187096",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "MFR.Part # CH32V003F4P6 JLCPCB Part # C5187096 Package TSSOP-20-175mil",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "Assembly Type SMT Assembly PCBA Type Economic and Standard",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "url": "https://jlcpcb.com/partdetail/C47325383",
+    "title": "jlcpcb · EA3301 / C47325383",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "MFR.Part # EA3301 JLCPCB Part # C47325383 Package SOT-23-6",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "Assembly Type Wave Soldering PCBA Type Economic and Standard",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "url": "https://jlcpcb.com/partdetail/C53463336",
+    "title": "jlcpcb · NSL2020B / C53463336",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "MFR.Part # NSL2020B JLCPCB Part # C53463336 Package SOT-23-6",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "Assembly Type Wave Soldering PCBA Type Economic and Standard",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "url": "https://jlcpcb.com/partdetail/C19189323",
+    "title": "jlcpcb · MSPM0L1306SRGER / C19189323",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "MFR.Part # MSPM0L1306SRGER JLCPCB Part # C19189323 Package VQFN-24(4x4)",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "Assembly Type SMT Assembly PCBA Type Economic and Standard",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "url": "https://jlcpcb.com/partdetail/C43650205",
+    "title": "jlcpcb · STM32C071F8P6 / C43650205",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "MFR.Part # STM32C071F8P6 JLCPCB Part # C43650205 Package TSSOP-20",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "Assembly Type SMT Assembly PCBA Type Economic and Standard",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "url": "https://jlcpcb.com/partdetail/C49021832",
+    "title": "jlcpcb · NSL2020B / C49021832",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "MFR.Part # NSL2020B JLCPCB Part # C49021832 Package SOT-23-6",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "Assembly Type Wave Soldering PCBA Type Economic and Standard",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "url": "https://jlcpcb.com/partdetail/C7437027",
+    "title": "jlcpcb · CH32X035G8U6 / C7437027",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "MFR.Part # CH32X035G8U6 JLCPCB Part # C7437027 Package QFN-28(4X4)",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "Assembly Type SMT Assembly PCBA Type Economic and Standard",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "url": "https://jlcpcb.com/partdetail/C29779902",
+    "title": "jlcpcb · CH32X035C8T6 / C29779902",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "MFR.Part # CH32X035C8T6 JLCPCB Part # C29779902 Package LQFP-48(7x7)",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "Assembly Type SMT Assembly PCBA Type Economic and Standard",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "url": "https://jlcpcb.com/partdetail/C49118551",
+    "title": "jlcpcb · CH32X035G8R6 / C49118551",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "MFR.Part # CH32X035G8R6 JLCPCB Part # C49118551 Package QSOP28",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "Assembly Type SMT Assembly PCBA Type Economic and Standard",
+        "added": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "url": "https://file.wch.cn/download/file?id=443",
+    "title": "wch · CH32X035/X033 v2.3, model table, pp. 11, 17, 20, 34",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "8 CH32X035G8R6 62K 20K 26 2",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "DC的通道3、通道7、通道11、通道15和I2C功能不适用于批号倒数第5位为0的产品； 2.PC3引脚的RST功能仅适用于QSOP28封装和TSSOP20封装的CH32X035。 3.PB7引脚的RST功能仅适用于TSSOP20封装的CH32X033。\n\nV2.3 2",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "。 \n注7：对于CH32X035D8U6芯片，PA7与PC7引脚在芯片内部短接合封，禁止两个IO均配置为输出功能。 \n注8：PC17为BOOT检测引脚，上电时，PC17为高电平，此时芯片进入BOOT区。 \n注9：当使用I2C功能时，PC16引脚需外接上拉电阻。 \n注10：对",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "PB1与PB5引脚在芯片内部短接合封，禁止两个IO均配置 \n为输出功能。 \n注6：对于CH32X035G8R6芯片，PA12与PC14引脚在芯片内部短接合封，禁止两个IO均配置为输出功能； \nPA13与PC15引脚在芯片内部短接合封，禁止两个IO均配置为输出功能。 \n注7",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "源。 \n注2：重映射功能下划线后的数值表示AFIO寄存器中相对应位的配置值。例如：TX2_2表示AFIO寄存器相 \n应位配置为10b。 \n注3：ADC的通道3、通道7、通道11、通道15和I2C功能不适用于批号倒数第5位为0的产品。 \n注4：除CH32X035F8U6芯片和CH32X035D8U6芯片以外，对于CH32X033和其他CH32",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "8 | 3.9*9.9mm | 0.635mm | 2",
+        "added": "2026-12-17"
+      }
+    ]
+  }
+]

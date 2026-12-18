@@ -1,0 +1,17 @@
+cart-B_Cu.gbl 2349 identical decoded primitives; outside change 0 mm2
+cart-B_Mask.gbs 7 identical decoded primitives; outside change 0 mm2
+cart-Edge_Cuts.gm1 6 identical decoded primitives; outside change 0 mm2
+cart-F_Mask.gts 787 identical decoded primitives; outside change 0 mm2
+cart-In1_Cu.g1 676 identical decoded primitives; outside change 0 mm2
+cart-In2_Cu.g2 676 identical decoded primitives; outside change 0 mm2
+cart-NPTH.drl 3 identical decoded primitives; outside change 0 mm2
+cart-PTH.drl 675 identical decoded primitives; outside change 0 mm2
+cart-f_paste.gtp 713 identical decoded primitives; outside change 0 mm2
+cart-F_Cu.gtl added / removed / outside mm2 0.09717006543236319 0.12728998538745528 9.505262250862846e-14 bounds of regions over 1e-9 mm2 (92.44, -46.4662741699797, 93.5, -45.45)
+bounded openings at five historical sections (mm): [[0.03355339], [0.03355339], [0.03355339], [0.03355339], [0.03355339]]
+bounded openings at five historical sections (mm): [[], [], [], [], []]
+horizontal missing area mm2 0.0
+vertical missing area mm2 5.1688549265848455e-15
+overlap missing area mm2 0.0
+cart-F_Silkscreen.gto added / removed / outside mm2 4.5376492353627675 4.261369035311266 0.0 bounds of regions over 1e-9 mm2 (41.357713, -75.2358299300191, 62.642287, -72.92268806998091)
+matched ground cases 777 unchanged including all losses

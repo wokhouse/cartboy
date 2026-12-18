@@ -1,0 +1,15 @@
+1s ground pads 179 ground barrels 174 inner plane areas mm2 [9513.658, 9513.658]
+outer layers only, missing from controller ground: []
+R61.2 old cut area mm2 0.008 lost []
+R61.2 new cut area mm2 0.011 lost []
+R61.2 dual-cut control lost ['R61.2']
+R30.2 old cut area mm2 0.011 lost []
+R30.2 new cut area mm2 0.011 lost []
+R30.2 dual-cut control lost ['R30.2']
+GND planar segments 904 skipped 292 unique samples by layer {0: 430, 3: 169}
+old total 2 disconnects by contact {'R61.2': 0, 'R30.2': 0, 'U20.7': 0, 'U23.7': 0, 'U1.7': 0, 'J1.1': 0, 'J1.12': 0, 'TP1.1': 0, 'TP7.1': 0, 'J2.3': 0}
+new total 2 disconnects by contact {'R61.2': 0, 'R30.2': 0, 'U20.7': 0, 'U23.7': 0, 'U1.7': 0, 'J1.1': 0, 'J1.12': 0, 'TP1.1': 0, 'TP7.1': 0, 'J2.3': 0}
+strip total 599 disconnects by contact {'R61.2': 0, 'R30.2': 0, 'U20.7': 2, 'U23.7': 0, 'U1.7': 1, 'J1.1': 0, 'J1.12': 0, 'TP1.1': 5, 'TP7.1': 1, 'J2.3': 2}
+plating total 174 disconnects by contact {'R61.2': 0, 'R30.2': 0, 'U20.7': 1, 'U23.7': 0, 'U1.7': 0, 'J1.1': 0, 'J1.12': 0, 'TP1.1': 1, 'TP7.1': 1, 'J2.3': 0}
+without inner layers, disconnected from U1.7 by any single test {'J1.1': 14, 'J2.3': 54, 'R30.2': 189, 'R61.2': 174, 'U20.7': 183, 'U23.7': 225, 'TP1.1': 20, 'TP7.1': 16, 'J1.12': 5}
+ground pad failures 0 []

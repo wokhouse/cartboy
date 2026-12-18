@@ -1,0 +1,13 @@
+gap,requirement,allocation,decision,closure_evidence,state
+1,"input fault isolation, surge and source compliance",J1 D2 D3 X1,controlled 5V source only; no PD; input containment remains unallocated,"Source grant, transient limits, clearing and startup headroom",HOLD
+2,"physical port vacancy and conditioning, including unpowered plug and withdrawal",SW2 SW3 U18 U20,positive blocked-port proofs; verify separate movement and vetoes,Prove plug presence when unpowered and during withdrawal,HOLD
+3,"independent pouch coverage, sensor-fault handling and thermal veto distribution incl charger TS",U4 U7 U8 U9 U10 X3,board monitoring plus independent pouch input; no direct TS credit,"Direct trip check fails. Bound cell, board, port and output temperatures and sensor faults.",HOLD
+4,lead and board protection coordination incl fuse decision,J2 F1,pack protector and separate board lead fault coordination,"Check harness faults, actual limits and coordination with pack protection.",HOLD
+5,"charge permission, independent current interruption and recovery incl support",U4 U5 Q1 X2,CE and independent default-off feed break,Prove current stops on failed command and cannot resume unsafely.,HOLD
+6,measurement isolation when unpowered,U13 RN1,divided side isolation and bleeds; verify skew and clamp currents,Bound leakage and back-power when the logic rail is absent.,HOLD
+7,independent selected-level verification and refusal including preheat,U11 U12 U14 X4,compare against accepted intent not PG; dynamic selection while active forbidden,"Define three settings, loaded tolerance, preheat and unavailable refusal. Distinguish hazardous limits from accuracy.",HOLD
+8,downstream short and current detection,U15 R49 R50 X5,"downstream monitor, no reliance on input breaker",Bound downstream fault current and energy through first retry.,HOLD
+9,maintained deadline shared by draw and preheat with mode-appropriate bounds,U16 X5,one maintained timer plus captured stop for either mode,Separate enforceable limits for draw and preheat even if the MCU stalls.,HOLD
+10,"physical interruption incl bias, terminations and residual energy",U17 U11 X7,separate feed and converter vetoes; reject retry until decay proof,Demonstrate physical off despite failed control and stored energy.,HOLD
+11,"retained fault state through power cycling, veto and fresh authorization logic",U18 U19 U20 U21 U22 U23 X6,volatile permission not persistent severe lock,"Show maintained severe fault, safe startup and no held-request restart.",HOLD
+12,"puff signal conditioning, polarity and default-off validation",U3,assumed SMT; deterministic GATE and TM separately required,"Check TM, drive, reset, release, dry path and blockage.",HOLD

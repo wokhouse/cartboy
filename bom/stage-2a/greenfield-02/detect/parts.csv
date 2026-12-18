@@ -1,0 +1,12 @@
+gap,action,role,mpn,jlc,qty,status,source
+8,add,socket high-side differential current comparator,INA300AIDGSR,C529558,1,hold,https://jlcpcb.com/partdetail/C529558 indexed only; https://www.ti.com/lit/ds/symlink/ina300.pdf not verified
+8,add,Kelvin shunt after output bank,?,?,1,hold,bom/stage-2a/simplification-02/README.md:82; require pulse rating and drop budget
+8,add,LIMIT programming resistor,?,?,1,hold,provisional topology; verify TI INA300 limit source tolerance and fault response
+8,add,current comparator local bypass,CL05B104KO5NNNC,C1525,1,hold,bom/component-screen-01/safety/findings.md:85; verify TI supply requirements
+8,add,dedicated ALERT_N pull-up,0603WAF1002T5E,C25804,1,hold,bom/component-screen-01/safety/findings.md:85; verify loading; bom/component-screen-01/switch/findings.md:21-23 for retries
+8,gap,short discrimination and sensing integrity support,?,?,?,hold,bom/stage-2a/requirements-01/README.md:24-28; prove narrow pulses and limited shorts or add fast independent coverage; verify straps and input protection
+9,add,both-mode independent deadline,TPS3420DDRYR,C1848416,1,hold,bom/component-screen-01/safety/findings.md:41 and 78; archived 2026-12-18 10:50:50/52 PT stock 5; verify minimum and 400 ms listing conflict
+9,add,timer bypass,CL05B104KO5NNNC,C1525,1,hold,bom/stage-2a/screen-01/protection/parts.csv:3; bom/component-screen-01/safety/findings.md:85
+9,add,timer reset pull-up,0603WAF1002T5E,C25804,1,hold,bom/stage-2a/screen-01/protection/parts.csv:4; dedicated TIMEOUT_N
+9,add,PB1 receiver pull-down,0603WAF1002T5E,C25804,1,hold,bom/component-screen-01/safety/findings.md:41 and 85; verify idle drive and detached driver behavior
+9,gap,timer trigger integrity and mode-specific timing support,?,?,?,hold,bom/stage-2a/screen-01/protection/notes.md:1; prove continuous PB1 receipt and shared timing envelope or redesign

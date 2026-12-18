@@ -1,0 +1,23 @@
+WQFN, chip, compared pairs: 6 114 699
+under recommended 1 mm on body or land union: []
+under 1 mm on bodies only: 0
+also under 40 mil, not under 1 mm: []
+nominal J1 locator to copper gap from axial dimensions (not polygon approx): 0.20
+J1 15 PTH length x width, ring end/side, no paste: 1.4 0.6 0.19 0.19
+J1 16 PTH length x width, ring end/side, no paste: 1.4 0.6 0.19 0.19
+J1 13 PTH length x width, ring end/side, no paste: 1.7 0.6 0.19 0.19
+J1 14 PTH length x width, ring end/side, no paste: 1.7 0.6 0.19 0.19
+cut groups below .66 at .125 [((0.2, 0.5), 10), ((0.2, 0.6), 20), ((0.25, 0.35), 12)]
+minimum aspect at .125: 1.6
+min paste to bores plated False 0.20013684489817707
+min paste to bores plated True 0.32372909434206154
+closest five: [(1.03, 'U10', 'C22', 1.4, 1.03), (1.03, 'U11', 'C23', 1.4, 1.03), (1.03, 'U27', 'C41', 1.4, 1.03), (1.03, 'U28', 'C42', 1.4, 1.03), (1.03, 'U38', 'C52', 1.4, 1.03)]
+U2/C5: (1.322365, 'U2', 'C5', 1.827738, 1.59143)
+fitted sites, assumed covered, pairs, outside model: 160 149 11026 ['D1', 'J1', 'L1', 'LED1', 'RN1', 'RN2', 'SW1', 'U22', 'U3', 'U4', 'U9']
+below metric: 0 below stricter: 0 closest:
+(0.014, 'C22', 'U10', '0402', 'WQFN-14(2.5x3)', '0402', 'QFN', 1.03, 1.0, 40, 1.016)
+(0.014, 'C23', 'U11', '0402', 'WQFN-14(2.5x3)', '0402', 'QFN', 1.03, 1.0, 40, 1.016)
+(0.014, 'C41', 'U27', '0402', 'WQFN-14(2.5x3)', '0402', 'QFN', 1.03, 1.0, 40, 1.016)
+(0.014, 'C42', 'U28', '0402', 'WQFN-14(2.5x3)', '0402', 'QFN', 1.03, 1.0, 40, 1.016)
+(0.014, 'C52', 'U38', '0402', 'WQFN-14(2.5x3)', '0402', 'QFN', 1.03, 1.0, 40, 1.016)
+(0.084, 'C4', 'U2', '0603', 'WQFN-20-EP(3x3)', '0603', 'QFN', 1.1, 1.0, 40, 1.016)

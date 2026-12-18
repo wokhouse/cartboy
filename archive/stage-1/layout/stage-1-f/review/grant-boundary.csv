@@ -1,0 +1,7 @@
+case,samples,ready AB,command AB
+normal idle pulse only,A AK A AD A AK A AD,00 11 11 11 11 11 11 11,00 00 00 11 00 00 00 00
+busy pulse then idle pulse,A AK A AD A ADK A AK A AD,00 11 11 11 11 00 00 11 11 11,00 00 00 11 00 00 00 00 00 11
+pulse during initial draw then idle pulse,A AK A AD ADK AD A AK A AD,00 11 11 11 00 00 00 11 11 11,00 00 00 11 00 00 00 00 00 11
+loss and restoration of cable permission,A AK A AD A AU A AK A AD,00 11 11 11 11 00 00 11 11 11,00 00 00 11 00 00 00 00 00 11
+arm cycle only,A AK A AD A - A AD,00 11 11 11 11 00 00 00,00 00 00 11 00 00 00 00
+fresh idle grant,A AK A AD A - A AK A AD,00 11 11 11 11 00 00 11 11 11,00 00 00 11 00 00 00 00 00 11

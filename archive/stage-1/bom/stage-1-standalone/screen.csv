@@ -1,0 +1,15 @@
+part,code,brand,case,stock_lower,usd_each_at_five,service,site_process,detail_process,disposition,source
+CH32X035G8R6,C49118551,WCH(Jiangsu Qin Heng),QSOP28,960,0.5387,Economic and Standard,SMT Assembly,smtWeld/SMT,"first fixture candidate: independent general MCU; external reset option, native USB, not an integrated protection device",https://jlcpcb.com/partdetail/C49118551
+CH32X035G8U6,C7437027,WCH(Jiangsu Qin Heng),QFN-28(4X4),4617,0.5355,Economic and Standard,SMT Assembly,smtWeld/SMT,not chosen: QFN lacks the PC3 reset function of QSOP28,https://jlcpcb.com/partdetail/C7437027
+MSPM0C1104SDGS20R,C41936040,Texas Instruments,VSSOP-20,3693,0.6380,Economic and Standard,SMT Assembly,smtWeld/SMT,service-pad alternate if USB data is explicitly deferred; check I/O count,https://jlcpcb.com/partdetail/C41936040
+STM32C071F8P6,C43650205,STMicroelectronics,TSSOP-20,10,2.2427,Economic and Standard,SMT Assembly,smtWeld/SMT,"backup USB-capable family; check exact pin fit, stock and cost",https://jlcpcb.com/partdetail/C43650205
+NSL0100,C49023247,WXNSIC,DFN-8(2x3),2849,0.0962,Economic and Standard,Wave Soldering,manualWeld/THT,no documented three-level control; charge-current discrepancy; process hold,https://jlcpcb.com/partdetail/C49023247
+NSL0100,C53463335,Wuxi NCE Power Semiconductor,DFN-8(2x3),2995,0.0975,Economic and Standard,Wave Soldering,manualWeld/THT,different brand listing; not verified as interchangeable; process hold,https://jlcpcb.com/partdetail/C53463335
+NSL2020B,C49021832,WXNSIC,SOT-23-6,1371,0.0954,Economic and Standard,Wave Soldering,manualWeld/THT,insufficient primary documentation; process hold,https://jlcpcb.com/partdetail/C49021832
+NSL2020B,C53463336,Wuxi NCE Power Semiconductor,SOT-23-6,2814,0.0525,Economic and Standard,Wave Soldering,manualWeld/THT,different brand listing; not verified as interchangeable; process hold,https://jlcpcb.com/partdetail/C53463336
+EA3301,C47325383,Everanalog IC design,SOT-23-6,29490,0.0178,Economic and Standard,Wave Soldering,manualWeld/THT,"no documented three-level control, timeout typical only; process hold",https://jlcpcb.com/partdetail/C47325383
+YLLCGQ-01-2718-DA1,C49230424,YTL,"SMD-4P,2.7x1.8mm",20,0.1610,Economic and Standard,Wave Soldering,manualWeld/THT,"existing switch: output is digital, not a raw sensor; terminal and process hold",https://jlcpcb.com/partdetail/C49230424
+STM32C011F6P6,C5456198,STMicroelectronics,TSSOP-20,288,1.5266,Economic and Standard,SMT Assembly,smtWeld/SMT,price screen only; no design credit,https://jlcpcb.com/partdetail/C5456198
+CH32V003F4P6,C5187096,WCH(Jiangsu Qin Heng),TSSOP-20-175mil,2097,0.3031,Economic and Standard,SMT Assembly,smtWeld/SMT,price screen only; no design credit,https://jlcpcb.com/partdetail/C5187096
+MSPM0L1306SRGER,C19189323,Texas Instruments,VQFN-24(4x4),7120,1.2158,Economic and Standard,SMT Assembly,smtWeld/SMT,price screen only; no design credit,https://jlcpcb.com/partdetail/C19189323
+CH32X035C8T6,C29779902,WCH(Jiangsu Qin Heng),LQFP-48(7x7),468,0.7226,Economic and Standard,SMT Assembly,smtWeld/SMT,price screen only; no design credit,https://jlcpcb.com/partdetail/C29779902

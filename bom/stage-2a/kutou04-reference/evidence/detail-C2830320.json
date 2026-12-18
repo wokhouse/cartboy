@@ -1,0 +1,113 @@
+{
+  "key": "detail-C2830320",
+  "timestamp": "2026-12-18T12:48:49-08:00",
+  "status": 200,
+  "success": null,
+  "code": 200,
+  "message": null,
+  "total": 1,
+  "rows": [
+    {
+      "componentCode": "C2830320",
+      "componentModelEn": "FS8205A",
+      "componentBrandEn": "TECH PUBLIC",
+      "componentSpecificationEn": "SOT-23-6",
+      "componentProductType": 0,
+      "componentLibraryType": "expand",
+      "prices": [
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C2830320",
+          "startNumber": 1,
+          "endNumber": 99,
+          "productPrice": 0.0497,
+          "erpComponentPriceKeyId": 141353687,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        },
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C2830320",
+          "startNumber": 100,
+          "endNumber": 299,
+          "productPrice": 0.0378,
+          "erpComponentPriceKeyId": 141353682,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        },
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C2830320",
+          "startNumber": 300,
+          "endNumber": 2999,
+          "productPrice": 0.0319,
+          "erpComponentPriceKeyId": 141353685,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        },
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C2830320",
+          "startNumber": 3000,
+          "endNumber": 5999,
+          "productPrice": 0.0305,
+          "erpComponentPriceKeyId": 141353683,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        },
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C2830320",
+          "startNumber": 6000,
+          "endNumber": 8999,
+          "productPrice": 0.0269,
+          "erpComponentPriceKeyId": 141353686,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        },
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C2830320",
+          "startNumber": 9000,
+          "endNumber": -1,
+          "productPrice": 0.0253,
+          "erpComponentPriceKeyId": 141353689,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        }
+      ],
+      "stockCount": 143573,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "leastNumber": 5,
+      "lossNumber": 4,
+      "leastPatchNumber": 5,
+      "minPurchaseNum": 1,
+      "componentNameEn": "TECH PUBLIC FS8205A"
+    }
+  ]
+}

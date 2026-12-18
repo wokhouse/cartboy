@@ -1,0 +1,113 @@
+{
+  "key": "detail-C455278",
+  "timestamp": "2026-12-18T12:49:50-08:00",
+  "status": 200,
+  "success": null,
+  "code": 200,
+  "message": null,
+  "total": 1,
+  "rows": [
+    {
+      "componentCode": "C455278",
+      "componentModelEn": "TS-1088C-02026",
+      "componentBrandEn": "XUNPU",
+      "componentSpecificationEn": "SMD,4x3mm",
+      "componentProductType": 0,
+      "componentLibraryType": "expand",
+      "prices": [
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C455278",
+          "startNumber": 1,
+          "endNumber": 99,
+          "productPrice": 0.072,
+          "erpComponentPriceKeyId": 323453258,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        },
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C455278",
+          "startNumber": 100,
+          "endNumber": 299,
+          "productPrice": 0.0588,
+          "erpComponentPriceKeyId": 323453294,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        },
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C455278",
+          "startNumber": 300,
+          "endNumber": 2999,
+          "productPrice": 0.0521,
+          "erpComponentPriceKeyId": 323453333,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        },
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C455278",
+          "startNumber": 3000,
+          "endNumber": 5999,
+          "productPrice": 0.042,
+          "erpComponentPriceKeyId": 323453198,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        },
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C455278",
+          "startNumber": 6000,
+          "endNumber": 8999,
+          "productPrice": 0.0381,
+          "erpComponentPriceKeyId": 323453221,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        },
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C455278",
+          "startNumber": 9000,
+          "endNumber": -1,
+          "productPrice": 0.0362,
+          "erpComponentPriceKeyId": 323453315,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        }
+      ],
+      "stockCount": 2026,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "leastNumber": 5,
+      "lossNumber": 4,
+      "leastPatchNumber": 5,
+      "minPurchaseNum": 1,
+      "componentNameEn": "XUNPU TS-1088C-02026"
+    }
+  ]
+}

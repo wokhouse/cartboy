@@ -1,0 +1,12 @@
+ARM plated barrels 8 metal islands 25
+planar runs 61 runs without eligible sample 15 distinct strip cuts 46
+ARM cuts 54 detached readers Counter({(1, 1): 22, (0, 0): 18, (1, 0): 14})
+RUN_A plated barrels 20 metal islands 61
+planar runs 135 runs without eligible sample 43 distinct strip cuts 92
+RUN_A cuts 112 detached readers Counter({(0, 0): 64, (1, 0): 32, (1, 1): 16})
+RUN_B plated barrels 16 metal islands 49
+planar runs 116 runs without eligible sample 32 distinct strip cuts 84
+replay 1 lost mm2 0.007318 lost readers 0
+replay 2 lost mm2 0.007318 lost readers 0
+RUN_B cuts 100 detached readers Counter({(0, 0): 71, (1, 0): 24, (1, 1): 5})
+histories (incl. replays and joint) 768 nonzero next commands Counter({('RUN_B', 'other raw low', 1, 1, '11'): 1})

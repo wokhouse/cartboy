@@ -1,0 +1,19 @@
+role,mpn,jlc,qty,package,status,reason,source
+protected pouch,?,?,1,1S1P,external,BatterySpace custom polymer family screen; require OV UV overcurrent short protection and bonded NTC,R2-075 exemplar only
+keyed header,436500324,C587667,1,SMT 3mm,hold,Micro-Fit vertical; qualify unique mating retention and temperature rise,R2-073
+locking housing,436450300,?,1,Micro-Fit 3.0,external,polarized positive NTC protected return; verify cavity order,R2-076
+female terminals,430300007,?,3,20-24 AWG,external,one per lead subject to insulation and crimp qualification,R2-077
+source lead protection,?,?,1,pack assembly,external,require integral fault clearing before exposed leads plus strain relief and insulation,architecture-02 Supply
+F1 fuse,?,?,1,SMT,hold,PACK_IN to BAT before branches; coordinate DC interrupt rating clearing energy and pulse endurance,audit/positions.csv F1
+charger,BQ25185DLHR,C19725033,1,WSON-10-EP(2.2x2),candidate,one cell power path and timer; SYS for logic,power/verification.md
+VSET,0603WAF1303T5E,C22795,1,0603,hold,130k 1% ILIM500; confirm regulation row and USB grant,TI SLUSF65B table 6-1; R2-015
+ISET,0603WAF6800T5E,C23228,1,0603,hold,680 ohm 1% nominal 441mA before limiting; qualify tolerance heat termination and timer,TI SLUSF65B KISET; R2-016
+IN bypass,CL21A475KAQNNNE,C1779,1,0805,candidate,4.7uF after cutoff; check bias transients and inrush,R2-018
+BAT and SYS bypass,CL21A106KAYNNNE,C15850,2,0805,candidate,10uF each one per node; check effective capacitance,R2-019
+STAT1 and STAT2 pulls,0603WAF1002T5E,C25804,2,0603,candidate,10k each to logic supply for diagnostics only,TI SLUSF65B pin table; R2-017
+CE disable bias,0603WAF1002T5E,C25804,1,0603,hold,10k SYS pullup; verify startup before SYS valid,audit/positions.csv R8
+CE sink,AO3400A,C20917,1,SOT-23,hold,AOS low side on permission A; verify drive and leakage,audit/positions.csv Q2
+CE gate bias,0603WAF1003T5E,C25803,1,0603,hold,100k default low when A absent; check leakage,common/parts.csv charge permission
+independent charger IN disconnect,?,?,1,?,hold,normally open reverse blocking after USB protection; B removes input despite CE grounded,common/parts.csv independent charge interruption
+IN switch bias,0603WAF1003T5E,C25803,1,0603,hold,provisional 100k EN pulldown pending leakage and startup,common/parts.csv charge permission
+charge permission logic and support,?,?,?,?,hold,separate A and B thermal veto paths with source grant and retained lockout; gating bypass reset and switch support unknown,architecture-02 Safety boundary

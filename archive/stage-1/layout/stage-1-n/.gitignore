@@ -1,0 +1,5 @@
+node_modules/
+.offline/
+*.tmp
+*.kicad_prl
+route

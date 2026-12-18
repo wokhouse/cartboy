@@ -1,0 +1,77 @@
+(footprint "R1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "R1"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "d3329df9-3d1d-483b-8318-439889cd562c")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "0603WAF4701T5E"
+		(at 0 1.2 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f2924017-ede5-460e-b704-30d900f647a8")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "15412685-3d55-46e6-a097-3e2e1f42295f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "65edc9ee-2564-4f58-95ea-f7404f5bd413")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.562 -1.286)
+		(end 0.562 1.286)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "75dff3e2-dae5-4005-9060-262e47cb0800")
+	)
+	(pad "1" smd rect
+		(at 0 0.753)
+		(size 0.864 0.806)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b0f3298f-b194-4dfb-b9e7-bd3d8c60b46a")
+	)
+	(pad "2" smd rect
+		(at 0 -0.753)
+		(size 0.864 0.806)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "39049408-69a5-45a0-90d6-8b2419544b04")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,7 @@
+prefer B for selection only. four local placements: $0.5387 controller + $0.0236 support = $0.5623 per board at archived five-board rates, before pooling, losses or fees. internal 48 MHz clock, 62 KB flash, 20 KB RAM; image, lock persistence and serial clock margin unverified.
+
+QSOP28 simultaneous capacity (physical pins): 6/7 supply/return; 1/28 PC19/PC18 debug clock/data; 8 PC3 reset; reserve 2/3 unused (no native USB data); 25/26 PB10/PB11 default USART1 TX/RX. remaining 19: 9/10 battery/output ADC0/1; 11/12/13 RGB; 14 button; 15/16 selectors; 17/18 requests; 19 rearm; 20 draw; 21 cable; 22/23 pack/board thermal flags; 24 fault; 27 ready; 4/5 spare. disable bonded aliases and PD. common owns serial isolation. validate idle settings; reboot/link loss cannot unlock or initiate heat.
+
+MounRiver Studio + WCH-Link via bare debug, ground, reference and reset pads; documented, not locally demonstrated. omit R1 service bias pending corrupt-image recovery and PC17 boot-low proof (high selects loader). program/read back USER.RST_MODE=00; default 11 means GPIO. verify reset timing. IWDGSW=1 software start; HSI/1024 cannot cover oscillator loss. output must retain shared supervision including pull-up, default-off bias, cable veto, independent timeout, fault memory and interruption; confirm interface fit.
+
+sources: bom/component-screen-01/mcu/findings.md [1–3,16,18,37]; WCH DS v2.3 p11, RM table 20-4; bom/stage-1-r1/core-bom.csv R1-001–005/079.

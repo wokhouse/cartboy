@@ -1,0 +1,27 @@
+identical board.json 8776d96f15755134b103802ca3233c387ae2e2ba36cd5b2b2ce07176c77936b8
+identical routes.json 795cee7b58cee70bbaf884aa373e883f91d94942a96e522913890d00ae5b0b55
+identical envelopes.json 7dd52b4f5ae5008fd5b221a0a14019dd86ba280832d9afad06808bc8e7d834e5
+identical review/terminals.csv 3e9bad0cbe534ebb977be6d7e6e2240b18db7611d8aeb836a244858a041d9a86
+identical review/bench-cpl.csv 743e1e417be77eeedca4cf8900a06a9c11f0ef2f29f6f053c041aceff48dae2c
+identical review/bench-bom.csv 335091231e2c717992d2d610f6dadc42623b263d4f25ef3e4115cd8992376007
+identical review/omit.csv 117068918ee45c616f4767105464e90696eb0f45f31996b6c5039e9c9ae75f69
+identical review/probes.csv ebdbd3f834c7552a9d4dbd54b2b286ceade76d8d8d9cdf720ca2547c1fc5e844
+identical review/logic.csv 6a5b52dee26891316114749b6dba6224071c2fef4dba1a7274ed54c8ad839e51
+identical review/veto.csv 5869420a4580d57efc07b119b47ab36d7d3cbbf590ebe23428629f22f8fd8112
+identical review/before-after.csv b66abc71816194d4d69a9ab6da7d4b4a76d12586f2b53ce9dd19bc6970fa9c9b
+identical review/charge-control.csv 23473324331313052860c42d04796185fbbba014c055673cac902e09b9960219
+identical review/copper.json 371cc1a98d03b2e2fc4b5d0a7fc5ee5c8fcddea30de27e1fa1e56a8cdcfcd78c
+identical review/readback.json 568c03cd76f1baa7824808eb61abf3490f2b562850f5595d37e43b898659501d
+5757 native records identical; 232 lookup warnings match excluding IDs and order
+cart-B_Cu.gbl 1012 0 0
+cart-B_Mask.gbs 7 0 0
+cart-Edge_Cuts.gm1 6 0 0
+cart-F_Cu.gtl 3384 0 0
+cart-F_Mask.gts 532 0 0
+cart-F_Silkscreen.gto 1311 0 0
+cart-In1_Cu.g1 373 0 0
+cart-In2_Cu.g2 373 0 0
+cart-NPTH.drl 3 0 0
+cart-PTH.drl 372 0 0
+cart-f_paste.gtp 475 0 0
+decoded films and drill primitives match

@@ -1,0 +1,57 @@
+{
+  "key": "C79141",
+  "timestamp": "2026-12-18T13:13:00-08:00",
+  "status": 200,
+  "success": null,
+  "code": 200,
+  "message": null,
+  "total": 1,
+  "rows": [
+    {
+      "componentCode": "C79141",
+      "componentModelEn": "ESE18R62D",
+      "componentBrandEn": "PANASONIC",
+      "componentSpecificationEn": "SMD,4x4.4mm",
+      "componentProductType": 0,
+      "componentLibraryType": "expand",
+      "componentPrices": [
+        {
+          "startNumber": 1,
+          "endNumber": 99,
+          "productPrice": 0.293
+        },
+        {
+          "startNumber": 100,
+          "endNumber": 299,
+          "productPrice": 0.2865
+        },
+        {
+          "startNumber": 300,
+          "endNumber": 999,
+          "productPrice": 0.2832
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": 1019,
+          "productPrice": 0.2783
+        },
+        {
+          "startNumber": 1020,
+          "endNumber": 1039,
+          "productPrice": 0.2783
+        },
+        {
+          "startNumber": 1040,
+          "endNumber": -1,
+          "productPrice": 0.2783
+        }
+      ],
+      "preferredComponentFlag": false,
+      "stockCount": 0,
+      "lossNumber": 0,
+      "leastPatchNumber": 5,
+      "minPurchaseNum": 31,
+      "componentNameEn": null
+    }
+  ]
+}

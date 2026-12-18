@@ -1,0 +1,113 @@
+{
+  "key": "detail-C2866750",
+  "timestamp": "2026-12-18T13:14:05-08:00",
+  "status": 200,
+  "success": null,
+  "code": 200,
+  "message": null,
+  "total": 1,
+  "rows": [
+    {
+      "componentCode": "C2866750",
+      "componentModelEn": "TMUX1511PWR",
+      "componentBrandEn": "Texas Instruments",
+      "componentSpecificationEn": "TSSOP-14",
+      "componentProductType": 0,
+      "componentLibraryType": "expand",
+      "prices": [
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C2866750",
+          "startNumber": 1,
+          "endNumber": 9,
+          "productPrice": 0.5257,
+          "erpComponentPriceKeyId": 347219012,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        },
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C2866750",
+          "startNumber": 10,
+          "endNumber": 29,
+          "productPrice": 0.459,
+          "erpComponentPriceKeyId": 347219015,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        },
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C2866750",
+          "startNumber": 30,
+          "endNumber": 99,
+          "productPrice": 0.4102,
+          "erpComponentPriceKeyId": 347219011,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        },
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C2866750",
+          "startNumber": 100,
+          "endNumber": 499,
+          "productPrice": 0.3711,
+          "erpComponentPriceKeyId": 347219014,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        },
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C2866750",
+          "startNumber": 500,
+          "endNumber": 999,
+          "productPrice": 0.3581,
+          "erpComponentPriceKeyId": 347219010,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        },
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C2866750",
+          "startNumber": 1000,
+          "endNumber": -1,
+          "productPrice": 0.35,
+          "erpComponentPriceKeyId": 347219013,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        }
+      ],
+      "stockCount": 29666,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "leastNumber": 5,
+      "lossNumber": 0,
+      "leastPatchNumber": 5,
+      "minPurchaseNum": 1,
+      "componentNameEn": "TI TMUX1511PWR"
+    }
+  ]
+}

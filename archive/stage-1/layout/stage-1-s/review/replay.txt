@@ -1,0 +1,51 @@
+/home/fungj/.cache/uv/archive-v0/u9J5NRmE-Zj8KXbM/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /home/fungj/.hermes/cache/scratch/cart-1s.mSBXbbID/pair2/a/review/film/cart-NPTH.drl:14 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+/home/fungj/.cache/uv/archive-v0/u9J5NRmE-Zj8KXbM/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /home/fungj/.hermes/cache/scratch/cart-1s.mSBXbbID/pair2/b/review/film/cart-NPTH.drl:14 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+/home/fungj/.cache/uv/archive-v0/u9J5NRmE-Zj8KXbM/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /home/fungj/.hermes/cache/scratch/cart-1s.mSBXbbID/pair2/a/review/film/cart-PTH.drl:14 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+/home/fungj/.cache/uv/archive-v0/u9J5NRmE-Zj8KXbM/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /home/fungj/.hermes/cache/scratch/cart-1s.mSBXbbID/pair2/b/review/film/cart-PTH.drl:14 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+identical board.json 142199574d3f64b73886395f7bb1a597aa68ba33c8a265bb8f137e11308269dc
+identical routes.json 4bd9a5e8dd1e3a04f0b513805ddb5dbd7468fdce4f8de93112e926ae33df7142
+identical envelopes.json 0ba00e11029c0c508736284a04b04e05bd0566b1ecfbe4df314d41bf88378e97
+identical review/terminals.csv 5eb6db3a4c31855ad6a715f84eb1a3b34a590cb2efc49396a3e38451614c7e9a
+identical review/bench-cpl.csv dad037cfb787877d00fb0d820ed062ebc445b30d6539a634736c3ebd6797c9ad
+identical review/bench-bom.csv 825fbb45a12e64de66ebb59c364b029134235d60a20c5dc96e103561abbc6b88
+identical review/omit.csv d9fac2e02d9f7e489ffa6b4c2507f9c52e0f276142727a408c73714ba13ae049
+identical review/probes.csv 16e940f4a197538b2e77337721c13aec6da8a3e67f9d5da1ea223fc2c602f948
+identical review/consensus.csv e939fc285971f8a1a0a0e3a3f8faea1da38838348b566cd0a43c7ab13b88881c
+identical review/votes.csv 6ab1d51b08e10f2c51ca83152c98575394ef716fcd0ac50f3c4ee5cf5e2db0cc
+identical review/restart.csv 8a32f5269f0378476a2b4298ff3f6bd2207873ed16fed187899c6c0856988809
+identical review/delay.csv 59671793e44d38e60d697f2d1295f2c26cb3450fceb00f3bebb7652406f76c96
+identical review/cancel.csv d8dba309d604309842e2f13b92360bca58100e606f9af2d639a56f4e28864d97
+identical review/separated.csv e5746215c4d0e0c9764cf97014176cba1ea94b67c44a925549d88c8f2dbf7694
+identical review/limits.csv 2c67f4603cb411d7dcb8c4b159a3d4b01e0d4841ae8d5f4d39d6101c404e2f32
+identical review/graph.csv 9f607aff16131b0a721c6094844f432d1ef4c1df73d129da6f48e76cef387ddf
+identical review/histories.csv cc2e2b0a598f60e2ced741d2c81c22d6363957900325c1ff9a95dbf4b976a7d8
+identical review/veto.csv 7fec8e658eedddb964c7f536e87baffa668f05818b6fbe1eb91a54a58bdfd276
+identical review/held.csv a4047651de6533754e8583f4a1fdbd617784ed8ea9263b4bcffdf38caf29f0a9
+identical review/compound.csv 1e324a1e552d21f59891a43586071dacb36c9abeb32af48aff7b08093c265678
+identical review/timing-faults.csv d7268f5e360819971e9b9029d39b922239b3e04b959df828bdcf6fd144c8141d
+identical review/clocks.csv 336e7dddd2424ba686418caefd634b1ca8dcb700d7f205f17b405fb18b9d7243
+identical review/charge-control.csv 7bc39c0c1232f53d4e24685b7490de371ccc0c326e9610bb7e3976b7b3edf55e
+identical review/charge-blind.csv d8000e68cab00f6cee04072f9a9971c37bf72d2402646d30a9399c187e9d08ea
+identical review/charge-faults.csv 7e33db306019024eb83a9b9ef21ac963b8c6b84bd23ea4ac66a5f229fecc831b
+identical review/thermal-pair.csv b406d89dd713526fd9ba00fd554ebcf05cf6ecc8cda053013ef9929d6ca5c3f9
+identical review/sensitivity.txt 4abd0f4e3ab580fcfb76b353be0956705b13a57cc8194e13c1c5f6bb0b2c0f5e
+identical review/copper.json 4ac45111b9ed226ea63956393702ad7b9e716630218def31bf55f1f943a47d5b
+identical review/readback.json 6a48791d6637997911300f92f893b9ddb170ca1c16601186792a1877063995e7
+identical review/process.json 1414a9dd3035576fe59b8898b79ddbc061a856ae5fc061d3e9251adbec2832fa
+8430 native records identical; 322 lookup warnings match excluding IDs and order
+cart-B_Cu.gbl 2349 0 0
+cart-B_Mask.gbs 7 0 0
+cart-Edge_Cuts.gm1 6 0 0
+cart-F_Cu.gtl 5785 0 0
+cart-F_Mask.gts 787 0 0
+cart-F_Silkscreen.gto 1414 0 0
+cart-In1_Cu.g1 676 0 0
+cart-In2_Cu.g2 676 0 0
+cart-NPTH.drl 3 0 0
+cart-PTH.drl 675 0 0
+cart-f_paste.gtp 713 0 0
+decoded films and drill primitives match

@@ -1,0 +1,21 @@
+gap,action,role,mpn,jlc,qty,status,source
+4,reuse,protected pouch,?,?,1,external,bom/stage-2a/screen-01/pack/parts.csv:2
+4,reuse,keyed header,436500324,C587667,1,hold,bom/stage-2a/screen-01/pack/parts.csv:3
+4,reuse,locking housing,436450300,?,1,external,bom/stage-2a/screen-01/pack/parts.csv:4
+4,reuse,female terminals,430300007,?,3,external,bom/stage-2a/screen-01/pack/parts.csv:5
+4,reuse,source lead protection,?,?,1,external,bom/stage-2a/screen-01/pack/parts.csv:6
+4,add,F1 DC fuse at PACK_IN before all BAT branches,?,?,1,hold,bom/stage-2a/screen-01/pack/parts.csv:7; bom/stage-2a/screen-01/pack/notes.md:3
+5,reuse,charger,BQ25185DLHR,C19725033,1,hold,https://www.ti.com/lit/ds/symlink/bq25185.pdf SLUSF65B §4; p10; §§6.3.6–6.3.10
+5,reuse,VSET,0603WAF1303T5E,C22795,1,hold,https://www.ti.com/lit/ds/symlink/bq25185.pdf SLUSF65B table 6-1: 130k = 4.1V ILIM500
+5,reuse,ISET,0603WAF6800T5E,C23228,1,hold,https://www.ti.com/lit/ds/symlink/bq25185.pdf SLUSF65B §5.5 and eq 1: 680 ohm
+5,reuse,IN bypass,CL21A475KAQNNNE,C1779,1,hold,https://www.ti.com/lit/ds/symlink/bq25185.pdf SLUSF65B §4 pin 10; §7.2.2.3; B output capacitor
+5,reuse,BAT and SYS bypass,CL21A106KAYNNNE,C15850,2,hold,https://www.ti.com/lit/ds/symlink/bq25185.pdf SLUSF65B §4 pins 2 and 1; §7.2.2.3
+5,reuse,STAT1 and STAT2 pulls,0603WAF1002T5E,C25804,2,hold,https://www.ti.com/lit/ds/symlink/bq25185.pdf SLUSF65B §4 pins 9 and 3; §6.3.10
+5,add,A CE_N pin 4 disable pullup to prequalified 1.8V bias,0603WAF1002T5E,C25804,1,hold,bom/stage-2a/screen-01/pack/parts.csv:14 (part only; not SYS); https://www.ti.com/lit/ds/symlink/bq25185.pdf SLUSF65B §5.5
+5,add,A CE_N sink gate driven only by positive A permission,AO3400A,C20917,1,hold,bom/stage-2a/screen-01/pack/parts.csv:15; https://www.ti.com/lit/ds/symlink/bq25185.pdf SLUSF65B §4
+5,add,A gate pulldown,0603WAF1003T5E,C25803,1,hold,bom/stage-2a/screen-01/pack/parts.csv:16
+5,add,B protected USB to charger IN pin 10 disconnect with discharge,TPS22916CYFPR,?,1,hold,https://www.ti.com/lit/ds/symlink/tps22916.pdf SLVSDO5F tables 5-1 and 8-1/2; §6.3; §8.3.3; package addendum
+5,add,B ON pin B2 pulldown,0603WAF1003T5E,C25803,1,hold,bom/stage-2a/screen-01/pack/parts.csv:18; https://www.ti.com/lit/ds/symlink/tps22916.pdf SLVSDO5F table 8-3
+5,add,B VIN pin A2 local 4.7uF before disconnect,CL21A475KAQNNNE,C1779,1,hold,https://www.ti.com/lit/ds/symlink/tps22916.pdf SLVSDO5F §10; bom/stage-1-r2/core-bom.csv R2-018 part only
+5,gap,pre-B bootstrap supply and 1.8V bias supervision including sequencing and bypass,?,?,?,hold,https://www.ti.com/lit/ds/symlink/bq25185.pdf SLUSF65B §5.5; bom/stage-2a/requirements-01/matrix.csv:6
+5,gap,separate A and B positive permission gates plus fault decode and feedback isolation including pulls and bypass,?,?,?,hold,bom/stage-2a/screen-01/pack/parts.csv:19; bom/stage-2a/requirements-01/matrix.csv:6

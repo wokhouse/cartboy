@@ -1,0 +1,10 @@
+{
+  "gerber_layers": 9,
+  "plated_vias": 442,
+  "plated_slots": 4,
+  "npth": 3,
+  "apertures": 583,
+  "placed": 134,
+  "terminal_features_checked": 635,
+  "status": "fixture review only; no release"
+}

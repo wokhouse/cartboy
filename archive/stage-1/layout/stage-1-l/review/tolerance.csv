@@ -1,0 +1,8 @@
+copper_um,mask_expansion_um,copper_gap_um,mask_web_um,copper_width_margin_um,gap_margin_um,web_margin_um,passes_three_nominal_limits
+200,25,200,150,-50,50,50,False
+249,20,151,111,-1,1,11,False
+250,20,150,110,0,0,10,True
+250,25,150,100,0,0,0,True
+250,26,150,98,0,0,-2,False
+251,20,149,109,1,-1,9,False
+300,-50,100,200,50,-50,100,False

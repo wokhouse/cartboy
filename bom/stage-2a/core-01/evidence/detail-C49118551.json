@@ -1,0 +1,113 @@
+{
+  "key": "detail-C49118551",
+  "timestamp": "2026-12-18T12:58:51-08:00",
+  "status": 200,
+  "success": null,
+  "code": 200,
+  "message": null,
+  "total": 1,
+  "rows": [
+    {
+      "componentCode": "C49118551",
+      "componentModelEn": "CH32X035G8R6",
+      "componentBrandEn": "WCH(Jiangsu Qin Heng)",
+      "componentSpecificationEn": "QSOP28",
+      "componentProductType": 0,
+      "componentLibraryType": "expand",
+      "prices": [
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C49118551",
+          "startNumber": 1,
+          "endNumber": 9,
+          "productPrice": 0.5387,
+          "erpComponentPriceKeyId": 458002714636390776,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        },
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C49118551",
+          "startNumber": 10,
+          "endNumber": 49,
+          "productPrice": 0.433,
+          "erpComponentPriceKeyId": 458002714636390779,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        },
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C49118551",
+          "startNumber": 50,
+          "endNumber": 99,
+          "productPrice": 0.3809,
+          "erpComponentPriceKeyId": 458002714636390775,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        },
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C49118551",
+          "startNumber": 100,
+          "endNumber": 499,
+          "productPrice": 0.3288,
+          "erpComponentPriceKeyId": 458002714636390778,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        },
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C49118551",
+          "startNumber": 500,
+          "endNumber": 999,
+          "productPrice": 0.2963,
+          "erpComponentPriceKeyId": 458002714636390777,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        },
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C49118551",
+          "startNumber": 1000,
+          "endNumber": -1,
+          "productPrice": 0.28,
+          "erpComponentPriceKeyId": 458002714636390774,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        }
+      ],
+      "stockCount": 903,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "leastNumber": 1,
+      "lossNumber": 0,
+      "leastPatchNumber": 0,
+      "minPurchaseNum": 1,
+      "componentNameEn": "WCH CH32X035G8R6"
+    }
+  ]
+}

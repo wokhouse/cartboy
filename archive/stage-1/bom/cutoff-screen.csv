@@ -1,0 +1,9 @@
+event,samples_drawOKarm,level_only,edge_latch
+power up held,111 111 111,111,000
+new draw then release,011 111 011,010,010
+timeout then held,011 111 101 111 111,01011,01000
+release and fresh draw,011 111 101 111 011 111,010101,010001
+USB while drawing,011 111 101 111 011,01010,01000
+arm mid-draw,010 110 111 111,0011,0000
+arm drops then returns,011 111 110 111,0101,0100
+two false edges,011 111 011 111,0101,0101

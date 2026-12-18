@@ -1,0 +1,61 @@
+"""Confirm the split-source change and permit exactly two resistor moves from 1p."""
+from pathlib import Path
+import hashlib,copy,json,sys,collections
+D=Path(__file__).resolve().parent
+assert __debug__
+def board(name,expected):
+    v=(D/name).read_bytes();assert hashlib.sha256(v).hexdigest()==expected;return json.loads(v)
+base=board('control/board-1k.json','db3f24da53e3c1b0bf9ac39162563c6b46b19eb301745843553d4d21baeecade')
+control=board('control/board-1o.json','1e0fd2063c5195d0b62098ac52f185f1c4190b71af4a05e49b8eec1c5726ef51')
+def placement(b):
+    p=board('control/board-1p.json','eb7459a54dc4aa0dd034ad4bec626265801bd9828ae003bd0ab613427b24dfb6')
+    expected=copy.deepcopy(control)
+    for ref,pin,was,net in [('U1',16,'ARM','ARM_A'),('U1',27,'','ARM_B'),('U20',13,'ARM','ARM_A'),('U23',13,'ARM','ARM_B'),('R30',1,'ARM','ARM_B'),('TP18',1,'ARM','ARM_B')]:
+        q=expected['parts'][ref];pad,=[expected['pads'][i]for i in q['pads'] if expected['pads'][i]['pin']==pin]
+        assert pad['net']==q['pins'][str(pin)]==was
+        pad['net']=q['pins'][str(pin)]=net
+    for ref,orig,x,y,sgn in [('R61','R30',35.2,48.3,-1),('TP31','TP18',41.8,50.2,1)]:
+        t=copy.deepcopy(expected['parts'][orig]);t['pins']['1']='ARM_A';ids=[]
+        for i in t['pads']:
+            z=copy.deepcopy(expected['pads'][i]);z.update(ref=ref,x=round(x+sgn*(z['x']-t['x']),4),y=y,net=t['pins'][str(z['pin'])]);ids.append(len(expected['pads']));expected['pads'].append(z)
+        t.update(x=x,y=y,angle=180 if sgn<0 else 0,pads=ids);expected['parts'][ref]=t
+    assert p==expected
+    for ref,x,y,ang in [('R61',51.1,50.85,0),('R30',58.96,59.66,180)]:
+        t=expected['parts'][ref]
+        for i in t['pads']:
+            z=expected['pads'][i];z.update(x=round(x+t['x']-z['x'],4),y=y)
+        t.update(x=x,y=y,angle=ang)
+    assert b==expected, 'unexpected changes beyond the two pull-downs'
+    assert {r for r,p in b['parts'].items()if p['hold']}==set('J2 F1 Q2 Q3 U5 U6 U8 L2'.split())
+    print('1p to 1q: rotated and moved R30 and R61; all other positions and all connections and holds retained.')
+def routes(b,r):
+    pads=b['pads'];ns=collections.defaultdict(set);edges=collections.defaultdict(list)
+    for i,t in enumerate(pads):
+        if t['net']:ns[t['net']].add(i)
+    for t in r:
+        a,z=t['a'],t['b'];assert pads[a]['net']==pads[z]['net']==t['net'] and t['net'];edges[t['net']].append((a,z))
+        for i,pt in [(a,t['path'][0]),(z,t['path'][-1])]:
+            q=pads[i];assert pt[2]==0 and abs(q['x']-pt[0])<=q['w']/2+1e-6 and abs(q['y']-pt[1])<=q['h']/2+1e-6,(q,pt)
+    assert ns.keys()==edges.keys()
+    for name,group in ns.items():
+        tree=edges[name]
+        extra={'ARM_A':(538,779),'ARM_B':(554,592)}.get(name) if len(r)==610 else None
+        assert len(tree)==len(group)-1+int(extra is not None)
+        if extra:assert tree.count(extra)==1 and len(set(tree))==len(tree)
+        seen={min(group)}
+        while True:
+            prev=len(seen)
+            for a,z in tree:
+                if a in seen or z in seen:seen.update((a,z))
+            if len(seen)==prev:break
+        assert seen==group,name
+    print(len(r),'trace pairs across',len(ns),'nets')
+if __name__=='__main__':
+    b=board('board.json','142199574d3f64b73886395f7bb1a597aa68ba33c8a265bb8f137e11308269dc');placement(b);routes(b,json.loads((D/'routes.json').read_bytes()))
+
+from math import hypot
+
+def spacing(b):
+    p,=[x for x in b['pads'] if x['ref']=='C5' and x['pin']==1]
+    u=b['parts']['U2']
+    return hypot(max(p['x']-p['w']/2-u['x']-1.5,0),max(u['y']-1.5-p['y']-p['h']/2,0))

@@ -1,0 +1,18 @@
+role,mpn,jlc,qty,package,status,reason,source
+buck,TPS62827ADMQR,C3189972,1,VSON-6(1.5x1.5),candidate,adjustable regulated output,bom/component-screen-01/regulator/findings.md; bom/core-bom.csv
+magnetic,TFM201610ALC-R47MTAA,C2045043,1,0806,candidate,470 nH table 8-5; qualify saturation and hot loss,TI TPS62827A §8.2; bom/core-bom.csv
+input,CL21A475KAQNNNE,C1779,1,0805,candidate,local 4.7 uF; require effective >=3 uF,TI TPS62827A §8.2; bom/core-bom.csv
+output,CL21A106KAYNNNE,C15850,2,0805,candidate,parallel 10 uF; require combined effective >=10 uF and stable LC,TI TPS62827A §8.2; bom/core-bom.csv
+selector,SN74LVC2G66DCTR,C2651913,1,MSOP-8,candidate,two independently switched equal lower legs,bom/component-screen-01/regulator/findings.md; bom/core-bom.csv
+selector_bypass,CL05B104KO5NNNC,C1525,1,0402,candidate,local 100 nF,bom/component-screen-01/regulator/findings.md; bom/core-bom.csv
+select_pulldowns,0603WAF1003T5E,C25803,2,0603,candidate,default both controls low; validate leakage,bom/component-screen-01/regulator/findings.md; bom/core-bom.csv
+EN_pulldown,0603WAF1002T5E,C25804,1,0603,candidate,default disabled at receiver; coordinate drive with protection,bom/component-screen-01/regulator/findings.md; bom/core-bom.csv
+PG_pullup,0603WAF1003T5E,C25803,1,0603,candidate,open drain to logic supply; diagnostic only,bom/component-screen-01/regulator/findings.md; bom/core-bom.csv
+FB_upper,?,?,1,0603,hold,permanent output to feedback,bom/component-screen-01/regulator/findings.md
+FB_lower,?,?,1,0603,hold,permanent return fixes baseline,bom/component-screen-01/regulator/findings.md
+FB_branches,?,?,2,0603,hold,matched selectable increments,bom/component-screen-01/regulator/findings.md
+feedforward,?,?,1,0603,hold,required across upper; compensate every code,bom/component-screen-01/regulator/findings.md
+BAT_OUT_dividers,4D03WGF1003T5E,C173315,1,0603x4,hold,four isolated 100k elements; two half-scale ADC taps,cart-sourcing-3Mx2PIte/regulator/4D03WGF1003T5E.json
+ADC_filters,CL05B104KO5NNNC,C1525,2,0402,hold,100 nF per tap; settling and detection lag unresolved,bom/component-screen-01/regulator/findings.md; bom/core-bom.csv
+ADC_off_isolation,?,?,?,?,hold,prevent injection with logic rail absent; implementation unresolved,bom/architecture-02/README.md
+level_window,?,?,?,?,hold,independent socket sense versus accepted code and permit; include reference and threshold network,bom/architecture-02/README.md

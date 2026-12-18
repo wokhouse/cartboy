@@ -1,0 +1,57 @@
+{
+  "key": "C318884",
+  "timestamp": "2026-12-18T13:02:17-08:00",
+  "status": 200,
+  "success": null,
+  "code": 200,
+  "message": null,
+  "total": 1,
+  "rows": [
+    {
+      "componentCode": "C318884",
+      "componentModelEn": "TS-1187A-B-A-B",
+      "componentBrandEn": "XKB Connection",
+      "componentSpecificationEn": "SMD-4P,5.1x5.1mm",
+      "componentProductType": 0,
+      "componentLibraryType": "base",
+      "componentPrices": [
+        {
+          "startNumber": 1,
+          "endNumber": 199,
+          "productPrice": 0.0196
+        },
+        {
+          "startNumber": 200,
+          "endNumber": 599,
+          "productPrice": 0.0149
+        },
+        {
+          "startNumber": 600,
+          "endNumber": 3999,
+          "productPrice": 0.0128
+        },
+        {
+          "startNumber": 4000,
+          "endNumber": 7999,
+          "productPrice": 0.011
+        },
+        {
+          "startNumber": 8000,
+          "endNumber": 19999,
+          "productPrice": 0.0104
+        },
+        {
+          "startNumber": 20000,
+          "endNumber": -1,
+          "productPrice": 0.01
+        }
+      ],
+      "preferredComponentFlag": false,
+      "stockCount": 697371,
+      "lossNumber": 8,
+      "leastPatchNumber": 5,
+      "minPurchaseNum": 1,
+      "componentNameEn": null
+    }
+  ]
+}

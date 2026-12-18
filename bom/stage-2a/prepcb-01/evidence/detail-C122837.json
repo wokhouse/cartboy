@@ -1,0 +1,113 @@
+{
+  "key": "detail-C122837",
+  "timestamp": "2026-12-18T13:14:04-08:00",
+  "status": 200,
+  "success": null,
+  "code": 200,
+  "message": null,
+  "total": 1,
+  "rows": [
+    {
+      "componentCode": "C122837",
+      "componentModelEn": "TPS22965DSGR",
+      "componentBrandEn": "Texas Instruments",
+      "componentSpecificationEn": "UDFN-8-EP(2x2)",
+      "componentProductType": 0,
+      "componentLibraryType": "expand",
+      "prices": [
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C122837",
+          "startNumber": 1,
+          "endNumber": 49,
+          "productPrice": 0.3932,
+          "erpComponentPriceKeyId": 187599516,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        },
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C122837",
+          "startNumber": 50,
+          "endNumber": 149,
+          "productPrice": 0.312,
+          "erpComponentPriceKeyId": 187599528,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        },
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C122837",
+          "startNumber": 150,
+          "endNumber": 499,
+          "productPrice": 0.2772,
+          "erpComponentPriceKeyId": 187599532,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        },
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C122837",
+          "startNumber": 500,
+          "endNumber": 2999,
+          "productPrice": 0.2338,
+          "erpComponentPriceKeyId": 187599540,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        },
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C122837",
+          "startNumber": 3000,
+          "endNumber": 5999,
+          "productPrice": 0.2144,
+          "erpComponentPriceKeyId": 187599524,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        },
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C122837",
+          "startNumber": 6000,
+          "endNumber": -1,
+          "productPrice": 0.2027,
+          "erpComponentPriceKeyId": 187599520,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        }
+      ],
+      "stockCount": 7321,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "leastNumber": 1,
+      "lossNumber": 0,
+      "leastPatchNumber": 0,
+      "minPurchaseNum": 1,
+      "componentNameEn": "TI TPS22965DSGR"
+    }
+  ]
+}

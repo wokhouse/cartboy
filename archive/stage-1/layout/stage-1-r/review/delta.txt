@@ -1,0 +1,16 @@
+cart-B_Cu.gbl 2349 identical decoded primitives; outside change 0 mm2
+cart-B_Mask.gbs 7 identical decoded primitives; outside change 0 mm2
+cart-Edge_Cuts.gm1 6 identical decoded primitives; outside change 0 mm2
+cart-F_Mask.gts 787 identical decoded primitives; outside change 0 mm2
+cart-In1_Cu.g1 676 identical decoded primitives; outside change 0 mm2
+cart-In2_Cu.g2 676 identical decoded primitives; outside change 0 mm2
+cart-NPTH.drl 3 identical decoded primitives; outside change 0 mm2
+cart-PTH.drl 675 identical decoded primitives; outside change 0 mm2
+cart-f_paste.gtp 713 identical decoded primitives; outside change 0 mm2
+cart-F_Cu.gtl added / removed / outside mm2 0.6493804154066171 7.630979449762988e-14 1.9350324294259133e-13 bounds of regions over 1e-9 mm2 (52.256, -60.76, 58.32, -50.21)
+R61 added mm2 0.19376996728913207
+R30 added mm2 0.45561044811736723
+cart-F_Silkscreen.gto added / removed / outside mm2 6.2193788307168765 6.755104978000642 1.0346260624122596e-14 bounds of regions over 1e-9 mm2 (41.281522, -75.388211, 62.642287, -72.92268806998091)
+matched ground cases 769 no new disconnected ground pads; added cases 8
+improved cases [(('old', '0', '51.85', '50.33'), {'R61.2'}), (('old', '0', '57.7', '59.66'), {'R30.2'}), (('strip', '0', '51.85', '50.3475'), {'R61.2'}), (('strip', '0', '57.28', '59.38'), {'R30.2'}), (('strip', '0', '57.7745', '59.66'), {'R30.2'})]
+remaining cases with any ground pad lost 127

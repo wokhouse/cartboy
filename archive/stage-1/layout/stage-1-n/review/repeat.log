@@ -1,0 +1,215 @@
+bun install v1.4.5 (a7733435c)
+
++ @types/react@19.3.4
++ typescript@5.9.3
++ react@19.3.1
++ tscircuit@0.0.3365
+
+232 packages installed [187.00ms]
+validated references, inhibit defaults and endpoint checks: 199 778 149
+pin checks: grounded U2; separate clock, timer and direct clear; crossed inhibit; bench bias/omissions
+closest nominal envelope pairs [(0.3637, 'Q1', 'R4'), (0.3637, 'Q1', 'R5'), (0.394, 'U34', 'R59'), (0.394, 'U35', 'R60'), (0.412, 'U13', 'C25'), (0.412, 'U14', 'C26')]
+socket reserve (1.67, 'U16')
+1m to 1n: 20 terminal changes plus U40 U41 C54 C55. All old sites and omissions unchanged.
+maker rectangles checked in board coordinates 118
+split 0011+1100 1h 11 candidate 00 full quiet disarm and new grant accepted
+6ms + 1ms gap + 6ms, all 256 pairs, excluding full masks 225 paired starts with fresh K 1h/1n 104 0
+delay rows 108 startup with valid reset 3072
+gap checks 48 examples including intentional counterexamples 23
+QUAL Counter({'00': 720})
+U31 Counter({'00': 720})
+U39 Counter({'00': 720})
+no reuse, qualified recovery and held rearm checked
+clean invalid interval or no new edge: Counter({'00': 2137}) good interval and new edge: Counter({'11': 23})
+QUAL invalid interval or no new edge: Counter({'00': 2137}) good interval and new edge: Counter({'11': 23})
+U31 invalid interval or no new edge: Counter({'00': 2137}) good interval and new edge: Counter({'10': 23})
+U39 invalid interval or no new edge: Counter({'00': 2137}) good interval and new edge: Counter({'01': 23})
+U41 invalid interval or no new edge: Counter({'00': 2137}) good interval and new edge: Counter({'11': 23})
+29 sequences. Observer-only under separate stop sources: ['correct full low', 'both observers plus two false run returns']
+timing-independent event screen: states, edges, start edges, fully qualified observations, unauthorized starts 48 25360 3 384 0
+veto 1869 Counter({'OFF': 1617, 'ONE': 252}) package held 1484 one 224 compound 1540 one 188 zero new assertions across 1309 1092
+matched normal/trigger/timer histories 48
+fixed timing package cases 528 restart distribution {'00': 528} missed release masks 16
+1d false permits: 3 1n healthy states: 64 fault/state pairs: 6528 unsafe sinks: 0; shared input and CE shorts: HOLD
+1m to 1n: 20 terminal changes plus U40 U41 C54 C55. All old sites and omissions unchanged.
+605 trace pairs across 149 nets
+$ tsc --noEmit
+routes.json: OK
+{'native_sha256': 'd32ff3d900291bf2c1441fda356477addba1721bb0958c3de4acf6f2d662ad57', 'nets': 149, 'pads': 778, 'traces': 605, 'segments': 5646, 'vias': 676}
+local footprint definitions: 199
+Found 0 violations
+Found 0 unconnected items
+Saved DRC Report to drc.json
+Saved board
+Found 0 violations
+Found 0 unconnected items
+Saved DRC Report to reopen.json
+Found 0 violations
+Found 0 unconnected items
+Saved DRC Report to all.json
+drc no violations, unconnected items or ignored classes
+reopen no violations, unconnected items or ignored classes
+all no violations, unconnected items or ignored classes
+199 front courtyards. J1 shell: 4 plated slots, 12 SMT contacts and 2 locating holes.
+Plotted to 'film/cart-F_Cu.gtl'.
+Plotted to 'film/cart-In1_Cu.g1'.
+Plotted to 'film/cart-In2_Cu.g2'.
+Plotted to 'film/cart-B_Cu.gbl'.
+Plotted to 'film/cart-f_paste.gtp'.
+Plotted to 'film/cart-F_Silkscreen.gto'.
+Plotted to 'film/cart-F_Mask.gts'.
+Plotted to 'film/cart-B_Mask.gbs'.
+Plotted to 'film/cart-Edge_Cuts.gm1'.
+Created file 'film/cart-PTH.drl'
+Created file 'film/cart-NPTH.drl'
+Done.
+Wrote position data to 'placement-kicad.csv'.
+bench only: 160 placements; 42 codes; 8 omissions; 778 terminal rows
+/home/fungj/.cache/uv/archive-v0/Bp6ONm7YykP8E9gy/lib/python3.13/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /home/fungj/.hermes/cache/scratch/cart-1m.Y7ecFtpq/fix-b/review/film/cart-NPTH.drl:14 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+/home/fungj/.cache/uv/archive-v0/Bp6ONm7YykP8E9gy/lib/python3.13/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /home/fungj/.hermes/cache/scratch/cart-1m.Y7ecFtpq/fix-b/review/film/cart-PTH.drl:14 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+{'gerber_layers': 9, 'plated_vias': 676, 'plated_slots': 4, 'npth': 3, 'apertures': 711, 'placed': 160, 'terminal_features_checked': 782, 'status': 'fixture review only; no release'}
+intact PASS {'terminals': 778, 'nets': 149, 'isolated': 24, 'untied_fiducials': 3, 'drilled_barrels': 680, 'npth': 3, 'fitted': 160, 'U2_16_17_same_ground': True, 'U2_14_15_not_grounded': True, 'layer_islands': [513, 513, 513, 337]}
+cut OPEN GND U2.16
+bridge SHORT CC1 CC2
+/home/fungj/.cache/uv/archive-v0/Bp6ONm7YykP8E9gy/lib/python3.13/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /home/fungj/.hermes/cache/scratch/cart-1m.Y7ecFtpq/fix-b/review/film/cart-PTH.drl:14 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+/home/fungj/.cache/uv/archive-v0/Bp6ONm7YykP8E9gy/lib/python3.13/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /home/fungj/.hermes/cache/scratch/cart-1m.Y7ecFtpq/fix-b/review/film/cart-NPTH.drl:14 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+maker rectangles checked in board coordinates 118
+{'front_features': 1355, 'marks': 47, 'minimum_pen_mm': 0.15, 'thin_strokes': 0, 'ink_over_drills': 0, 'mask_gap_mm': 0.185, 'fiducial_keepout_edge_mm': [4.004815, 4.004815, 4.004815]}
+exposed pad openings {'U2': {'apertures': 4, 'coverage_percent': 77.8547}, 'U3': {'apertures': 1, 'coverage_percent': 86.8889}, 'U4': {'apertures': 2, 'coverage_percent': 83.8083}, 'U10': {'apertures': 1, 'coverage_percent': 87.4}, 'U11': {'apertures': 1, 'coverage_percent': 87.4}, 'U27': {'apertures': 1, 'coverage_percent': 87.4}, 'U28': {'apertures': 1, 'coverage_percent': 87.4}, 'U38': {'apertures': 1, 'coverage_percent': 87.4}}
+{
+  "status": "HOLD: review only",
+  "front_legend": {
+    "front_features": 1355,
+    "marks": 47,
+    "minimum_pen_mm": 0.15,
+    "thin_strokes": 0,
+    "ink_over_drills": 0,
+    "mask_gap_mm": 0.185,
+    "fiducial_keepout_edge_mm": [
+      4.004815,
+      4.004815,
+      4.004815
+    ],
+    "text_objects": 31,
+    "minimum_font_mm": 1.05,
+    "drill_mm": 0.1860438,
+    "body_mm": 0.25
+  },
+  "alignment_xy_cu_mask_areas": [
+    [
+      5,
+      5,
+      0.7853106,
+      3.1214442
+    ],
+    [
+      125,
+      5,
+      0.7853106,
+      3.1214442
+    ],
+    [
+      125,
+      79,
+      0.7853106,
+      3.1214442
+    ]
+  ],
+  "front_web": 0.135,
+  "rear_web": 0.59778,
+  "paste_gap": 0.19,
+  "paste_hole": 0.2001368,
+  "via_front_opening": 0.2987976,
+  "vias_below_ink_plug_distance": 145,
+  "fitted_rectangular_lands": 707,
+  "min_different_net_mm": [
+    0.2,
+    "J1.1",
+    "J1.2"
+  ],
+  "below_025": [
+    "U2.1",
+    "U2.10",
+    "U2.11",
+    "U2.12",
+    "U2.13",
+    "U2.14",
+    "U2.15",
+    "U2.16",
+    "U2.17",
+    "U2.18",
+    "U2.19",
+    "U2.2",
+    "U2.20",
+    "U2.3",
+    "U2.4",
+    "U2.5",
+    "U2.6",
+    "U2.7",
+    "U2.8",
+    "U2.9",
+    "U3.1",
+    "U3.10",
+    "U3.2",
+    "U3.3",
+    "U3.4",
+    "U3.5",
+    "U3.6",
+    "U3.7",
+    "U3.8",
+    "U3.9"
+  ],
+  "thermal": {
+    "U2": {
+      "apertures": 4,
+      "coverage_percent": 77.8547
+    },
+    "U3": {
+      "apertures": 1,
+      "coverage_percent": 86.8889
+    },
+    "U4": {
+      "apertures": 2,
+      "coverage_percent": 83.8083
+    },
+    "U10": {
+      "apertures": 1,
+      "coverage_percent": 87.4
+    },
+    "U11": {
+      "apertures": 1,
+      "coverage_percent": 87.4
+    },
+    "U27": {
+      "apertures": 1,
+      "coverage_percent": 87.4
+    },
+    "U28": {
+      "apertures": 1,
+      "coverage_percent": 87.4
+    },
+    "U38": {
+      "apertures": 1,
+      "coverage_percent": 87.4
+    }
+  },
+  "stencil": {
+    "0.1": {
+      "minimum_area_ratio": 0.7142857,
+      "limiting_cut": "U3.1",
+      "volume_mm3": 0.01,
+      "below_0.66_trial": 0
+    },
+    "0.125": {
+      "minimum_area_ratio": 0.5714286,
+      "limiting_cut": "U3.1",
+      "volume_mm3": 0.0125,
+      "below_0.66_trial": 42
+    }
+  },
+  "cuts_linked": 711
+}

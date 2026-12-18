@@ -1,0 +1,147 @@
+{
+  "day_PT": "2026-12-18",
+  "baseline_1i_manifest": "e186d374e7113a24b65d75997a4f255db6458098486793ab4cfeaa981865e0eb",
+  "jlcpcb": [
+    {
+      "title": "PCB Manufacturing & Assembly Capabilities - JLCPCB",
+      "url": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "extracted_text_sha256": "b9e76d6d575c028e3fe851b22a8dd99445c91f7c61bf9140d5116734d22bec0c",
+      "quotes": [
+        "| SMD pad to pad clearance (different nets) | 0.15mm | More details of SMD pad spacing: SMD Components Minimum Spacing Minimum SMD pad: 0.25mm × 0.25mm |",
+        "| PTH annular ring | ≧0.20mm | 2-layer: 1 oz: Recommended 0.25 mm or above; absolute minimum 0.18 mm 2 oz: 0.254 mm or above Multilayer: 1 oz: Recommended 0.20 mm or above; absolute minimum 0.15 mm 2 oz: 0.254 mm or above |",
+        "| Same-net track spacing | 0.25mm | |",
+        "| Via hole to Track | 0.2mm | |",
+        "| NPTH to Track | 0.2mm | |",
+        "| PTH to Track | 0.28mm | 0.35mm is recommended, minimum 0.28mm |",
+        "| Soldermask Expansion | 1:1 | LDI equipment upgraded in June 2025. Pad size:soldermask opening can be 1:1(Previous production file will be followed in Reorder). Keep at least 0.09 mm clearance between soldermask openings and neighboring traces. |",
+        "| Soldermask bridge | 0.10mm | 1oz: Min. pad spacing: 0.10 mm (green, red, yellow, blue, purple) Min. pad spacing: 0.13 mm (black, white) 2oz: Min. pad spacing: 0.20 mm (any color) |",
+        "| Minimum Line Width | ≥0.15mm | Characters width less than 0.15mm will be unidentifiable. |",
+        "| Minimum text height | 40 mil (1.0mm) | Characters height less than 40 mil(1.0mm) will be unidentifiable. |",
+        "| Pad To Silkscreen | 0.15mm | The Minimum Distance Between Pad and Silkscreen is 0.15mm. |",
+        "| Pad to track clearance (1oz) | 0.1mm | Min. 0.1 mm (stay well above if possible). Min. 0.09 mm locally for BGA pads |",
+        "| Min. Plated Slots Width | 2-layer: 0.5mm Multi-layer: 0.35mm | The minimum plated slot width is 0.5mm, which is drawn with a pad. The length of the slot should be at least 2 times of the width. |",
+        "| Min. Non-plated holes | 0.50mm | Please draw NPTHs in the mechanical layer or keep out layer. |"
+      ]
+    },
+    {
+      "title": "PCB Manufacturing & Assembly Capabilities - JLCPCB",
+      "url": "https://jlcpcb.com/capabilities/pcb-assembly-capabilities",
+      "extracted_text_sha256": "abb9afd2a45127632098c1578381432cfabbf88c188dddfc96ef7b851f8982c3",
+      "quotes": [
+        "| Dimension | Single PCB Size: 10x10mm - 470x500mm PCB Panel Size: 10x10mm - 250x250mm | Single PCB Size: 70x70mm - 460x500mm PCB Panel Size: 70x70mm - 250x250mm |",
+        "| Reflow temperature | 255+/-5 °C （not adjustable) | 240+/-5 °C |",
+        "| Edge Rails | Not necessary | Necessary |",
+        "| Fiducials | Not necessary | Necessary |",
+        "| Minimum IC Pin Spacing | 0.4mm | 0.35mm |",
+        "| Assembly Types | Single sided placement (SMT/Thru-hole) | Single & double sided placement (SMT/Thru-hole) |",
+        "| PCB Layer | 2,4,6-layers | 1 - 32 layers |",
+        "| Thickness | 0.8mm - 1.6mm | No limit |"
+      ]
+    },
+    {
+      "title": "How to Add Edge Rails and Fiducials for PCB Assembly Orders",
+      "url": "https://jlcpcb.com/help/article/how-to-add-edge-rails-fiducials-for-pcb-assembly-order",
+      "extracted_text_sha256": "119a35a2faea3222e0a547809e0b5e1bef5539068df1c01e8afe9b3d8813b59a",
+      "quotes": [
+        "Edge rails and fiducials are required for standard PCB assembly at JLCPCB.",
+        "Edge rails are added to increase the distance between components and the board edge. The minimum width of edge rails should be at least 5 mm.",
+        "2. The recommended diameter of a fiducial marker is 1 mm. The solder mask opening should be twice the diameter of the exposed copper pad.",
+        "3. Three to four fiducial markers should be placed along the board edges to ensure optimal placement accuracy.",
+        "4. Fiducial markers must maintain a minimum clearance of 3.35 mm from the board edge, including the fiducial keep-out area."
+      ]
+    },
+    {
+      "title": "How to add tooling holes for PCB assembly order",
+      "url": "https://jlcpcb.com/help/article/how-to-add-tooling-holes-for-pcb-assembly-order",
+      "extracted_text_sha256": "aa46f2df1f4fb11c25f2d9161e37f7e4338204e18b5a08069905c1c91bce1622",
+      "quotes": [
+        "For Economic PCBA type, tooling holes are a must.",
+        "1. Two or three tooling holes should be added on the PCB, they should be placed in opposite corners of the PCB and as far apart from one another as practical. 2. Tooling holes should be 1.152mm(45.4mil) round non-plated holes with 0.148mm solder mask expansion. 3. Tooling holes are only required for PCB assembly orders. 4. Please try to add tooling holes on empty space and keep them away from traces. If there is no enough room, you can add them to the copper area."
+      ]
+    },
+    {
+      "title": "Via Covering in PCBs: Tented, Untented, Plugged, Epoxy-Filled & Copper-Epoxy Options | JLCPCB",
+      "url": "https://jlcpcb.com/help/article/pcb-via-covering",
+      "extracted_text_sha256": "11cfc4d555bb8885cbb8f4cdcf24a1717ed7e3bf3d9280eaaaf6995eb40c20d6",
+      "quotes": [
+        "Vias holes should ideally be 0.4 mm or less and no larger than 0.5 mm if permitted by routing and current-carrying requirements. Larger vias are not guaranteed to be fully covered; no complaints are accepted regarding this type of defect.",
+        "- Single-sided or double-sided vias, holes in pad, and vias with a distance less than 0.35mm from the pad cannot be plugged with ink. Such vias can be plugged with epoxy or copper."
+      ]
+    },
+    {
+      "title": "Minimum Spacing Requirements for SMD Components",
+      "url": "https://jlcpcb.com/help/article/minimum-spacing-for-smd-components",
+      "extracted_text_sha256": "a7ea7cca2cc55ff9619d3309feeb3eb22fef888ac02e3ac51ed1e293485c0870",
+      "quotes": [
+        "The values below represent JLCPCB's recommended minimum spacing requirements to ensure reliable SMT assembly, inspection, and rework accessibility.",
+        "| Package | chip 0201 | chip 0402 | chip 0603 | chip 0805 | chip 1206 | QFN | QFP | SOP/ SOIC | SOT (SOT-23, SOT-363…) | BGA |",
+        "| QFN | | | | | | 1 [40] | 1.0 [40] | 1.0 [40] | 1.0 [40] | 1.5 [60] |",
+        "| chip 0402 | | 0.15 [6] | 0.18 [7] | 0.18 [7] | 0.25 [10] | 1 [40] | 0.5 [20] | 0.4 [16] | 0.2 [8] | 1.0 [40] |",
+        "| chip 0603 | | | 0.18 [7] | 0.18 [7] | 0.25 [10] | 1 [40] | 0.5 [20] | 0.4 [16] | 0.2 [8] | 1.0 [40] |",
+        "| chip 0805 | | | | 0.18 [7] | 0.25 [10] | 1 [40] | 0.5 [20] | 0.4 [16] | 0.2 [8] | 1.0 [40] |"
+      ]
+    },
+    {
+      "title": "Opening process standard of Stencil",
+      "url": "https://jlcpcb.com/help/article/opening-process-standard-of-stencil",
+      "extracted_text_sha256": "ede5f54d8e80277203a878b6dc8697fa537694d18ac54f9a9dd959138d16bf7e",
+      "quotes": [
+        "As default, JLCPCB engineer will optimize the production file for the apertures according to the following standard. By following this standard, the apertures are supposed to be better for solder paste releasing or soldering effect. If you don't require this standard,or want apertures exactly the same as your paste layer, please leave a remark when ordering. ",
+        "(4) PITCH = 0.4 mm: W = 0.19 mm, L: Extend outward by 0.1 mm, with rounded corners on both ends.",
+        "If there are no solder paste layer or the through hole pads are not designed on the solder paste layer, the apertures for through-hole components will not be open in stencil as default. Please design it on the solder paste layer correctly or leave a remark when you ordering."
+      ]
+    }
+  ],
+  "maker": [
+    {
+      "reference": "J1",
+      "mpn": "TYPE-C-31-M-12",
+      "locator": "TYPE-C-31-M-12 rear pads, posts and PTH slots",
+      "url": "https://datasheet.lcsc.com/datasheet/pdf/9e56b777c022540fcce7c7f67825f55e.pdf",
+      "sha256": "6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e"
+    },
+    {
+      "reference": "U2",
+      "mpn": "TPD6S300RUKR",
+      "locator": "RUK0020B 4222676/A: board 33; stencil 34; order table 28",
+      "url": "https://www.ti.com/lit/ds/symlink/tpd6s300.pdf",
+      "sha256": "ff938d852907e21b3d5284df1a43bdb3f9839d0a5152144eb8eee37cb0f3e3e3"
+    },
+    {
+      "reference": "U3",
+      "mpn": "BQ25185DLHR",
+      "locator": "DLH0010A 4226298/A: board 30; stencil 31; order table 26",
+      "url": "https://www.ti.com/lit/ds/symlink/bq25185.pdf",
+      "sha256": "c73ed7d63e6532bb05e26df30edd37c6ac2de310c1222a84a77625e15e133684"
+    },
+    {
+      "reference": "U4",
+      "mpn": "TPS63031DSKR",
+      "locator": "DSK0010A 4218903/C: board 25; stencil 26",
+      "url": "https://www.ti.com/lit/ds/symlink/tps63031.pdf",
+      "sha256": "7332b6b39605281419571ff4564e6bda5217dbaa2458b77b130bb81956d20a54"
+    },
+    {
+      "reference": "U10",
+      "mpn": "SN74HCS74BQAR",
+      "locator": "BQA0014A 4224636/A: board 26; stencil 27; also U11 U27 U28 U38",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74hcs74.pdf",
+      "sha256": "eac261a31ca71eed79dd051ed66a03bbd5d837f88087023fd864a3599cfa95fa"
+    }
+  ],
+  "general_TI": {
+    "url": "https://www.ti.com/lit/an/slua271c/slua271c.pdf",
+    "section": "SLUA271C p. 11, 4.3–4.4, figure 4-2",
+    "quotes": [
+      "For very small apertures where the area ratio is less than 0.66, the stencil must be nickel formed.",
+      "For 0,4-mm pitch components, a pad width of 0,2 mm is recommended to aid solder-paste printing and to achieve a gap of 0,2 mm between pads.",
+      "Typically, the solder-paste coverage is approximately 50% to 70% of the pad area",
+      "Stencil manufacturers require the aspect ratios (see Figure 4-2) to be greater than 1.5"
+    ],
+    "extracted_text_sha256": "83f93355929e064b849aa1eb994e61b544ac6ca26ef65f0d14ca5541cc6197f4"
+  },
+  "spacing_illustration": {
+    "url": "https://rs.jlcpcb.com/static/image/help/pcb-assembly/smd-component-spacing-measurement-method.png",
+    "sha256": "ba3209ef25230f2944575e9a59faa0e1e624e4adbd7f17c0a5653247c42725e9"
+  }
+}

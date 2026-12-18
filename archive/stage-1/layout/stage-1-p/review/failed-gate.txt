@@ -1,0 +1,12 @@
+targeted comparison 64 scenarios and 704 observations
+sweep 12288
+no K 4416 Counter({'00': 4416}) Counter()
+examples None
+observer only new K 276 Counter({'00': 276}) Counter()
+examples None
+other partial new K 3864 Counter({'00': 3816, '11': 48}) Counter({'U32': 24, 'U33': 24})
+examples ['U32', '11', '0101', 4, 1, 0, '11', '11']
+full new K 276 Counter({'00': 182, '11': 42, '10': 26, '01': 26}) Counter({'U31': 32, 'U39': 32, 'U41': 8, 'U32': 8, 'U33': 8, 'U40': 6})
+examples -
+confirmed partial-stop counterexamples Counter({('U32', '0101'): 8, ('U32', '0111'): 8, ('U32', '1101'): 8, ('U33', '1010'): 8, ('U33', '1011'): 8, ('U33', '1110'): 8})
+REJECT: an inconsistent feedback input or a masked tap can restore both commands after rearm

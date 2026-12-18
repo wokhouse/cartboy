@@ -1,0 +1,26 @@
+top plotted segments 4323 close separated pairs 1446 scans 1652 open samples 71 {'parallel': 50, 'closest': 21}
+bottom plotted segments 1674 close separated pairs 289 scans 289 open samples 0 {}
+V33 near U12.5 []
+34 V33 compiled planar mm 2.18021356 -> 1.63400000
+92 V33 compiled planar mm 10.20153391 -> 10.05598052
+284 V33 compiled planar mm 16.60864069 -> 16.60864069
+342 GND compiled planar mm 8.74001154 -> 8.74001154
+top plotted segments 4325 close separated pairs 1456 scans 1665 open samples 72 {'parallel': 51, 'closest': 21}
+bottom plotted segments 1674 close separated pairs 289 scans 289 open samples 0 {}
+removed ['top', 'V33', 'parallel', 0.03355339, 0.03355339, 92.708333, 46.041667, '34', '92', '((92.5, -46), (93, -45.5), 0.32)', '((92.6, -46.4), (93.3, -45.7), 0.32)']
+unchanged pair observations 71 nets 14 added 0
+GND 24 smallest sampled gap mm 0.06284271 at 62.983333 46.483333
+V33 13 smallest sampled gap mm 0.04 at 84.16 61.2
+OK 11 smallest sampled gap mm 0.04 at 69.975 64.0
+RUN_A 5 smallest sampled gap mm 0.04 at 52.05 48.0
+RUN_B 4 smallest sampled gap mm 0.08 at 61.213333 56.0
+SYS 2 smallest sampled gap mm 0.20426407 at 14.35 15.15
+CE_N 2 smallest sampled gap mm 0.04 at 17.275 14.9
+TEMP_A 2 smallest sampled gap mm 0.12284271 at 53.7 46.6
+IDLE_B 2 smallest sampled gap mm 0.14 at 93.95 64.0
+RAW 2 smallest sampled gap mm 0.04 at 107.9 45.4
+DP 1 smallest sampled gap mm 0.24 at 9.0 41.94
+RESET_N 1 smallest sampled gap mm 0.14 at 55.35 49.825
+PERMIT_A 1 smallest sampled gap mm 0.05213203 at 61.682812 42.667187
+OK_B 1 smallest sampled gap mm 0.14 at 69.55 65.025
+REJECT: other same-net track openings below 0.25 mm remain

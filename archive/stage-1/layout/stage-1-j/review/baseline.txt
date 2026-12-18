@@ -1,0 +1,6 @@
+old legend count, minimum height, under 40 mil 28 0.8 25
+expected rejection: ('maker span/center error', 30, [('U2', 1), ('U2', 6), ('U2', 11)], [('U2', 20), ('U4', 5), ('U4', 10)])
+{'front_features': 1377, 'marks': 44, 'minimum_pen_mm': 0.128, 'thin_strokes': 828, 'ink_over_drills': 8, 'mask_gap_mm': 0.205, 'fiducial_keepout_edge_mm': [1.999839, 1.999839, 1.999839]}
+expected rejection: line width, ink over drills, mask or fiducial clearance
+exposed pad openings {'U2': {'apertures': 4, 'coverage_percent': 57.76}, 'U3': {'apertures': 4, 'coverage_percent': 57.76}, 'U4': {'apertures': 4, 'coverage_percent': 57.76}, 'U10': {'apertures': 4, 'coverage_percent': 57.76}, 'U11': {'apertures': 4, 'coverage_percent': 57.76}, 'U27': {'apertures': 4, 'coverage_percent': 57.76}, 'U28': {'apertures': 4, 'coverage_percent': 57.76}, 'U38': {'apertures': 4, 'coverage_percent': 57.76}}
+expected rejection: ('apertures differ', ['U2', 'U3', 'U4', 'U10', 'U11', 'U27', 'U28', 'U38'])

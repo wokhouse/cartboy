@@ -1,0 +1,41 @@
+direct TS at 45 C: 173.30200 205.43160 mV; stop cannot be credited (125 mV maximum hot entry).
+direct TS at 0 C: 931.8815 1129.9370 mV; cold stop not guaranteed.
+catalog: 47 identities and all price boundaries checked; 103 placements, 25 non-passive; lower stock covers four quantity scenarios
+non-SMT exceptions: []  / 9 holds. Negative controls: wrong suffix, stock shortfall, unavailable service rejected.
+USD x5: consumption 213.7775 A/B/C/D 218.1031 219.2041 218.1031 218.1031
+USD/board incl. priced external items 68.2555 plus GBP 7.0000
+core-bom 6 sheets; 353 formula caches and all BOM values checked
+non-passive-bom 6 sheets; 157 formula caches and all BOM values checked
+r1 pinned. Only G5 changed (except IDs and catalog stock). +7 placements; +30.3829 USD/board, unpriced pneumatic work excluded.
+18 exact catalog rows checked. r1 blocked: manualWeld / THT / wave. r2 U5 and U19 catalog route: SMT. No shop release.
+published upper peak only: economic margin 0 C; standard margin 15 C. No instrument trace supplied.
+dry-air signal model only: ratio thresholds 0.67326 and 0.95574; lower edge 98.50 Pa, resistor-only range 93.54..103.55 Pa
+sensor alone at 3.3 V: 12.54 mW typical, 18.15 mW max current case. Voltages and current not measured.
+counterexample retained: rising fault from half rail to rail traverses window; in-range stuck output is indistinguishable. No trip or safety credit.
+ENGINEERING DOCUMENTS ONLY • RELEASE BLOCKED • no factory acceptance, fit, electrical or physical tests
+
+drawing screen, mm; +x right, +y down, zero at YTL bore or SDP36 body center
+YTL copper/cuts/holes 4 7 1 min copper gap (0.3, 'L', 'M') cut gap (0.2, 'S1', 'S2') hole to copper (0.2249989, 'bore', 'annulus')
+ foil 0.1 worst ideal area ratio 0.9314 min width/foil 2.500
+ foil 0.125 worst ideal area ratio 0.7451 min width/foil 2.000
+SDP36 copper/cuts/holes 18 18 3 min copper gap (0.4, '13', 'N') cut gap (0.5, '13', 'N') hole to copper (0.7011899, 'NE', '11')
+ foil 0.1 worst ideal area ratio 1.3043 min width/foil 4.000
+ foil 0.125 worst ideal area ratio 1.0435 min width/foil 3.200
+YTL nominal radial metal setback 0.225; after .075 offset and .08 diameter growth 0.110 (not a guaranteed NPTH clearance)
+sensor locator sensitivity: assumed ±.08 diameter, .075 independent x/y, max peg .64, no package pattern or machine error
+ diameter 0.70: residual radial fit -0.1161, minimum hole-to-copper 0.5551
+ diameter 1.00: residual radial fit +0.0339, minimum hole-to-copper 0.4051
+SDP36 center copper gap 0.800; center paste gap 1.000; area coverage 69.13%
+rejected bridged center, pin swap, mirrored locator, missing stencil and undersized aperture. No qualification or fab output.
+
+test_bad (__main__.TestProfile.test_bad) ... ok
+test_cli (__main__.TestProfile.test_cli) ... ok
+test_control (__main__.TestProfile.test_control) ... ok
+test_temp (__main__.TestProfile.test_temp) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests 
+
+OK
+
+--release refused (exit 2) as required. Synthetic vectors only, no measured thermal profile.

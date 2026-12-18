@@ -1,0 +1,341 @@
+{
+  "retrieved_pt": "2026-12-18T00:51:39-08:00",
+  "inputs": {
+    "C2864845": {
+      "url": "https://easyeda.com/api/products/C2864845/components?version=6.4.19.5",
+      "source_sha256": "779dd4985808fecfc6e073f2b290bc2c406123a4649fbea8add2bd3c4ebde634",
+      "title": "TPS259474LRPWR",
+      "package": "VQFN-10_L2.0-W2.0-P0.45-TL"
+    },
+    "C22795": {
+      "url": "https://easyeda.com/api/products/C22795/components?version=6.4.19.5",
+      "source_sha256": "837e4e2d1473aaedc716acb8ec3de0581bffcb344bfb5d05a12a7ca219a974f3",
+      "title": "0603WAF1303T5E",
+      "package": "R0603"
+    },
+    "C19725033": {
+      "url": "https://easyeda.com/api/products/C19725033/components?version=6.4.19.5",
+      "source_sha256": "b50abeb7a3fa4420fdbb4d838b26db30d1296d19c5649af197ac29fbc577f3b6",
+      "title": "BQ25185DLHR",
+      "package": "WSON-10_L2.2-W2.0-P0.40-BL-EP_TI_DLH0010A"
+    },
+    "C22984": {
+      "url": "https://easyeda.com/api/products/C22984/components?version=6.4.19.5",
+      "source_sha256": "8e524eed00cf6c79f947f02618bf5d7d4b917c0fec5415726c8824b98ee4b12d",
+      "title": "0603WAF3002T5E",
+      "package": "R0603"
+    },
+    "C1525": {
+      "url": "https://easyeda.com/api/products/C1525/components?version=6.4.19.5",
+      "source_sha256": "4ebf4a88aba39b4bd6e4d89724be512ead78f0a14c91934f325e1510df559c02",
+      "title": "CL05B104KO5NNNC",
+      "package": "C0402"
+    },
+    "C2919014": {
+      "url": "https://easyeda.com/api/products/C2919014/components?version=6.4.19.5",
+      "source_sha256": "bc474b83a0897c1807e6b12159be9deac7b5d191b122112529cb72228e7aab69",
+      "title": "SN74HCS74BQAR",
+      "package": "DQFN-14_L3.0-W2.5-P0.50-BL-EP"
+    },
+    "C15516": {
+      "url": "https://easyeda.com/api/products/C15516/components?version=6.4.19.5",
+      "source_sha256": "65dc28b7c06e3a6081a2732f49ff62015ce983920f257fd87d527a245534bbe3",
+      "title": "TPS63031DSKR",
+      "package": "SON-10_L2.5-W2.5-P0.50-TL-EP"
+    },
+    "C23228": {
+      "url": "https://easyeda.com/api/products/C23228/components?version=6.4.19.5",
+      "source_sha256": "1abe7de3f8be541074b594cb80b4df70274743cb296d4e188d115382f98c43fe",
+      "title": "0603WAF6800T5E",
+      "package": "R0603"
+    },
+    "C23138": {
+      "url": "https://easyeda.com/api/products/C23138/components?version=6.4.19.5",
+      "source_sha256": "4dd7c9ca2a4b99c50b61f54f596950cfb367daf8a66cd1b0ecad8a6bcdbaf3e2",
+      "title": "0603WAF3300T5E",
+      "package": "R0603"
+    },
+    "C318884": {
+      "url": "https://easyeda.com/api/products/C318884/components?version=6.4.19.5",
+      "source_sha256": "fcaf9f282e874cac31003e6e316a104bf0d7ffb9ebd55f16010cbfc43b4f9f8e",
+      "title": "TS-1187A-B-A-B",
+      "package": "SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL_H1.5"
+    },
+    "C20526": {
+      "url": "https://easyeda.com/api/products/C20526/components?version=6.4.19.5",
+      "source_sha256": "8f981eae923340d0ec858a4f7a7478bc67314ff42b937c12566809dc6964f0b2",
+      "title": "MMBT3904",
+      "package": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
+    },
+    "C48260": {
+      "url": "https://easyeda.com/api/products/C48260/components?version=6.4.19.5",
+      "source_sha256": "ecfcad4bba8be2b950c31aa8c9d3933924b1c70abedfd60f61cf753e08ee3c99",
+      "title": "TPD1E10B06DPYR",
+      "package": "X1SON-2_L1.0-W0.6-P0.65-BI-1"
+    },
+    "C165948": {
+      "url": "https://easyeda.com/api/products/C165948/components?version=6.4.19.5",
+      "source_sha256": "51c83f5f41760f8761dbc505f88c6652c29afda5d871fe8729286fbae61aa5df",
+      "title": "TYPE-C-31-M-12",
+      "package": "USB-C_SMD-TYPE-C-31-M-12_1"
+    },
+    "C49118551": {
+      "url": "https://easyeda.com/api/products/C49118551/components?version=6.4.19.5",
+      "source_sha256": "7a8f5debad985a19cf66cdbaf792aeb2a1a7d26bdb68f17ccff2870c16791a2d",
+      "title": "CH32X035G8R6_C49118551",
+      "package": "QSOP-28_L9.9-W3.9-P0.64-LS6.0-BL"
+    },
+    "C25803": {
+      "url": "https://easyeda.com/api/products/C25803/components?version=6.4.19.5",
+      "source_sha256": "ad2c50eefdb78cec1562d35274e76d5d31dcf172c6108f6479da8be8879dd970",
+      "title": "0603WAF1003T5E",
+      "package": "R0603"
+    },
+    "C43698": {
+      "url": "https://easyeda.com/api/products/C43698/components?version=6.4.19.5",
+      "source_sha256": "62453a49cd24aa156f9650fd614e38c77b7825ce3f4c0092ea507d665f206aba",
+      "title": "TPS3808G33DBVR",
+      "package": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR"
+    },
+    "C21190": {
+      "url": "https://easyeda.com/api/products/C21190/components?version=6.4.19.5",
+      "source_sha256": "64f8cbd1bb19a4784a4b66e718288ccbf0b6e591733bf5a5934e405a1277236c",
+      "title": "0603WAF1001T5E",
+      "package": "R0603"
+    },
+    "C15850": {
+      "url": "https://easyeda.com/api/products/C15850/components?version=6.4.19.5",
+      "source_sha256": "2eae8ae80ee6eb00dc226b6b59eab58ce111a2dee69404b39aff57d7a331b38b",
+      "title": "CL21A106KAYNNNE",
+      "package": "C0805"
+    },
+    "C23186": {
+      "url": "https://easyeda.com/api/products/C23186/components?version=6.4.19.5",
+      "source_sha256": "4c34ec964c5852e4b5e8052abd0412662eaaeb8b511090f7942adb30d1ffcf6b",
+      "title": "0603WAF5101T5E",
+      "package": "R0603"
+    },
+    "C3189972": {
+      "url": "https://easyeda.com/api/products/C3189972/components?version=6.4.19.5",
+      "source_sha256": "bba3f7b888a2f8825b6d9e246676aef3de088a5b4e584014742e95f85055af4c",
+      "title": "TPS62827ADMQR",
+      "package": "VSON-6_L1.5-W1.5-P0.50-TL"
+    },
+    "C2045043": {
+      "url": "https://easyeda.com/api/products/C2045043/components?version=6.4.19.5",
+      "source_sha256": "dc1c94bf4afcbb819e6f9ae879313658632ec825e9b088f42c49b1ca6fb51d98",
+      "title": "TFM201610ALC-R47MTAA",
+      "package": "IND-SMD_L2.0-W1.6"
+    },
+    "C167217": {
+      "url": "https://easyeda.com/api/products/C167217/components?version=6.4.19.5",
+      "source_sha256": "d95f6ca980e6c44ef47ae05f6e8e9043e54ad50b7e920fcc486a60130907afd4",
+      "title": "FXL0630-1R5-M",
+      "package": "IND-SMD_L7.0-W6.6"
+    },
+    "C132788": {
+      "url": "https://easyeda.com/api/products/C132788/components?version=6.4.19.5",
+      "source_sha256": "bb35f377ac75e5a541f859f0b828573bb79611696dc1325640c707ee90302ced",
+      "title": "TPS3701DDCR",
+      "package": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
+    },
+    "C23103": {
+      "url": "https://easyeda.com/api/products/C23103/components?version=6.4.19.5",
+      "source_sha256": "742f41a2e3247f82c578cc07174a50f5dcd0a2d068d7a05bda4187522abd2f83",
+      "title": "0603WAF7152T5E",
+      "package": "R0603"
+    },
+    "C173315": {
+      "url": "https://easyeda.com/api/products/C173315/components?version=6.4.19.5",
+      "source_sha256": "1a1abd1f9990231e3d9f37b387bb2f4cf5a52600fd161ca9eb0aec08f87ea9fb",
+      "title": "4D03WGF1003T5E",
+      "package": "RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
+    },
+    "C70288": {
+      "url": "https://easyeda.com/api/products/C70288/components?version=6.4.19.5",
+      "source_sha256": "103eec44bc5b9fbabe5204badad4de0cebeb9f1dde2fd0c15287b7a43ee5dd3d",
+      "title": "TPS3422EGDRYR",
+      "package": "USON-6_L1.5-W1.0-P0.50-BL"
+    },
+    "C29718": {
+      "url": "https://easyeda.com/api/products/C29718/components?version=6.4.19.5",
+      "source_sha256": "b627d4fe9b83cc953f1fe6d667958f777d796123a27a1ec42609a3ea5d297c05",
+      "title": "4D03WGJ0103T5E",
+      "package": "RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
+    },
+    "C23109": {
+      "url": "https://easyeda.com/api/products/C23109/components?version=6.4.19.5",
+      "source_sha256": "1b7ae35d4775a6dc6a649193a100fa29e3610cc06756d47912b69d479f9e7874",
+      "title": "0603WAF7872T5E",
+      "package": "R0603"
+    },
+    "C264519": {
+      "url": "https://easyeda.com/api/products/C264519/components?version=6.4.19.5",
+      "source_sha256": "fa0671cbaf74d0b98f838bce26034f958e8638eb5dbc4759cd4f889550019626",
+      "title": "19-337/R6GHBHC-A01/2T",
+      "package": "LED-ARRAY-SMD_6P-L1.6-W1.6-TL"
+    },
+    "C2651913": {
+      "url": "https://easyeda.com/api/products/C2651913/components?version=6.4.19.5",
+      "source_sha256": "0a8ea289ebf141a59722e9abc96e0279201b9960a6c0142924c3956167acc852",
+      "title": "SN74LVC2G66DCTR",
+      "package": "SM-8_L3.0-W2.8-P0.65-LS4.0-BR"
+    },
+    "C28323": {
+      "url": "https://easyeda.com/api/products/C28323/components?version=6.4.19.5",
+      "source_sha256": "643723c78b2b9c01f64fa76bc5e1105584e9a5c86573264203fc79e96453b220",
+      "title": "CL21B105KBFNNNE",
+      "package": "C0805"
+    },
+    "C5217079": {
+      "url": "https://easyeda.com/api/products/C5217079/components?version=6.4.19.5",
+      "source_sha256": "01b5b2a437cef173eb1c0af7175f6c2b3333f2e74e3fa8461dc9accdccbf9ef0",
+      "title": "SN74HCS08DYYR",
+      "package": "SOT-23-THIN-14_L4.2-W2.0-P0.50-LS3.3-BR"
+    },
+    "C23162": {
+      "url": "https://easyeda.com/api/products/C23162/components?version=6.4.19.5",
+      "source_sha256": "d4eef6d2fd891d6f579d54f30e22dbde85c053f0dbc6dcaf7e33db38340c5952",
+      "title": "0603WAF4701T5E",
+      "package": "R0603"
+    },
+    "C30615": {
+      "url": "https://easyeda.com/api/products/C30615/components?version=6.4.19.5",
+      "source_sha256": "6b77ce9ea844f9fbef645e6bd7ea884c2f93886f314f0e9e53069022ae1ec8cc",
+      "title": "CL10B122KB8NNNC",
+      "package": "C0603"
+    },
+    "C25804": {
+      "url": "https://easyeda.com/api/products/C25804/components?version=6.4.19.5",
+      "source_sha256": "c496505cd4c7512b2c69d4c9f67745aeef7ce89e4360dfb213ca0fee3aa0045c",
+      "title": "0603WAF1002T5E",
+      "package": "R0603"
+    },
+    "C1779": {
+      "url": "https://easyeda.com/api/products/C1779/components?version=6.4.19.5",
+      "source_sha256": "46c2cf522721dd3e2677f33bb55fc0b90d7b30f45d5f8d5c50c920241689c673",
+      "title": "CL21A475KAQNNNE",
+      "package": "C0805"
+    },
+    "C14663": {
+      "url": "https://easyeda.com/api/products/C14663/components?version=6.4.19.5",
+      "source_sha256": "9fe43d5f57959c1365d629001fbc234b97b811ea743e24b6355b3a9e4d6d9ccb",
+      "title": "CC0603KRX7R9BB104",
+      "package": "C0603"
+    },
+    "C37361": {
+      "url": "https://easyeda.com/api/products/C37361/components?version=6.4.19.5",
+      "source_sha256": "f17bb5d9bc96b77d0b4b2dea3013be69445b6a28561425c33f4e213ed9fe6b3b",
+      "title": "SN74LVC2G14DCKR",
+      "package": "SC-70-6_L2.2-W1.3-P0.65-LS2.2-BR"
+    },
+    "C23058": {
+      "url": "https://easyeda.com/api/products/C23058/components?version=6.4.19.5",
+      "source_sha256": "f089d26e7736dffd66122abd822453d343d2cf830055e1835f4a1eb523df9fab",
+      "title": "0603WAF4532T5E",
+      "package": "R0603"
+    },
+    "C2877557": {
+      "url": "https://easyeda.com/api/products/C2877557/components?version=6.4.19.5",
+      "source_sha256": "f68c725258bb171e71bab366484a86b941e227cec1ce176c3e5e678ef8fc33f5",
+      "title": "TMP302ADRLR",
+      "package": "SOT-5X3-6_W1.6-L1.2-P0.50-LS1.6-BL"
+    },
+    "C2649810": {
+      "url": "https://easyeda.com/api/products/C2649810/components?version=6.4.19.5",
+      "source_sha256": "a9101359265a88ca89041bf3da4175bb66969defe05c3ee15933f524dfac8456",
+      "title": "TPD6S300RUKR",
+      "package": "WQFN-20_L3.0-W3.0-P0.40-BL-EP1.7"
+    }
+  },
+  "drawings": {
+    "U1": {
+      "url": "https://file.wch.cn/download/file?id=443",
+      "sha256": "a3f2a0f66cfc75368ed5d71b44cfba0d18170efe1a3295bc90a8b647a4913aba"
+    },
+    "U2": {
+      "url": "https://www.ti.com/lit/ds/symlink/tpd6s300.pdf",
+      "sha256": "ff938d852907e21b3d5284df1a43bdb3f9839d0a5152144eb8eee37cb0f3e3e3"
+    },
+    "U3": {
+      "url": "https://www.ti.com/lit/ds/symlink/bq25185.pdf",
+      "sha256": "c73ed7d63e6532bb05e26df30edd37c6ac2de310c1222a84a77625e15e133684"
+    },
+    "U4": {
+      "url": "https://www.ti.com/lit/ds/symlink/tps63031.pdf",
+      "sha256": "7332b6b39605281419571ff4564e6bda5217dbaa2458b77b130bb81956d20a54"
+    },
+    "U10": {
+      "url": "https://www.ti.com/lit/ds/symlink/sn74hcs74.pdf",
+      "sha256": "eac261a31ca71eed79dd051ed66a03bbd5d837f88087023fd864a3599cfa95fa"
+    },
+    "U13": {
+      "url": "https://www.ti.com/lit/ds/symlink/sn74hcs08.pdf",
+      "sha256": "355d8db1c46dfc02885409947020e937b1f093f82c2cab24063b5c5be90b4064"
+    },
+    "U15": {
+      "url": "https://www.ti.com/lit/ds/symlink/tps3701.pdf",
+      "sha256": "27c94a6c3a243bf539e98942d26f0bd9ed979c5775c12cf86b7c1a8c3d7d9560"
+    },
+    "U18": {
+      "url": "https://www.ti.com/lit/ds/symlink/tmp390.pdf",
+      "sha256": "49bba45b91c8e4671d75692696c183eebd4f075ee674be362d84286b41389a95"
+    },
+    "D1": {
+      "url": "https://www.ti.com/lit/ds/symlink/tpd1e10b06.pdf",
+      "sha256": "62f83175c720f1b81789501a5b895f9ea5817647bf5bd639ee39bfbfebb43db3"
+    },
+    "U5": {
+      "url": "https://file.icallin.com/static/lcsc/documents/2026-01-22/fa2eb09bb983524a9b942efd66802ecb.pdf",
+      "sha256": "64718db1498bf35029d89022fd54204643dee4ea2fd53a8c3562aa994ca6f1de"
+    },
+    "U8": {
+      "url": "https://www.ti.com/lit/ds/symlink/tps25947.pdf",
+      "sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4"
+    },
+    "U9": {
+      "url": "https://www.ti.com/lit/ds/symlink/tps3422.pdf",
+      "sha256": "69e92fb409306edb0b04baae591e8b0c2efe8699b260dc14bfe110a14098f245"
+    },
+    "U16": {
+      "url": "https://www.ti.com/lit/ds/symlink/tmp302.pdf",
+      "sha256": "5413acb9f08d49360a8f2f60474895ea84890e4a9bb20e06cbc03af96bfe275b"
+    },
+    "U17": {
+      "url": "https://www.ti.com/lit/ds/symlink/tps3808.pdf",
+      "sha256": "b25476cfb25be6ec75733b5a468123cc01a57996e4d75981cef11523876b0c83"
+    },
+    "U6": {
+      "url": "https://www.ti.com/lit/ds/symlink/tps62827a.pdf",
+      "sha256": "8a309f2a40486a380242d3f178eb4bda3ef4dca3deca647fa82f763d14866f63"
+    },
+    "U7": {
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc2g66.pdf",
+      "sha256": "27bccaae2be20f940700dd8404252b0b6b4ca622b3d9e3cdd112f9e5e1cb775a"
+    },
+    "U12": {
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc2g14.pdf",
+      "sha256": "63f15450c074f90f455be26a2ad59bd6fc7bce43ae65d7c802ff2889c59220b4"
+    },
+    "LED1": {
+      "url": "https://en.everlight.com/wp-content/plugins/ItemRelationship/product_files/pdf/19-337-R6GHBHC-A01-2T.pdf",
+      "sha256": "20990b41beab81cbc0da25070fe15e00f4e491f6b905b12110f1e118559cee8e"
+    },
+    "J2": {
+      "url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/436/43650/436500324_sd.pdf",
+      "sha256": "9d2f59c19979ec2878096ae1c9c59bde44f1cebd3c58b7e5d98cadb2d6496450"
+    },
+    "SW1": {
+      "url": "https://datasheet.lcsc.com/datasheet/pdf/56c8799ae5193945a16a1ffbe378246a.pdf",
+      "sha256": "64b75233cadaceb75ab3f3e33b532af8d04de98821c910ea13eb76c5fd1eed34"
+    },
+    "J1": {
+      "url": "https://datasheet.lcsc.com/datasheet/pdf/9e56b777c022540fcce7c7f67825f55e.pdf",
+      "sha256": "6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e"
+    },
+    "RN1": {
+      "url": "https://datasheet.lcsc.com/datasheet/pdf/27ea7f29d169b3fd0e42802e546ced43.pdf",
+      "sha256": "6fc9dd06b3e4137a162b71b4057364f43615fd111871d3998918100a604aa0bc"
+    }
+  }
+}

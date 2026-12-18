@@ -1,0 +1,5 @@
+/home/fungj/.cache/uv/archive-v0/Bp6ONm7YykP8E9gy/lib/python3.13/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /home/fungj/.hermes/cache/scratch/cart-1q.q3Akq56o/pair2/a/review/film/cart-PTH.drl:14 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+/home/fungj/.cache/uv/archive-v0/Bp6ONm7YykP8E9gy/lib/python3.13/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /home/fungj/.hermes/cache/scratch/cart-1q.q3Akq56o/pair2/a/review/film/cart-NPTH.drl:14 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+REJECT: a return break can isolate the ground end of a pull-down

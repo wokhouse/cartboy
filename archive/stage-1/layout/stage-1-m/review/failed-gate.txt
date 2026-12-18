@@ -1,0 +1,9 @@
+12960 cases; 5760 first paired, no new grant: Counter({'00': 5648, '11': 84, '01': 14, '10': 14})
+new grant, full observer-only interval, good gates: Counter({'00': 7})
+21600 cases; 8640 first paired, no new grant: Counter({'00': 8640})
+new grant, full observer-only interval, good gates: Counter({'11': 7})
+Traceback (most recent call last):
+  File "/home/fungj/.hermes/cache/scratch/cart-1m.Y7ecFtpq/a/controls.py", line 24, in <module>
+    assert not any(r[-1]!='00'for r in q(y,'0011')), 'REJECT: new grant accepted after observer-only disarm'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: REJECT: new grant accepted after observer-only disarm

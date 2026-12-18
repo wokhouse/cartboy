@@ -1,0 +1,113 @@
+{
+  "key": "detail-C1848416",
+  "timestamp": "2026-12-18T13:14:02-08:00",
+  "status": 200,
+  "success": null,
+  "code": 200,
+  "message": null,
+  "total": 1,
+  "rows": [
+    {
+      "componentCode": "C1848416",
+      "componentModelEn": "TPS3420DDRYR",
+      "componentBrandEn": "Texas Instruments",
+      "componentSpecificationEn": "SON-6(1x1.5)",
+      "componentProductType": 0,
+      "componentLibraryType": "expand",
+      "prices": [
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C1848416",
+          "startNumber": 1,
+          "endNumber": 9,
+          "productPrice": 0.6982,
+          "erpComponentPriceKeyId": 350157271,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        },
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C1848416",
+          "startNumber": 10,
+          "endNumber": 29,
+          "productPrice": 0.5632,
+          "erpComponentPriceKeyId": 350157274,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        },
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C1848416",
+          "startNumber": 30,
+          "endNumber": 99,
+          "productPrice": 0.4948,
+          "erpComponentPriceKeyId": 350157270,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        },
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C1848416",
+          "startNumber": 100,
+          "endNumber": 499,
+          "productPrice": 0.4281,
+          "erpComponentPriceKeyId": 350157269,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        },
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C1848416",
+          "startNumber": 500,
+          "endNumber": 999,
+          "productPrice": 0.3874,
+          "erpComponentPriceKeyId": 350157272,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        },
+        {
+          "componentPriceKeyId": null,
+          "componentPriceAccessId": null,
+          "lcscComponentId": null,
+          "componentCode": "C1848416",
+          "startNumber": 1000,
+          "endNumber": -1,
+          "productPrice": 0.3679,
+          "erpComponentPriceKeyId": 350157273,
+          "createTime": null,
+          "updateTime": null,
+          "deleted": false,
+          "lcscPriceRangeCoefficient": 1
+        }
+      ],
+      "stockCount": 5,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "leastNumber": 1,
+      "lossNumber": 0,
+      "leastPatchNumber": 0,
+      "minPurchaseNum": 17,
+      "componentNameEn": "TI TPS3420DDRYR"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+scenario,samples,1h,1n
+held at boot,AD ADK AD,00 00 00,00 00 00
+"eligible, draw, release",AK A AD A,00 00 11 00,00 00 11 00
+one use per grant,AK A AD A AD,00 00 11 00 00,00 00 11 00 00
+repeating draw pulses,AK A AD A AD A AD A AD,00 00 11 00 00 00 00 00 00,00 00 11 00 00 00 00 00 00
+held high rearm,AK AK ADK AK ADK,00 00 11 00 00,00 00 11 00 00
+ordinary release then rearm pulse only,AK A AD A AK A AD,00 00 11 00 00 00 00,00 00 11 00 00 00 00
+fresh arm cycle and rearm,AK A AD A - A AK A AD,00 00 11 00 00 00 00 00 11,00 00 11 00 00 00 00 00 11
+arm cycle no new rearm,AK A AD A - A AD,00 00 11 00 00 00 00,00 00 11 00 00 00 00
+rearm coincident with release,AK A AD AK A AD,00 00 11 00 00 00,00 00 11 00 00 00
+held across release of inhibit,AK A AD ADU ADK AD A AD,00 00 11 00 00 00 00 00,00 00 11 00 00 00 00 00
+held draw no early stop,AK A AD AD AD AD A AD,00 00 11 11 11 11 00 00,00 00 11 11 11 11 00 00
+arm inside draw,K D AD,00 00 00,00 00 00
+arm drops then returns,AK A AD D AD,00 00 11 00 00,00 00 11 00 00
+arm loss needs rearm even after release,AK A AD D A AD A AK A AD,00 00 11 00 00 00 00 00 00 00,00 00 11 00 00 00 00 00 00 00
+disarm again after ungranted pulse,AK A AD D A AD A - A AK A AD,00 00 11 00 00 00 00 00 00 00 00 11,00 00 11 00 00 00 00 00 00 00 00 11
+busy then idle rearm,A AK A AD A ADK A AK A AD,00 00 00 11 00 00 00 00 00 00,00 00 00 11 00 00 00 00 00 00
+release before grant locks out,A AD A AK A AD,00 00 00 00 00 00,00 00 00 00 00 00
+release while disarmed permits rearm,A AD - A AK A AD,00 00 00 00 00 00 11,00 00 00 00 00 00 11
+arm absent at rearm,K A AD A AK A AD,00 00 00 00 00 00 00,00 00 00 00 00 00 00
+arm rising into held rearm,K AK A AD,00 00 00 00,00 00 00 00
+common veto,AK A AD ADF AD A AD,00 00 11 00 00 00 00,00 00 11 00 00 00 00
+common veto over rearm,AKF A AD,00 00 00,00 00 00
+hot,AK A AD ADH AD A AD,00 00 11 00 00 00 00,00 00 11 00 00 00 00
+hot over rearm,AKH A AD,00 00 00,00 00 00
+cold,AK A AD ADC AD A AD,00 00 11 00 00 00 00,00 00 11 00 00 00 00
+cold over rearm,AKC A AD,00 00 00,00 00 00
+occupied,AK A AD ADU AD A AD,00 00 11 00 00 00 00,00 00 11 00 00 00 00
+occupied over rearm,AKU A AD,00 00 00,00 00 00
+reset,AK A AD ADR AD A AD,00 00 11 00 00 00 00,00 00 11 00 00 00 00
+reset over rearm,AKR A AD,00 00 00,00 00 00
+"elapsed, no cycle; skipped None",AK A AD AD! AD A AD A AK A AD,00 00 11 00 00 00 00 00 00 00 00,00 00 11 00 00 00 00 00 00 00 00
+elapsed; skipped None,AK A AD AD! AD A AD A - A AK A AD,00 00 11 00 00 00 00 00 00 00 00 00 11,00 00 11 00 00 00 00 00 00 00 00 00 11
+"elapsed, no cycle; skipped U9",AK A AD AD! AD A AD A AK A AD,00 00 11 00 00 00 00 00 00 00 00,00 00 11 00 00 00 00 00 00 00 00
+elapsed; skipped U9,AK A AD AD! AD A AD A - A AK A AD,00 00 11 00 00 00 00 00 00 00 00 00 11,00 00 11 00 00 00 00 00 00 00 00 00 11
+"elapsed, no cycle; skipped U22",AK A AD AD! AD A AD A AK A AD,00 00 11 00 00 00 00 00 00 00 00,00 00 11 00 00 00 00 00 00 00 00
+elapsed; skipped U22,AK A AD AD! AD A AD A - A AK A AD,00 00 11 00 00 00 00 00 00 00 00 00 11,00 00 11 00 00 00 00 00 00 00 00 00 11
+U12.4 stuck 1 from idle,AK A AX AX! AX AX,00 00 10 10 10 10,00 00 10 10 10 10
+U12.4 stuck 1 through release,AK A AD ADX AX AX,00 00 11 11 00 00,00 00 11 11 00 00
+U12.6 stuck 0 from idle,AK A AX AX! AX AX,00 00 10 00 00 00,00 00 10 00 00 00
+U12.6 stuck 0 through release,AK A AD ADX AX AX,00 00 11 11 10 10,00 00 11 11 10 10
+U12.4 denies request,AK A ADX ADX! ADX,00 00 01 00 00,00 00 01 00 00
+U12.6 denies request,AK A ADX ADX! ADX,00 00 01 00 00,00 00 01 00 00
+U21.4 stuck 1 from idle,AK A AX AX! AX AX,00 00 01 01 01 01,00 00 01 01 01 01
+U21.4 stuck 1 through release,AK A AD ADX AX AX,00 00 11 11 00 00,00 00 11 11 00 00
+U21.6 stuck 0 from idle,AK A AX AX! AX AX,00 00 01 00 00 00,00 00 01 00 00 00
+U21.6 stuck 0 through release,AK A AD ADX AX AX,00 00 11 11 01 01,00 00 11 11 01 01
+U21.4 denies request,AK A ADX ADX! ADX,00 00 10 00 00,00 00 10 00 00
+U21.6 denies request,AK A ADX ADX! ADX,00 00 10 00 00,00 00 10 00 00

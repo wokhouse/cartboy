@@ -1,0 +1,6 @@
+1o U1.16 144 post-use next draw Counter({'00': 134, '11': 10})
+test U1.16 144 post-use next draw Counter({'00': 144})
+test U1.27 144 post-use next draw Counter({'00': 144})
+test both low 144 post-use next draw Counter({'00': 134, '11': 10})
+phase tests 36 next draw by state Counter({('active', '00'): 12, ('spent', '00'): 12, ('unused', '00'): 8, ('unused', '11'): 4}) healthy recovery Counter({'11': 36})
+unbiased arm inputs Counter() out of 70 arm cuts

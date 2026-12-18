@@ -1,0 +1,119 @@
+(footprint "U5"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "U5"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "9bfee162-0236-413f-b332-3801d10cebd2")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "YLLCGQ-01-2718-DA1"
+		(at 0 1.2 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3bb18e52-0210-491e-8bf6-8422b66a555c")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "35abe5ff-c238-4d9c-bfb7-84ac57ec03c8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a9bff95f-c2d6-478f-8365-51fb15a0d862")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd exclude_from_pos_files dnp)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 1.325 0.985)
+		(end 1.435 0.985)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "9a9830e3-d437-4f15-96a1-321106a12cf0")
+	)
+	(fp_rect
+		(start -1.055 -1.505)
+		(end 1.055 1.505)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "cd506a83-9bcf-44b4-8ca9-0ae77707d06c")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 -0.59)
+		(size 0.5 0.5)
+		(drill 0.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "eb9d8504-2e24-4924-8b7f-76a2c39fa7a8")
+	)
+	(pad "1" smd rect
+		(at 0.65 0.985)
+		(size 0.4 0.6)
+		(layers "F.Cu" "F.Mask")
+		(uuid "eddd97f8-69b5-4017-b8a9-824443d94cdc")
+	)
+	(pad "2" smd rect
+		(at 0 0.985)
+		(size 0.3 0.6)
+		(layers "F.Cu" "F.Mask")
+		(uuid "01953381-0e19-46ff-9bc2-9a5156cb639b")
+	)
+	(pad "3" smd rect
+		(at -0.65 0.985)
+		(size 0.4 0.6)
+		(layers "F.Cu" "F.Mask")
+		(uuid "2580001c-16dd-42d3-b0cc-919ee4973718")
+	)
+	(pad "4" smd custom
+		(at 0 -1.19)
+		(size 0.18 0.18)
+		(layers "F.Cu" "F.Mask")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_circle
+				(center 0 0.6)
+				(end 0.6 0.6)
+				(width 0.25)
+				(fill no)
+			)
+		)
+		(uuid "766bf1fa-a976-4e77-a4d3-9089be3f4bc6")
+	)
+	(embedded_fonts no)
+)

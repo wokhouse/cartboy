@@ -1,0 +1,17 @@
+{
+  "terminals": 565,
+  "nets": 109,
+  "isolated": 14,
+  "untied_fiducials": 3,
+  "drilled_barrels": 408,
+  "npth": 3,
+  "fitted": 126,
+  "U2_16_17_same_ground": true,
+  "U2_14_15_not_grounded": true,
+  "layer_islands": [
+    328,
+    281,
+    281,
+    202
+  ]
+}

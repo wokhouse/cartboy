@@ -1,0 +1,6 @@
+Cuts consider one sampling instant; disconnected groups may float. Same mask does not imply a permanent break can restore high at the next draw.
+ARM 1 of 92 cuts: freely floating matches 17 with ideal bias 17 Counter({'0101': 17})
+example [1, 'barrel 53.4000 55.0000', 'R30.1 TP18.1 U23.13 U33.1 / U1.16 U20.13 U32.1', 'U32', '0101', 1]
+ARM 0 of 92 cuts: freely floating matches 63 with ideal bias 44 Counter({'1101': 26, '1110': 18})
+example [0, 'barrel 54.0000 48.5000', 'R30.1 TP18.1 U1.16 U20.13 U23.13 U33.1 / U32.1', 'U32', '1101', 1]
+cut histories 272 Counter({(0, '00'): 136, (1, '00'): 119, (1, '11'): 17})

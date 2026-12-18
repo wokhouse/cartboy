@@ -1,0 +1,12 @@
+working list safety: 9 5.7630 non-passive: 20 13.8970 USD/board, 69.4850 USD/five; with max(floor, use+loss): 71.6859 USD/five; catalog incl. passives: 119 15.6278 USD/board
+cost only; retain conditioner safety: 9 5.2798 non-passive: 20 13.4138 USD/board, 67.0690 USD/five; with max(floor, use+loss): 69.5871 USD/five; catalog incl. passives: 119 15.1446 USD/board
+split logic candidate safety: 8 5.0802 non-passive: 19 13.2142 USD/board, 66.0710 USD/five; with max(floor, use+loss): 67.8359 USD/five; catalog incl. passives: 118 14.9450 USD/board
+candidate priced difference: 0.6828 USD/board; if no other changes
+no external timer - reject safety: 8 5.3621 non-passive: 19 13.4961 USD/board, 67.4805 USD/five; with max(floor, use+loss): 69.6814 USD/five; catalog incl. passives: 118 15.2269 USD/board
+stable input states: 5 transitions: 40 normal and one forced-on final output at a time: matched
+baseline sequences replayed: 8
+held draw with request high: no pulse 01111 pulse only 01011 pulse + memory 01000
+firmware withdrawal then request returns while held: 01000
+limits reproduced: false edges, loss of timer observation, stuck grant, common final drive, permissive AND package, fault not retained
+held-draw continuations after firmware withdrawal or hardware trip: 512
+DESK STUDY ONLY - no physical cutoff or fault independence established

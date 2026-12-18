@@ -1,0 +1,102 @@
+lane,role,mpn,jlc,qty,package,status,reason,source
+usb,power-only receptacle,TYPE-C-31-M-12,C165948,1,SMD + shell anchors,hold,Join VBUS and ground contacts by rail; shell to ESD return; data and SBU open. Verify drawing and slot solder process.,bom/stage-1-r2/core-bom.csv R2-006
+usb,CC1 and CC2 Rd,0603WAF5101T5E,C23186,2,0603,candidate,Separate 5.1k 1% to ground even without battery; no active CC electronics.,bom/stage-1-r2/core-bom.csv R2-007
+usb,VBUS and CC1/CC2 ESD,TPD1E10B06DPYR,C48260,3,X1-SON-2,hold,One shunt each. Verify CC leakage and negative IN stress; 10V clamp at 1A is not sustained protection.,bom/stage-1-r2/core-bom.csv R2-011; https://www.ti.com/lit/ds/symlink/tpd1e10b06.pdf
+usb,input fault isolation and surge control,?,?,?,?,hold,Resolve shorted clamp and sustained overvoltage plus reverse feed and inrush including any support parts.,BQ25185 §5.1; bom/stage-1-r2/holds.csv G2
+usb,physical occupancy contacts,ESE18R62D,?,2,SMD 4x4.4x1.2mm,hold,Independent right-actuated NC contacts to ground; boss and reflow. C79141 LCSC only; verify JLC and travel.,https://industry.panasonic.com/ap/en/products/control/switch/detector/number/ese18r62d; https://www.lcsc.com/product-detail/C79141.html
+usb,plug throat actuators,?,?,2,mechanical,external,Separate captive levers ahead of receptacle; geometry unresolved.,bom/architecture-02/README.md Supply
+usb,detector pullups,0603WAF1002T5E,C25804,2,0603,candidate,10k each to supervised 3.3V; 330uA nominal closed per contact. Open wire asserts veto.,bom/stage-1-r2/core-bom.csv R2-017
+usb,contact conditioning,SN74LVC2G14DCKR,C37361,2,SC-70-6,hold,One package per channel; first Schmitt inverter gives active-high FREE; second gives occupied for policy. Verify timing and rail loss.,bom/stage-1-r2/core-bom.csv R2-055
+usb,conditioner bypass,CL05B104KO5NNNC,C1525,2,0402,candidate,100nF per package at supply.,bom/stage-1-r2/core-bom.csv R2-065
+pack,protected pouch,?,?,1,1S1P,external,BatterySpace custom polymer family screen; require OV UV overcurrent short protection and bonded NTC,R2-075 exemplar only
+pack,keyed header,436500324,C587667,1,SMT 3mm,hold,Micro-Fit vertical; qualify unique mating retention and temperature rise,R2-073
+pack,locking housing,436450300,?,1,Micro-Fit 3.0,external,polarized positive NTC protected return; verify cavity order,R2-076
+pack,female terminals,430300007,?,3,20-24 AWG,external,one per lead subject to insulation and crimp qualification,R2-077
+pack,source lead protection,?,?,1,pack assembly,external,require integral fault clearing before exposed leads plus strain relief and insulation,architecture-02 Supply
+pack,F1 fuse,?,?,1,SMT,hold,PACK_IN to BAT before branches; coordinate DC interrupt rating clearing energy and pulse endurance,audit/positions.csv F1
+pack,charger,BQ25185DLHR,C19725033,1,WSON-10-EP(2.2x2),candidate,one cell power path and timer; SYS for logic,power/verification.md
+pack,VSET,0603WAF1303T5E,C22795,1,0603,hold,130k 1% ILIM500; confirm regulation row and USB grant,TI SLUSF65B table 6-1; R2-015
+pack,ISET,0603WAF6800T5E,C23228,1,0603,hold,680 ohm 1% nominal 441mA before limiting; qualify tolerance heat termination and timer,TI SLUSF65B KISET; R2-016
+pack,IN bypass,CL21A475KAQNNNE,C1779,1,0805,candidate,4.7uF after cutoff; check bias transients and inrush,R2-018
+pack,BAT and SYS bypass,CL21A106KAYNNNE,C15850,2,0805,candidate,10uF each one per node; check effective capacitance,R2-019
+pack,STAT1 and STAT2 pulls,0603WAF1002T5E,C25804,2,0603,candidate,10k each to logic supply for diagnostics only,TI SLUSF65B pin table; R2-017
+pack,CE disable bias,0603WAF1002T5E,C25804,1,0603,hold,10k SYS pullup; verify startup before SYS valid,audit/positions.csv R8
+pack,CE sink,AO3400A,C20917,1,SOT-23,hold,AOS low side on permission A; verify drive and leakage,audit/positions.csv Q2
+pack,CE gate bias,0603WAF1003T5E,C25803,1,0603,hold,100k default low when A absent; check leakage,common/parts.csv charge permission
+pack,independent charger IN disconnect,?,?,1,?,hold,normally open reverse blocking after USB protection; B removes input despite CE grounded,common/parts.csv independent charge interruption
+pack,IN switch bias,0603WAF1003T5E,C25803,1,0603,hold,provisional 100k EN pulldown pending leakage and startup,common/parts.csv charge permission
+pack,charge permission logic and support,?,?,?,?,hold,separate A and B thermal veto paths with source grant and retained lockout; gating bypass reset and switch support unknown,architecture-02 Safety boundary
+control,control,CH32X035G8R6,C49118551,1,QSOP28,candidate,Fixed controller; internal clock; reset option hold,bom/controller-choice-01/B/notes.md
+control,MCU bypass,CL05B104KO5NNNC,C1525,1,0402,candidate,100 nF directly across 6 and 7,bom/controller-choice-01/B/parts.csv
+control,MCU bulk,CL21A475KAQNNNE,C1779,1,0805,candidate,4.7 uF local transient reserve; check DC bias,bom/controller-choice-01/B/parts.csv
+control,reset filter,CL05B104KO5NNNC,C1525,1,0402,hold,100 nF PC3 to ground pending supervisor release and fixture timing,bom/component-screen-01/mcu/findings.md fig 3-3
+control,boot low,0603WAF1002T5E,C25804,1,0603,hold,10k PC17 pin 3 to ground for normal boot; confirm sampled low through ramps,bom/component-screen-01/mcu/findings.md; audit/positions.csv R8
+control,service contacts,-,-,5,bare,pad,1 GND; 2 target 3V3 monitor; 3 SWDIO PC18/28; 4 SWCLK PC19/1; 5 RESET_N PC3/8,bom/controller-choice-01/B/notes.md
+control,programmer,WCH-LinkE,-,1,fixture,external,RISC-V two-wire debug; no power connection; independent open-drain reset probe,WCH-LinkEUserManual v1.6 pinout verification pending
+control,prototype button,TS-1187A-B-A-B,C318884,1,SMD-4P 5.1x5.1mm,candidate,Pin 14 momentary to ground; debounce and require release after reset,bom/stage-2a/selection.csv
+control,button pullup,0603WAF1002T5E,C25804,1,0603,candidate,10k to local 3V3 defines released level without shared array,bom/component-screen-01/audit/positions.csv R8
+control,prototype RGB,19-337/R6GHBHC-A01/2T,C264519,1,SMD-6P 1.6x1.6mm,candidate,Pins 11/12/13 sink individual colors; check brightness and Vf margin,bom/stage-2a/selection.csv
+control,red limit,0603WAF1001T5E,C21190,1,0603,candidate,1k series from local rail for lower Vf red,bom/controller-choice-01/common/parts.csv R10
+control,green and blue limits,0603WAF3300T5E,C23138,2,0603,candidate,330 ohms per higher Vf die; visibility at minimum rail unresolved,bom/controller-choice-01/common/parts.csv R11 R12
+control,UART isolation,TXU0202DCUR,?,1,VSSOP-8,hold,OE to VCCA local; VCCB peer only; fixed opposing directions and power-off isolation; verify JLC,https://www.ti.com/lit/ds/symlink/txu0202.pdf
+control,UART bypass,CL05B104KO5NNNC,C1525,2,0402,candidate,100 nF per translator supply local to device,TI TXU0202 application; B/parts.csv
+control,UART idle,0603WAF1002T5E,C25804,4,0603,candidate,10k each A1 A2Y to A rail and B1Y B2 to B rail for released transmitters and isolated receivers,TI TXU0202 9.3.1.1; audit/positions.csv R8
+control,UART peer contacts,-,-,4,bare,pad,B1Y to peer RX; B2 from peer TX; GND; peer 3V3 input only,TI TXU0202 UART application
+logic,logic supply,TPS63031DSKR,C15516,1,SON-10-EP(2.5x2.5),candidate,Fixed buck-boost across SYS range; EN and PS/SYNC to SYS; FB to V33,bom/component-screen-01/audit/positions.csv U4
+logic,switching inductor,FXL0630-1R5-M,C167217,1,"SMD,7x6.6mm",candidate,1.5 uH energy storage; verify saturation and thermal limits,bom/component-screen-01/audit/positions.csv L1
+logic,VIN bypass,CL21A106KAYNNNE,C15850,1,0805,candidate,10 uF local switching current loop separate from charger output,bom/component-screen-01/audit/positions.csv C9
+logic,V33 output bank,CL21A106KAYNNNE,C15850,2,0805,candidate,2 x 10 uF local ripple and transient buffering; retain both pending bias curves,bom/component-screen-01/audit/positions.csv C10/C11
+logic,VINA bypass,CL05B104KO5NNNC,C1525,1,0402,candidate,100 nF at analog supply pin,bom/component-screen-01/audit/positions.csv C12
+logic,rail supervision,TPS3808G33DBVR,C43698,1,SOT-23-6,hold,Independent open-drain RESET_N; VDD SENSE MR to V33; CT open,bom/component-screen-01/audit/positions.csv U17
+logic,supervisor bypass,CL05B104KO5NNNC,C1525,1,0402,candidate,100 nF local VDD decoupling,bom/component-screen-01/audit/positions.csv C29
+logic,RESET_N pullup,0603WAF1872T5E,C22893,1,0603,candidate,18.7 kohm to V33 defines released high; verify aggregate leakage and edge timing,bom/component-screen-01/audit/positions.csv R40
+logic,SYS supply probe,?,?,1,bare copper,pad,Observe converter input at VIN,2a brief
+logic,V33 supply probe,?,?,1,bare copper,pad,Observe rail at supervisor SENSE,2a brief
+logic,GND supply probe,?,?,1,bare copper,pad,Short local probe return separate from programmer,2a brief
+puff,logic puff switch,YLLCGQ-01-2718-DA1,C49230424,1,SMD-4P 2.7x1.8mm,hold,Thresholded request only; factory process conflicts with reflow,bom/component-screen-01/sensor/findings.md:39-51
+puff,sensor bypass,CL05B104KO5NNNC,C1525,1,0402,candidate,100 nF local supply decoupling at VDD pin 3,bom/component-screen-01/sensor/findings.md:29-32
+puff,GATE idle bias,0603WAF1002T5E,C25804,1,0603,hold,10 kΩ receiver pulldown conditional on active high and drive margins,bom/component-screen-01/sensor/findings.md:31-32;54
+puff,additional input conditioning,?,?,?,?,hold,Need and count depend on GATE levels and receiver thresholds,bom/component-screen-01/sensor/findings.md:51-56
+puff,510 socket,ModMaker MM510 V2 Squonker ref 624,?,1,SS 16mm x 0.5mm panel kit,external,Includes nut; verify retention and contact travel,bom/mm510-v2-16-pouch/non-passive-bom.md:46
+puff,pressure seals and dry manifold,?,?,1,custom set,external,Separate sample from ambient reference and exclude condensate; dimensions unresolved,bom/component-screen-01/sensor/findings.md:59
+thermal,port and charger windows,TMP390A2DRLR,C5219772,2,SOT-563,candidate,local hot and cold switch per area,thermal/findings.md [2]
+thermal,hot program,0603WAF2151T5E,C22901,2,0603,candidate,2.15 kΩ 1% per window selects nominal 40 °C,thermal/findings.md [2]
+thermal,cold program,0603WAF1872T5E,C22893,2,0603,candidate,18.7 kΩ 1% per window selects nominal 5 °C not 10,thermal/findings.md [2]
+thermal,output area trip,TMP302ADRLR,C2877557,1,SOT-563,candidate,ground straps select nominal 50 °C with 5 °C hysteresis,thermal/findings.md [3]
+thermal,board sensor bypass,CL05B104KO5NNNC,C1525,3,0402,candidate,100 nF local per sensor,historical-jlc.csv C32 C40 C28
+thermal,board alarm pulls,0603WAF1002T5E,C25804,5,0603,candidate,10 kΩ each for four separate window indications and dedicated output alarm,historical-jlc.csv R35 R36 R55 R56 R25
+thermal,pack NTC,?,?,1,pack integral,external,three-wire pack sensor to BQ25185DLHR TS/MR pin 6 with internal bias only pending pack curve,thermal/findings.md [1][15]
+thermal,independent pouch contact,?,?,1,?,external,separate bonded NTC missing from three-wire interface,thermal/findings.md alternative 6
+thermal,pouch window,TLV7032DDFR,C2871498,1,TSOT-23-8,hold,dual push-pull comparator for hot and cold clearance without MCU or TS bias loading,thermal/findings.md [20] and C2871498.md
+thermal,pouch window bypass,CL05B104KO5NNNC,C1525,1,0402,hold,100 nF local comparator supply bypass,thermal/findings.md alternative 6
+thermal,pouch NTC bias,?,?,1,?,hold,separate sensor divider requires curve and self-heating budget,thermal/findings.md alternative 6
+thermal,pouch window ladder,?,?,3,?,hold,two ratiometric trip references pending pack limits and error budget,thermal/findings.md alternative 6
+regulator,buck,TPS62827ADMQR,C3189972,1,VSON-6(1.5x1.5),candidate,adjustable regulated output,bom/component-screen-01/regulator/findings.md; bom/core-bom.csv
+regulator,magnetic,TFM201610ALC-R47MTAA,C2045043,1,0806,candidate,470 nH table 8-5; qualify saturation and hot loss,TI TPS62827A §8.2; bom/core-bom.csv
+regulator,input,CL21A475KAQNNNE,C1779,1,0805,candidate,local 4.7 uF; require effective >=3 uF,TI TPS62827A §8.2; bom/core-bom.csv
+regulator,output,CL21A106KAYNNNE,C15850,2,0805,candidate,parallel 10 uF; require combined effective >=10 uF and stable LC,TI TPS62827A §8.2; bom/core-bom.csv
+regulator,selector,SN74LVC2G66DCTR,C2651913,1,MSOP-8,candidate,two independently switched equal lower legs,bom/component-screen-01/regulator/findings.md; bom/core-bom.csv
+regulator,selector_bypass,CL05B104KO5NNNC,C1525,1,0402,candidate,local 100 nF,bom/component-screen-01/regulator/findings.md; bom/core-bom.csv
+regulator,select_pulldowns,0603WAF1003T5E,C25803,2,0603,candidate,default both controls low; validate leakage,bom/component-screen-01/regulator/findings.md; bom/core-bom.csv
+regulator,EN_pulldown,0603WAF1002T5E,C25804,1,0603,candidate,default disabled at receiver; coordinate drive with protection,bom/component-screen-01/regulator/findings.md; bom/core-bom.csv
+regulator,PG_pullup,0603WAF1003T5E,C25803,1,0603,candidate,open drain to logic supply; diagnostic only,bom/component-screen-01/regulator/findings.md; bom/core-bom.csv
+regulator,FB_upper,?,?,1,0603,hold,permanent output to feedback,bom/component-screen-01/regulator/findings.md
+regulator,FB_lower,?,?,1,0603,hold,permanent return fixes baseline,bom/component-screen-01/regulator/findings.md
+regulator,FB_branches,?,?,2,0603,hold,matched selectable increments,bom/component-screen-01/regulator/findings.md
+regulator,feedforward,?,?,1,0603,hold,required across upper; compensate every code,bom/component-screen-01/regulator/findings.md
+regulator,BAT_OUT_dividers,4D03WGF1003T5E,C173315,1,0603x4,hold,four isolated 100k elements; two half-scale ADC taps,cart-sourcing-3Mx2PIte/regulator/4D03WGF1003T5E.json
+regulator,ADC_filters,CL05B104KO5NNNC,C1525,2,0402,hold,100 nF per tap; settling and detection lag unresolved,bom/component-screen-01/regulator/findings.md; bom/core-bom.csv
+regulator,ADC_off_isolation,?,?,?,?,hold,prevent injection with logic rail absent; implementation unresolved,bom/architecture-02/README.md
+regulator,level_window,?,?,?,?,hold,independent socket sense versus accepted code and permit; include reference and threshold network,bom/architecture-02/README.md
+protection,both-mode independent deadline,TPS3420DDRYR,C1848416,1,SON-6(1x1.5),hold,Maintained low while both inputs low; common duration unqualified,bom/component-screen-01/safety/findings.md [2][13]
+protection,timer bypass,CL05B104KO5NNNC,C1525,1,0402,candidate,100 nF local supply,bom/component-screen-01/safety/availability.csv
+protection,timer reset pull-up,0603WAF1002T5E,C25804,1,0603,candidate,10k open drain return; check bus loading,bom/component-screen-01/safety/availability.csv
+protection,series input breaker,TPS259474LRPWR,C2864845,1,VQFN-10-HR(2x2),hold,Physical disconnect before buck; fast trip recloses,bom/component-screen-01/switch/findings.md [1]
+protection,breaker bypass,CL21B105KBFNNNE,C28323,1,0805,candidate,1 uF local input; verify transient margin,bom/stage-1-r1/core-bom.csv R1-045
+protection,breaker slew,CL10B122KB8NNNC,C30615,1,0603,hold,1.2 nF provisional inrush control pending startup load,bom/component-screen-01/switch/findings.md C19; R1-046
+protection,breaker limit,0603WAF1001T5E,C21190,1,0603,hold,1k comparison only pending pack and fault coordination,bom/stage-1-r1/core-bom.csv R1-044
+protection,breaker EN bias,0603WAF1003T5E,C25803,1,0603,hold,100k default low; verify leakage and partial power,bom/component-screen-01/switch/findings.md R28; R1-042
+protection,common timer trigger and veto gate,?,?,?,?,hold,Fail-off hardware combine independent permissions and drive timer from actual breaker command including inversion and bias,bom/architecture-02/README.md safety boundary
+protection,trip capture and restart inhibit,?,?,?,?,hold,Set dominant timeout lock and persistent severe fault memory with local service only; include supply and bias support,bom/architecture-02/README.md behavior
+protection,breaker pin termination,?,?,?,?,hold,Resolve unused PGTH and OVLO straps or passives; no PG telemetry credit,TI SLVSFC9C sections 7.3.3 and 7.3.11
+protection,protection probes,?,?,4,bare,pad,Breaker EN and switched feed and timer reset and retained veto,2a brief physical access

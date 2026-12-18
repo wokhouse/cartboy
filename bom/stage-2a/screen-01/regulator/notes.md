@@ -1,0 +1,7 @@
+archived 2026-12-18 regulator screen and legacy bom codes only; live assembly unverified. characterization only.
+
+keep feedback local before any downstream disconnect. change selection only disabled and idle: 00 low (not off), 01/10 medium, 11 high. lock disabled through reset. hold divider values and compensation until every code passes corner and stability review. verify switch leakage, powered-off behavior and bias margins.
+
+request separate protected BAT and socket OUT adc channels, two selects, enable and PG. check acquisition, reference error, filter delay and unpowered clamps. reserve physical access via test lane for those nodes and buck input/output. battery alone cannot establish loaded input headroom. refuse unavailable levels without substitution.
+
+compare actual socket voltage against independently retained accepted intent, not switch pins: a stuck branch can change level while PG passes. require nonoverlapping windows including losses, bounded startup and off-state residual checks. absolute ceiling and filtered telemetry cannot substitute. hold monitor implementation and fault timing. protection lane owns independent interruption, timeout and retained inhibit before converter retry; account for stored charge and loss of discharge when input collapses. count EN bias here only.

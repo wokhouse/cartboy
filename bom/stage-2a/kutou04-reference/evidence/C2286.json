@@ -1,0 +1,641 @@
+{
+  "key": "C2286",
+  "timestamp": "2026-12-18T12:48:23-08:00",
+  "status": 200,
+  "success": null,
+  "code": 200,
+  "message": null,
+  "total": 15,
+  "rows": [
+    {
+      "componentCode": "C2286",
+      "componentModelEn": "KT-0603R",
+      "componentBrandEn": "Hubei KENTO Elec",
+      "componentSpecificationEn": "0603",
+      "componentProductType": 0,
+      "componentLibraryType": "base",
+      "componentPrices": [
+        {
+          "startNumber": 1,
+          "endNumber": 999,
+          "productPrice": 0.0076
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": 3999,
+          "productPrice": 0.0058
+        },
+        {
+          "startNumber": 4000,
+          "endNumber": 7999,
+          "productPrice": 0.0046
+        },
+        {
+          "startNumber": 8000,
+          "endNumber": 47999,
+          "productPrice": 0.004
+        },
+        {
+          "startNumber": 48000,
+          "endNumber": 99999,
+          "productPrice": 0.0037
+        },
+        {
+          "startNumber": 100000,
+          "endNumber": -1,
+          "productPrice": 0.0036
+        }
+      ],
+      "preferredComponentFlag": false,
+      "stockCount": 9581930,
+      "lossNumber": 10,
+      "leastPatchNumber": 20,
+      "minPurchaseNum": 1,
+      "componentNameEn": null
+    },
+    {
+      "componentCode": "C9900076661",
+      "componentModelEn": "SN9C2286",
+      "componentBrandEn": "JLCPCB Assembly",
+      "componentSpecificationEn": "QFN52",
+      "componentProductType": 0,
+      "componentLibraryType": "expand",
+      "componentPrices": [
+        {
+          "startNumber": 1,
+          "endNumber": 99,
+          "productPrice": 0.0396
+        },
+        {
+          "startNumber": 100,
+          "endNumber": -1,
+          "productPrice": 0.0204
+        }
+      ],
+      "preferredComponentFlag": false,
+      "stockCount": 0,
+      "lossNumber": 0,
+      "leastPatchNumber": 0,
+      "minPurchaseNum": 443,
+      "componentNameEn": null
+    },
+    {
+      "componentCode": "C9900015580",
+      "componentModelEn": "SN9C2286A",
+      "componentBrandEn": "JLCPCB Assembly",
+      "componentSpecificationEn": "QFN52",
+      "componentProductType": 0,
+      "componentLibraryType": "expand",
+      "componentPrices": [
+        {
+          "startNumber": 1,
+          "endNumber": 99,
+          "productPrice": 0.0396
+        },
+        {
+          "startNumber": 100,
+          "endNumber": -1,
+          "productPrice": 0.0204
+        }
+      ],
+      "preferredComponentFlag": false,
+      "stockCount": 0,
+      "lossNumber": 0,
+      "leastPatchNumber": 0,
+      "minPurchaseNum": 443,
+      "componentNameEn": null
+    },
+    {
+      "componentCode": "C47283796",
+      "componentModelEn": "SN9C2286AJG",
+      "componentBrandEn": "SONIX",
+      "componentSpecificationEn": "QFN-52_6x6mm",
+      "componentProductType": 0,
+      "componentLibraryType": "expand",
+      "componentPrices": [
+        {
+          "startNumber": 1,
+          "endNumber": 99,
+          "productPrice": 0.0396
+        },
+        {
+          "startNumber": 100,
+          "endNumber": -1,
+          "productPrice": 0.0204
+        }
+      ],
+      "preferredComponentFlag": false,
+      "stockCount": 0,
+      "lossNumber": 0,
+      "leastPatchNumber": 0,
+      "minPurchaseNum": 443,
+      "componentNameEn": null
+    },
+    {
+      "componentCode": "C679844",
+      "componentModelEn": "LTC2286CUP#PBF",
+      "componentBrandEn": "Analog Devices",
+      "componentSpecificationEn": "QFN-64-EP(9x9)",
+      "componentProductType": 0,
+      "componentLibraryType": "expand",
+      "componentPrices": [
+        {
+          "startNumber": 1,
+          "endNumber": 9,
+          "productPrice": 7.2683
+        },
+        {
+          "startNumber": 10,
+          "endNumber": 29,
+          "productPrice": 6.2544
+        },
+        {
+          "startNumber": 30,
+          "endNumber": 99,
+          "productPrice": 5.6344
+        },
+        {
+          "startNumber": 100,
+          "endNumber": 101,
+          "productPrice": 5.1152
+        },
+        {
+          "startNumber": 102,
+          "endNumber": 103,
+          "productPrice": 5.1152
+        },
+        {
+          "startNumber": 104,
+          "endNumber": -1,
+          "productPrice": 5.1152
+        }
+      ],
+      "preferredComponentFlag": false,
+      "stockCount": 0,
+      "lossNumber": 0,
+      "leastPatchNumber": 0,
+      "minPurchaseNum": 2,
+      "componentNameEn": null
+    },
+    {
+      "componentCode": "C679846",
+      "componentModelEn": "LTC2286IUP#PBF",
+      "componentBrandEn": "Analog Devices",
+      "componentSpecificationEn": "QFN-64-EP(9x9)",
+      "componentProductType": 0,
+      "componentLibraryType": "expand",
+      "componentPrices": [
+        {
+          "startNumber": 1,
+          "endNumber": 9,
+          "productPrice": 7.3188
+        },
+        {
+          "startNumber": 10,
+          "endNumber": 29,
+          "productPrice": 6.2967
+        },
+        {
+          "startNumber": 30,
+          "endNumber": 99,
+          "productPrice": 5.6734
+        },
+        {
+          "startNumber": 100,
+          "endNumber": 101,
+          "productPrice": 5.151
+        },
+        {
+          "startNumber": 102,
+          "endNumber": 103,
+          "productPrice": 5.151
+        },
+        {
+          "startNumber": 104,
+          "endNumber": -1,
+          "productPrice": 5.151
+        }
+      ],
+      "preferredComponentFlag": false,
+      "stockCount": 0,
+      "lossNumber": 0,
+      "leastPatchNumber": 0,
+      "minPurchaseNum": 2,
+      "componentNameEn": null
+    },
+    {
+      "componentCode": "C679845",
+      "componentModelEn": "LTC2286CUP#TRPBF",
+      "componentBrandEn": "Analog Devices",
+      "componentSpecificationEn": "QFN-64-EP(9x9)",
+      "componentProductType": 0,
+      "componentLibraryType": "expand",
+      "componentPrices": [
+        {
+          "startNumber": 1,
+          "endNumber": 9,
+          "productPrice": 11.1124
+        },
+        {
+          "startNumber": 10,
+          "endNumber": 11,
+          "productPrice": 11.1124
+        },
+        {
+          "startNumber": 12,
+          "endNumber": 199,
+          "productPrice": 11.1124
+        },
+        {
+          "startNumber": 200,
+          "endNumber": 499,
+          "productPrice": 4.3015
+        },
+        {
+          "startNumber": 500,
+          "endNumber": 999,
+          "productPrice": 4.1501
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": -1,
+          "productPrice": 4.0752
+        }
+      ],
+      "preferredComponentFlag": false,
+      "stockCount": 0,
+      "lossNumber": 0,
+      "leastPatchNumber": 0,
+      "minPurchaseNum": 1,
+      "componentNameEn": null
+    },
+    {
+      "componentCode": "C679847",
+      "componentModelEn": "LTC2286IUP#TRPBF",
+      "componentBrandEn": "Analog Devices",
+      "componentSpecificationEn": "QFN-64-EP(9x9)",
+      "componentProductType": 0,
+      "componentLibraryType": "expand",
+      "componentPrices": [
+        {
+          "startNumber": 1,
+          "endNumber": 9,
+          "productPrice": 7.3188
+        },
+        {
+          "startNumber": 10,
+          "endNumber": 29,
+          "productPrice": 6.2967
+        },
+        {
+          "startNumber": 30,
+          "endNumber": 99,
+          "productPrice": 5.6734
+        },
+        {
+          "startNumber": 100,
+          "endNumber": 101,
+          "productPrice": 5.151
+        },
+        {
+          "startNumber": 102,
+          "endNumber": 103,
+          "productPrice": 5.151
+        },
+        {
+          "startNumber": 104,
+          "endNumber": -1,
+          "productPrice": 5.151
+        }
+      ],
+      "preferredComponentFlag": false,
+      "stockCount": 0,
+      "lossNumber": 0,
+      "leastPatchNumber": 0,
+      "minPurchaseNum": 2,
+      "componentNameEn": null
+    },
+    {
+      "componentCode": "C3232218",
+      "componentModelEn": "SAKXC2286M104F80LAA",
+      "componentBrandEn": "Infineon Technologies",
+      "componentSpecificationEn": "LQFP-144-EP(20x20)",
+      "componentProductType": 0,
+      "componentLibraryType": "expand",
+      "componentPrices": [
+        {
+          "startNumber": 1,
+          "endNumber": 9,
+          "productPrice": 10.7251
+        },
+        {
+          "startNumber": 10,
+          "endNumber": 29,
+          "productPrice": 10.7251
+        },
+        {
+          "startNumber": 30,
+          "endNumber": 199,
+          "productPrice": 10.7251
+        },
+        {
+          "startNumber": 200,
+          "endNumber": 499,
+          "productPrice": 4.1517
+        },
+        {
+          "startNumber": 500,
+          "endNumber": 999,
+          "productPrice": 4.0053
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": -1,
+          "productPrice": 3.9337
+        }
+      ],
+      "preferredComponentFlag": false,
+      "stockCount": 0,
+      "lossNumber": 0,
+      "leastPatchNumber": 0,
+      "minPurchaseNum": 1,
+      "componentNameEn": null
+    },
+    {
+      "componentCode": "C3232208",
+      "componentModelEn": "XC2286M72F66LABHXUMA1",
+      "componentBrandEn": "Infineon Technologies",
+      "componentSpecificationEn": "LQFP-144-EP(20x20)",
+      "componentProductType": 0,
+      "componentLibraryType": "expand",
+      "componentPrices": [
+        {
+          "startNumber": 1,
+          "endNumber": 9,
+          "productPrice": 2.4347
+        },
+        {
+          "startNumber": 10,
+          "endNumber": 29,
+          "productPrice": 2.4347
+        },
+        {
+          "startNumber": 30,
+          "endNumber": 199,
+          "productPrice": 2.4347
+        },
+        {
+          "startNumber": 200,
+          "endNumber": 499,
+          "productPrice": 0.9424
+        },
+        {
+          "startNumber": 500,
+          "endNumber": 999,
+          "productPrice": 0.9098
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": -1,
+          "productPrice": 0.8935
+        }
+      ],
+      "preferredComponentFlag": false,
+      "stockCount": 0,
+      "lossNumber": 0,
+      "leastPatchNumber": 0,
+      "minPurchaseNum": 4,
+      "componentNameEn": null
+    },
+    {
+      "componentCode": "C3232199",
+      "componentModelEn": "XC2286M72F80LRABKXUMA1",
+      "componentBrandEn": "Infineon Technologies",
+      "componentSpecificationEn": "LQFP-144-EP(20x20)",
+      "componentProductType": 0,
+      "componentLibraryType": "expand",
+      "componentPrices": [
+        {
+          "startNumber": 1,
+          "endNumber": 9,
+          "productPrice": 2.4347
+        },
+        {
+          "startNumber": 10,
+          "endNumber": 11,
+          "productPrice": 2.4347
+        },
+        {
+          "startNumber": 12,
+          "endNumber": 199,
+          "productPrice": 2.4347
+        },
+        {
+          "startNumber": 200,
+          "endNumber": 499,
+          "productPrice": 0.9424
+        },
+        {
+          "startNumber": 500,
+          "endNumber": 999,
+          "productPrice": 0.9098
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": -1,
+          "productPrice": 0.8935
+        }
+      ],
+      "preferredComponentFlag": false,
+      "stockCount": 0,
+      "lossNumber": 0,
+      "leastPatchNumber": 0,
+      "minPurchaseNum": 4,
+      "componentNameEn": null
+    },
+    {
+      "componentCode": "C3232211",
+      "componentModelEn": "XC2286M104F66LABHXUMA1",
+      "componentBrandEn": "Infineon Technologies",
+      "componentSpecificationEn": "LQFP-144-EP(20x20)",
+      "componentProductType": 0,
+      "componentLibraryType": "expand",
+      "componentPrices": [
+        {
+          "startNumber": 1,
+          "endNumber": 9,
+          "productPrice": 7.2553
+        },
+        {
+          "startNumber": 10,
+          "endNumber": 29,
+          "productPrice": 7.2553
+        },
+        {
+          "startNumber": 30,
+          "endNumber": 199,
+          "productPrice": 7.2553
+        },
+        {
+          "startNumber": 200,
+          "endNumber": 499,
+          "productPrice": 2.8074
+        },
+        {
+          "startNumber": 500,
+          "endNumber": 999,
+          "productPrice": 2.7098
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": -1,
+          "productPrice": 2.661
+        }
+      ],
+      "preferredComponentFlag": false,
+      "stockCount": 0,
+      "lossNumber": 0,
+      "leastPatchNumber": 0,
+      "minPurchaseNum": 2,
+      "componentNameEn": null
+    },
+    {
+      "componentCode": "C3232213",
+      "componentModelEn": "SAH-XC2286M72F66LABHXUMA1",
+      "componentBrandEn": "Infineon Technologies",
+      "componentSpecificationEn": "LQFP-144-EP(20x20)",
+      "componentProductType": 0,
+      "componentLibraryType": "expand",
+      "componentPrices": [
+        {
+          "startNumber": 1,
+          "endNumber": 9,
+          "productPrice": 7.2553
+        },
+        {
+          "startNumber": 10,
+          "endNumber": 29,
+          "productPrice": 7.2553
+        },
+        {
+          "startNumber": 30,
+          "endNumber": 199,
+          "productPrice": 7.2553
+        },
+        {
+          "startNumber": 200,
+          "endNumber": 499,
+          "productPrice": 2.8074
+        },
+        {
+          "startNumber": 500,
+          "endNumber": 999,
+          "productPrice": 2.7098
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": -1,
+          "productPrice": 2.661
+        }
+      ],
+      "preferredComponentFlag": false,
+      "stockCount": 0,
+      "lossNumber": 0,
+      "leastPatchNumber": 0,
+      "minPurchaseNum": 2,
+      "componentNameEn": null
+    },
+    {
+      "componentCode": "C3232217",
+      "componentModelEn": "SAHXC2286M104F66LAAHXUMA1",
+      "componentBrandEn": "Infineon Technologies",
+      "componentSpecificationEn": "LQFP-144-EP(20x20)",
+      "componentProductType": 0,
+      "componentLibraryType": "expand",
+      "componentPrices": [
+        {
+          "startNumber": 1,
+          "endNumber": 9,
+          "productPrice": 7.2553
+        },
+        {
+          "startNumber": 10,
+          "endNumber": 11,
+          "productPrice": 7.2553
+        },
+        {
+          "startNumber": 12,
+          "endNumber": 199,
+          "productPrice": 7.2553
+        },
+        {
+          "startNumber": 200,
+          "endNumber": 499,
+          "productPrice": 2.8074
+        },
+        {
+          "startNumber": 500,
+          "endNumber": 999,
+          "productPrice": 2.7098
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": -1,
+          "productPrice": 2.661
+        }
+      ],
+      "preferredComponentFlag": false,
+      "stockCount": 0,
+      "lossNumber": 0,
+      "leastPatchNumber": 0,
+      "minPurchaseNum": 2,
+      "componentNameEn": null
+    },
+    {
+      "componentCode": "C7355666",
+      "componentModelEn": "SAH-XC2286M104F66LABHXUMA1",
+      "componentBrandEn": "Infineon Technologies",
+      "componentSpecificationEn": "-",
+      "componentProductType": 0,
+      "componentLibraryType": "expand",
+      "componentPrices": [
+        {
+          "startNumber": 1,
+          "endNumber": 9,
+          "productPrice": 2.8432
+        },
+        {
+          "startNumber": 10,
+          "endNumber": 29,
+          "productPrice": 2.8432
+        },
+        {
+          "startNumber": 30,
+          "endNumber": 199,
+          "productPrice": 2.8432
+        },
+        {
+          "startNumber": 200,
+          "endNumber": 499,
+          "productPrice": 1.1344
+        },
+        {
+          "startNumber": 500,
+          "endNumber": 999,
+          "productPrice": 1.097
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": -1,
+          "productPrice": 1.0791
+        }
+      ],
+      "preferredComponentFlag": false,
+      "stockCount": 0,
+      "lossNumber": 0,
+      "leastPatchNumber": 0,
+      "minPurchaseNum": 1,
+      "componentNameEn": null
+    }
+  ]
+}

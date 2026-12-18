@@ -1,0 +1,3 @@
+revision,reachable states,transitions,output high transitions,repeat transitions,shortest repeat in ARM REARM RAW CABLE_FREE HOT_OK COLD_OK RESET_N OK OK_B order
+1f,18,9216,9,3,110111111 101111111 100000000 110111111 101111111
+1g,26,13312,6,0,-

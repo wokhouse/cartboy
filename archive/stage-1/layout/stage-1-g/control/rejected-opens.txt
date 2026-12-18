@@ -1,0 +1,4 @@
+ARM plated barrels 8 metal islands 25
+planar runs 55 runs without eligible sample 14 distinct strip cuts 41
+barrel screened 8 shared breaks 2
+strip screened 41 shared breaks 8

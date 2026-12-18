@@ -1,0 +1,682 @@
+[
+  {
+    "id": 1,
+    "url": "https://file.wch.cn/download/file?id=443",
+    "title": "wch · CH32X035/X033 v2.3, QSOP28, figs 3-1 and 3-9",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "√ √ 12+1 2 组1 组12 路√ √ QFN28 CH32X035G8R6 62K 20K 26 2 1 4 2 √ √ √ 11+1 2 组3 组11 路√ √ Q",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "估 或设计保证。 供电方案： 图3-1 常规供电典型电路 VDD 4.7uF VDD GND 0.1uF 3.2 绝对最大值 临界或者超过绝对最大值将可能导致芯片工作不正常甚",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "SCL_3 (1) SDA_5 (1) PIOC_IO1 注：1.ADC的通道3、通道7、通道11、通道15和I2C功能不适用于批号倒数第5位为0的产品； 2.PC3引脚的RST功能仅适用于QSOP28封装和TSSOP20封装的CH32X035。 3.PB7引脚的RST功能仅适用于TSSOP20封装的CH32X033。\nCH32X035 数据手册 https:",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "入信号脉宽 300 ns 电路参考设计及要求： 图3-3 外部复位引脚典型电路 RST 0.1uF VDD RPU Filter 3.3.10 USB PD 接口特性",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "pdf • extracted text",
+    "pdf_sha256": "a3f2a0f66cfc75368ed5d71b44cfba0d18170efe1a3295bc90a8b647a4913aba"
+  },
+  {
+    "id": 2,
+    "url": "https://raw.githubusercontent.com/openwch/ch32x035/af1c85f9dada11d71ceaa8866b8874399567e97e/EVT/PUB/CH32X035SCH.pdf",
+    "title": "openwch · CH32X035SCH, sheet 1, G8R6 and download contacts",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "IO/TX3_/T2C1N_/T3C2_/I2C_ 28 U1 CH32X035G8R6 PDP PDM +5V 1 GND 4 GND 6 UD+ 3 UD",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "OAD PC17 1 2 S4 Download VCC R5 4.7K VCC VCC GND GND GND GND VCC GND GN",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "pdf • extracted text",
+    "pdf_sha256": "87e2426da4dd0101e5d5c65bd586f7229ecb89cf93f0926309d89d0ab12d072c"
+  },
+  {
+    "id": 3,
+    "url": "https://raw.githubusercontent.com/openwch/ch32x035/af1c85f9dada11d71ceaa8866b8874399567e97e/EVT/PUB/CH32x035%20Evaluation%20Board%20Reference-EN.pdf",
+    "title": "openwch · evaluation reference v1.3, pp. 5, 12",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "USB_P (PC17) high level to enter BOOT",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "pdf • extracted text",
+    "pdf_sha256": "0b4d8179e08aec85a9582b5728fc6c0129b754e7c24a27b604f3ce049a33c5b8"
+  },
+  {
+    "id": 4,
+    "url": "https://www.ti.com/lit/ds/symlink/bq25185.pdf",
+    "title": "ti · BQ25185 SLUSF65B, pp. 4, 7–8, 16–18",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "180 ILIM500 Charge Disabled 130 ILIM500 4.1 3.0 100 ILIM1100 75 ILIM500 4.4 56 ILI",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "/ RISET 10mA < ICHG < 1000mA 285 300 315 AΩ ICHG_ACC Charge current accurac",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "TERY CHARGING TIMERS tMAXCHG Charge safety timer 360 min tPRECHG Precharge safety timer 0.2",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "d a beta value of β(25/85) = 3435K. If a different NTC is used, compe",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "Linear Battery Charger With Power Path, Factory Mode, and Battery Trackin",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "s configured for use with an NTC thermistor with a resistance of 10kΩ at 25°C",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "ic level to enable charging. STAT2 3 O Open-drain status output. Can be p",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "e regulation range 3.6 4.4 V VREG_ACC BAT charge voltage accuracy, summa",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "put. Can be pulled up with a 1kΩ to 20kΩ resistor. Typical pull-up voltage",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "ated system voltage (SYS) at 4.5V – Configurable input current limit",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "NTC Monitoring (TS). CE 4 I Charge enable active-low input. Connect CE to a high logic level",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "BATTERY NTC MONITOR VHOT_ENTRY High temperature trip point Battery charging, VTS/MR falling 0.1050 0.1150 0.1250 V VCOLD_ENTRY Low temperature trip point Battery charging, VTS/MR rising 0.9575 1.0075 1.0575 V",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "ITSMR Adapter present 36.5 38 39.5 µA",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "pdf • extracted text",
+    "pdf_sha256": "c73ed7d63e6532bb05e26df30edd37c6ac2de310c1222a84a77625e15e133684"
+  },
+  {
+    "id": 5,
+    "url": "https://www.ti.com/lit/ds/symlink/tps63031.pdf",
+    "title": "ti · TPS63031 SLVS696D, fig. 6, p. 10",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "3.3-V Fixed Output Voltage Option",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "L2 VOUT FB PGND L1 C2 C3 C1 TPS63031 VOUT 3.3 V up to 800 mA 2X10 µF VIN 1.8 V to",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "N 1.8 V to 5.5 V 10 µF 0.1µF 1.5 µH Product Folder Order Now Technical",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "pdf • extracted text",
+    "pdf_sha256": "7332b6b39605281419571ff4564e6bda5217dbaa2458b77b130bb81956d20a54"
+  },
+  {
+    "id": 6,
+    "url": "https://www.ti.com/lit/ds/symlink/bq25190.pdf",
+    "title": "ti · BQ25190 SLUSF40A, tables 7-57 and 7-58, p. 75",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "Buck-boost Output Voltage POR: 4800mV",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "Reset Notes Description 7-5 BUBO_EN_SET R/W 2h Reset by: REG_RESET Buck-boost Ena",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "pdf • extracted text",
+    "pdf_sha256": "a45067037447f68d9ab689343b4ff8e0bbacca2a15d189d8525d9cb7ebaa9739"
+  },
+  {
+    "id": 7,
+    "url": "https://www.ti.com/lit/ds/symlink/tpd6s300.pdf",
+    "title": "ti · TPD6S300 SLVSDK3C, pp. 1, 6, 22",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "6-Channels of IEC 61000-4-2 ESD Protection",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "VBIAS pin requires a minimum 35-VDC rated capacitor. A 50-VDC rated capacitor is recom",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "f = 400 kHz 60 74 120 pF RD Dead battery pull-down resistance (only present when device is unpow",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "VBIAS capacitance(2) 0.1 µF VPWR capacitance 0.3 1 µF (1) For more information",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "pdf • extracted text",
+    "pdf_sha256": "ff938d852907e21b3d5284df1a43bdb3f9839d0a5152144eb8eee37cb0f3e3e3"
+  },
+  {
+    "id": 8,
+    "url": "https://www.ti.com/lit/ds/symlink/tpd1e10b06.pdf",
+    "title": "ti · TPD1E10B06, operating range",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "3 V. The VRWM for the TVS is –5.5 V to 5.5 V; therefore, the bidirectional TVS",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "pdf • extracted text",
+    "pdf_sha256": "62f83175c720f1b81789501a5b895f9ea5817647bf5bd639ee39bfbfebb43db3"
+  },
+  {
+    "id": 9,
+    "url": "https://www.batteryspace.com/custom-polymer-li-ion-battery-3-7v-2000mah-7-4-wh-4a-rate-with-10k-thermistor.aspx",
+    "title": "batteryspace · product 6172, CU-J484 option 507, open leads, selected price",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": ", 605060-2C) - UN38.3 Passed Your Price: $25.24 Build-to-Order. No Returns or Exch",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "Exchanges. Product ID # 6172 Part Number: CU-J484 Lead Time: 5-7 Business Days Produ",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "al options CU-J484 : 4\" long 22 AWG open end wire. Max. Charge Current: 2450mA; Max.",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "Max. Charge Current: 2450mA; Max. Discharge Current: 4000mA Red = Positive Black = Negative an",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "Over drain / Short circuits 1x 10k Thermistor Terminal options CU-J484 : 4\" long",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "2.0 Ah, 7.4 Wh Protection 1x 5A PCB installed with the  battery pack a",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "ttery: 3.7V 2000mAh (7.4 Wh, 605060-2C) - UN38.3 Passed Custom Polymer",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "7V (working)   4.2V ( peak)  2.75V(cut-off) Capacity 2000 mAh, 2.0 Ah, 7.4 Wh",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "ty Discounts Quantity Amount 5 to 19 $24.48 20 to 49 $23.97 50 to 99 $23.47 10",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "\" long 22 AWG open end wire. Max. Charge Current: 2450mA; Max. Discharge Current: 4000mA Re",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "selected storefront variant",
+    "option": "507 • CU-J484: no connector • read-only product variation; item 6172"
+  },
+  {
+    "id": 10,
+    "url": "https://www.batteryspace.com/index.asp?PageAction=VIEWPROD&ProdID=4357",
+    "title": "batteryspace · linked 605060 bare-cell specification",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "|\n| Voltage | Nominal: 3.7V Charge Cut-off: 4.2V±0.10V -- CC/CV charge Discharge Cu",
+        "added": "2026-12-17"
+      },
+      {
+        "text": ": 4.2V±0.10V -- CC/CV charge Discharge Cut-off: 3.0V | |\n| Capacity | Nominal: 2050mAh",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "0mA / 2C | 0.2C: -20 to 60°C 2C: 0 to 45°C |\n| Impedance | ≤50mΩ | 25°C, AC 1",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "ent | Standard: 400mA / 0.2C Maximum: 2000mA / 1.0C | 0 to 45°C |\n| Discharge C",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "public page / extracted document"
+  },
+  {
+    "id": 11,
+    "url": "https://www.molex.com/en-us/products/part-detail/436500324",
+    "title": "molex · 436500324, 3-way vertical header",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "36500324 | Molex\n\nActive \n\n# Micro-Fit 3.0 Vertical Header, 3.00mm Pitch, Single Row, 3 Circu",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "le Row Receptacle Housings | 43645 |\n| Micro-Fit TPA Single Row Recep",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "ermination Interface Style | Surface Mount |\n\n| Breakaway | No | Circuits (Lo",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "public page / extracted document"
+  },
+  {
+    "id": 12,
+    "url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/436/43650/436500324_sd.pdf?inline%5C=",
+    "title": "molex · SD-43650-009, note 5",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "MATES WITH MICRO FIT (3.0) RECEPTACLE SERIES 43645",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "OTTOM OF ANY\n\n43650-0650\n\nB\n\n43650-0324\n\n±0.10\n\n43650-0524\n\nB\n\nB\n\n.827 .94",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "public page / extracted document"
+  },
+  {
+    "id": 13,
+    "url": "https://www.molex.com/en-us/products/part-detail/436450300",
+    "title": "molex · 436450300 receptacle",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "h Mating Interface\n: 3.00mm\n\nPolarized To Mating Part\n: Yes\n\nStackable\n: No\n\nTemperature",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "cle\n\nGlow Wire Capable\n: No\n\nKeying To Mating Part\n: No\n\nLock To Mating Part\n: Yes\n\nM",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "Keying To Mating Part\n: No\n\nLock To Mating Part\n: Yes\n\nMaterial Resin\n: Nylon\n\nNet",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "public page / extracted document"
+  },
+  {
+    "id": 14,
+    "url": "https://www.molex.com/en-us/products/part-detail/430300007",
+    "title": "molex · 430300007 tin contact",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "ted Phosphor Bronze Contact, 24-20 AWG, Bag\n\nSeries Number: 43030\n\nSeries",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "e | Crimp or Compression |\n| Wire Insulation Diameter | 1.85mm max. |\n| Wire Size (AWG)",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "m max. |\n| Wire Size (AWG) | 20, 22, 24 |\n| Wire Size mm² | N/A |\n\n| Durab",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "public page / extracted document"
+  },
+  {
+    "id": 15,
+    "url": "https://www.digikey.com/en/products/detail/molex/0436450300/268975",
+    "title": "digikey · 0436450300, U.S. low-quantity USD tier",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "Manufacturer Product Number | 0436450300",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "Price |\n| --- | --- | --- |\n| 1 | $0.42000 | $0.42 |\n| 10 | $0.35300 | $3.53 |\n| 25 | $",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "public page / extracted document"
+  },
+  {
+    "id": 16,
+    "url": "https://www.digikey.com/en/products/detail/molex/0430300007/252479",
+    "title": "digikey · 0430300007, unit indication",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "ntacts\n\n## Pricing & Reviews\nPrice: 0.2 USD.\nAvailability: In stock.\n\n## Descri",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "Socket Contact Tin 20-24 AWG",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "public page / extracted document"
+  },
+  {
+    "id": 17,
+    "url": "https://www.modmaker.com/mm510-v2-squonker-ss16mm05mm",
+    "title": "modmaker · MM510 V2 Squonker, 16 mm, 0.5 mm",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "MM510 V2 Squonker (SS/16mm*0.5mm)\n\n# MM510 V2 Squonk",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "100 | 7.5% |\n| 250 | 10% |\n\n £7.00 \n\nDescription\n\nDesigned by us, we",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "pical spring pressure: 4.2kg (42N)\n- Oring / gasket embedded into the",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "public page / extracted document"
+  },
+  {
+    "id": 18,
+    "url": "https://www.ti.com/lit/ds/symlink/tmp390.pdf",
+    "title": "ti · TMP390A2, accuracy and tables 7-1, 7-2",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "36 1.62 31 26 38 1.87 33 28 40 2.15 35 30 42 2.49 37 32 44 2.87 39 34 46 3.3",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "24.9 383 0 5 0 21.5 442 5 10 5 18.7 511 10 15 10 16.2 590 15 20 15 14.0 681 20 2",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "+130°C): – A2 Level: ±3.0°C (±1.5°C from 0°C to +70°C) – A3 Level: ±3.5°C (±2.0°C from 0",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "pdf • extracted text",
+    "pdf_sha256": "49bba45b91c8e4671d75692696c183eebd4f075ee674be362d84286b41389a95"
+  },
+  {
+    "id": 19,
+    "url": "https://www.ti.com/lit/ds/symlink/tmp302.pdf",
+    "title": "ti · TMP302A trip family",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": ")(2) |\n| --- | --- | --- |\n| TMP302A | SOT (6) | 50, 55, 60, 65 |\n| TMP302B | SOT",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "public page / extracted document"
+  },
+  {
+    "id": 20,
+    "url": "https://file.icallin.com/static/lcsc/documents/2026-01-22/fa2eb09bb983524a9b942efd66802ecb.pdf",
+    "title": "ytl · YLLCGQ-01-2718-DA1 pp. 1–4",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": " 产品描述\n\n## MEMS气流开关传感器\n\nYLLCGQ-01-2718-DA1\n\nYLLCGQ-01-2718-DA1采用2.7×1.8mm封装，体积小、可过回流焊，满足SMT 贴 片作业可实现高效率自动化生产。适用于需要检测空气微压差的设备中，比如：电子 烟等便携式设备等。当内置MEMS 芯片感应到气压变化时，MEMS",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "|\n| --- | --- | --- |\n| 1 | TM（NC） | 测试脚（空接） |\n| 2 | GATE | 开关输出 |\n|",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "压力阈值 | PTH | -100 | | Pa |\n| 过吸保护 | TMAX | 12 | | s |\n| 输出启动时间 | T-E",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "public page / extracted document"
+  },
+  {
+    "id": 21,
+    "url": "https://jlcpcb.com/partdetail/C49230424",
+    "title": "jlcpcb · C49230424, assembly type",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "Assembly Type Wave Soldering PCBA Type Economic and Standard",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "public page / extracted document"
+  },
+  {
+    "id": 22,
+    "url": "https://www.ti.com/lit/ds/symlink/tps3422.pdf",
+    "title": "ti · TPS3422, timed pulse",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "e used to ensure\n\nreset. The TPS3422 monitors one input (PB1) and 2 Applications outputs a",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "public page / extracted document"
+  },
+  {
+    "id": 23,
+    "url": "https://www.ti.com/lit/ds/symlink/tps25947.pdf",
+    "title": "ti · TPS259474L, breaker latch-off",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "stay latched off (TPS259474L variant)",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "public page / extracted document"
+  },
+  {
+    "id": 24,
+    "url": "https://www.ti.com/lit/ds/symlink/tps62827a.pdf",
+    "title": "ti · TPS62827A, short-circuit behavior",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "ermal shutdown protection \n• Hiccup short-circuit protection \n• A forced-PWM version for CCM op",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "public page / extracted document"
+  },
+  {
+    "id": 25,
+    "url": "https://www.ti.com/lit/ds/symlink/sn74hcs74.pdf",
+    "title": "ti · SN74HCS74, functions and limits",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "tt-Trigger Input Dual D-Type Positive-Edge-Triggered Flip-Flops With Clear and Preset 1 Features •",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "ve-Edge-Triggered Flip-Flops With Clear and Preset 1 Features • Wide operating voltag",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "pdf • extracted text",
+    "pdf_sha256": "eac261a31ca71eed79dd051ed66a03bbd5d837f88087023fd864a3599cfa95fa"
+  },
+  {
+    "id": 26,
+    "url": "https://www.ti.com/lit/ds/symlink/sn74hcs08.pdf",
+    "title": "ti · SN74HCS08, gate functions",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "Quadruple 2-Input AND Gates With Schmitt-Trigger Inputs",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "pdf • extracted text",
+    "pdf_sha256": "355d8db1c46dfc02885409947020e937b1f093f82c2cab24063b5c5be90b4064"
+  },
+  {
+    "id": 27,
+    "url": "https://www.ti.com/lit/ds/symlink/tps3701.pdf",
+    "title": "ti · TPS3701, electrical characteristics, p. 5",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "voltage VDD = 1.8 V to 36 V 397 400 403 mV VIT+(INA) INA pin positive inpu",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "E NO. GND 2 — Ground INA 3 I Comparator A input. This pin is connected to the volt",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "OUTA is driven low. INB 4 I Comparator B input. This pin is connected to the volt",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "pdf • extracted text",
+    "pdf_sha256": "27c94a6c3a243bf539e98942d26f0bd9ed979c5775c12cf86b7c1a8c3d7d9560"
+  },
+  {
+    "id": 28,
+    "url": "https://www.lcsc.com/product-detail/C29718.html",
+    "title": "uni-royal · 4D03WGJ0103T5E array listing",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "Number of Resistors: 4; Number of Pins: 8",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "of Pins: 8; Tolerance: ±5%; Resistance: 10kΩ\n\n## Pricing & Reviews\nPrice: 0.003",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "public page / extracted document"
+  },
+  {
+    "id": 29,
+    "url": "https://www.lcsc.com/product-detail/C173315.html",
+    "title": "uni-royal · 4D03WGF1003T5E array listing",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "Number of Resistors: 4; Number of Pins: 8",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "of Pins: 8; Tolerance: ±1%; Resistance: 100kΩ\n\n## Pricing & Reviews\nPrice: 0.006",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "public page / extracted document"
+  },
+  {
+    "id": 30,
+    "url": "https://www.ccell.com/cartridge/th2-evo",
+    "title": "ccell · TH2-EVO, test reference only",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "Φ0.41 x 2.05/2.44/2.60 (in)\n\nResistance: 1.4Ω\n\nAperture size: 4 x Φ2mm\n\nCCELL EV",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "public page / extracted document"
+  },
+  {
+    "id": 31,
+    "url": "https://www.batteryspace.com/PCB-for-3.7V-Li-Ion-Battery-5.0A-limit.aspx",
+    "title": "batteryspace · linked PCB-S1A6 protector, product 1249",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "Short circuit protection | Automatic Recovery",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "Maximal continuous Discharging current | 5A",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "public page / extracted document"
+  },
+  {
+    "id": 32,
+    "url": "https://www.batteryspace.com/componenttemperaturesensor70cconnectorforsmartnimhcharger.aspx",
+    "title": "batteryspace · pack-linked thermistor, item 3602",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "A 10K thermistor (NTC)",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "public page / extracted document"
+  },
+  {
+    "id": 33,
+    "url": "https://www.batteryspace.com/prod-specs/3602.pdf",
+    "title": "batteryspace · 3602.pdf, scanned header on pp. 1–2, checked visually",
+    "accessed": "2026-12-17",
+    "quotes": [
+      {
+        "text": "B25/85:\n\n3450 (°C)\n\nT\n\nR (KQ)",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "-1\n\n26.711\n\n28.251\n\n29.792\n\n25.531\n\n24.500\n\n23.519\n\n27.068\n\n25.944\n\n2",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "519\n\n27.068\n\n25.944\n\n24.875\n\n28.606\n\n27.389\n\n26.222\n\n22.584\n\n23.858\n\n2",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "289\n\n5.5463\n\n44\n\n45\n\n4.9104\n\n4.7480\n\n5.1404\n\n4.9744\n\n5.3704\n\n5.2008\n\n4",
+        "added": "2026-12-17"
+      },
+      {
+        "text": "480\n\n5.1404\n\n4.9744\n\n5.3704\n\n5.2008\n\n46\n\n47\n\n48\n\n49\n\n4.5917\n\n4.4411\n\n4",
+        "added": "2026-12-17"
+      }
+    ],
+    "proof_kind": "scanned PDF • OCR, visually checked",
+    "pdf_sha256": "f677bea84ffd2fc10a669c9f0b49c80d5b9e009812c008b05b27fd9302a728f0",
+    "locator": "Headers both pages; first page, 0 and 45 degree rows read from scan, not inferred from OCR column order."
+  }
+]

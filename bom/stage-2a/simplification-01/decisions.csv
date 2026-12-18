@@ -1,0 +1,102 @@
+lane,role,qty,status,scope,decision,bundle,dependencies,reason
+usb,power-only receptacle,1,hold,later,later_required,port,occupancy input_stop charger zones,charging only. verify shell return and anchor process. no data or SBU
+usb,CC1 and CC2 Rd,2,candidate,later,later_required,port,occupancy input_stop charger zones,one independent pull per CC even with dead pack. isolated pair is conditional only
+usb,VBUS and CC1/CC2 ESD,3,hold,later,later_required,port,occupancy input_stop charger zones,one shunt per exposed line. check leakage and negative stress. not sustained isolation
+usb,input fault isolation and surge control,?,hold,later,unresolved,port,occupancy input_stop charger zones,"unknown count for reverse feed, inrush, sustained overvoltage and failed clamp protection"
+usb,physical occupancy contacts,2,hold,later,later_required,occupancy,port supervisor trip,"proposed two normally closed contacts, not approved. deny on open or uncertainty, including dead cable"
+usb,plug throat actuators,2,external,later,later_required,occupancy,port supervisor trip,independent lever travel must span first intrusion to last withdrawal despite a jam. common bypass open
+usb,detector pullups,2,candidate,later,later_required,occupancy,port supervisor trip,one supervised bias per contact makes a broken wire veto. check standby and rail loss
+usb,contact conditioning,2,hold,later,later_required,occupancy,port supervisor trip,one package per channel keeps the other FREE independent of a package fault. qualify receiver timing
+usb,conditioner bypass,2,candidate,later,later_required,occupancy,port supervisor trip,local bypass per conditioner. do not share across channels
+pack,protected pouch,1,external,later,later_required,battery,pouch charger trip,protected single pouch limits and recovery across sizes unknown. no cell in first fixture
+pack,keyed header,1,hold,later,later_required,battery,pouch charger trip,keyed power and temperature interface. check rating and rise. no spare independent sensor assumed
+pack,locking housing,1,external,later,later_required,battery,pouch charger trip,"confirm retention, polarity and cavity map"
+pack,female terminals,3,external,later,later_required,battery,pouch charger trip,qualify each crimp and insulation against current and fault energy
+pack,source lead protection,1,external,later,later_required,battery,pouch charger trip,upstream leads need their own fault clearing and strain relief
+pack,F1 fuse,1,hold,later,later_required,battery,pouch charger trip,board fault clearing before branches. verify interrupt rating and pulse coordination. cannot clear upstream short
+pack,charger,1,candidate,later,later_required,charger,port charge_gate ce input_stop pouch zones supply,power path provides SYS and charging. check cold start and battery detection
+pack,VSET,1,hold,later,later_required,charger,port charge_gate ce input_stop pouch zones supply,sets voltage and input class. verify pack limits and whole sink budget
+pack,ISET,1,hold,later,later_required,charger,port charge_gate ce input_stop pouch zones supply,"sets charge current. qualify heat, tolerance, termination and timer"
+pack,IN bypass,1,candidate,later,later_required,charger,port charge_gate ce input_stop pouch zones supply,local capacitor downstream of disconnect. include in surge and residual feed
+pack,BAT and SYS bypass,2,candidate,later,later_required,charger,port charge_gate ce input_stop pouch zones supply,distinct BAT and SYS loops. neither replaces converter VIN support
+pack,STAT1 and STAT2 pulls,2,candidate,later,later_required,status,charger supply,two diagnostic pulls only. fixture transfer requires both node accesses and safe unloaded pins
+pack,CE disable bias,1,hold,later,later_required,ce,charger charge_gate input_stop,"channel A must disable CE during startup and veto, including SYS ramp"
+pack,CE sink,1,hold,later,later_required,ce,charger charge_gate input_stop,A pulls low only with permission. verify stop with B welded
+pack,CE gate bias,1,hold,later,later_required,ce,charger charge_gate input_stop,keep sink off without valid A. check leakage
+pack,independent charger IN disconnect,1,hold,later,later_required,input_stop,port charger charge_gate ce,B must block charger feed and reverse paths despite CE short. distinct from USB fault clamp
+pack,IN switch bias,1,hold,later,later_required,input_stop,port charger charge_gate ce,default B off during startup and rail loss. switch support still open
+pack,charge permission logic and support,?,hold,later,unresolved,charge_gate,ce input_stop pouch zones port trip,"unknown hardware for independent vetoes, grant, retained fault, reset and switch support"
+control,control,1,candidate,core,retain,mcu,supervisor service,single policy owner with internal clock. reserve simultaneous pins and aliases. no USB loader credit
+control,MCU bypass,1,candidate,core,retain,mcu,supervisor service,local high frequency return at pins 6 and 7
+control,MCU bulk,1,candidate,core,retain,mcu,supervisor service,"local transient reserve. check effective capacitance, not fixture bulk"
+control,reset filter,1,hold,core,retain,mcu,supervisor service,hold PC3 filter until supervisor and probe assertion and release timing close
+control,boot low,1,hold,core,retain,mcu,supervisor service,hold PC17 low through ramp and reset. no fixture-only boot assumption
+control,service contacts,5,pad,core,retain_access,service,mcu supervisor,"bare GND, target monitor, PC18 data, PC19 clock, PC3 reset. monitor is not a supply"
+control,programmer,1,external,core,fixture,service,mcu supervisor,external WCH-LinkE with both supply outputs disconnected. independent reset and drive interlock required
+control,prototype button,1,candidate,core,retain,button,mcu,local deliberate requests and cancel without a peer. require debounce and fresh release
+control,button pullup,1,candidate,core,retain,button,mcu,define idle during reset and high impedance
+control,prototype RGB,1,candidate,core,retain,rgb,mcu,"local accepted state and refusal display, not a power indicator substitute"
+control,red limit,1,candidate,core,retain,rgb,mcu,independent red current limit. preserve distinct value
+control,green and blue limits,2,candidate,core,retain,rgb,mcu,one limit per green and blue channel. check visibility and sink margins
+control,UART isolation,1,hold,final,defer_peer,peer,mcu supervisor,"no connected peer on standalone board. restore power-off isolation before any peer, even a test adapter"
+control,UART bypass,2,candidate,final,defer_peer,peer,mcu supervisor,one local bypass per domain if translator returns
+control,UART idle,4,candidate,final,defer_peer,peer,mcu supervisor,four idle biases across both domains return with translator. verify intermediate ramps and undriven ends
+control,UART peer contacts,4,pad,final,defer_peer,peer,mcu supervisor,"omit B-side TX, RX, return and peer rail as a set. reserve local pins only"
+logic,logic supply,1,candidate,fixture,fixture_rail,supply,charger supervisor,fixture supplies regulated V33 instead of conversion. restore converter for SYS range and startup checks
+logic,switching inductor,1,candidate,fixture,fixture_rail,supply,charger supervisor,converter storage not needed on direct rail. restore and qualify saturation and heating
+logic,VIN bypass,1,candidate,fixture,fixture_rail,supply,charger supervisor,converter loop absent. restore local VIN bypass independently of SYS capacitor
+logic,V33 output bank,2,candidate,fixture,fixture_rail,supply,charger supervisor,converter bank absent. fixture transient support needs its own budget. restore both for SYS
+logic,VINA bypass,1,candidate,fixture,fixture_rail,supply,charger supervisor,analog pin absent. restore its own bypass with converter
+logic,rail supervision,1,hold,core,retain,supervisor,mcu service,keep rail validity and reset independent of controller. not an energy cutoff
+logic,supervisor bypass,1,candidate,core,retain,supervisor,mcu service,local supervisor supply return
+logic,RESET_N pullup,1,candidate,core,retain,supervisor,mcu service,open drain release requires pull. check leakage and PC3 load
+logic,SYS supply probe,1,pad,later,later_required,sys,supply,no SYS node on direct rail. observe actual converter input later
+logic,V33 supply probe,1,pad,core,retain_access,supervisor,mcu service,probe SENSE locally without using monitor for power
+logic,GND supply probe,1,pad,core,retain_access,supervisor,mcu service,local measurement return distinct from programmer and power feed
+puff,logic puff switch,1,hold,later,later_required,sensor,air mcu trip,"real digital input needs machine reflow, reel, pin 1 and port resolution. event tests cannot validate pressure"
+puff,sensor bypass,1,candidate,later,later_required,sensor,air mcu trip,local supply bypass stays with sensor
+puff,GATE idle bias,1,hold,later,later_required,sensor,air mcu trip,"hold receiver bias until polarity, leakage and drive margins close"
+puff,additional input conditioning,?,hold,later,unresolved,sensor,air mcu trip,"unknown interface count until GATE levels, startup, retry, release and thresholds close"
+puff,510 socket,1,external,later,later_required,air,sensor,"check spring travel, shell return and center insulation with heater disconnected"
+puff,pressure seals and dry manifold,1,external,later,later_required,air,sensor,"prove dry sample and ambient separation, release, leaks, blockage and contamination"
+thermal,port and charger windows,2,candidate,later,later_required,zones,supervisor charge_gate trip,port and charger are separate heat sources. need both local windows absent thermal coverage proof
+thermal,hot program,2,candidate,later,later_required,zones,supervisor charge_gate trip,one hot threshold per local window. limits unqualified
+thermal,cold program,2,candidate,later,later_required,zones,supervisor charge_gate trip,one cold threshold per window. nominal 5 C is not 10 C
+thermal,output area trip,1,candidate,later,later_required,zones,supervisor charge_gate trip,output needs separate coverage even without charging. validate placement and lag
+thermal,board sensor bypass,3,candidate,later,later_required,zones,supervisor charge_gate trip,one supply bypass per physical sensor
+thermal,board alarm pulls,5,candidate,later,later_required,zones,supervisor charge_gate trip,four independent window indications plus output alarm once. no shared pull or array fault credit
+thermal,pack NTC,1,external,later,later_required,pouch,battery charger charge_gate trip,"pack thermistor to TS/MR is supplemental only. check curve, open, short and factory mode"
+thermal,independent pouch contact,1,external,later,later_required,pouch,battery charger charge_gate trip,missing second bonded sensor and interface. require independent coupling or bond fault detection
+thermal,pouch window,1,hold,later,later_required,pouch,battery charger charge_gate trip,"held hot and cold comparator separate from TS. verify supply, faults and sourcing"
+thermal,pouch window bypass,1,hold,later,later_required,pouch,battery charger charge_gate trip,keep local bypass with comparator
+thermal,pouch NTC bias,1,hold,later,later_required,pouch,battery charger charge_gate trip,separate bias avoids loading TS. curve and self-heating unknown
+thermal,pouch window ladder,3,hold,later,later_required,pouch,battery charger charge_gate trip,"hold three reference elements for two trips. verify tolerance, lag, start and restart"
+regulator,buck,1,candidate,later,later_required,buck,breaker select enable feedback measure window,regulated levels only. confirm loaded headroom and refuse unavailable settings
+regulator,magnetic,1,candidate,later,later_required,buck,breaker select enable feedback measure window,"qualify saturation, loss and stability"
+regulator,input,1,candidate,later,later_required,buck,breaker select enable feedback measure window,local input loop distinct from breaker bypass. verify effective capacitance
+regulator,output,2,candidate,later,later_required,buck,breaker select enable feedback measure window,"check effective bank, stability and residual energy after stop"
+regulator,selector,1,candidate,later,later_required,select,buck feedback enable,switch two legs only at disabled idle. verify leakage and off-rail state
+regulator,selector_bypass,1,candidate,later,later_required,select,buck feedback enable,local switch supply bypass
+regulator,select_pulldowns,2,candidate,later,later_required,select,buck feedback enable,"both controls default low. 00 selects low, not off"
+regulator,EN_pulldown,1,candidate,later,later_required,enable,mcu breaker trip,normal converter disable needs local default off independent of breaker control
+regulator,PG_pullup,1,candidate,later,later_required,pg,buck supply,diagnostic pull only. fixture transfer requires safe open state and probe. not a short detector
+regulator,FB_upper,1,hold,later,later_required,feedback,buck select,local permanent upper path before disconnect
+regulator,FB_lower,1,hold,later,later_required,feedback,buck select,permanent baseline reference return
+regulator,FB_branches,2,hold,later,later_required,feedback,buck select,equal switched legs give two middle codes. keep both to reach high
+regulator,feedforward,1,hold,later,later_required,feedback,buck select,compensate all codes including transitions
+regulator,BAT_OUT_dividers,1,hold,later,later_required,measure,buck battery mcu,already one isolated-element array for two taps. telemetry only
+regulator,ADC_filters,2,hold,later,later_required,measure,buck battery mcu,"one per tap. check acquisition, settling and lag"
+regulator,ADC_off_isolation,?,hold,later,unresolved,measure,buck battery mcu,unknown isolation needed against live BAT or OUT with V33 absent
+regulator,level_window,?,hold,later,unresolved,window,buck trip select,"unknown independent socket comparison against retained accepted intent, permission and off-state limits. PG is insufficient"
+protection,both-mode independent deadline,1,hold,later,later_required,deadline,breaker trip,one maintained deadline only if both modes qualify. capture before trigger withdrawal releases reset
+protection,timer bypass,1,candidate,later,later_required,deadline,breaker trip,local timing device supply bypass
+protection,timer reset pull-up,1,candidate,later,later_required,deadline,breaker trip,open drain output needs defined release and valid loading
+protection,series input breaker,1,hold,later,later_required,breaker,deadline trip buck battery,physical series stop outside buck and controller. reject if first reclosure beats veto
+protection,breaker bypass,1,candidate,later,later_required,breaker,deadline trip buck battery,local transient support not buck input bypass
+protection,breaker slew,1,hold,later,later_required,breaker,deadline trip buck battery,hold ramp control until inrush and startup demand close
+protection,breaker limit,1,hold,later,later_required,breaker,deadline trip buck battery,hold limit until coordinated with path and fault envelope
+protection,breaker EN bias,1,hold,later,later_required,breaker,deadline trip buck battery,default breaker off through rail loss and reset
+protection,common timer trigger and veto gate,?,hold,later,unresolved,trip,deadline breaker occupancy zones pouch window enable,unknown fail-off gating from actual breaker command for both modes. include inversion and receiver bias
+protection,trip capture and restart inhibit,?,hold,later,unresolved,trip,deadline breaker occupancy zones pouch window enable,unknown expiry capture and severe fault retention before retry through power cycling. local service only
+protection,breaker pin termination,?,hold,later,unresolved,trip,deadline breaker occupancy zones pouch window enable,unknown PGTH and OVLO straps or passives. no telemetry credit
+protection,protection probes,4,pad,later,later_required,trip,deadline breaker occupancy zones pouch window enable,"observe actual EN, switched feed, timer reset and retained veto. not proof of interruption"

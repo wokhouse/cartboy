@@ -1,0 +1,17 @@
+case,tokens,expected,observed,A stuck high,B stuck high
+held at startup,AD ADK AD,000,000,000,000
+normal edge,AK A AD A,0010,0010,0010,0010
+two separate false edges also pass,AK A AD A AD,00101,00101,00101,00101
+arm during draw,K D AD,000,000,000,000
+arm interrupted,AK A AD D AD,00100,00100,00100,00100
+fresh event after rearm,AK A AD ADF AD A AK A AD,001000001,001000001,001000001,001000001
+shared fault or timeout pulse,AK A AD ADF AD A AD,0010000,0010000,0010000,0010000
+shared fault or timeout pulse during idle rearm,AKF A AD,000,000,000,000
+hot,AK A AD ADH AD A AD,0010000,0010000,0010000,0010000
+hot during idle rearm,AKH A AD,000,000,000,000
+cold,AK A AD ADC AD A AD,0010000,0010000,0010000,0010000
+cold during idle rearm,AKC A AD,000,000,000,000
+plug insertion,AK A AD ADU AD A AD,0010000,0010000,0010000,0010000
+plug insertion during idle rearm,AKU A AD,000,000,000,000
+reset,AK A AD ADR AD A AD,0010000,0010000,0010000,0010000
+reset during idle rearm,AKR A AD,000,000,000,000

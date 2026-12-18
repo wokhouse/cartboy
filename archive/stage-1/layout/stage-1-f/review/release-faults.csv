@@ -1,0 +1,9 @@
+injection,scope,samples,1f AB
+miss clock,none,A AK A AD A AD A AD,00 00 00 11 00 00 00 00
+miss clock,U27,A AK A AD A AD A AD,00 00 00 11 00 10 00 10
+miss clock,U28,A AK A AD A AD A AD,00 00 00 11 00 01 00 01
+miss clock,U27+U28,A AK A AD A AD A AD,00 00 00 11 00 11 00 11
+stuck fresh,U29,A AK A AD A AD A AD,00 00 00 11 00 10 00 10
+stuck fresh,U30,A AK A AD A AD A AD,00 00 00 11 00 01 00 01
+stuck fresh,U29+U30,A AK A AD A AD A AD,00 00 00 11 00 11 00 11
+common fanout + missed clock,U27,A AK A AD A AD A AD,00 00 00 11 00 11 00 11

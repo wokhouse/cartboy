@@ -1,0 +1,138 @@
+bun install v1.4.5 (a7733435c)
+
++ @types/react@19.3.4
++ typescript@5.9.3
++ react@19.3.1
++ tscircuit@0.0.3365
+
+232 packages installed [98.00ms]
+validated references, inhibit defaults and endpoint checks: 171 631 119
+pin checks: grounded U2; separate clock, timer and direct clear; crossed inhibit; bench bias/omissions
+closest nominal envelope pairs [(0.3637, 'Q1', 'R4'), (0.3637, 'Q1', 'R5'), (0.3777, 'U2', 'C5'), (0.412, 'U13', 'C25'), (0.412, 'U14', 'C26'), (0.412, 'U19', 'C33')]
+socket reserve (1.67, 'U16')
+48 sampled histories, 16 charge inputs. No analog, propagation, or energy model.
+gates ['U13', 'U14', 'U19', 'U20', 'U23', 'U24', 'U25', 'U29', 'U30'] cases 1267 outcomes Counter({('package', 'OFF'): 784, ('high', 'OFF'): 224, ('package', 'ONE'): 224, ('high', 'ONE'): 28, ('healthy', 'OFF'): 7})
+original fault high U19 3 HOT_OK 00 00 00 11 00 00 00 00 00 11 11 11 00 00 00 00 OFF
+original fault high U19 3 COLD_OK 00 00 00 11 00 00 00 00 00 11 11 11 00 00 00 00 OFF
+original fault high U20 3 CABLE_FREE 00 00 00 11 00 00 00 00 00 11 11 11 00 00 00 00 OFF
+original fault high U20 3 RESET_N 00 00 00 11 00 00 00 00 00 11 11 11 00 00 00 00 OFF
+no paired command after any modeled demand; check one-sided results separately
+sample 4 new assertions 0 example []
+sample 5 new assertions 0 example []
+sample 6 new assertions 0 example []
+sample 7 new assertions 0 example []
+1f sample 4 new assertions 0
+1f sample 5 new assertions 0
+1f sample 6 new assertions 0
+1f sample 7 new assertions 0
+8-sample histories 1024 1e repeated 756 1g repeated 0. Clock-loss controls 8
+disarm: 27 examples, restart sweep [histories, paired, single] {'1f': [4096, 344, 0], '1g': [4096, 0, 0]} controls 12
+state graph 1f (18, 9216, 9, 3, '110111111 101111111 100000000 110111111 101111111')
+state graph 1g (26, 13312, 6, 0, '-')
+load control comparisons 28 and prior charge rejection reproduced
+1d false permits: 3 1g healthy states: 64 fault/state pairs: 6528 unsafe sinks: 0; shared input and CE shorts: HOLD
+pass 0 conflicts 343 3 6 2 4 5 22 27 28
+pass 1 conflicts 272 3 6 2 4 5 14 25 27
+pass 2 conflicts 221 3 6 2 4 5 14 57 58
+pass 3 conflicts 173 3 6 4 14 27 57 68 69
+pass 4 conflicts 124 3 6 4 14 57 69 96 97
+pass 5 conflicts 102 3 6 4 14 57 96 97 113
+pass 6 conflicts 87 3 6 4 14 96 113 114 139
+pass 7 conflicts 67 3 6 4 14 113 139 153 237
+pass 8 conflicts 55 3 6 4 14 113 139 233 333
+pass 9 conflicts 44 3 6 4 14 113 139 233 385
+pass 10 conflicts 44 3 6 4 5 139 385 248 260
+pass 11 conflicts 37 3 6 4 139 385 248 260 293
+pass 12 conflicts 34 3 6 4 139 385 260 324 403
+pass 13 conflicts 28 3 6 4 139 385 260 324 403
+pass 14 conflicts 25 3 6 4 139 385 254 260 403
+pass 15 conflicts 23 3 4 139 385 254 403 461 438
+pass 16 conflicts 25 3 4 67 385 254 403 461 438
+pass 17 conflicts 20 3 4 385 254 403 461 438 436
+pass 18 conflicts 15 3 4 385 403 436 454 391 451
+pass 19 conflicts 13 385 403 436 454 391 451 388 390
+pass 20 conflicts 12 385 403 454 391 448 451 388 440
+pass 21 conflicts 9 385 403 454 391 451 388 440 420
+pass 22 conflicts 7 385 454 391 451 388 420 397
+pass 23 conflicts 8 385 403 454 391 451 388 420 397
+pass 24 conflicts 8 139 385 454 391 451 388 420 397
+pass 25 conflicts 7 385 454 391 451 388 420 397
+pass 26 conflicts 7 385 454 391 451 388 420 397
+pass 27 conflicts 5 454 391 451 388 420
+pass 28 conflicts 5 454 391 451 388 420
+pass 29 conflicts 6 139 454 391 451 388 420
+pass 30 conflicts 6 139 454 391 451 388 420
+pass 31 conflicts 6 139 454 391 451 388 420
+pass 32 conflicts 6 139 454 391 451 388 420
+pass 33 conflicts 6 139 454 391 451 388 420
+pass 34 conflicts 6 139 454 391 451 388 420
+pass 35 conflicts 6 139 454 391 451 388 420
+pass 36 conflicts 6 139 454 391 388 420 383
+pass 37 conflicts 2 388 420
+pass 38 conflicts 2 388 420
+pass 39 conflicts 2 388 420
+pass 40 conflicts 2 388 420
+pass 41 conflicts 2 388 420
+pass 42 conflicts 2 388 420
+pass 43 conflicts 2 388 420
+pass 44 conflicts 2 388 420
+pass 45 conflicts 2 388 420
+pass 46 conflicts 2 388 420
+pass 47 conflicts 2 388 420
+pass 48 conflicts 2 388 420
+pass 49 conflicts 2 388 420
+pass 50 conflicts 2 388 420
+pass 51 conflicts 2 388 420
+pass 52 conflicts 2 388 420
+pass 53 conflicts 2 388 420
+pass 54 conflicts 2 388 420
+pass 55 conflicts 2 388 420
+pass 56 conflicts 2 388 420
+pass 57 conflicts 2 388 420
+pass 58 conflicts 2 388 420
+pass 59 conflicts 2 388 420
+pass 60 conflicts 2 388 420
+pass 61 conflicts 2 388 420
+pass 62 conflicts 2 388 420
+pass 63 conflicts 2 388 420
+pass 64 conflicts 2 388 420
+pass 65 conflicts 2 388 420
+pass 66 conflicts 2 388 420
+pass 67 conflicts 3 388 420 430
+pass 68 conflicts 0
+0 492 missing 0 []
+$ tsc --noEmit
+{'native_sha256': 'c58b04da9c439a3dc180587d03b8effba06cc6dab90851708e11c8bb4dc289fd', 'nets': 119, 'pads': 631, 'traces': 492, 'segments': 3993, 'vias': 468}
+local footprint definitions: 171
+Found 0 violations
+Found 0 unconnected items
+Saved DRC Report to drc.json
+Saved board
+Found 0 violations
+Found 0 unconnected items
+Saved DRC Report to reopen.json
+Found 0 violations
+Found 0 unconnected items
+Saved DRC Report to all.json
+Plotted to 'film/cart-F_Cu.gtl'.
+Plotted to 'film/cart-In1_Cu.g1'.
+Plotted to 'film/cart-In2_Cu.g2'.
+Plotted to 'film/cart-B_Cu.gbl'.
+Plotted to 'film/cart-f_paste.gtp'.
+Plotted to 'film/cart-F_Silkscreen.gto'.
+Plotted to 'film/cart-F_Mask.gts'.
+Plotted to 'film/cart-B_Mask.gbs'.
+Plotted to 'film/cart-Edge_Cuts.gm1'.
+Created file 'film/cart-PTH.drl'
+Created file 'film/cart-NPTH.drl'
+Done.
+Wrote position data to 'placement-kicad.csv'.
+bench only: 134 placements; 42 codes; 8 omissions; 631 terminal rows
+/home/fungj/.cache/uv/archive-v0/Bp6ONm7YykP8E9gy/lib/python3.13/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /home/fungj/.hermes/cache/scratch/cart-1g.O3umywrm/selected/review/film/cart-NPTH.drl:14 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+/home/fungj/.cache/uv/archive-v0/Bp6ONm7YykP8E9gy/lib/python3.13/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /home/fungj/.hermes/cache/scratch/cart-1g.O3umywrm/selected/review/film/cart-PTH.drl:14 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+{'gerber_layers': 9, 'plated_vias': 468, 'plated_slots': 4, 'npth': 3, 'apertures': 583, 'placed': 134, 'terminal_features_checked': 635, 'status': 'fixture review only; no release'}
+intact PASS {'terminals': 631, 'nets': 119, 'isolated': 20, 'untied_fiducials': 3, 'drilled_barrels': 472, 'npth': 3, 'fitted': 134, 'U2_16_17_same_ground': True, 'U2_14_15_not_grounded': True, 'layer_islands': [376, 337, 337, 233]}
+cut OPEN GND U2.16
+bridge SHORT CC1 CC2

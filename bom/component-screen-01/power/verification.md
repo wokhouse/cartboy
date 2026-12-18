@@ -1,0 +1,7 @@
+# power lane verification · cached evidence only
+
+**component screen complete; zero verified savings.** retain `BQ25185DLHR` + `TPS63031DSKR` as the comparison pair. `python3 -B check.py` passed. output matched `checks.txt` except tied counter ordering and final newline. all 13 power placements matched the bench, pin nets and part codes. 161 bench + 8 held = 169 allocated, 49 above 120. removing all 13 would still leave 156, not a working design.
+
+- **count clarification:** `TPS63051RMWR` §8.3.1 requires a power-good pullup. budget it: 12–13 local placements (−1 to 0) before extras. 11 requires confirmation that unused PG may float and one output cap suffices. the saving already includes `C11`; never add it twice. `TPS63031` §9.2.2.3.3 recommends 10 µF nominal, not proof one fitted cap suffices. calculated reset-release headroom is only 7.05 mV at the stacked corner; verify effective capacitance, startup and load steps.
+- **sourcing:** cached exact model/code/detail agree on extended SMT stock (2026-12-18 PT): `C19725033` 4,669 at 10:49:47; `C15516` 14,876 at 10:49:55; rejected `C44295446` 88 at 10:50:24. HTTP 429 at 10:50:30 ended checks. prior service pages and support inventory are not fresh assembly confirmation. no alternative qualified.
+- **limits:** the script checks joins and arithmetic, not equivalence or safety. `CABLE_FREE` still lacks a physical detector; charge inhibit does not interrupt the separate load branch. shutdown, thermal and assembly holds remain. no build or release approval.

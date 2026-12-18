@@ -1,0 +1,19 @@
+# Local dependencies and caches
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# KiCad local state and backups
+*.kicad_prl
+*.lck
+*-backups/
+~*.tmp

@@ -1,0 +1,57 @@
+{
+  "key": "C587667",
+  "timestamp": "2026-12-18T13:02:24-08:00",
+  "status": 200,
+  "success": null,
+  "code": 200,
+  "message": null,
+  "total": 1,
+  "rows": [
+    {
+      "componentCode": "C587667",
+      "componentModelEn": "436500324",
+      "componentBrandEn": "MOLEX",
+      "componentSpecificationEn": "SMD,P=3mm",
+      "componentProductType": 0,
+      "componentLibraryType": "expand",
+      "componentPrices": [
+        {
+          "startNumber": 1,
+          "endNumber": 9,
+          "productPrice": 1.0758
+        },
+        {
+          "startNumber": 10,
+          "endNumber": 29,
+          "productPrice": 0.887
+        },
+        {
+          "startNumber": 30,
+          "endNumber": 199,
+          "productPrice": 0.7926
+        },
+        {
+          "startNumber": 200,
+          "endNumber": 399,
+          "productPrice": 0.6999
+        },
+        {
+          "startNumber": 400,
+          "endNumber": 999,
+          "productPrice": 0.6429
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": -1,
+          "productPrice": 0.6136
+        }
+      ],
+      "preferredComponentFlag": false,
+      "stockCount": 1712,
+      "lossNumber": 0,
+      "leastPatchNumber": 0,
+      "minPurchaseNum": 1,
+      "componentNameEn": null
+    }
+  ]
+}

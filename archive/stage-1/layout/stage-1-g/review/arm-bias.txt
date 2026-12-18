@@ -1,0 +1,6 @@
+sensitivity only; valid low at 3.3 V NOT qualified
+1f hypothetical leakage uA 4 volts at 101 kohm 0.404 typical HCS input pF only 10
+1g hypothetical leakage uA 6 volts at 101 kohm 0.606 typical HCS input pF only 20
+1g nominal high at 3.3 V across 99 kohm, uA excluding input current 33.333
+ideal terminal at 0.3 V: allowable TOTAL positive current through 101 kohm, uA 2.97
+RAW nominal resistance, two 5 uA contributions V 1.0 at +1 percent V 1.01

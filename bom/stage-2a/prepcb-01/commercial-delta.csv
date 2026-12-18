@@ -1,0 +1,13 @@
+site,action,allocation,reason
+USB1,substitute,J1,Power only; no evidence of dead-plug sensing.
+LED1,combine,D1,Use LED2 for status; check charge indication with MCU asleep or reset.
+SW1,substitute,SW1,Prototype input for settings and deliberate commands; no manual continuous fire.
+LED2,substitute,D1,One RGB package; output drive and current limit still needed.
+U1,substitute,U4,Power path and thermistor input; not independent charge interruption.
+Q1,change topology,U11,Buck rather than presumed transistor. Not a drop-in. One fixed divider is not three presets.
+U4,substitute,U1,"Firmware policy, ADC, timer and debug; not an independent hardware stop."
+U10,externalize,pack,Require documented pack protection; do not assume board protection.
+Q4,externalize,pack,Same pack allocation as U10; not a second independent safeguard.
++logic,add,U6,"Regulated logic supply; qualify startup, load and reset margin."
++draw,add,U3,"Assume SMD per operator. Defer factory process only, not TM/GATE qualification."
++pack,add,J2,Keyed temperature lead and replaceable pack. Harness and cell external.

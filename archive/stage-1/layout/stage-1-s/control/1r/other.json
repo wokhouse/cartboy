@@ -1,0 +1,38 @@
+{
+  "cart-B_Cu.gbl": [
+    2349,
+    "05f444c11965f57082b5b7f5589501e8a3c11b5c51e457fb517c50ad4a53ffb8"
+  ],
+  "cart-B_Mask.gbs": [
+    7,
+    "9a10a7e4fea91abaf528a3995a5b77d50c40ea2767f9204bed2def5393c6ad64"
+  ],
+  "cart-Edge_Cuts.gm1": [
+    6,
+    "156f8efdc1aafc3ccf49ed5cd0df743cbb3e7580db0cd136af3f1ddac39ac13c"
+  ],
+  "cart-F_Mask.gts": [
+    787,
+    "d3da7f80417c5f8d6a5d942ee0780b88a8723e82dee86758e538098b4ea9cd3e"
+  ],
+  "cart-In1_Cu.g1": [
+    676,
+    "207d3a5ab404f2e8fa9f94fd80eb2d471abec1fbbb952df62b5522ab6c85a06f"
+  ],
+  "cart-In2_Cu.g2": [
+    676,
+    "207d3a5ab404f2e8fa9f94fd80eb2d471abec1fbbb952df62b5522ab6c85a06f"
+  ],
+  "cart-NPTH.drl": [
+    3,
+    "e7a4f55d43f830aa405e44c902e9b1a60ee866c1d109adafffcce27163e1e729"
+  ],
+  "cart-PTH.drl": [
+    675,
+    "fe0f5036151ce7f8bf11a26830e492f3ecaf4d2687e246546fc3069c490b7647"
+  ],
+  "cart-f_paste.gtp": [
+    713,
+    "b3f1964dd8ae69465512bf3a96682fa93e4ff1f6095dae10b9bc7caee55daa19"
+  ]
+}

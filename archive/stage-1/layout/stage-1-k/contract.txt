@@ -1,0 +1,7 @@
+C5 change envelope in mm, component side +y down. Control 1j: 73e0fc273ba19d33ab4b4d622053597a258f6c082f707f4cc09724b8303beb7c.
+F.Cu, B.Cu, In1, In2, plated, F.Paste, F.Mask: x=12.45..17.35, y=36.9..42.6.
+F.Silkscreen: revision label only x=37..67, y=72..76. All else fixed.
+Per-film outside symmetric difference <1e-7 mm^2. No deleted drills. Ground pair only.
+1.20 mm nominal U2-C5 internal target; 1.00 mm / 40 mil subset comparison.
+C5.1 and C5.2: >=0.20 mm other copper, >=0.35 mm bore wall to openings at C5 and each new via.
+Only the three routes named in local.py. No new data or control path. 3 mm nominal U2.10 to C5.1 routed budget.

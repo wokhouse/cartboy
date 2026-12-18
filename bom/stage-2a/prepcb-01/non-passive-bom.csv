@@ -1,0 +1,34 @@
+Reference,Qty,block,role,MPN,maker,JLC,package,class,status
+U1,1,control,controller and normal firmware,CH32X035G8R6,WCH(Jiangsu Qin Heng),C49118551,QSOP28,non-passive,candidate
+U2,1,control,external rail supervisor (not internal reset detection),TPS3808G33DBVR,Texas Instruments,C43698,SOT-23-6,non-passive,candidate
+SW1,1,ui,idle control,TS-1187A-B-A-B,XKB Connection,C318884,"SMD-4P,5.1x5.1mm",non-passive,candidate
+D1,1,ui,shared indicator,19-337/R6GHBHC-A01/2T,Everlight Elec,C264519,"SMD-6P,1.6x1.6mm",non-passive,candidate
+U3,1,draw,conditional SMD TM and GATE evidence outstanding,YLLCGQ-01-2718-DA1,YTL,C49230424,"SMD-4P,2.7x1.8mm",non-passive,hold
+J1,1,usb,charging only,TYPE-C-31-M-12,Korean Hroparts Elec,C165948,SMD,non-passive,hold
+D2,1,usb,individual CC transient clamps not DC protection,TPD1E10B06DPYR,Texas Instruments,C48260,X1-SON-2(0.6x1),non-passive,hold
+D3,1,usb,individual CC transient clamps not DC protection,TPD1E10B06DPYR,Texas Instruments,C48260,X1-SON-2(0.6x1),non-passive,hold
+SW2,1,usb,normally open separate closed-cover witnesses,ESE18L11A,PANASONIC,C2828253,"SMD,4.4x4mm",non-passive,hold
+SW3,1,usb,normally open separate closed-cover witnesses,ESE18L11A,PANASONIC,C2828253,"SMD,4.4x4mm",non-passive,hold
+J2,1,pack,Micro-Fit board connector,436500324,MOLEX,C587667,"SMD,P=3mm",non-passive,hold
+F1,1,pack,lead and board protection coordination,?,?,?,?,non-passive,hold
+U4,1,charge,cell charger plus SYS,BQ25185DLHR,Texas Instruments,C19725033,WSON-10-EP(2.2x2),non-passive,hold
+Q1,1,charge,charge permission drain,AO3400A,Alpha & Omega Semicon,C20917,SOT-23,non-passive,hold
+U5,1,charge,independent input interrupt requires clamped source,TPS22916CYFPR,Texas Instruments,C2680319,DSBGA-4(0.7x0.7),non-passive,hold
+U6,1,logic,3V3 forced PWM validation,TPS63031DSKR,Texas Instruments,C15516,SON-10-EP(2.5x2.5),non-passive,candidate
+U7,1,thermal,separate port and charger temperature windows,TMP390A2DRLR,Texas Instruments,C5219772,SOT-563,non-passive,hold
+U8,1,thermal,separate port and charger temperature windows,TMP390A2DRLR,Texas Instruments,C5219772,SOT-563,non-passive,hold
+U9,1,thermal,output region trip,TMP302ADRLR,Texas Instruments,C2877557,SOT-563,non-passive,hold
+U10,1,thermal,independent pouch window - not charger TS,TLV7012DDFR,Texas Instruments,C2871502,TSOT-23-8,non-passive,hold
+U11,1,output,three-level regulated characterization,TPS62827ADMQR,Texas Instruments,C3189972,VSON-6(1.5x1.5),non-passive,hold
+U12,1,output,two channel selector,SN74LVC2G66DCTR,Texas Instruments,C2651913,MSOP-8,non-passive,hold
+U13,1,sense,unpowered analog isolation,TMUX1511PWR,Texas Instruments,C2866750,TSSOP-14,non-passive,hold
+U14,1,sense,absolute voltage window only,TPS3701DDCR,Texas Instruments,C132788,SOT-23-Thin-6,non-passive,hold
+U15,1,detect,downstream current detector,INA300AIDGSR,Texas Instruments,C529558,VSSOP-10-0.5mm,non-passive,hold
+U16,1,detect,both-mode deadline monitoring,TPS3420DDRYR,Texas Instruments,C1848416,SON-6(1x1.5),non-passive,hold
+U17,1,stop,load disconnect in addition to converter disable,TPS22965DSGR,Texas Instruments,C122837,UDFN-8-EP(2x2),non-passive,hold
+U18,1,stop,two independent veto trees provisional gate count,SN74HCS08DYYR,Texas Instruments,C5217079,SOT-23-14-THIN(DYY),non-passive,hold
+U19,1,stop,two independent veto trees provisional gate count,SN74HCS08DYYR,Texas Instruments,C5217079,SOT-23-14-THIN(DYY),non-passive,hold
+U20,1,stop,two independent veto trees provisional gate count,SN74HCS08DYYR,Texas Instruments,C5217079,SOT-23-14-THIN(DYY),non-passive,hold
+U21,1,stop,two independent veto trees provisional gate count,SN74HCS08DYYR,Texas Instruments,C5217079,SOT-23-14-THIN(DYY),non-passive,hold
+U22,1,stop,volatile revoke per path not persistent memory,SN74HCS74BQAR,Texas Instruments,C2919014,WQFN-14(2.5x3),non-passive,hold
+U23,1,stop,volatile revoke per path not persistent memory,SN74HCS74BQAR,Texas Instruments,C2919014,WQFN-14(2.5x3),non-passive,hold

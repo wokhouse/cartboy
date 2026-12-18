@@ -1,0 +1,148 @@
+bun install v1.4.5 (a7733435c)
+
++ @types/react@19.3.4
++ typescript@5.9.3
++ react@19.3.1
++ tscircuit@0.0.3365
+
+232 packages installed [122.00ms]
+validated references, inhibit defaults and endpoint checks: 173 647 123
+pin checks: grounded U2; separate clock, timer and direct clear; crossed inhibit; bench bias/omissions
+closest nominal envelope pairs [(0.3637, 'Q1', 'R4'), (0.3637, 'Q1', 'R5'), (0.3777, 'U2', 'C5'), (0.412, 'U13', 'C25'), (0.412, 'U14', 'C26'), (0.412, 'U19', 'C33')]
+socket reserve (1.67, 'U16')
+48 sampled histories, 16 charge inputs. No analog, propagation, or energy model.
+gates ['U13', 'U14', 'U19', 'U20', 'U23', 'U24', 'U25', 'U29', 'U30', 'U31'] cases 1309 outcomes Counter({('package', 'OFF'): 812, ('high', 'OFF'): 238, ('package', 'ONE'): 224, ('high', 'ONE'): 28, ('healthy', 'OFF'): 7})
+original fault high U19 3 HOT_OK 00 00 00 11 00 00 00 00 00 11 11 11 00 00 00 00 OFF
+original fault high U19 3 COLD_OK 00 00 00 11 00 00 00 00 00 11 11 11 00 00 00 00 OFF
+original fault high U20 3 CABLE_FREE 00 00 00 11 00 00 00 00 00 11 11 11 00 00 00 00 OFF
+original fault high U20 3 RESET_N 00 00 00 11 00 00 00 00 00 11 11 11 00 00 00 00 OFF
+no paired command after any modeled demand; check one-sided results separately
+sample 4 new assertions 0 example []
+sample 5 new assertions 0 example []
+sample 6 new assertions 0 example []
+sample 7 new assertions 0 example []
+1f sample 4 new assertions 0
+1f sample 5 new assertions 0
+1f sample 6 new assertions 0
+1f sample 7 new assertions 0
+8-sample histories 1024 1e repeated 756 1h repeated 0. Clock-loss controls 34
+disarm: 27 examples, restart sweep [histories, paired, single] {'1f': [4096, 344, 0], '1h': [4096, 0, 0]} controls 12
+state graph 1f (18, 9216, 9, 3, '110111111 101111111 100000000 110111111 101111111')
+state graph 1g (26, 13312, 6, 0, '-')
+state graph 1h (34, 17408, 6, 0, '-')
+receiver masks 16 1g/1h repeats w/o new K 1 0 with new K 4 3 extra stop cases 96
+veto and missed clear cases 1092 new assertions vs 1g 0 one-sided 188
+post-release masks x readiness clear masks 64 paired by revision, each without then with K 7 16 0 3 0 3
+two-pulse tests 256 paired following K without either sample a full pulse 104
+bias screen [['1h', 'ARM', 'R30', 'C25804', 10000, 6, 0.0606, 333.333], ['1h', 'REARM', 'R31', 'C25804', 10000, 4, 0.0404, 333.333], ['1h', 'RAW', 'R9', 'C25804', 10000, 10, 0.101, 333.333], ['1h', 'CABLE_FREE', 'R44', 'C25804', 10000, 2, 0.0202, 333.333]] exclude internal pulls, fixture and sensor drive; no qualification
+load control comparisons 28 and prior charge rejection reproduced
+1d false permits: 3 1h healthy states: 64 fault/state pairs: 6528 unsafe sinks: 0; shared input and CE shorts: HOLD
+pass 0 conflicts 358 3 6 2 4 5 23 28 29
+pass 1 conflicts 281 3 6 2 4 5 26 29 58
+pass 2 conflicts 226 3 6 2 4 5 58 59 67
+pass 3 conflicts 189 3 6 4 58 59 67 70 71
+pass 4 conflicts 138 3 6 4 46 58 59 70 71
+pass 5 conflicts 101 3 6 4 5 70 71 96 98
+pass 6 conflicts 74 3 6 4 70 96 98 99 116
+pass 7 conflicts 61 3 6 4 96 99 116 142 233
+pass 8 conflicts 43 3 6 4 96 99 116 142 233
+pass 9 conflicts 38 3 6 4 96 99 116 142 233
+pass 10 conflicts 32 3 6 4 5 96 116 142 233
+pass 11 conflicts 29 3 6 4 96 116 142 233 264
+pass 12 conflicts 28 3 6 4 96 116 142 233 264
+pass 13 conflicts 23 3 6 4 116 142 233 264 332
+pass 14 conflicts 17 3 4 116 142 233 332 450 423
+pass 15 conflicts 14 3 4 116 233 450 423 467 454
+pass 16 conflicts 10 3 4 96 116 423 467 454 464
+pass 17 conflicts 9 3 4 116 423 467 454 464 453
+pass 18 conflicts 9 3 4 116 233 423 454 464 453
+pass 19 conflicts 6 116 423 454 464 453 434
+pass 20 conflicts 7 96 116 423 454 464 453 434
+pass 21 conflicts 6 116 423 454 464 453 434
+pass 22 conflicts 6 116 423 454 464 453 434
+pass 23 conflicts 6 116 423 454 464 453 434
+pass 24 conflicts 6 116 423 454 464 453 434
+pass 25 conflicts 6 116 423 454 464 453 434
+pass 26 conflicts 4 423 454 453 434
+pass 27 conflicts 4 423 454 453 434
+pass 28 conflicts 4 423 454 453 434
+pass 29 conflicts 5 457 423 454 453 434
+pass 30 conflicts 4 423 454 453 434
+pass 31 conflicts 4 423 454 453 434
+pass 32 conflicts 4 423 454 453 434
+pass 33 conflicts 4 423 454 453 434
+pass 34 conflicts 4 423 454 453 434
+pass 35 conflicts 4 423 454 453 434
+pass 36 conflicts 4 423 454 453 434
+pass 37 conflicts 4 423 454 453 434
+pass 38 conflicts 4 423 454 453 434
+pass 39 conflicts 4 423 454 453 434
+pass 40 conflicts 4 423 454 453 434
+pass 41 conflicts 5 332 454 453 434 438
+pass 42 conflicts 4 423 454 453 434
+pass 43 conflicts 5 457 423 454 453 434
+pass 44 conflicts 4 457 423 453 434
+pass 45 conflicts 4 457 423 453 434
+pass 46 conflicts 4 457 423 453 434
+pass 47 conflicts 4 457 423 453 434
+pass 48 conflicts 4 457 423 453 434
+pass 49 conflicts 4 457 423 453 434
+pass 50 conflicts 4 457 423 453 434
+pass 51 conflicts 4 457 423 453 434
+pass 52 conflicts 4 457 423 453 434
+pass 53 conflicts 4 457 423 453 434
+pass 54 conflicts 4 457 423 453 434
+pass 55 conflicts 4 457 423 453 434
+pass 56 conflicts 4 457 423 453 434
+pass 57 conflicts 4 457 423 453 434
+pass 58 conflicts 4 457 423 453 434
+pass 59 conflicts 4 457 423 453 434
+pass 60 conflicts 4 457 423 453 434
+pass 61 conflicts 2 457 423
+pass 62 conflicts 2 457 423
+pass 63 conflicts 2 457 423
+pass 64 conflicts 2 457 423
+pass 65 conflicts 2 457 423
+pass 66 conflicts 2 457 423
+pass 67 conflicts 2 457 423
+pass 68 conflicts 2 457 423
+pass 69 conflicts 2 457 423
+pass 70 conflicts 2 457 423
+pass 71 conflicts 4 233 457 454 434
+pass 72 conflicts 0
+0 504 missing 0 []
+$ tsc --noEmit
+{'native_sha256': '78d45458317ef07271dee6ded23aef5ebb455c52bef28eeadf3ab017db04a969', 'nets': 123, 'pads': 647, 'traces': 504, 'segments': 4083, 'vias': 470}
+local footprint definitions: 173
+Found 0 violations
+Found 0 unconnected items
+Saved DRC Report to drc.json
+Saved board
+Found 0 violations
+Found 0 unconnected items
+Saved DRC Report to reopen.json
+Found 0 violations
+Found 0 unconnected items
+Saved DRC Report to all.json
+Plotted to 'film/cart-F_Cu.gtl'.
+Plotted to 'film/cart-In1_Cu.g1'.
+Plotted to 'film/cart-In2_Cu.g2'.
+Plotted to 'film/cart-B_Cu.gbl'.
+Plotted to 'film/cart-f_paste.gtp'.
+Plotted to 'film/cart-F_Silkscreen.gto'.
+Plotted to 'film/cart-F_Mask.gts'.
+Plotted to 'film/cart-B_Mask.gbs'.
+Plotted to 'film/cart-Edge_Cuts.gm1'.
+Created file 'film/cart-PTH.drl'
+Created file 'film/cart-NPTH.drl'
+Done.
+Wrote position data to 'placement-kicad.csv'.
+bench only: 136 placements; 42 codes; 8 omissions; 647 terminal rows
+/home/fungj/.cache/uv/archive-v0/Bp6ONm7YykP8E9gy/lib/python3.13/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /home/fungj/.hermes/cache/scratch/cart-1h.L0Nb97tv/final/review/film/cart-NPTH.drl:14 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+/home/fungj/.cache/uv/archive-v0/Bp6ONm7YykP8E9gy/lib/python3.13/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /home/fungj/.hermes/cache/scratch/cart-1h.L0Nb97tv/final/review/film/cart-PTH.drl:14 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+{'gerber_layers': 9, 'plated_vias': 470, 'plated_slots': 4, 'npth': 3, 'apertures': 599, 'placed': 136, 'terminal_features_checked': 651, 'status': 'fixture review only; no release'}
+intact PASS {'terminals': 647, 'nets': 123, 'isolated': 20, 'untied_fiducials': 3, 'drilled_barrels': 474, 'npth': 3, 'fitted': 136, 'U2_16_17_same_ground': True, 'U2_14_15_not_grounded': True, 'layer_islands': [380, 347, 347, 232]}
+cut OPEN GND U2.16
+bridge SHORT CC1 CC2

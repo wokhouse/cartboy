@@ -1,0 +1,13 @@
+role,mpn,jlc,qty,package,status,reason,source
+both-mode independent deadline,TPS3420DDRYR,C1848416,1,SON-6(1x1.5),hold,Maintained low while both inputs low; common duration unqualified,bom/component-screen-01/safety/findings.md [2][13]
+timer bypass,CL05B104KO5NNNC,C1525,1,0402,candidate,100 nF local supply,bom/component-screen-01/safety/availability.csv
+timer reset pull-up,0603WAF1002T5E,C25804,1,0603,candidate,10k open drain return; check bus loading,bom/component-screen-01/safety/availability.csv
+series input breaker,TPS259474LRPWR,C2864845,1,VQFN-10-HR(2x2),hold,Physical disconnect before buck; fast trip recloses,bom/component-screen-01/switch/findings.md [1]
+breaker bypass,CL21B105KBFNNNE,C28323,1,0805,candidate,1 uF local input; verify transient margin,bom/stage-1-r1/core-bom.csv R1-045
+breaker slew,CL10B122KB8NNNC,C30615,1,0603,hold,1.2 nF provisional inrush control pending startup load,bom/component-screen-01/switch/findings.md C19; R1-046
+breaker limit,0603WAF1001T5E,C21190,1,0603,hold,1k comparison only pending pack and fault coordination,bom/stage-1-r1/core-bom.csv R1-044
+breaker EN bias,0603WAF1003T5E,C25803,1,0603,hold,100k default low; verify leakage and partial power,bom/component-screen-01/switch/findings.md R28; R1-042
+common timer trigger and veto gate,?,?,?,?,hold,Fail-off hardware combine independent permissions and drive timer from actual breaker command including inversion and bias,bom/architecture-02/README.md safety boundary
+trip capture and restart inhibit,?,?,?,?,hold,Set dominant timeout lock and persistent severe fault memory with local service only; include supply and bias support,bom/architecture-02/README.md behavior
+breaker pin termination,?,?,?,?,hold,Resolve unused PGTH and OVLO straps or passives; no PG telemetry credit,TI SLVSFC9C sections 7.3.3 and 7.3.11
+protection probes,?,?,4,bare,pad,Breaker EN and switched feed and timer reset and retained veto,2a brief physical access

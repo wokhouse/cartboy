@@ -1,0 +1,5 @@
+conditional calculations only; no physical or guaranteed system margin
+gate static demand max (uA), grounded-source min V, upper source allowance at 2.5 V (V): 15.905928853754943 2.770513479596314 0.270513479596314
+SYS indicated range (V), max leakage for test high (uA), max path R for test low (ohm): 4.41 4.59 307.92079207920796 945.1073985680192
+10k failed gate-drain pull-down vs R8, nominal divider at 4.5 V: 2.25
+TMP390A2 die trips only (deg C), static tolerance interval: (38.5, 41.5) (8.5, 11.5)

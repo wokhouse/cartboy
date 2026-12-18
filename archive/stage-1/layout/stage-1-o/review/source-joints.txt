@@ -1,0 +1,6 @@
+intact 00 1 1 11 00 00 00 11 00 00 11 00
+real disarm 11 1 1 00 11 11 11 00 11 11 11 11
+U1.16 open source 1 1 00 11 11 11 00 11 11 11 11
+U20.11 open 01 1 1 00 11 11 11 00 11 11 11 11
+U23.11 open 10 1 1 00 11 11 11 00 11 11 11 11
+paired restart with ideal bias; no open-joint voltage or physical interruption claim

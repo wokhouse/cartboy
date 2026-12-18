@@ -1,0 +1,57 @@
+{
+  "key": "C5291740",
+  "timestamp": "2026-12-18T12:48:17-08:00",
+  "status": 200,
+  "success": null,
+  "code": 200,
+  "message": null,
+  "total": 1,
+  "rows": [
+    {
+      "componentCode": "C5291740",
+      "componentModelEn": "PY32F002AW15U6TR",
+      "componentBrandEn": "PUYA",
+      "componentSpecificationEn": "QFN-16",
+      "componentProductType": 0,
+      "componentLibraryType": "expand",
+      "componentPrices": [
+        {
+          "startNumber": 1,
+          "endNumber": 49,
+          "productPrice": 0.2176
+        },
+        {
+          "startNumber": 50,
+          "endNumber": 149,
+          "productPrice": 0.1708
+        },
+        {
+          "startNumber": 150,
+          "endNumber": 499,
+          "productPrice": 0.1506
+        },
+        {
+          "startNumber": 500,
+          "endNumber": 2499,
+          "productPrice": 0.1255
+        },
+        {
+          "startNumber": 2500,
+          "endNumber": 5999,
+          "productPrice": 0.108
+        },
+        {
+          "startNumber": 6000,
+          "endNumber": -1,
+          "productPrice": 0.1013
+        }
+      ],
+      "preferredComponentFlag": false,
+      "stockCount": 50014,
+      "lossNumber": 0,
+      "leastPatchNumber": 5,
+      "minPurchaseNum": 1,
+      "componentNameEn": null
+    }
+  ]
+}

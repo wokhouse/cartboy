@@ -1,0 +1,57 @@
+{
+  "key": "C165948",
+  "timestamp": "2026-12-18T13:02:12-08:00",
+  "status": 200,
+  "success": null,
+  "code": 200,
+  "message": null,
+  "total": 1,
+  "rows": [
+    {
+      "componentCode": "C165948",
+      "componentModelEn": "TYPE-C-31-M-12",
+      "componentBrandEn": "Korean Hroparts Elec",
+      "componentSpecificationEn": "SMD",
+      "componentProductType": 0,
+      "componentLibraryType": "expand",
+      "componentPrices": [
+        {
+          "startNumber": 1,
+          "endNumber": 49,
+          "productPrice": 0.1859
+        },
+        {
+          "startNumber": 50,
+          "endNumber": 149,
+          "productPrice": 0.1468
+        },
+        {
+          "startNumber": 150,
+          "endNumber": 999,
+          "productPrice": 0.1276
+        },
+        {
+          "startNumber": 1000,
+          "endNumber": 1999,
+          "productPrice": 0.1036
+        },
+        {
+          "startNumber": 2000,
+          "endNumber": 4999,
+          "productPrice": 0.0988
+        },
+        {
+          "startNumber": 5000,
+          "endNumber": -1,
+          "productPrice": 0.0961
+        }
+      ],
+      "preferredComponentFlag": false,
+      "stockCount": 261101,
+      "lossNumber": 0,
+      "leastPatchNumber": 2,
+      "minPurchaseNum": 1,
+      "componentNameEn": null
+    }
+  ]
+}

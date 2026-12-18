@@ -1,0 +1,37 @@
+{
+  "U32": {
+    "same_order_as": "U12",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74lvc2g14.pdf",
+    "sha256": "63f15450c074f90f455be26a2ad59bd6fc7bce43ae65d7c802ff2889c59220b4"
+  },
+  "U33": {
+    "same_order_as": "U12",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74lvc2g14.pdf",
+    "sha256": "63f15450c074f90f455be26a2ad59bd6fc7bce43ae65d7c802ff2889c59220b4"
+  },
+  "U34": {
+    "same_order_as": "U17",
+    "url": "https://www.ti.com/lit/ds/symlink/tps3808.pdf",
+    "sha256": "b25476cfb25be6ec75733b5a468123cc01a57996e4d75981cef11523876b0c83"
+  },
+  "U35": {
+    "same_order_as": "U17",
+    "url": "https://www.ti.com/lit/ds/symlink/tps3808.pdf",
+    "sha256": "b25476cfb25be6ec75733b5a468123cc01a57996e4d75981cef11523876b0c83"
+  },
+  "U36": {
+    "same_order_as": "U13",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74hcs08.pdf",
+    "sha256": "355d8db1c46dfc02885409947020e937b1f093f82c2cab24063b5c5be90b4064"
+  },
+  "U37": {
+    "same_order_as": "U13",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74hcs08.pdf",
+    "sha256": "355d8db1c46dfc02885409947020e937b1f093f82c2cab24063b5c5be90b4064"
+  },
+  "U38": {
+    "same_order_as": "U10",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74hcs74.pdf",
+    "sha256": "eac261a31ca71eed79dd051ed66a03bbd5d837f88087023fd864a3599cfa95fa"
+  }
+}

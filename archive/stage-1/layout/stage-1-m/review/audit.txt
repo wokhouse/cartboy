@@ -1,0 +1,4 @@
+verified 64 ordinary, 6528 fault rows with 102 distinct injections. shared-input and CE short controls confirmed.
+four selected forced gates x three old veto vectors inhibited. no paired load requests after demand; 1631 load rows, 252 one-sided.
+six AOS lands match nominal pad locations and openings; no paste. minimum paste gap to plated/nonplated bores (mm): 0.32766638102444273 0.20013684489817707
+bench inventory, sweeps, timer boundary and missed cancellation verified; no physical timing credit

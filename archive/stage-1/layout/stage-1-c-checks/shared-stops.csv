@@ -1,0 +1,9 @@
+demand,fault,tokens,STOP_A/STOP_B by sample,stop and stay off
+plug sense,healthy,AK A AD ADU AD,00 00 11 00 00,PASS
+plug sense,U20.3 high,AK A AD ADU AD,00 00 11 11 11,FAIL
+external reset,healthy,AK A AD ADR AD,00 00 11 00 00,PASS
+external reset,U20.3 high,AK A AD ADR AD,00 00 11 11 11,FAIL
+hot,healthy,AK A AD ADH AD,00 00 11 00 00,PASS
+hot,U19.3 high,AK A AD ADH AD,00 00 11 11 11,FAIL
+cold,healthy,AK A AD ADC AD,00 00 11 00 00,PASS
+cold,U19.3 high,AK A AD ADC AD,00 00 11 11 11,FAIL

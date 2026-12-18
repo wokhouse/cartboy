@@ -1,0 +1,476 @@
+{
+  "native_sha256": "b605a41f87040ed18dfee1e100a47a845f549b7892401073358626b555910588",
+  "nets": 149,
+  "pads": 778,
+  "traces": 605,
+  "segments": 5965,
+  "vias": 668,
+  "widths": {
+    "DM": [
+      0.16
+    ],
+    "DP": [
+      0.16
+    ],
+    "V33": [
+      0.16,
+      0.32
+    ],
+    "SYS": [
+      0.22,
+      0.32
+    ],
+    "SW": [
+      0.32
+    ],
+    "VBUS": [
+      0.22,
+      0.32
+    ],
+    "OUT": [
+      0.52,
+      0.8
+    ],
+    "BUCK_IN": [
+      0.22,
+      0.32,
+      0.8
+    ],
+    "BAT": [
+      0.22,
+      0.52,
+      0.8
+    ],
+    "L1B": [
+      0.32
+    ],
+    "L1A": [
+      0.32
+    ],
+    "PACK_IN": [
+      0.8
+    ],
+    "GND": [
+      0.16,
+      0.22
+    ],
+    "TEMP2_A": [
+      0.16
+    ],
+    "TEMP2_B": [
+      0.16
+    ],
+    "BASE_A": [
+      0.16
+    ],
+    "TIMERS_A": [
+      0.16
+    ],
+    "BASE_B": [
+      0.16
+    ],
+    "TIMERS_B": [
+      0.16
+    ],
+    "QUIET_A": [
+      0.16
+    ],
+    "QUIET_B": [
+      0.16
+    ],
+    "ADC_O": [
+      0.16
+    ],
+    "ADC_B": [
+      0.16
+    ],
+    "CC2": [
+      0.16
+    ],
+    "WAIT_B": [
+      0.16
+    ],
+    "WAIT_A": [
+      0.16
+    ],
+    "CE_GA": [
+      0.16
+    ],
+    "ILIM": [
+      0.16
+    ],
+    "CC1": [
+      0.16
+    ],
+    "BUS_B": [
+      0.16
+    ],
+    "SLEW": [
+      0.16
+    ],
+    "HOT2_OK": [
+      0.16
+    ],
+    "HOT_OK": [
+      0.16
+    ],
+    "OK": [
+      0.16
+    ],
+    "OK_B": [
+      0.16
+    ],
+    "TEMP_H": [
+      0.16
+    ],
+    "LOW1": [
+      0.16
+    ],
+    "TEMP_L": [
+      0.16
+    ],
+    "SET2_L": [
+      0.16
+    ],
+    "OV": [
+      0.16
+    ],
+    "WINDOW_A": [
+      0.16
+    ],
+    "WINDOW_B": [
+      0.16
+    ],
+    "SAFE_A": [
+      0.16
+    ],
+    "SAFE_B": [
+      0.16
+    ],
+    "OFF_B": [
+      0.16
+    ],
+    "FB": [
+      0.16
+    ],
+    "VBIAS": [
+      0.16
+    ],
+    "CE_GB": [
+      0.16
+    ],
+    "COLD2_OK": [
+      0.16
+    ],
+    "COLD_OK": [
+      0.16
+    ],
+    "IDLE": [
+      0.16
+    ],
+    "IDLE_B": [
+      0.16
+    ],
+    "R_AN": [
+      0.16
+    ],
+    "LOW2": [
+      0.16
+    ],
+    "UV": [
+      0.16
+    ],
+    "REQUEST_B": [
+      0.16
+    ],
+    "OBS_A": [
+      0.16
+    ],
+    "RAW": [
+      0.16
+    ],
+    "RESET_N": [
+      0.16
+    ],
+    "DRAW_B": [
+      0.16
+    ],
+    "BRK_PG": [
+      0.16
+    ],
+    "G_AN": [
+      0.16
+    ],
+    "B_AN": [
+      0.16
+    ],
+    "LIVE_A": [
+      0.16
+    ],
+    "LIVE_B": [
+      0.16
+    ],
+    "TEMP_A": [
+      0.16
+    ],
+    "TEMP_B": [
+      0.16
+    ],
+    "DRAW_SENSE": [
+      0.16
+    ],
+    "SET2_H": [
+      0.16
+    ],
+    "RD1": [
+      0.16
+    ],
+    "ACCESS_A": [
+      0.16
+    ],
+    "ACCESS_B": [
+      0.16
+    ],
+    "ARM": [
+      0.16
+    ],
+    "READY_A": [
+      0.16
+    ],
+    "READY_B": [
+      0.16
+    ],
+    "CE_N": [
+      0.16
+    ],
+    "VSET": [
+      0.16
+    ],
+    "CHG_GATE": [
+      0.16
+    ],
+    "CHG_BOTH": [
+      0.16
+    ],
+    "OK_SENSE": [
+      0.16
+    ],
+    "BUCK_PG": [
+      0.16
+    ],
+    "DONE_A": [
+      0.16
+    ],
+    "DONE_B": [
+      0.16
+    ],
+    "REARM": [
+      0.16
+    ],
+    "SBU1": [
+      0.16
+    ],
+    "DRAW": [
+      0.16
+    ],
+    "SELECT2": [
+      0.16
+    ],
+    "LIMIT": [
+      0.16
+    ],
+    "SELECT1": [
+      0.16
+    ],
+    "ALLOW_CHG": [
+      0.16
+    ],
+    "RD2": [
+      0.16
+    ],
+    "STOP_B": [
+      0.16
+    ],
+    "REQUEST_A": [
+      0.16
+    ],
+    "SBU2": [
+      0.16
+    ],
+    "RUN_B": [
+      0.16
+    ],
+    "ISET": [
+      0.16
+    ],
+    "STOP_A": [
+      0.16
+    ],
+    "BOTH_B": [
+      0.16
+    ],
+    "BUTTON": [
+      0.16
+    ],
+    "CE_MID": [
+      0.16
+    ],
+    "BOTH_A": [
+      0.16
+    ],
+    "CHG_REQ": [
+      0.16
+    ],
+    "HEALTH_A": [
+      0.16
+    ],
+    "HEALTH_B": [
+      0.16
+    ],
+    "PORT_OK": [
+      0.16
+    ],
+    "RETAIN_B": [
+      0.16
+    ],
+    "CABLE_FREE": [
+      0.16
+    ],
+    "CLEAR_A": [
+      0.16
+    ],
+    "CLEAR_B": [
+      0.16
+    ],
+    "RUN_A": [
+      0.16
+    ],
+    "OBS_B": [
+      0.16
+    ],
+    "NOT_RUN_B": [
+      0.16
+    ],
+    "STAT2": [
+      0.16
+    ],
+    "NOT_RUN_A": [
+      0.16
+    ],
+    "GUARD_B": [
+      0.16
+    ],
+    "VALID_A": [
+      0.16
+    ],
+    "EDGE_A": [
+      0.16
+    ],
+    "EDGE_B": [
+      0.16
+    ],
+    "STAT1": [
+      0.16
+    ],
+    "FRESH_B": [
+      0.16
+    ],
+    "ALLOW_AUX": [
+      0.16
+    ],
+    "KEEP_A": [
+      0.16
+    ],
+    "FRESH_A": [
+      0.16
+    ],
+    "VALID_B": [
+      0.16
+    ],
+    "PERMIT_B": [
+      0.16
+    ],
+    "QUAL_A": [
+      0.16
+    ],
+    "KEEP_B": [
+      0.16
+    ],
+    "QUAL_B": [
+      0.16
+    ],
+    "CROSS_LOW_B": [
+      0.16
+    ],
+    "RETAIN_A": [
+      0.16
+    ],
+    "OFF_A": [
+      0.16
+    ],
+    "CROSS_LOW_A": [
+      0.16
+    ],
+    "BOTH_DRAW": [
+      0.16
+    ],
+    "NTC": [
+      0.16
+    ],
+    "ENTRY_A": [
+      0.16
+    ],
+    "BOTH_OK": [
+      0.16
+    ],
+    "GUARD_A": [
+      0.16
+    ],
+    "PERMIT_A": [
+      0.16
+    ],
+    "STOPPED_B": [
+      0.16
+    ],
+    "ENTRY_B": [
+      0.16
+    ],
+    "CREDIT_A": [
+      0.16
+    ],
+    "STOPPED_A": [
+      0.16
+    ],
+    "CREDIT_B": [
+      0.16
+    ],
+    "BOOT": [
+      0.16
+    ],
+    "DCK": [
+      0.16
+    ],
+    "DIO": [
+      0.16
+    ],
+    "LED_B": [
+      0.16
+    ],
+    "LED_R": [
+      0.16
+    ],
+    "LED_G": [
+      0.16
+    ]
+  },
+  "warnings": {
+    "source_refdes_convention_warning": 157,
+    "source_no_ground_pin_defined_warning": 128,
+    "source_no_power_pin_defined_warning": 5,
+    "source_component_pins_underspecified_warning": 5,
+    "schematic_missing_sheet_warning": 1,
+    "pcb_component_missing_courtyard_warning": 1,
+    "source_part_not_found_warning": 160,
+    "source_component_availability_warning": 160
+  }
+}

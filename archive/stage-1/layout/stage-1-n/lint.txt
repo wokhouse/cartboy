@@ -1,0 +1,332 @@
+file: /home/fungj/.hermes/cache/scratch/cart-1m.Y7ecFtpq/fix-a/dist/cart/circuit.json
+PCB review — rule-based lint
+board 130×84mm · 4 layers · 199 components · 0 nets · 1210 traces · 8700 elements
+
+  LEVEL CODE                     COUNT DETAIL
+  ----- ------------------------ ----- ----------------------------------------
+  WARN  PCB900-other-warning     320   source_part_not_found_warning: Could not fetch supplier footprint for chip "J1" (jlcpcb:C165948). (+319 more)
+
+  detail:
+    [WARN] PCB900-other-warning J1: source_part_not_found_warning: Could not fetch supplier footprint for chip "J1" (jlcpcb:C165948).
+    [WARN] PCB900-other-warning R2: source_part_not_found_warning: Could not fetch supplier footprint for chip "R2" (jlcpcb:C23186).
+    [WARN] PCB900-other-warning U2: source_part_not_found_warning: Could not fetch supplier footprint for chip "U2" (jlcpcb:C2649810).
+    [WARN] PCB900-other-warning C4: source_part_not_found_warning: Could not fetch supplier footprint for chip "C4" (jlcpcb:C14663).
+    [WARN] PCB900-other-warning R3: source_part_not_found_warning: Could not fetch supplier footprint for chip "R3" (jlcpcb:C23186).
+    [WARN] PCB900-other-warning D1: source_part_not_found_warning: Could not fetch supplier footprint for chip "D1" (jlcpcb:C48260).
+    [WARN] PCB900-other-warning C5: source_part_not_found_warning: Could not fetch supplier footprint for chip "C5" (jlcpcb:C28323).
+    [WARN] PCB900-other-warning R4: source_part_not_found_warning: Could not fetch supplier footprint for chip "R4" (jlcpcb:C25803).
+    [WARN] PCB900-other-warning Q1: source_part_not_found_warning: Could not fetch supplier footprint for chip "Q1" (jlcpcb:C20526).
+    [WARN] PCB900-other-warning R5: source_part_not_found_warning: Could not fetch supplier footprint for chip "R5" (jlcpcb:C25803).
+    [WARN] PCB900-other-warning C1: source_part_not_found_warning: Could not fetch supplier footprint for chip "C1" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning U1: source_part_not_found_warning: Could not fetch supplier footprint for chip "U1" (jlcpcb:C49118551).
+    [WARN] PCB900-other-warning C3: source_part_not_found_warning: Could not fetch supplier footprint for chip "C3" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning C2: source_part_not_found_warning: Could not fetch supplier footprint for chip "C2" (jlcpcb:C1779).
+    [WARN] PCB900-other-warning R1: source_part_not_found_warning: Could not fetch supplier footprint for chip "R1" (jlcpcb:C23162).
+    [WARN] PCB900-other-warning C29: source_part_not_found_warning: Could not fetch supplier footprint for chip "C29" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning U17: source_part_not_found_warning: Could not fetch supplier footprint for chip "U17" (jlcpcb:C43698).
+    [WARN] PCB900-other-warning R40: source_part_not_found_warning: Could not fetch supplier footprint for chip "R40" (jlcpcb:C22893).
+    [WARN] PCB900-other-warning C6: source_part_not_found_warning: Could not fetch supplier footprint for chip "C6" (jlcpcb:C1779).
+    [WARN] PCB900-other-warning U3: source_part_not_found_warning: Could not fetch supplier footprint for chip "U3" (jlcpcb:C19725033).
+    [WARN] PCB900-other-warning C8: source_part_not_found_warning: Could not fetch supplier footprint for chip "C8" (jlcpcb:C15850).
+    [WARN] PCB900-other-warning C7: source_part_not_found_warning: Could not fetch supplier footprint for chip "C7" (jlcpcb:C15850).
+    [WARN] PCB900-other-warning R7: source_part_not_found_warning: Could not fetch supplier footprint for chip "R7" (jlcpcb:C23228).
+    [WARN] PCB900-other-warning R6: source_part_not_found_warning: Could not fetch supplier footprint for chip "R6" (jlcpcb:C22795).
+    [WARN] PCB900-other-warning R8: source_part_not_found_warning: Could not fetch supplier footprint for chip "R8" (jlcpcb:C25804).
+    [WARN] PCB900-other-warning RN1: source_part_not_found_warning: Could not fetch supplier footprint for chip "RN1" (jlcpcb:C29718).
+    [WARN] PCB900-other-warning R37: source_part_not_found_warning: Could not fetch supplier footprint for chip "R37" (jlcpcb:C25804).
+    [WARN] PCB900-other-warning U19: source_part_not_found_warning: Could not fetch supplier footprint for chip "U19" (jlcpcb:C5217079).
+    [WARN] PCB900-other-warning R51: source_part_not_found_warning: Could not fetch supplier footprint for chip "R51" (jlcpcb:C25804).
+    [WARN] PCB900-other-warning R38: source_part_not_found_warning: Could not fetch supplier footprint for chip "R38" (jlcpcb:C22961).
+    [WARN] PCB900-other-warning R52: source_part_not_found_warning: Could not fetch supplier footprint for chip "R52" (jlcpcb:C22961).
+    [WARN] PCB900-other-warning C39: source_part_not_found_warning: Could not fetch supplier footprint for chip "C39" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning U25: source_part_not_found_warning: Could not fetch supplier footprint for chip "U25" (jlcpcb:C5217079).
+    [WARN] PCB900-other-warning U26: source_part_not_found_warning: Could not fetch supplier footprint for chip "U26" (jlcpcb:C5219772).
+    [WARN] PCB900-other-warning R53: source_part_not_found_warning: Could not fetch supplier footprint for chip "R53" (jlcpcb:C22901).
+    [WARN] PCB900-other-warning C40: source_part_not_found_warning: Could not fetch supplier footprint for chip "C40" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning R55: source_part_not_found_warning: Could not fetch supplier footprint for chip "R55" (jlcpcb:C25804).
+    [WARN] PCB900-other-warning R54: source_part_not_found_warning: Could not fetch supplier footprint for chip "R54" (jlcpcb:C22893).
+    [WARN] PCB900-other-warning R39: source_part_not_found_warning: Could not fetch supplier footprint for chip "R39" (jlcpcb:C25803).
+    [WARN] PCB900-other-warning R56: source_part_not_found_warning: Could not fetch supplier footprint for chip "R56" (jlcpcb:C25804).
+    [WARN] PCB900-other-warning C33: source_part_not_found_warning: Could not fetch supplier footprint for chip "C33" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning L1: source_part_not_found_warning: Could not fetch supplier footprint for chip "L1" (jlcpcb:C167217).
+    [WARN] PCB900-other-warning U4: source_part_not_found_warning: Could not fetch supplier footprint for chip "U4" (jlcpcb:C15516).
+    [WARN] PCB900-other-warning C9: source_part_not_found_warning: Could not fetch supplier footprint for chip "C9" (jlcpcb:C15850).
+    [WARN] PCB900-other-warning C11: source_part_not_found_warning: Could not fetch supplier footprint for chip "C11" (jlcpcb:C15850).
+    [WARN] PCB900-other-warning C10: source_part_not_found_warning: Could not fetch supplier footprint for chip "C10" (jlcpcb:C15850).
+    [WARN] PCB900-other-warning U18: source_part_not_found_warning: Could not fetch supplier footprint for chip "U18" (jlcpcb:C5219772).
+    [WARN] PCB900-other-warning C12: source_part_not_found_warning: Could not fetch supplier footprint for chip "C12" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning R33: source_part_not_found_warning: Could not fetch supplier footprint for chip "R33" (jlcpcb:C22901).
+    [WARN] PCB900-other-warning C32: source_part_not_found_warning: Could not fetch supplier footprint for chip "C32" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning R35: source_part_not_found_warning: Could not fetch supplier footprint for chip "R35" (jlcpcb:C25804).
+    [WARN] PCB900-other-warning R34: source_part_not_found_warning: Could not fetch supplier footprint for chip "R34" (jlcpcb:C22893).
+    [WARN] PCB900-other-warning C18: source_part_not_found_warning: Could not fetch supplier footprint for chip "C18" (jlcpcb:C28323).
+    [WARN] PCB900-other-warning R36: source_part_not_found_warning: Could not fetch supplier footprint for chip "R36" (jlcpcb:C25804).
+    [WARN] PCB900-other-warning C19: source_part_not_found_warning: Could not fetch supplier footprint for chip "C19" (jlcpcb:C30615).
+    [WARN] PCB900-other-warning R20: source_part_not_found_warning: Could not fetch supplier footprint for chip "R20" (jlcpcb:C21190).
+    [WARN] PCB900-other-warning R45: source_part_not_found_warning: Could not fetch supplier footprint for chip "R45" (jlcpcb:C21190).
+    [WARN] PCB900-other-warning R41: source_part_not_found_warning: Could not fetch supplier footprint for chip "R41" (jlcpcb:C25804).
+    [WARN] PCB900-other-warning C14: source_part_not_found_warning: Could not fetch supplier footprint for chip "C14" (jlcpcb:C1779).
+    [WARN] PCB900-other-warning R28: source_part_not_found_warning: Could not fetch supplier footprint for chip "R28" (jlcpcb:C25803).
+    [WARN] PCB900-other-warning C16: source_part_not_found_warning: Could not fetch supplier footprint for chip "C16" (jlcpcb:C15850).
+    [WARN] PCB900-other-warning C15: source_part_not_found_warning: Could not fetch supplier footprint for chip "C15" (jlcpcb:C15850).
+    [WARN] PCB900-other-warning C17: source_part_not_found_warning: Could not fetch supplier footprint for chip "C17" (jlcpcb:C30615).
+    [WARN] PCB900-other-warning R13: source_part_not_found_warning: Could not fetch supplier footprint for chip "R13" (jlcpcb:C22984).
+    [WARN] PCB900-other-warning R29: source_part_not_found_warning: Could not fetch supplier footprint for chip "R29" (jlcpcb:C25803).
+    [WARN] PCB900-other-warning R14: source_part_not_found_warning: Could not fetch supplier footprint for chip "R14" (jlcpcb:C25804).
+    [WARN] PCB900-other-warning R19: source_part_not_found_warning: Could not fetch supplier footprint for chip "R19" (jlcpcb:C21190).
+    [WARN] PCB900-other-warning R15: source_part_not_found_warning: Could not fetch supplier footprint for chip "R15" (jlcpcb:C23058).
+    [WARN] PCB900-other-warning U7: source_part_not_found_warning: Could not fetch supplier footprint for chip "U7" (jlcpcb:C2651913).
+    [WARN] PCB900-other-warning R17: source_part_not_found_warning: Could not fetch supplier footprint for chip "R17" (jlcpcb:C25803).
+    [WARN] PCB900-other-warning R16: source_part_not_found_warning: Could not fetch supplier footprint for chip "R16" (jlcpcb:C23058).
+    [WARN] PCB900-other-warning C20: source_part_not_found_warning: Could not fetch supplier footprint for chip "C20" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning R18: source_part_not_found_warning: Could not fetch supplier footprint for chip "R18" (jlcpcb:C25803).
+    [WARN] PCB900-other-warning R21: source_part_not_found_warning: Could not fetch supplier footprint for chip "R21" (jlcpcb:C23103).
+    [WARN] PCB900-other-warning U15: source_part_not_found_warning: Could not fetch supplier footprint for chip "U15" (jlcpcb:C132788).
+    [WARN] PCB900-other-warning R22: source_part_not_found_warning: Could not fetch supplier footprint for chip "R22" (jlcpcb:C23109).
+    [WARN] PCB900-other-warning R23: source_part_not_found_warning: Could not fetch supplier footprint for chip "R23" (jlcpcb:C25804).
+    [WARN] PCB900-other-warning C27: source_part_not_found_warning: Could not fetch supplier footprint for chip "C27" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning R24: source_part_not_found_warning: Could not fetch supplier footprint for chip "R24" (jlcpcb:C25804).
+    [WARN] PCB900-other-warning C28: source_part_not_found_warning: Could not fetch supplier footprint for chip "C28" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning U16: source_part_not_found_warning: Could not fetch supplier footprint for chip "U16" (jlcpcb:C2877557).
+    [WARN] PCB900-other-warning RN2: source_part_not_found_warning: Could not fetch supplier footprint for chip "RN2" (jlcpcb:C173315).
+    [WARN] PCB900-other-warning C31: source_part_not_found_warning: Could not fetch supplier footprint for chip "C31" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning C30: source_part_not_found_warning: Could not fetch supplier footprint for chip "C30" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning R9: source_part_not_found_warning: Could not fetch supplier footprint for chip "R9" (jlcpcb:C25804).
+    [WARN] PCB900-other-warning C13: source_part_not_found_warning: Could not fetch supplier footprint for chip "C13" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning SW1: source_part_not_found_warning: Could not fetch supplier footprint for chip "SW1" (jlcpcb:C318884).
+    [WARN] PCB900-other-warning R10: source_part_not_found_warning: Could not fetch supplier footprint for chip "R10" (jlcpcb:C21190).
+    [WARN] PCB900-other-warning LED1: source_part_not_found_warning: Could not fetch supplier footprint for chip "LED1" (jlcpcb:C264519).
+    [WARN] PCB900-other-warning R12: source_part_not_found_warning: Could not fetch supplier footprint for chip "R12" (jlcpcb:C23138).
+    [WARN] PCB900-other-warning R11: source_part_not_found_warning: Could not fetch supplier footprint for chip "R11" (jlcpcb:C23138).
+    [WARN] PCB900-other-warning C24: source_part_not_found_warning: Could not fetch supplier footprint for chip "C24" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning U12: source_part_not_found_warning: Could not fetch supplier footprint for chip "U12" (jlcpcb:C37361).
+    [WARN] PCB900-other-warning C21: source_part_not_found_warning: Could not fetch supplier footprint for chip "C21" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning U9: source_part_not_found_warning: Could not fetch supplier footprint for chip "U9" (jlcpcb:C70288).
+    [WARN] PCB900-other-warning R25: source_part_not_found_warning: Could not fetch supplier footprint for chip "R25" (jlcpcb:C25804).
+    [WARN] PCB900-other-warning C35: source_part_not_found_warning: Could not fetch supplier footprint for chip "C35" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning U21: source_part_not_found_warning: Could not fetch supplier footprint for chip "U21" (jlcpcb:C37361).
+    [WARN] PCB900-other-warning U22: source_part_not_found_warning: Could not fetch supplier footprint for chip "U22" (jlcpcb:C70288).
+    [WARN] PCB900-other-warning C36: source_part_not_found_warning: Could not fetch supplier footprint for chip "C36" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning R47: source_part_not_found_warning: Could not fetch supplier footprint for chip "R47" (jlcpcb:C25803).
+    [WARN] PCB900-other-warning R46: source_part_not_found_warning: Could not fetch supplier footprint for chip "R46" (jlcpcb:C25804).
+    [WARN] PCB900-other-warning R49: source_part_not_found_warning: Could not fetch supplier footprint for chip "R49" (jlcpcb:C23162).
+    [WARN] PCB900-other-warning R48: source_part_not_found_warning: Could not fetch supplier footprint for chip "R48" (jlcpcb:C23162).
+    [WARN] PCB900-other-warning C22: source_part_not_found_warning: Could not fetch supplier footprint for chip "C22" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning U10: source_part_not_found_warning: Could not fetch supplier footprint for chip "U10" (jlcpcb:C2919014).
+    [WARN] PCB900-other-warning C25: source_part_not_found_warning: Could not fetch supplier footprint for chip "C25" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning U13: source_part_not_found_warning: Could not fetch supplier footprint for chip "U13" (jlcpcb:C5217079).
+    [WARN] PCB900-other-warning C41: source_part_not_found_warning: Could not fetch supplier footprint for chip "C41" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning U27: source_part_not_found_warning: Could not fetch supplier footprint for chip "U27" (jlcpcb:C2919014).
+    [WARN] PCB900-other-warning C43: source_part_not_found_warning: Could not fetch supplier footprint for chip "C43" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning U29: source_part_not_found_warning: Could not fetch supplier footprint for chip "U29" (jlcpcb:C5217079).
+    [WARN] PCB900-other-warning C23: source_part_not_found_warning: Could not fetch supplier footprint for chip "C23" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning U11: source_part_not_found_warning: Could not fetch supplier footprint for chip "U11" (jlcpcb:C2919014).
+    [WARN] PCB900-other-warning C26: source_part_not_found_warning: Could not fetch supplier footprint for chip "C26" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning U14: source_part_not_found_warning: Could not fetch supplier footprint for chip "U14" (jlcpcb:C5217079).
+    [WARN] PCB900-other-warning C42: source_part_not_found_warning: Could not fetch supplier footprint for chip "C42" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning U28: source_part_not_found_warning: Could not fetch supplier footprint for chip "U28" (jlcpcb:C2919014).
+    [WARN] PCB900-other-warning C44: source_part_not_found_warning: Could not fetch supplier footprint for chip "C44" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning U30: source_part_not_found_warning: Could not fetch supplier footprint for chip "U30" (jlcpcb:C5217079).
+    [WARN] PCB900-other-warning C34: source_part_not_found_warning: Could not fetch supplier footprint for chip "C34" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning U20: source_part_not_found_warning: Could not fetch supplier footprint for chip "U20" (jlcpcb:C5217079).
+    [WARN] PCB900-other-warning C37: source_part_not_found_warning: Could not fetch supplier footprint for chip "C37" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning U23: source_part_not_found_warning: Could not fetch supplier footprint for chip "U23" (jlcpcb:C5217079).
+    [WARN] PCB900-other-warning C38: source_part_not_found_warning: Could not fetch supplier footprint for chip "C38" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning U24: source_part_not_found_warning: Could not fetch supplier footprint for chip "U24" (jlcpcb:C5217079).
+    [WARN] PCB900-other-warning R50: source_part_not_found_warning: Could not fetch supplier footprint for chip "R50" (jlcpcb:C25803).
+    [WARN] PCB900-other-warning R26: source_part_not_found_warning: Could not fetch supplier footprint for chip "R26" (jlcpcb:C25804).
+    [WARN] PCB900-other-warning R30: source_part_not_found_warning: Could not fetch supplier footprint for chip "R30" (jlcpcb:C25804).
+    [WARN] PCB900-other-warning R27: source_part_not_found_warning: Could not fetch supplier footprint for chip "R27" (jlcpcb:C25804).
+    [WARN] PCB900-other-warning R31: source_part_not_found_warning: Could not fetch supplier footprint for chip "R31" (jlcpcb:C25804).
+    [WARN] PCB900-other-warning R42: source_part_not_found_warning: Could not fetch supplier footprint for chip "R42" (jlcpcb:C25803).
+    [WARN] PCB900-other-warning R32: source_part_not_found_warning: Could not fetch supplier footprint for chip "R32" (jlcpcb:C25803).
+    [WARN] PCB900-other-warning R44: source_part_not_found_warning: Could not fetch supplier footprint for chip "R44" (jlcpcb:C25804).
+    [WARN] PCB900-other-warning C45: source_part_not_found_warning: Could not fetch supplier footprint for chip "C45" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning U31: source_part_not_found_warning: Could not fetch supplier footprint for chip "U31" (jlcpcb:C5217079).
+    [WARN] PCB900-other-warning U32: source_part_not_found_warning: Could not fetch supplier footprint for chip "U32" (jlcpcb:C37361).
+    [WARN] PCB900-other-warning U34: source_part_not_found_warning: Could not fetch supplier footprint for chip "U34" (jlcpcb:C43698).
+    [WARN] PCB900-other-warning C46: source_part_not_found_warning: Could not fetch supplier footprint for chip "C46" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning U36: source_part_not_found_warning: Could not fetch supplier footprint for chip "U36" (jlcpcb:C5217079).
+    [WARN] PCB900-other-warning C50: source_part_not_found_warning: Could not fetch supplier footprint for chip "C50" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning C48: source_part_not_found_warning: Could not fetch supplier footprint for chip "C48" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning R59: source_part_not_found_warning: Could not fetch supplier footprint for chip "R59" (jlcpcb:C22893).
+    [WARN] PCB900-other-warning R57: source_part_not_found_warning: Could not fetch supplier footprint for chip "R57" (jlcpcb:C25803).
+    [WARN] PCB900-other-warning U35: source_part_not_found_warning: Could not fetch supplier footprint for chip "U35" (jlcpcb:C43698).
+    [WARN] PCB900-other-warning U33: source_part_not_found_warning: Could not fetch supplier footprint for chip "U33" (jlcpcb:C37361).
+    [WARN] PCB900-other-warning C47: source_part_not_found_warning: Could not fetch supplier footprint for chip "C47" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning U37: source_part_not_found_warning: Could not fetch supplier footprint for chip "U37" (jlcpcb:C5217079).
+    [WARN] PCB900-other-warning C51: source_part_not_found_warning: Could not fetch supplier footprint for chip "C51" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning C49: source_part_not_found_warning: Could not fetch supplier footprint for chip "C49" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning R60: source_part_not_found_warning: Could not fetch supplier footprint for chip "R60" (jlcpcb:C22893).
+    [WARN] PCB900-other-warning R58: source_part_not_found_warning: Could not fetch supplier footprint for chip "R58" (jlcpcb:C25803).
+    [WARN] PCB900-other-warning U38: source_part_not_found_warning: Could not fetch supplier footprint for chip "U38" (jlcpcb:C2919014).
+    [WARN] PCB900-other-warning C52: source_part_not_found_warning: Could not fetch supplier footprint for chip "C52" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning C53: source_part_not_found_warning: Could not fetch supplier footprint for chip "C53" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning U39: source_part_not_found_warning: Could not fetch supplier footprint for chip "U39" (jlcpcb:C5217079).
+    [WARN] PCB900-other-warning U40: source_part_not_found_warning: Could not fetch supplier footprint for chip "U40" (jlcpcb:C37361).
+    [WARN] PCB900-other-warning C54: source_part_not_found_warning: Could not fetch supplier footprint for chip "C54" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning C55: source_part_not_found_warning: Could not fetch supplier footprint for chip "C55" (jlcpcb:C1525).
+    [WARN] PCB900-other-warning U41: source_part_not_found_warning: Could not fetch supplier footprint for chip "U41" (jlcpcb:C5217079).
+    [WARN] PCB900-other-warning C4: source_component_availability_warning: C4 may not have availability from jlcpcb (C14663).
+    [WARN] PCB900-other-warning R2: source_component_availability_warning: R2 may not have availability from jlcpcb (C23186).
+    [WARN] PCB900-other-warning R3: source_component_availability_warning: R3 may not have availability from jlcpcb (C23186).
+    [WARN] PCB900-other-warning U2: source_component_availability_warning: U2 may not have availability from jlcpcb (C2649810).
+    [WARN] PCB900-other-warning J1: source_component_availability_warning: J1 may not have availability from jlcpcb (C165948).
+    [WARN] PCB900-other-warning R38: source_component_availability_warning: R38 may not have availability from jlcpcb (C22961).
+    [WARN] PCB900-other-warning R52: source_component_availability_warning: R52 may not have availability from jlcpcb (C22961).
+    [WARN] PCB900-other-warning U19: source_component_availability_warning: U19 may not have availability from jlcpcb (C5217079).
+    [WARN] PCB900-other-warning U25: source_component_availability_warning: U25 may not have availability from jlcpcb (C5217079).
+    [WARN] PCB900-other-warning U13: source_component_availability_warning: U13 may not have availability from jlcpcb (C5217079).
+    [WARN] PCB900-other-warning U29: source_component_availability_warning: U29 may not have availability from jlcpcb (C5217079).
+    [WARN] PCB900-other-warning U14: source_component_availability_warning: U14 may not have availability from jlcpcb (C5217079).
+    [WARN] PCB900-other-warning U30: source_component_availability_warning: U30 may not have availability from jlcpcb (C5217079).
+    [WARN] PCB900-other-warning U20: source_component_availability_warning: U20 may not have availability from jlcpcb (C5217079).
+    [WARN] PCB900-other-warning U23: source_component_availability_warning: U23 may not have availability from jlcpcb (C5217079).
+    [WARN] PCB900-other-warning U24: source_component_availability_warning: U24 may not have availability from jlcpcb (C5217079).
+    [WARN] PCB900-other-warning U31: source_component_availability_warning: U31 may not have availability from jlcpcb (C5217079).
+    [WARN] PCB900-other-warning U36: source_component_availability_warning: U36 may not have availability from jlcpcb (C5217079).
+    [WARN] PCB900-other-warning U37: source_component_availability_warning: U37 may not have availability from jlcpcb (C5217079).
+    [WARN] PCB900-other-warning U39: source_component_availability_warning: U39 may not have availability from jlcpcb (C5217079).
+    [WARN] PCB900-other-warning U41: source_component_availability_warning: U41 may not have availability from jlcpcb (C5217079).
+    [WARN] PCB900-other-warning RN1: source_component_availability_warning: RN1 may not have availability from jlcpcb (C29718).
+    [WARN] PCB900-other-warning R8: source_component_availability_warning: R8 may not have availability from jlcpcb (C25804).
+    [WARN] PCB900-other-warning R37: source_component_availability_warning: R37 may not have availability from jlcpcb (C25804).
+    [WARN] PCB900-other-warning R51: source_component_availability_warning: R51 may not have availability from jlcpcb (C25804).
+    [WARN] PCB900-other-warning R55: source_component_availability_warning: R55 may not have availability from jlcpcb (C25804).
+    [WARN] PCB900-other-warning R56: source_component_availability_warning: R56 may not have availability from jlcpcb (C25804).
+    [WARN] PCB900-other-warning R35: source_component_availability_warning: R35 may not have availability from jlcpcb (C25804).
+    [WARN] PCB900-other-warning R36: source_component_availability_warning: R36 may not have availability from jlcpcb (C25804).
+    [WARN] PCB900-other-warning R41: source_component_availability_warning: R41 may not have availability from jlcpcb (C25804).
+    [WARN] PCB900-other-warning R14: source_component_availability_warning: R14 may not have availability from jlcpcb (C25804).
+    [WARN] PCB900-other-warning R23: source_component_availability_warning: R23 may not have availability from jlcpcb (C25804).
+    [WARN] PCB900-other-warning R24: source_component_availability_warning: R24 may not have availability from jlcpcb (C25804).
+    [WARN] PCB900-other-warning R9: source_component_availability_warning: R9 may not have availability from jlcpcb (C25804).
+    [WARN] PCB900-other-warning R25: source_component_availability_warning: R25 may not have availability from jlcpcb (C25804).
+    [WARN] PCB900-other-warning R46: source_component_availability_warning: R46 may not have availability from jlcpcb (C25804).
+    [WARN] PCB900-other-warning R26: source_component_availability_warning: R26 may not have availability from jlcpcb (C25804).
+    [WARN] PCB900-other-warning R27: source_component_availability_warning: R27 may not have availability from jlcpcb (C25804).
+    [WARN] PCB900-other-warning R30: source_component_availability_warning: R30 may not have availability from jlcpcb (C25804).
+    [WARN] PCB900-other-warning R31: source_component_availability_warning: R31 may not have availability from jlcpcb (C25804).
+    [WARN] PCB900-other-warning R44: source_component_availability_warning: R44 may not have availability from jlcpcb (C25804).
+    [WARN] PCB900-other-warning R7: source_component_availability_warning: R7 may not have availability from jlcpcb (C23228).
+    [WARN] PCB900-other-warning R6: source_component_availability_warning: R6 may not have availability from jlcpcb (C22795).
+    [WARN] PCB900-other-warning C7: source_component_availability_warning: C7 may not have availability from jlcpcb (C15850).
+    [WARN] PCB900-other-warning C8: source_component_availability_warning: C8 may not have availability from jlcpcb (C15850).
+    [WARN] PCB900-other-warning C9: source_component_availability_warning: C9 may not have availability from jlcpcb (C15850).
+    [WARN] PCB900-other-warning C10: source_component_availability_warning: C10 may not have availability from jlcpcb (C15850).
+    [WARN] PCB900-other-warning C11: source_component_availability_warning: C11 may not have availability from jlcpcb (C15850).
+    [WARN] PCB900-other-warning C15: source_component_availability_warning: C15 may not have availability from jlcpcb (C15850).
+    [WARN] PCB900-other-warning C16: source_component_availability_warning: C16 may not have availability from jlcpcb (C15850).
+    [WARN] PCB900-other-warning U3: source_component_availability_warning: U3 may not have availability from jlcpcb (C19725033).
+    [WARN] PCB900-other-warning R40: source_component_availability_warning: R40 may not have availability from jlcpcb (C22893).
+    [WARN] PCB900-other-warning R54: source_component_availability_warning: R54 may not have availability from jlcpcb (C22893).
+    [WARN] PCB900-other-warning R34: source_component_availability_warning: R34 may not have availability from jlcpcb (C22893).
+    [WARN] PCB900-other-warning R59: source_component_availability_warning: R59 may not have availability from jlcpcb (C22893).
+    [WARN] PCB900-other-warning R60: source_component_availability_warning: R60 may not have availability from jlcpcb (C22893).
+    [WARN] PCB900-other-warning U17: source_component_availability_warning: U17 may not have availability from jlcpcb (C43698).
+    [WARN] PCB900-other-warning U34: source_component_availability_warning: U34 may not have availability from jlcpcb (C43698).
+    [WARN] PCB900-other-warning U35: source_component_availability_warning: U35 may not have availability from jlcpcb (C43698).
+    [WARN] PCB900-other-warning R1: source_component_availability_warning: R1 may not have availability from jlcpcb (C23162).
+    [WARN] PCB900-other-warning R48: source_component_availability_warning: R48 may not have availability from jlcpcb (C23162).
+    [WARN] PCB900-other-warning R49: source_component_availability_warning: R49 may not have availability from jlcpcb (C23162).
+    [WARN] PCB900-other-warning C2: source_component_availability_warning: C2 may not have availability from jlcpcb (C1779).
+    [WARN] PCB900-other-warning C6: source_component_availability_warning: C6 may not have availability from jlcpcb (C1779).
+    [WARN] PCB900-other-warning C14: source_component_availability_warning: C14 may not have availability from jlcpcb (C1779).
+    [WARN] PCB900-other-warning C1: source_component_availability_warning: C1 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C3: source_component_availability_warning: C3 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C29: source_component_availability_warning: C29 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C39: source_component_availability_warning: C39 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C40: source_component_availability_warning: C40 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C33: source_component_availability_warning: C33 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C12: source_component_availability_warning: C12 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C32: source_component_availability_warning: C32 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C20: source_component_availability_warning: C20 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C27: source_component_availability_warning: C27 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C28: source_component_availability_warning: C28 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C30: source_component_availability_warning: C30 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C31: source_component_availability_warning: C31 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C13: source_component_availability_warning: C13 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C24: source_component_availability_warning: C24 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C21: source_component_availability_warning: C21 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C35: source_component_availability_warning: C35 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C36: source_component_availability_warning: C36 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C22: source_component_availability_warning: C22 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C25: source_component_availability_warning: C25 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C41: source_component_availability_warning: C41 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C43: source_component_availability_warning: C43 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C23: source_component_availability_warning: C23 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C26: source_component_availability_warning: C26 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C42: source_component_availability_warning: C42 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C44: source_component_availability_warning: C44 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C34: source_component_availability_warning: C34 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C37: source_component_availability_warning: C37 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C38: source_component_availability_warning: C38 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C45: source_component_availability_warning: C45 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C46: source_component_availability_warning: C46 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C48: source_component_availability_warning: C48 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C50: source_component_availability_warning: C50 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C47: source_component_availability_warning: C47 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C49: source_component_availability_warning: C49 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C51: source_component_availability_warning: C51 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C52: source_component_availability_warning: C52 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C53: source_component_availability_warning: C53 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C54: source_component_availability_warning: C54 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning C55: source_component_availability_warning: C55 may not have availability from jlcpcb (C1525).
+    [WARN] PCB900-other-warning U1: source_component_availability_warning: U1 may not have availability from jlcpcb (C49118551).
+    [WARN] PCB900-other-warning R4: source_component_availability_warning: R4 may not have availability from jlcpcb (C25803).
+    [WARN] PCB900-other-warning R5: source_component_availability_warning: R5 may not have availability from jlcpcb (C25803).
+    [WARN] PCB900-other-warning R39: source_component_availability_warning: R39 may not have availability from jlcpcb (C25803).
+    [WARN] PCB900-other-warning R28: source_component_availability_warning: R28 may not have availability from jlcpcb (C25803).
+    [WARN] PCB900-other-warning R29: source_component_availability_warning: R29 may not have availability from jlcpcb (C25803).
+    [WARN] PCB900-other-warning R17: source_component_availability_warning: R17 may not have availability from jlcpcb (C25803).
+    [WARN] PCB900-other-warning R18: source_component_availability_warning: R18 may not have availability from jlcpcb (C25803).
+    [WARN] PCB900-other-warning R47: source_component_availability_warning: R47 may not have availability from jlcpcb (C25803).
+    [WARN] PCB900-other-warning R50: source_component_availability_warning: R50 may not have availability from jlcpcb (C25803).
+    [WARN] PCB900-other-warning R32: source_component_availability_warning: R32 may not have availability from jlcpcb (C25803).
+    [WARN] PCB900-other-warning R42: source_component_availability_warning: R42 may not have availability from jlcpcb (C25803).
+    [WARN] PCB900-other-warning R57: source_component_availability_warning: R57 may not have availability from jlcpcb (C25803).
+    [WARN] PCB900-other-warning R58: source_component_availability_warning: R58 may not have availability from jlcpcb (C25803).
+    [WARN] PCB900-other-warning Q1: source_component_availability_warning: Q1 may not have availability from jlcpcb (C20526).
+    [WARN] PCB900-other-warning D1: source_component_availability_warning: D1 may not have availability from jlcpcb (C48260).
+    [WARN] PCB900-other-warning C5: source_component_availability_warning: C5 may not have availability from jlcpcb (C28323).
+    [WARN] PCB900-other-warning C18: source_component_availability_warning: C18 may not have availability from jlcpcb (C28323).
+    [WARN] PCB900-other-warning L1: source_component_availability_warning: L1 may not have availability from jlcpcb (C167217).
+    [WARN] PCB900-other-warning U4: source_component_availability_warning: U4 may not have availability from jlcpcb (C15516).
+    [WARN] PCB900-other-warning R53: source_component_availability_warning: R53 may not have availability from jlcpcb (C22901).
+    [WARN] PCB900-other-warning R33: source_component_availability_warning: R33 may not have availability from jlcpcb (C22901).
+    [WARN] PCB900-other-warning U26: source_component_availability_warning: U26 may not have availability from jlcpcb (C5219772).
+    [WARN] PCB900-other-warning U18: source_component_availability_warning: U18 may not have availability from jlcpcb (C5219772).
+    [WARN] PCB900-other-warning R22: source_component_availability_warning: R22 may not have availability from jlcpcb (C23109).
+    [WARN] PCB900-other-warning R21: source_component_availability_warning: R21 may not have availability from jlcpcb (C23103).
+    [WARN] PCB900-other-warning U15: source_component_availability_warning: U15 may not have availability from jlcpcb (C132788).
+    [WARN] PCB900-other-warning R15: source_component_availability_warning: R15 may not have availability from jlcpcb (C23058).
+    [WARN] PCB900-other-warning R16: source_component_availability_warning: R16 may not have availability from jlcpcb (C23058).
+    [WARN] PCB900-other-warning U7: source_component_availability_warning: U7 may not have availability from jlcpcb (C2651913).
+    [WARN] PCB900-other-warning R13: source_component_availability_warning: R13 may not have availability from jlcpcb (C22984).
+    [WARN] PCB900-other-warning C19: source_component_availability_warning: C19 may not have availability from jlcpcb (C30615).
+    [WARN] PCB900-other-warning C17: source_component_availability_warning: C17 may not have availability from jlcpcb (C30615).
+    [WARN] PCB900-other-warning R20: source_component_availability_warning: R20 may not have availability from jlcpcb (C21190).
+    [WARN] PCB900-other-warning R45: source_component_availability_warning: R45 may not have availability from jlcpcb (C21190).
+    [WARN] PCB900-other-warning R19: source_component_availability_warning: R19 may not have availability from jlcpcb (C21190).
+    [WARN] PCB900-other-warning R10: source_component_availability_warning: R10 may not have availability from jlcpcb (C21190).
+    [WARN] PCB900-other-warning SW1: source_component_availability_warning: SW1 may not have availability from jlcpcb (C318884).
+    [WARN] PCB900-other-warning RN2: source_component_availability_warning: RN2 may not have availability from jlcpcb (C173315).
+    [WARN] PCB900-other-warning U16: source_component_availability_warning: U16 may not have availability from jlcpcb (C2877557).
+    [WARN] PCB900-other-warning U10: source_component_availability_warning: U10 may not have availability from jlcpcb (C2919014).
+    [WARN] PCB900-other-warning U27: source_component_availability_warning: U27 may not have availability from jlcpcb (C2919014).
+    [WARN] PCB900-other-warning U11: source_component_availability_warning: U11 may not have availability from jlcpcb (C2919014).
+    [WARN] PCB900-other-warning U28: source_component_availability_warning: U28 may not have availability from jlcpcb (C2919014).
+    [WARN] PCB900-other-warning U38: source_component_availability_warning: U38 may not have availability from jlcpcb (C2919014).
+    [WARN] PCB900-other-warning U9: source_component_availability_warning: U9 may not have availability from jlcpcb (C70288).
+    [WARN] PCB900-other-warning U22: source_component_availability_warning: U22 may not have availability from jlcpcb (C70288).
+    [WARN] PCB900-other-warning U12: source_component_availability_warning: U12 may not have availability from jlcpcb (C37361).
+    [WARN] PCB900-other-warning U21: source_component_availability_warning: U21 may not have availability from jlcpcb (C37361).
+    [WARN] PCB900-other-warning U32: source_component_availability_warning: U32 may not have availability from jlcpcb (C37361).
+    [WARN] PCB900-other-warning U33: source_component_availability_warning: U33 may not have availability from jlcpcb (C37361).
+    [WARN] PCB900-other-warning U40: source_component_availability_warning: U40 may not have availability from jlcpcb (C37361).
+    [WARN] PCB900-other-warning R11: source_component_availability_warning: R11 may not have availability from jlcpcb (C23138).
+    [WARN] PCB900-other-warning R12: source_component_availability_warning: R12 may not have availability from jlcpcb (C23138).
+    [WARN] PCB900-other-warning LED1: source_component_availability_warning: LED1 may not have availability from jlcpcb (C264519).
+
+  summary: 0 error(s), 320 warning(s), 297 info hidden (--verbose)
+  result: CLEAN

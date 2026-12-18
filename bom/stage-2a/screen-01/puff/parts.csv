@@ -1,0 +1,7 @@
+role,mpn,jlc,qty,package,status,reason,source
+logic puff switch,YLLCGQ-01-2718-DA1,C49230424,1,SMD-4P 2.7x1.8mm,hold,Thresholded request only; factory process conflicts with reflow,bom/component-screen-01/sensor/findings.md:39-51
+sensor bypass,CL05B104KO5NNNC,C1525,1,0402,candidate,100 nF local supply decoupling at VDD pin 3,bom/component-screen-01/sensor/findings.md:29-32
+GATE idle bias,0603WAF1002T5E,C25804,1,0603,hold,10 kΩ receiver pulldown conditional on active high and drive margins,bom/component-screen-01/sensor/findings.md:31-32;54
+additional input conditioning,?,?,?,?,hold,Need and count depend on GATE levels and receiver thresholds,bom/component-screen-01/sensor/findings.md:51-56
+510 socket,ModMaker MM510 V2 Squonker ref 624,?,1,SS 16mm x 0.5mm panel kit,external,Includes nut; verify retention and contact travel,bom/mm510-v2-16-pouch/non-passive-bom.md:46
+pressure seals and dry manifold,?,?,1,custom set,external,Separate sample from ambient reference and exclude condensate; dimensions unresolved,bom/component-screen-01/sensor/findings.md:59

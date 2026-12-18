@@ -1,0 +1,2861 @@
+{
+  "snapshot": "planning only, not released or reserved",
+  "time_zone": "America/Los_Angeles",
+  "source_search": "https://jlcpcb.com/api/overseas-pcb-order/v1/shoppingCart/smtGood/selectSmtComponentList/v2",
+  "search_json": {
+    "keyword": "<exact code>",
+    "currentPage": 1,
+    "pageSize": 50,
+    "searchType": 2
+  },
+  "source_detail": "https://jlcpcb.com/api/overseas-pcb-order/v1/smtComponentShopCart/getComponentDetail?componentCode=<exact code>",
+  "checks": "One exact result. MPN, brand, case, componentCode, library, product type and every price tier match. Title, MPN and both services checked on page. Prices in USD. -1 denotes no upper limit. Stock uses smaller reading. No process qualification.",
+  "candidate_codes": [
+    "C41378174",
+    "C42411119",
+    "C23733",
+    "C25105",
+    "C1525",
+    "C20625731",
+    "C1548",
+    "C21190",
+    "C165948",
+    "C23186",
+    "C7519",
+    "C25100",
+    "C20526",
+    "C25803",
+    "C140287",
+    "C22975",
+    "C23018",
+    "C23231",
+    "C28323",
+    "C15850",
+    "C25804",
+    "C109322",
+    "C167217",
+    "C23178",
+    "C22807",
+    "C96446",
+    "C45783",
+    "C49230424",
+    "C318884",
+    "C264519",
+    "C23138",
+    "C3189972",
+    "C2045043",
+    "C1779",
+    "C2651913",
+    "C22984",
+    "C23058",
+    "C30615",
+    "C2864845",
+    "C70288",
+    "C70285",
+    "C37361",
+    "C352973",
+    "C33002",
+    "C23103",
+    "C23109",
+    "C2877557",
+    "C43698"
+  ],
+  "alternate_only": [
+    "C3033018"
+  ],
+  "records": {
+    "C41378174": {
+      "code": "C41378174",
+      "manufacturer": "Raspberry Pi",
+      "mpn": "RP2354A",
+      "case": "QFN-60(7x7)",
+      "library": "expand",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 5988,
+      "stock_detail": 5988,
+      "stock_screen": 5988,
+      "leastNumber": 1,
+      "leastPatchNumber": 0,
+      "lossNumber": 0,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:24:01-08:00",
+      "checked_detail_PT": "2026-12-17T19:17:13-08:00",
+      "checked_page_PT": "2026-12-17T19:17:14-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C41378174",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 9,
+          "usd_per_piece": "1.2418"
+        },
+        {
+          "start": 10,
+          "end": 29,
+          "usd_per_piece": "1.2174"
+        },
+        {
+          "start": 30,
+          "end": 99,
+          "usd_per_piece": "1.2011"
+        },
+        {
+          "start": 100,
+          "end": 499,
+          "usd_per_piece": "1.1849"
+        },
+        {
+          "start": 500,
+          "end": 999,
+          "usd_per_piece": "1.1783"
+        },
+        {
+          "start": 1000,
+          "end": -1,
+          "usd_per_piece": "1.1751"
+        }
+      ]
+    },
+    "C42411119": {
+      "code": "C42411119",
+      "manufacturer": "Abracon LLC",
+      "mpn": "AOTA-B201610S3R3-101-T",
+      "case": "0806",
+      "library": "expand",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 12901,
+      "stock_detail": 12901,
+      "stock_screen": 12901,
+      "leastNumber": 5,
+      "leastPatchNumber": 5,
+      "lossNumber": 1,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:24:04-08:00",
+      "checked_detail_PT": "2026-12-17T19:17:16-08:00",
+      "checked_page_PT": "2026-12-17T19:17:18-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C42411119",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 49,
+          "usd_per_piece": "0.3928"
+        },
+        {
+          "start": 50,
+          "end": 149,
+          "usd_per_piece": "0.3107"
+        },
+        {
+          "start": 150,
+          "end": 499,
+          "usd_per_piece": "0.2756"
+        },
+        {
+          "start": 500,
+          "end": 2999,
+          "usd_per_piece": "0.2316"
+        },
+        {
+          "start": 3000,
+          "end": 5999,
+          "usd_per_piece": "0.2121"
+        },
+        {
+          "start": 6000,
+          "end": -1,
+          "usd_per_piece": "0.2004"
+        }
+      ]
+    },
+    "C23733": {
+      "code": "C23733",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL05A475MP5NRNC",
+      "case": "0402",
+      "library": "base",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 2567619,
+      "stock_detail": 2567817,
+      "stock_screen": 2567619,
+      "leastNumber": 20,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:25:15-08:00",
+      "checked_detail_PT": "2026-12-17T19:22:26-08:00",
+      "checked_page_PT": "2026-12-17T19:22:24-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C23733",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 499,
+          "usd_per_piece": "0.0063"
+        },
+        {
+          "start": 500,
+          "end": 1499,
+          "usd_per_piece": "0.0049"
+        },
+        {
+          "start": 1500,
+          "end": 9999,
+          "usd_per_piece": "0.0043"
+        },
+        {
+          "start": 10000,
+          "end": 19999,
+          "usd_per_piece": "0.0038"
+        },
+        {
+          "start": 20000,
+          "end": 49999,
+          "usd_per_piece": "0.0036"
+        },
+        {
+          "start": 50000,
+          "end": -1,
+          "usd_per_piece": "0.0035"
+        }
+      ]
+    },
+    "C25105": {
+      "code": "C25105",
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "mpn": "0402WGF330JTCE",
+      "case": "0402",
+      "library": "base",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 4103018,
+      "stock_detail": 4103581,
+      "stock_screen": 4103018,
+      "leastNumber": 20,
+      "leastPatchNumber": 20,
+      "lossNumber": 15,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:25:27-08:00",
+      "checked_detail_PT": "2026-12-17T19:22:40-08:00",
+      "checked_page_PT": "2026-12-17T19:22:41-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C25105",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 999,
+          "usd_per_piece": "0.0009"
+        },
+        {
+          "start": 1000,
+          "end": 2999,
+          "usd_per_piece": "0.0007"
+        },
+        {
+          "start": 3000,
+          "end": 9999,
+          "usd_per_piece": "0.0006"
+        },
+        {
+          "start": 10000,
+          "end": 49999,
+          "usd_per_piece": "0.0005"
+        },
+        {
+          "start": 50000,
+          "end": 50199,
+          "usd_per_piece": "0.0005"
+        },
+        {
+          "start": 50200,
+          "end": -1,
+          "usd_per_piece": "0.0005"
+        }
+      ]
+    },
+    "C1525": {
+      "code": "C1525",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL05B104KO5NNNC",
+      "case": "0402",
+      "library": "base",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 30468730,
+      "stock_detail": 30471436,
+      "stock_screen": 30468730,
+      "leastNumber": 20,
+      "leastPatchNumber": 20,
+      "lossNumber": 15,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:17:40-08:00",
+      "checked_detail_PT": "2026-12-17T19:20:31-08:00",
+      "checked_page_PT": "2026-12-17T19:20:36-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C1525",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 999,
+          "usd_per_piece": "0.0021"
+        },
+        {
+          "start": 1000,
+          "end": 2999,
+          "usd_per_piece": "0.0016"
+        },
+        {
+          "start": 3000,
+          "end": 9999,
+          "usd_per_piece": "0.0013"
+        },
+        {
+          "start": 10000,
+          "end": 49999,
+          "usd_per_piece": "0.0012"
+        },
+        {
+          "start": 50000,
+          "end": 50199,
+          "usd_per_piece": "0.0011"
+        },
+        {
+          "start": 50200,
+          "end": -1,
+          "usd_per_piece": "0.0011"
+        }
+      ]
+    },
+    "C20625731": {
+      "code": "C20625731",
+      "manufacturer": "Abracon LLC",
+      "mpn": "ABM8-272-T3",
+      "case": "SMD3225-4P",
+      "library": "expand",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 5297,
+      "stock_detail": 5302,
+      "stock_screen": 5297,
+      "leastNumber": 5,
+      "leastPatchNumber": 5,
+      "lossNumber": 0,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:24:06-08:00",
+      "checked_detail_PT": "2026-12-17T19:17:19-08:00",
+      "checked_page_PT": "2026-12-17T19:17:21-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C20625731",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 49,
+          "usd_per_piece": "0.3941"
+        },
+        {
+          "start": 50,
+          "end": 149,
+          "usd_per_piece": "0.3244"
+        },
+        {
+          "start": 150,
+          "end": 499,
+          "usd_per_piece": "0.2945"
+        },
+        {
+          "start": 500,
+          "end": 2999,
+          "usd_per_piece": "0.2572"
+        },
+        {
+          "start": 3000,
+          "end": 5999,
+          "usd_per_piece": "0.2406"
+        },
+        {
+          "start": 6000,
+          "end": -1,
+          "usd_per_piece": "0.2307"
+        }
+      ]
+    },
+    "C1548": {
+      "code": "C1548",
+      "manufacturer": "FH (Guangdong Fenghua Advanced Tech)",
+      "mpn": "0402CG150J500NT",
+      "case": "0402",
+      "library": "base",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 980660,
+      "stock_detail": 980580,
+      "stock_screen": 980580,
+      "leastNumber": 20,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:18:04-08:00",
+      "checked_detail_PT": "2026-12-17T19:20:34-08:00",
+      "checked_page_PT": "2026-12-17T19:20:40-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C1548",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 999,
+          "usd_per_piece": "0.0017"
+        },
+        {
+          "start": 1000,
+          "end": 2999,
+          "usd_per_piece": "0.0013"
+        },
+        {
+          "start": 3000,
+          "end": 9999,
+          "usd_per_piece": "0.0011"
+        },
+        {
+          "start": 10000,
+          "end": 49999,
+          "usd_per_piece": "0.0009"
+        },
+        {
+          "start": 50000,
+          "end": 50199,
+          "usd_per_piece": "0.0008"
+        },
+        {
+          "start": 50200,
+          "end": -1,
+          "usd_per_piece": "0.0008"
+        }
+      ]
+    },
+    "C21190": {
+      "code": "C21190",
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "mpn": "0603WAF1001T5E",
+      "case": "0603",
+      "library": "base",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 30936460,
+      "stock_detail": 30939120,
+      "stock_screen": 30936460,
+      "leastNumber": 20,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:25:25-08:00",
+      "checked_detail_PT": "2026-12-17T19:22:38-08:00",
+      "checked_page_PT": "2026-12-17T19:22:38-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C21190",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 999,
+          "usd_per_piece": "0.0015"
+        },
+        {
+          "start": 1000,
+          "end": 4999,
+          "usd_per_piece": "0.0012"
+        },
+        {
+          "start": 5000,
+          "end": 9999,
+          "usd_per_piece": "0.001"
+        },
+        {
+          "start": 10000,
+          "end": 49999,
+          "usd_per_piece": "0.0008"
+        },
+        {
+          "start": 50000,
+          "end": 50199,
+          "usd_per_piece": "0.0007"
+        },
+        {
+          "start": 50200,
+          "end": -1,
+          "usd_per_piece": "0.0007"
+        }
+      ]
+    },
+    "C165948": {
+      "code": "C165948",
+      "manufacturer": "Korean Hroparts Elec",
+      "mpn": "TYPE-C-31-M-12",
+      "case": "SMD",
+      "library": "expand",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 166342,
+      "stock_detail": 166342,
+      "stock_screen": 166342,
+      "leastNumber": 2,
+      "leastPatchNumber": 2,
+      "lossNumber": 0,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:16:05-08:00",
+      "checked_detail_PT": "2026-12-17T19:17:40-08:00",
+      "checked_page_PT": "2026-12-17T19:17:46-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C165948",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 49,
+          "usd_per_piece": "0.1859"
+        },
+        {
+          "start": 50,
+          "end": 149,
+          "usd_per_piece": "0.1468"
+        },
+        {
+          "start": 150,
+          "end": 999,
+          "usd_per_piece": "0.1276"
+        },
+        {
+          "start": 1000,
+          "end": 1999,
+          "usd_per_piece": "0.1036"
+        },
+        {
+          "start": 2000,
+          "end": 4999,
+          "usd_per_piece": "0.0988"
+        },
+        {
+          "start": 5000,
+          "end": -1,
+          "usd_per_piece": "0.0961"
+        }
+      ]
+    },
+    "C23186": {
+      "code": "C23186",
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "mpn": "0603WAF5101T5E",
+      "case": "0603",
+      "library": "base",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 13130815,
+      "stock_detail": 13131964,
+      "stock_screen": 13130815,
+      "leastNumber": 20,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:25:22-08:00",
+      "checked_detail_PT": "2026-12-17T19:22:36-08:00",
+      "checked_page_PT": "2026-12-17T19:22:34-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C23186",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 999,
+          "usd_per_piece": "0.0015"
+        },
+        {
+          "start": 1000,
+          "end": 4999,
+          "usd_per_piece": "0.0011"
+        },
+        {
+          "start": 5000,
+          "end": 9999,
+          "usd_per_piece": "0.0009"
+        },
+        {
+          "start": 10000,
+          "end": 49999,
+          "usd_per_piece": "0.0008"
+        },
+        {
+          "start": 50000,
+          "end": 50199,
+          "usd_per_piece": "0.0007"
+        },
+        {
+          "start": 50200,
+          "end": -1,
+          "usd_per_piece": "0.0007"
+        }
+      ]
+    },
+    "C7519": {
+      "code": "C7519",
+      "manufacturer": "STMicroelectronics",
+      "mpn": "USBLC6-2SC6",
+      "case": "SOT-23-6L",
+      "library": "expand",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 11208,
+      "stock_detail": 11225,
+      "stock_screen": 11208,
+      "leastNumber": 5,
+      "leastPatchNumber": 5,
+      "lossNumber": 2,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:24:15-08:00",
+      "checked_detail_PT": "2026-12-17T19:17:37-08:00",
+      "checked_page_PT": "2026-12-17T19:17:43-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C7519",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 49,
+          "usd_per_piece": "0.1613"
+        },
+        {
+          "start": 50,
+          "end": 149,
+          "usd_per_piece": "0.1268"
+        },
+        {
+          "start": 150,
+          "end": 499,
+          "usd_per_piece": "0.1101"
+        },
+        {
+          "start": 500,
+          "end": 2999,
+          "usd_per_piece": "0.0951"
+        },
+        {
+          "start": 3000,
+          "end": 5999,
+          "usd_per_piece": "0.0909"
+        },
+        {
+          "start": 6000,
+          "end": -1,
+          "usd_per_piece": "0.0884"
+        }
+      ]
+    },
+    "C25100": {
+      "code": "C25100",
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "mpn": "0402WGF270JTCE",
+      "case": "0402",
+      "library": "expand",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 348145,
+      "stock_detail": 348145,
+      "stock_screen": 348145,
+      "leastNumber": 20,
+      "leastPatchNumber": 20,
+      "lossNumber": 12,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:25:30-08:00",
+      "checked_detail_PT": "2026-12-17T19:22:42-08:00",
+      "checked_page_PT": "2026-12-17T19:22:44-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C25100",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 999,
+          "usd_per_piece": "0.0012"
+        },
+        {
+          "start": 1000,
+          "end": 2999,
+          "usd_per_piece": "0.001"
+        },
+        {
+          "start": 3000,
+          "end": 9999,
+          "usd_per_piece": "0.0008"
+        },
+        {
+          "start": 10000,
+          "end": 49999,
+          "usd_per_piece": "0.0008"
+        },
+        {
+          "start": 50000,
+          "end": 50199,
+          "usd_per_piece": "0.0006"
+        },
+        {
+          "start": 50200,
+          "end": -1,
+          "usd_per_piece": "0.0006"
+        }
+      ]
+    },
+    "C20526": {
+      "code": "C20526",
+      "manufacturer": "Jiangsu Changjing Electronics Technology Co., Ltd.",
+      "mpn": "MMBT3904(RANGE:100-300)",
+      "case": "SOT-23",
+      "library": "base",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 3423754,
+      "stock_detail": 3423744,
+      "stock_screen": 3423744,
+      "leastNumber": 10,
+      "leastPatchNumber": 10,
+      "lossNumber": 5,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:16:03-08:00",
+      "checked_detail_PT": "2026-12-17T19:20:46-08:00",
+      "checked_page_PT": "2026-12-17T19:20:54-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C20526",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 499,
+          "usd_per_piece": "0.0103"
+        },
+        {
+          "start": 500,
+          "end": 2999,
+          "usd_per_piece": "0.0079"
+        },
+        {
+          "start": 3000,
+          "end": 5999,
+          "usd_per_piece": "0.0068"
+        },
+        {
+          "start": 6000,
+          "end": 23999,
+          "usd_per_piece": "0.006"
+        },
+        {
+          "start": 24000,
+          "end": 50999,
+          "usd_per_piece": "0.0057"
+        },
+        {
+          "start": 51000,
+          "end": -1,
+          "usd_per_piece": "0.0055"
+        }
+      ]
+    },
+    "C25803": {
+      "code": "C25803",
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "mpn": "0603WAF1003T5E",
+      "case": "0603",
+      "library": "base",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 17228913,
+      "stock_detail": 17227550,
+      "stock_screen": 17227550,
+      "leastNumber": 20,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:17:53-08:00",
+      "checked_detail_PT": "2026-12-17T19:20:43-08:00",
+      "checked_page_PT": "2026-12-17T19:20:51-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C25803",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 999,
+          "usd_per_piece": "0.002"
+        },
+        {
+          "start": 1000,
+          "end": 4999,
+          "usd_per_piece": "0.0015"
+        },
+        {
+          "start": 5000,
+          "end": 9999,
+          "usd_per_piece": "0.0014"
+        },
+        {
+          "start": 10000,
+          "end": 49999,
+          "usd_per_piece": "0.0011"
+        },
+        {
+          "start": 50000,
+          "end": 50199,
+          "usd_per_piece": "0.001"
+        },
+        {
+          "start": 50200,
+          "end": -1,
+          "usd_per_piece": "0.001"
+        }
+      ]
+    },
+    "C140287": {
+      "code": "C140287",
+      "manufacturer": "Texas Instruments",
+      "mpn": "BQ24079RGTR",
+      "case": "QFN-16-EP(3x3)",
+      "library": "expand",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 10,
+      "stock_detail": 10,
+      "stock_screen": 10,
+      "leastNumber": 1,
+      "leastPatchNumber": 0,
+      "lossNumber": 0,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:24:08-08:00",
+      "checked_detail_PT": "2026-12-17T19:17:25-08:00",
+      "checked_page_PT": "2026-12-17T19:17:28-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C140287",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 9,
+          "usd_per_piece": "3.1785"
+        },
+        {
+          "start": 10,
+          "end": 29,
+          "usd_per_piece": "2.7147"
+        },
+        {
+          "start": 30,
+          "end": 99,
+          "usd_per_piece": "2.438"
+        },
+        {
+          "start": 100,
+          "end": 499,
+          "usd_per_piece": "2.1597"
+        },
+        {
+          "start": 500,
+          "end": 999,
+          "usd_per_piece": "2.0311"
+        },
+        {
+          "start": 1000,
+          "end": -1,
+          "usd_per_piece": "1.9725"
+        }
+      ]
+    },
+    "C22975": {
+      "code": "C22975",
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "mpn": "0603WAF2001T5E",
+      "case": "0603",
+      "library": "base",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 8142461,
+      "stock_detail": 8144299,
+      "stock_screen": 8142461,
+      "leastNumber": 20,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:25:32-08:00",
+      "checked_detail_PT": "2026-12-17T19:22:45-08:00",
+      "checked_page_PT": "2026-12-17T19:22:48-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C22975",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 999,
+          "usd_per_piece": "0.0016"
+        },
+        {
+          "start": 1000,
+          "end": 4999,
+          "usd_per_piece": "0.0012"
+        },
+        {
+          "start": 5000,
+          "end": 9999,
+          "usd_per_piece": "0.001"
+        },
+        {
+          "start": 10000,
+          "end": 49999,
+          "usd_per_piece": "0.0009"
+        },
+        {
+          "start": 50000,
+          "end": 50199,
+          "usd_per_piece": "0.0008"
+        },
+        {
+          "start": 50200,
+          "end": -1,
+          "usd_per_piece": "0.0008"
+        }
+      ]
+    },
+    "C23018": {
+      "code": "C23018",
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "mpn": "0603WAF3901T5E",
+      "case": "0603",
+      "library": "base",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 622820,
+      "stock_detail": 622925,
+      "stock_screen": 622820,
+      "leastNumber": 20,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:25:34-08:00",
+      "checked_detail_PT": "2026-12-17T19:22:47-08:00",
+      "checked_page_PT": "2026-12-17T19:22:50-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C23018",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 999,
+          "usd_per_piece": "0.0015"
+        },
+        {
+          "start": 1000,
+          "end": 4999,
+          "usd_per_piece": "0.0012"
+        },
+        {
+          "start": 5000,
+          "end": 9999,
+          "usd_per_piece": "0.001"
+        },
+        {
+          "start": 10000,
+          "end": 49999,
+          "usd_per_piece": "0.0009"
+        },
+        {
+          "start": 50000,
+          "end": 50199,
+          "usd_per_piece": "0.0008"
+        },
+        {
+          "start": 50200,
+          "end": -1,
+          "usd_per_piece": "0.0008"
+        }
+      ]
+    },
+    "C23231": {
+      "code": "C23231",
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "mpn": "0603WAF6802T5E",
+      "case": "0603",
+      "library": "base",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 674127,
+      "stock_detail": 674147,
+      "stock_screen": 674127,
+      "leastNumber": 20,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:25:37-08:00",
+      "checked_detail_PT": "2026-12-17T19:22:49-08:00",
+      "checked_page_PT": "2026-12-17T19:22:53-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C23231",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 999,
+          "usd_per_piece": "0.0016"
+        },
+        {
+          "start": 1000,
+          "end": 4999,
+          "usd_per_piece": "0.0013"
+        },
+        {
+          "start": 5000,
+          "end": 9999,
+          "usd_per_piece": "0.0011"
+        },
+        {
+          "start": 10000,
+          "end": 49999,
+          "usd_per_piece": "0.001"
+        },
+        {
+          "start": 50000,
+          "end": 50199,
+          "usd_per_piece": "0.0009"
+        },
+        {
+          "start": 50200,
+          "end": -1,
+          "usd_per_piece": "0.0009"
+        }
+      ]
+    },
+    "C28323": {
+      "code": "C28323",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL21B105KBFNNNE",
+      "case": "0805",
+      "library": "base",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 4105904,
+      "stock_detail": 4105904,
+      "stock_screen": 4105904,
+      "leastNumber": 20,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:30:20-08:00",
+      "checked_detail_PT": "2026-12-17T19:30:18-08:00",
+      "checked_page_PT": "2026-12-17T19:30:23-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C28323",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 99,
+          "usd_per_piece": "0.0232"
+        },
+        {
+          "start": 100,
+          "end": 299,
+          "usd_per_piece": "0.0186"
+        },
+        {
+          "start": 300,
+          "end": 1999,
+          "usd_per_piece": "0.0165"
+        },
+        {
+          "start": 2000,
+          "end": 3999,
+          "usd_per_piece": "0.015"
+        },
+        {
+          "start": 4000,
+          "end": 9999,
+          "usd_per_piece": "0.0144"
+        },
+        {
+          "start": 10000,
+          "end": -1,
+          "usd_per_piece": "0.014"
+        }
+      ]
+    },
+    "C15850": {
+      "code": "C15850",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL21A106KAYNNNE",
+      "case": "0805",
+      "library": "base",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 7084275,
+      "stock_detail": 7084240,
+      "stock_screen": 7084240,
+      "leastNumber": 20,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:17:55-08:00",
+      "checked_detail_PT": "2026-12-17T19:20:36-08:00",
+      "checked_page_PT": "2026-12-17T19:20:42-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C15850",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 199,
+          "usd_per_piece": "0.022"
+        },
+        {
+          "start": 200,
+          "end": 599,
+          "usd_per_piece": "0.0167"
+        },
+        {
+          "start": 600,
+          "end": 1999,
+          "usd_per_piece": "0.0141"
+        },
+        {
+          "start": 2000,
+          "end": 9999,
+          "usd_per_piece": "0.0123"
+        },
+        {
+          "start": 10000,
+          "end": 19999,
+          "usd_per_piece": "0.0116"
+        },
+        {
+          "start": 20000,
+          "end": -1,
+          "usd_per_piece": "0.0111"
+        }
+      ]
+    },
+    "C25804": {
+      "code": "C25804",
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "mpn": "0603WAF1002T5E",
+      "case": "0603",
+      "library": "base",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 41156677,
+      "stock_detail": 41129614,
+      "stock_screen": 41129614,
+      "leastNumber": 20,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:17:47-08:00",
+      "checked_detail_PT": "2026-12-17T19:20:41-08:00",
+      "checked_page_PT": "2026-12-17T19:20:48-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C25804",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 999,
+          "usd_per_piece": "0.0017"
+        },
+        {
+          "start": 1000,
+          "end": 4999,
+          "usd_per_piece": "0.0013"
+        },
+        {
+          "start": 5000,
+          "end": 9999,
+          "usd_per_piece": "0.0012"
+        },
+        {
+          "start": 10000,
+          "end": 49999,
+          "usd_per_piece": "0.0011"
+        },
+        {
+          "start": 50000,
+          "end": 50199,
+          "usd_per_piece": "0.001"
+        },
+        {
+          "start": 50200,
+          "end": -1,
+          "usd_per_piece": "0.001"
+        }
+      ]
+    },
+    "C109322": {
+      "code": "C109322",
+      "manufacturer": "Texas Instruments",
+      "mpn": "TPS63070RNMR",
+      "case": "VQFN-15-HR(2.5x3)",
+      "library": "expand",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 16879,
+      "stock_detail": 16877,
+      "stock_screen": 16877,
+      "leastNumber": 1,
+      "leastPatchNumber": 0,
+      "lossNumber": 0,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:25:43-08:00",
+      "checked_detail_PT": "2026-12-17T19:23:00-08:00",
+      "checked_page_PT": "2026-12-17T19:23:06-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C109322",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 9,
+          "usd_per_piece": "1.1979"
+        },
+        {
+          "start": 10,
+          "end": 29,
+          "usd_per_piece": "1.0465"
+        },
+        {
+          "start": 30,
+          "end": 99,
+          "usd_per_piece": "0.9049"
+        },
+        {
+          "start": 100,
+          "end": 499,
+          "usd_per_piece": "0.7975"
+        },
+        {
+          "start": 500,
+          "end": 999,
+          "usd_per_piece": "0.7552"
+        },
+        {
+          "start": 1000,
+          "end": -1,
+          "usd_per_piece": "0.7324"
+        }
+      ]
+    },
+    "C167217": {
+      "code": "C167217",
+      "manufacturer": "cjiang (Changjiang Microelectronics Tech)",
+      "mpn": "FXL0630-1R5-M",
+      "case": "SMD,7x6.6mm",
+      "library": "expand",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 27918,
+      "stock_detail": 27918,
+      "stock_screen": 27918,
+      "leastNumber": 2,
+      "leastPatchNumber": 2,
+      "lossNumber": 1,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:30:04-08:00",
+      "checked_detail_PT": "2026-12-17T19:30:04-08:00",
+      "checked_page_PT": "2026-12-17T19:30:05-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C167217",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 49,
+          "usd_per_piece": "0.1052"
+        },
+        {
+          "start": 50,
+          "end": 149,
+          "usd_per_piece": "0.0831"
+        },
+        {
+          "start": 150,
+          "end": 1499,
+          "usd_per_piece": "0.072"
+        },
+        {
+          "start": 1500,
+          "end": 2999,
+          "usd_per_piece": "0.0575"
+        },
+        {
+          "start": 3000,
+          "end": 4499,
+          "usd_per_piece": "0.0508"
+        },
+        {
+          "start": 4500,
+          "end": -1,
+          "usd_per_piece": "0.0476"
+        }
+      ]
+    },
+    "C23178": {
+      "code": "C23178",
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "mpn": "0603WAF4703T5E",
+      "case": "0603",
+      "library": "base",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 996467,
+      "stock_detail": 996452,
+      "stock_screen": 996452,
+      "leastNumber": 20,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:25:56-08:00",
+      "checked_detail_PT": "2026-12-17T19:24:08-08:00",
+      "checked_page_PT": "2026-12-17T19:24:10-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C23178",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 999,
+          "usd_per_piece": "0.0017"
+        },
+        {
+          "start": 1000,
+          "end": 4999,
+          "usd_per_piece": "0.0013"
+        },
+        {
+          "start": 5000,
+          "end": 9999,
+          "usd_per_piece": "0.0011"
+        },
+        {
+          "start": 10000,
+          "end": 49999,
+          "usd_per_piece": "0.0009"
+        },
+        {
+          "start": 50000,
+          "end": 50199,
+          "usd_per_piece": "0.0008"
+        },
+        {
+          "start": 50200,
+          "end": -1,
+          "usd_per_piece": "0.0008"
+        }
+      ]
+    },
+    "C22807": {
+      "code": "C22807",
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "mpn": "0603WAF1503T5E",
+      "case": "0603",
+      "library": "base",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 1065486,
+      "stock_detail": 1065446,
+      "stock_screen": 1065446,
+      "leastNumber": 20,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:25:58-08:00",
+      "checked_detail_PT": "2026-12-17T19:24:10-08:00",
+      "checked_page_PT": "2026-12-17T19:24:13-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C22807",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 999,
+          "usd_per_piece": "0.0015"
+        },
+        {
+          "start": 1000,
+          "end": 4999,
+          "usd_per_piece": "0.0012"
+        },
+        {
+          "start": 5000,
+          "end": 9999,
+          "usd_per_piece": "0.001"
+        },
+        {
+          "start": 10000,
+          "end": 49999,
+          "usd_per_piece": "0.0009"
+        },
+        {
+          "start": 50000,
+          "end": 50199,
+          "usd_per_piece": "0.0008"
+        },
+        {
+          "start": 50200,
+          "end": -1,
+          "usd_per_piece": "0.0008"
+        }
+      ]
+    },
+    "C96446": {
+      "code": "C96446",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL10A106MA8NRNC",
+      "case": "0603",
+      "library": "base",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 5085011,
+      "stock_detail": 5084515,
+      "stock_screen": 5084515,
+      "leastNumber": 20,
+      "leastPatchNumber": 20,
+      "lossNumber": 8,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:25:20-08:00",
+      "checked_detail_PT": "2026-12-17T19:22:34-08:00",
+      "checked_page_PT": "2026-12-17T19:22:31-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C96446",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 199,
+          "usd_per_piece": "0.0243"
+        },
+        {
+          "start": 200,
+          "end": 599,
+          "usd_per_piece": "0.0188"
+        },
+        {
+          "start": 600,
+          "end": 3999,
+          "usd_per_piece": "0.0162"
+        },
+        {
+          "start": 4000,
+          "end": 7999,
+          "usd_per_piece": "0.0143"
+        },
+        {
+          "start": 8000,
+          "end": 19999,
+          "usd_per_piece": "0.0136"
+        },
+        {
+          "start": 20000,
+          "end": -1,
+          "usd_per_piece": "0.0131"
+        }
+      ]
+    },
+    "C45783": {
+      "code": "C45783",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL21A226MAQNNNE",
+      "case": "0805",
+      "library": "base",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 4414972,
+      "stock_detail": 4415434,
+      "stock_screen": 4414972,
+      "leastNumber": 5,
+      "leastPatchNumber": 5,
+      "lossNumber": 4,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:25:18-08:00",
+      "checked_detail_PT": "2026-12-17T19:22:30-08:00",
+      "checked_page_PT": "2026-12-17T19:22:28-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C45783",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 199,
+          "usd_per_piece": "0.0621"
+        },
+        {
+          "start": 200,
+          "end": 599,
+          "usd_per_piece": "0.0528"
+        },
+        {
+          "start": 600,
+          "end": 1999,
+          "usd_per_piece": "0.0481"
+        },
+        {
+          "start": 2000,
+          "end": 9999,
+          "usd_per_piece": "0.0442"
+        },
+        {
+          "start": 10000,
+          "end": 19999,
+          "usd_per_piece": "0.0429"
+        },
+        {
+          "start": 20000,
+          "end": -1,
+          "usd_per_piece": "0.0419"
+        }
+      ]
+    },
+    "C49230424": {
+      "code": "C49230424",
+      "manufacturer": "YTL",
+      "mpn": "YLLCGQ-01-2718-DA1",
+      "case": "SMD-4P,2.7x1.8mm",
+      "library": "expand",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 20,
+      "stock_detail": 20,
+      "stock_screen": 20,
+      "leastNumber": 2,
+      "leastPatchNumber": 2,
+      "lossNumber": 0,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "manualWeld",
+      "assemblyProcess": "THT",
+      "page_process": "Wave Soldering",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:16:10-08:00",
+      "checked_detail_PT": "2026-12-17T19:17:22-08:00",
+      "checked_page_PT": "2026-12-17T19:17:25-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C49230424",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 49,
+          "usd_per_piece": "0.161"
+        },
+        {
+          "start": 50,
+          "end": 149,
+          "usd_per_piece": "0.1573"
+        },
+        {
+          "start": 150,
+          "end": 499,
+          "usd_per_piece": "0.1547"
+        },
+        {
+          "start": 500,
+          "end": 509,
+          "usd_per_piece": "0.1522"
+        },
+        {
+          "start": 510,
+          "end": 519,
+          "usd_per_piece": "0.1522"
+        },
+        {
+          "start": 520,
+          "end": -1,
+          "usd_per_piece": "0.1522"
+        }
+      ]
+    },
+    "C318884": {
+      "code": "C318884",
+      "manufacturer": "XKB Connection",
+      "mpn": "TS-1187A-B-A-B",
+      "case": "SMD-4P,5.1x5.1mm",
+      "library": "base",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 427899,
+      "stock_detail": 427899,
+      "stock_screen": 427899,
+      "leastNumber": 5,
+      "leastPatchNumber": 5,
+      "lossNumber": 8,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:16:07-08:00",
+      "checked_detail_PT": "2026-12-17T19:17:43-08:00",
+      "checked_page_PT": "2026-12-17T19:17:50-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C318884",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 199,
+          "usd_per_piece": "0.0196"
+        },
+        {
+          "start": 200,
+          "end": 599,
+          "usd_per_piece": "0.0149"
+        },
+        {
+          "start": 600,
+          "end": 3999,
+          "usd_per_piece": "0.0128"
+        },
+        {
+          "start": 4000,
+          "end": 7999,
+          "usd_per_piece": "0.011"
+        },
+        {
+          "start": 8000,
+          "end": 19999,
+          "usd_per_piece": "0.0104"
+        },
+        {
+          "start": 20000,
+          "end": -1,
+          "usd_per_piece": "0.01"
+        }
+      ]
+    },
+    "C264519": {
+      "code": "C264519",
+      "manufacturer": "Everlight Elec",
+      "mpn": "19-337/R6GHBHC-A01/2T",
+      "case": "SMD-6P,1.6x1.6mm",
+      "library": "expand",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 11965,
+      "stock_detail": 11965,
+      "stock_screen": 11965,
+      "leastNumber": 5,
+      "leastPatchNumber": 5,
+      "lossNumber": 4,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:24:29-08:00",
+      "checked_detail_PT": "2026-12-17T19:20:21-08:00",
+      "checked_page_PT": "2026-12-17T19:20:22-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C264519",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 99,
+          "usd_per_piece": "0.0708"
+        },
+        {
+          "start": 100,
+          "end": 299,
+          "usd_per_piece": "0.0554"
+        },
+        {
+          "start": 300,
+          "end": 1999,
+          "usd_per_piece": "0.0477"
+        },
+        {
+          "start": 2000,
+          "end": 3999,
+          "usd_per_piece": "0.0416"
+        },
+        {
+          "start": 4000,
+          "end": 9999,
+          "usd_per_piece": "0.0368"
+        },
+        {
+          "start": 10000,
+          "end": -1,
+          "usd_per_piece": "0.0346"
+        }
+      ]
+    },
+    "C23138": {
+      "code": "C23138",
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "mpn": "0603WAF3300T5E",
+      "case": "0603",
+      "library": "base",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 2504639,
+      "stock_detail": 2504622,
+      "stock_screen": 2504622,
+      "leastNumber": 20,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:25:47-08:00",
+      "checked_detail_PT": "2026-12-17T19:22:58-08:00",
+      "checked_page_PT": "2026-12-17T19:23:04-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C23138",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 999,
+          "usd_per_piece": "0.0014"
+        },
+        {
+          "start": 1000,
+          "end": 4999,
+          "usd_per_piece": "0.0011"
+        },
+        {
+          "start": 5000,
+          "end": 9999,
+          "usd_per_piece": "0.0009"
+        },
+        {
+          "start": 10000,
+          "end": 49999,
+          "usd_per_piece": "0.0008"
+        },
+        {
+          "start": 50000,
+          "end": 50199,
+          "usd_per_piece": "0.0007"
+        },
+        {
+          "start": 50200,
+          "end": -1,
+          "usd_per_piece": "0.0007"
+        }
+      ]
+    },
+    "C3189972": {
+      "code": "C3189972",
+      "manufacturer": "Texas Instruments",
+      "mpn": "TPS62827ADMQR",
+      "case": "VSON-6(1.5x1.5)",
+      "library": "expand",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 4319,
+      "stock_detail": 4319,
+      "stock_screen": 4319,
+      "leastNumber": 2,
+      "leastPatchNumber": 2,
+      "lossNumber": 0,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:24:13-08:00",
+      "checked_detail_PT": "2026-12-17T19:17:34-08:00",
+      "checked_page_PT": "2026-12-17T19:17:38-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C3189972",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 9,
+          "usd_per_piece": "1.5901"
+        },
+        {
+          "start": 10,
+          "end": 29,
+          "usd_per_piece": "1.3362"
+        },
+        {
+          "start": 30,
+          "end": 99,
+          "usd_per_piece": "1.1962"
+        },
+        {
+          "start": 100,
+          "end": 499,
+          "usd_per_piece": "1.0384"
+        },
+        {
+          "start": 500,
+          "end": 999,
+          "usd_per_piece": "0.9684"
+        },
+        {
+          "start": 1000,
+          "end": -1,
+          "usd_per_piece": "0.9375"
+        }
+      ]
+    },
+    "C2045043": {
+      "code": "C2045043",
+      "manufacturer": "TDK",
+      "mpn": "TFM201610ALC-R47MTAA",
+      "case": "0806",
+      "library": "expand",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 18077,
+      "stock_detail": 18077,
+      "stock_screen": 18077,
+      "leastNumber": 5,
+      "leastPatchNumber": 5,
+      "lossNumber": 0,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:24:33-08:00",
+      "checked_detail_PT": "2026-12-17T19:20:26-08:00",
+      "checked_page_PT": "2026-12-17T19:20:28-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C2045043",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 49,
+          "usd_per_piece": "0.1558"
+        },
+        {
+          "start": 50,
+          "end": 149,
+          "usd_per_piece": "0.1298"
+        },
+        {
+          "start": 150,
+          "end": 499,
+          "usd_per_piece": "0.1167"
+        },
+        {
+          "start": 500,
+          "end": 2999,
+          "usd_per_piece": "0.107"
+        },
+        {
+          "start": 3000,
+          "end": 5999,
+          "usd_per_piece": "0.0961"
+        },
+        {
+          "start": 6000,
+          "end": -1,
+          "usd_per_piece": "0.0922"
+        }
+      ]
+    },
+    "C1779": {
+      "code": "C1779",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL21A475KAQNNNE",
+      "case": "0805",
+      "library": "base",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 1651150,
+      "stock_detail": 1651070,
+      "stock_screen": 1651070,
+      "leastNumber": 20,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:18:07-08:00",
+      "checked_detail_PT": "2026-12-17T19:20:39-08:00",
+      "checked_page_PT": "2026-12-17T19:20:45-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C1779",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 199,
+          "usd_per_piece": "0.0194"
+        },
+        {
+          "start": 200,
+          "end": 599,
+          "usd_per_piece": "0.0146"
+        },
+        {
+          "start": 600,
+          "end": 1999,
+          "usd_per_piece": "0.0125"
+        },
+        {
+          "start": 2000,
+          "end": 9999,
+          "usd_per_piece": "0.0109"
+        },
+        {
+          "start": 10000,
+          "end": 19999,
+          "usd_per_piece": "0.0103"
+        },
+        {
+          "start": 20000,
+          "end": -1,
+          "usd_per_piece": "0.0098"
+        }
+      ]
+    },
+    "C2651913": {
+      "code": "C2651913",
+      "manufacturer": "Texas Instruments",
+      "mpn": "SN74LVC2G66DCTR",
+      "case": "MSOP-8",
+      "library": "expand",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 638,
+      "stock_detail": 638,
+      "stock_screen": 638,
+      "leastNumber": 5,
+      "leastPatchNumber": 5,
+      "lossNumber": 2,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:25:49-08:00",
+      "checked_detail_PT": "2026-12-17T19:24:01-08:00",
+      "checked_page_PT": "2026-12-17T19:24:01-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C2651913",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 49,
+          "usd_per_piece": "0.3168"
+        },
+        {
+          "start": 50,
+          "end": 149,
+          "usd_per_piece": "0.2541"
+        },
+        {
+          "start": 150,
+          "end": 499,
+          "usd_per_piece": "0.2272"
+        },
+        {
+          "start": 500,
+          "end": 2999,
+          "usd_per_piece": "0.1939"
+        },
+        {
+          "start": 3000,
+          "end": 5999,
+          "usd_per_piece": "0.1789"
+        },
+        {
+          "start": 6000,
+          "end": -1,
+          "usd_per_piece": "0.1699"
+        }
+      ]
+    },
+    "C22984": {
+      "code": "C22984",
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "mpn": "0603WAF3002T5E",
+      "case": "0603",
+      "library": "base",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 2261645,
+      "stock_detail": 2261823,
+      "stock_screen": 2261645,
+      "leastNumber": 20,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:25:39-08:00",
+      "checked_detail_PT": "2026-12-17T19:22:51-08:00",
+      "checked_page_PT": "2026-12-17T19:22:56-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C22984",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 999,
+          "usd_per_piece": "0.0017"
+        },
+        {
+          "start": 1000,
+          "end": 4999,
+          "usd_per_piece": "0.0012"
+        },
+        {
+          "start": 5000,
+          "end": 9999,
+          "usd_per_piece": "0.001"
+        },
+        {
+          "start": 10000,
+          "end": 49999,
+          "usd_per_piece": "0.0009"
+        },
+        {
+          "start": 50000,
+          "end": 50199,
+          "usd_per_piece": "0.0008"
+        },
+        {
+          "start": 50200,
+          "end": -1,
+          "usd_per_piece": "0.0008"
+        }
+      ]
+    },
+    "C23058": {
+      "code": "C23058",
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "mpn": "0603WAF4532T5E",
+      "case": "0603",
+      "library": "expand",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 7307,
+      "stock_detail": 7307,
+      "stock_screen": 7307,
+      "leastNumber": 20,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:25:41-08:00",
+      "checked_detail_PT": "2026-12-17T19:22:54-08:00",
+      "checked_page_PT": "2026-12-17T19:22:58-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C23058",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 999,
+          "usd_per_piece": "0.0015"
+        },
+        {
+          "start": 1000,
+          "end": 4999,
+          "usd_per_piece": "0.0012"
+        },
+        {
+          "start": 5000,
+          "end": 9999,
+          "usd_per_piece": "0.001"
+        },
+        {
+          "start": 10000,
+          "end": 49999,
+          "usd_per_piece": "0.0009"
+        },
+        {
+          "start": 50000,
+          "end": 50199,
+          "usd_per_piece": "0.0008"
+        },
+        {
+          "start": 50200,
+          "end": -1,
+          "usd_per_piece": "0.0008"
+        }
+      ]
+    },
+    "C30615": {
+      "code": "C30615",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL10B122KB8NNNC",
+      "case": "0603",
+      "library": "expand",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 1288,
+      "stock_detail": 1288,
+      "stock_screen": 1288,
+      "leastNumber": 20,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:26:01-08:00",
+      "checked_detail_PT": "2026-12-17T19:24:12-08:00",
+      "checked_page_PT": "2026-12-17T19:24:15-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C30615",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 49,
+          "usd_per_piece": "0.0458"
+        },
+        {
+          "start": 50,
+          "end": 149,
+          "usd_per_piece": "0.0367"
+        },
+        {
+          "start": 150,
+          "end": 499,
+          "usd_per_piece": "0.0321"
+        },
+        {
+          "start": 500,
+          "end": 2499,
+          "usd_per_piece": "0.0287"
+        },
+        {
+          "start": 2500,
+          "end": 3999,
+          "usd_per_piece": "0.0259"
+        },
+        {
+          "start": 4000,
+          "end": -1,
+          "usd_per_piece": "0.0245"
+        }
+      ]
+    },
+    "C2864845": {
+      "code": "C2864845",
+      "manufacturer": "Texas Instruments",
+      "mpn": "TPS259474LRPWR",
+      "case": "VQFN-10-HR(2x2)",
+      "library": "expand",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 6735,
+      "stock_detail": 6735,
+      "stock_screen": 6735,
+      "leastNumber": 1,
+      "leastPatchNumber": 0,
+      "lossNumber": 0,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:24:10-08:00",
+      "checked_detail_PT": "2026-12-17T19:17:31-08:00",
+      "checked_page_PT": "2026-12-17T19:17:35-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C2864845",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 9,
+          "usd_per_piece": "1.4029"
+        },
+        {
+          "start": 10,
+          "end": 29,
+          "usd_per_piece": "1.1572"
+        },
+        {
+          "start": 30,
+          "end": 99,
+          "usd_per_piece": "1.0221"
+        },
+        {
+          "start": 100,
+          "end": 499,
+          "usd_per_piece": "0.8691"
+        },
+        {
+          "start": 500,
+          "end": 999,
+          "usd_per_piece": "0.8024"
+        },
+        {
+          "start": 1000,
+          "end": -1,
+          "usd_per_piece": "0.7715"
+        }
+      ]
+    },
+    "C70288": {
+      "code": "C70288",
+      "manufacturer": "Texas Instruments",
+      "mpn": "TPS3422EGDRYR",
+      "case": "USON-6(1x1.5)",
+      "library": "expand",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 7298,
+      "stock_detail": 7298,
+      "stock_screen": 7298,
+      "leastNumber": 1,
+      "leastPatchNumber": 0,
+      "lossNumber": 0,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:24:31-08:00",
+      "checked_detail_PT": "2026-12-17T19:20:24-08:00",
+      "checked_page_PT": "2026-12-17T19:20:24-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C70288",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 49,
+          "usd_per_piece": "0.4009"
+        },
+        {
+          "start": 50,
+          "end": 149,
+          "usd_per_piece": "0.3194"
+        },
+        {
+          "start": 150,
+          "end": 499,
+          "usd_per_piece": "0.2844"
+        },
+        {
+          "start": 500,
+          "end": 2499,
+          "usd_per_piece": "0.2408"
+        },
+        {
+          "start": 2500,
+          "end": 4999,
+          "usd_per_piece": "0.2214"
+        },
+        {
+          "start": 5000,
+          "end": -1,
+          "usd_per_piece": "0.2097"
+        }
+      ]
+    },
+    "C70285": {
+      "code": "C70285",
+      "manufacturer": "Texas Instruments",
+      "mpn": "SN74LVC1G74DCUR",
+      "case": "VSSOP-8",
+      "library": "expand",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 21965,
+      "stock_detail": 21965,
+      "stock_screen": 21965,
+      "leastNumber": 5,
+      "leastPatchNumber": 5,
+      "lossNumber": 0,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:24:20-08:00",
+      "checked_detail_PT": "2026-12-17T19:17:49-08:00",
+      "checked_page_PT": "2026-12-17T19:17:55-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C70285",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 9,
+          "usd_per_piece": "0.6038"
+        },
+        {
+          "start": 10,
+          "end": 29,
+          "usd_per_piece": "0.4915"
+        },
+        {
+          "start": 30,
+          "end": 99,
+          "usd_per_piece": "0.4427"
+        },
+        {
+          "start": 100,
+          "end": 499,
+          "usd_per_piece": "0.3825"
+        },
+        {
+          "start": 500,
+          "end": 999,
+          "usd_per_piece": "0.3239"
+        },
+        {
+          "start": 1000,
+          "end": -1,
+          "usd_per_piece": "0.3076"
+        }
+      ]
+    },
+    "C37361": {
+      "code": "C37361",
+      "manufacturer": "Texas Instruments",
+      "mpn": "SN74LVC2G14DCKR",
+      "case": "SC-70-6(SOT-363)",
+      "library": "expand",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 29708,
+      "stock_detail": 29708,
+      "stock_screen": 29708,
+      "leastNumber": 5,
+      "leastPatchNumber": 5,
+      "lossNumber": 4,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:24:18-08:00",
+      "checked_detail_PT": "2026-12-17T19:17:46-08:00",
+      "checked_page_PT": "2026-12-17T19:17:53-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C37361",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 49,
+          "usd_per_piece": "0.1883"
+        },
+        {
+          "start": 50,
+          "end": 149,
+          "usd_per_piece": "0.1468"
+        },
+        {
+          "start": 150,
+          "end": 499,
+          "usd_per_piece": "0.126"
+        },
+        {
+          "start": 500,
+          "end": 2999,
+          "usd_per_piece": "0.1106"
+        },
+        {
+          "start": 3000,
+          "end": 5999,
+          "usd_per_piece": "0.098"
+        },
+        {
+          "start": 6000,
+          "end": -1,
+          "usd_per_piece": "0.0918"
+        }
+      ]
+    },
+    "C352973": {
+      "code": "C352973",
+      "manufacturer": "Texas Instruments",
+      "mpn": "SN74LVC2G08DCTR",
+      "case": "SM-8",
+      "library": "expand",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 7026,
+      "stock_detail": 7026,
+      "stock_screen": 7026,
+      "leastNumber": 5,
+      "leastPatchNumber": 5,
+      "lossNumber": 0,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:24:22-08:00",
+      "checked_detail_PT": "2026-12-17T19:17:52-08:00",
+      "checked_page_PT": "2026-12-17T19:17:58-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C352973",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 49,
+          "usd_per_piece": "0.4002"
+        },
+        {
+          "start": 50,
+          "end": 149,
+          "usd_per_piece": "0.32"
+        },
+        {
+          "start": 150,
+          "end": 499,
+          "usd_per_piece": "0.2857"
+        },
+        {
+          "start": 500,
+          "end": 2999,
+          "usd_per_piece": "0.2427"
+        },
+        {
+          "start": 3000,
+          "end": 5999,
+          "usd_per_piece": "0.2237"
+        },
+        {
+          "start": 6000,
+          "end": -1,
+          "usd_per_piece": "0.2123"
+        }
+      ]
+    },
+    "C33002": {
+      "code": "C33002",
+      "manufacturer": "Texas Instruments",
+      "mpn": "TPS3700DDCR",
+      "case": "SOT-23-6",
+      "library": "expand",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 10365,
+      "stock_detail": 10365,
+      "stock_screen": 10365,
+      "leastNumber": 2,
+      "leastPatchNumber": 2,
+      "lossNumber": 0,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:24:36-08:00",
+      "checked_detail_PT": "2026-12-17T19:20:29-08:00",
+      "checked_page_PT": "2026-12-17T19:20:34-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C33002",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 9,
+          "usd_per_piece": "1.5087"
+        },
+        {
+          "start": 10,
+          "end": 29,
+          "usd_per_piece": "1.2646"
+        },
+        {
+          "start": 30,
+          "end": 99,
+          "usd_per_piece": "1.1295"
+        },
+        {
+          "start": 100,
+          "end": 499,
+          "usd_per_piece": "0.9782"
+        },
+        {
+          "start": 500,
+          "end": 999,
+          "usd_per_piece": "0.9114"
+        },
+        {
+          "start": 1000,
+          "end": -1,
+          "usd_per_piece": "0.8805"
+        }
+      ]
+    },
+    "C23103": {
+      "code": "C23103",
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "mpn": "0603WAF7152T5E",
+      "case": "0603",
+      "library": "expand",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 18919,
+      "stock_detail": 18919,
+      "stock_screen": 18919,
+      "leastNumber": 20,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:25:52-08:00",
+      "checked_detail_PT": "2026-12-17T19:24:04-08:00",
+      "checked_page_PT": "2026-12-17T19:24:05-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C23103",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 999,
+          "usd_per_piece": "0.0018"
+        },
+        {
+          "start": 1000,
+          "end": 4999,
+          "usd_per_piece": "0.0014"
+        },
+        {
+          "start": 5000,
+          "end": 9999,
+          "usd_per_piece": "0.0012"
+        },
+        {
+          "start": 10000,
+          "end": 49999,
+          "usd_per_piece": "0.0011"
+        },
+        {
+          "start": 50000,
+          "end": 50199,
+          "usd_per_piece": "0.0009"
+        },
+        {
+          "start": 50200,
+          "end": -1,
+          "usd_per_piece": "0.0009"
+        }
+      ]
+    },
+    "C23109": {
+      "code": "C23109",
+      "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "mpn": "0603WAF7872T5E",
+      "case": "0603",
+      "library": "expand",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 14102,
+      "stock_detail": 14102,
+      "stock_screen": 14102,
+      "leastNumber": 20,
+      "leastPatchNumber": 20,
+      "lossNumber": 10,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:25:54-08:00",
+      "checked_detail_PT": "2026-12-17T19:24:06-08:00",
+      "checked_page_PT": "2026-12-17T19:24:08-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C23109",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 999,
+          "usd_per_piece": "0.0019"
+        },
+        {
+          "start": 1000,
+          "end": 4999,
+          "usd_per_piece": "0.0014"
+        },
+        {
+          "start": 5000,
+          "end": 9999,
+          "usd_per_piece": "0.0012"
+        },
+        {
+          "start": 10000,
+          "end": 49999,
+          "usd_per_piece": "0.001"
+        },
+        {
+          "start": 50000,
+          "end": 50199,
+          "usd_per_piece": "0.0009"
+        },
+        {
+          "start": 50200,
+          "end": -1,
+          "usd_per_piece": "0.0009"
+        }
+      ]
+    },
+    "C2877557": {
+      "code": "C2877557",
+      "manufacturer": "Texas Instruments",
+      "mpn": "TMP302ADRLR",
+      "case": "SOT-563",
+      "library": "expand",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 37980,
+      "stock_detail": 37980,
+      "stock_screen": 37980,
+      "leastNumber": 5,
+      "leastPatchNumber": 5,
+      "lossNumber": 0,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:24:24-08:00",
+      "checked_detail_PT": "2026-12-17T19:17:54-08:00",
+      "checked_page_PT": "2026-12-17T19:18:01-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C2877557",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 49,
+          "usd_per_piece": "0.1093"
+        },
+        {
+          "start": 50,
+          "end": 149,
+          "usd_per_piece": "0.0946"
+        },
+        {
+          "start": 150,
+          "end": 499,
+          "usd_per_piece": "0.0884"
+        },
+        {
+          "start": 500,
+          "end": 2499,
+          "usd_per_piece": "0.0806"
+        },
+        {
+          "start": 2500,
+          "end": 3999,
+          "usd_per_piece": "0.0772"
+        },
+        {
+          "start": 4000,
+          "end": -1,
+          "usd_per_piece": "0.0751"
+        }
+      ]
+    },
+    "C43698": {
+      "code": "C43698",
+      "manufacturer": "Texas Instruments",
+      "mpn": "TPS3808G33DBVR",
+      "case": "SOT-23-6",
+      "library": "expand",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 10160,
+      "stock_detail": 10160,
+      "stock_screen": 10160,
+      "leastNumber": 5,
+      "leastPatchNumber": 5,
+      "lossNumber": 0,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:24:26-08:00",
+      "checked_detail_PT": "2026-12-17T19:17:57-08:00",
+      "checked_page_PT": "2026-12-17T19:18:03-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C43698",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 9,
+          "usd_per_piece": "0.7487"
+        },
+        {
+          "start": 10,
+          "end": 29,
+          "usd_per_piece": "0.6331"
+        },
+        {
+          "start": 30,
+          "end": 99,
+          "usd_per_piece": "0.5501"
+        },
+        {
+          "start": 100,
+          "end": 499,
+          "usd_per_piece": "0.4818"
+        },
+        {
+          "start": 500,
+          "end": 999,
+          "usd_per_piece": "0.4606"
+        },
+        {
+          "start": 1000,
+          "end": -1,
+          "usd_per_piece": "0.4476"
+        }
+      ]
+    },
+    "C3033018": {
+      "code": "C3033018",
+      "manufacturer": "Coilcraft",
+      "mpn": "XFL4020-152MEC",
+      "case": "SMD,4x4mm",
+      "library": "expand",
+      "product_type": 0,
+      "preferred": false,
+      "stock_search": 28077,
+      "stock_detail": 28077,
+      "stock_screen": 28077,
+      "leastNumber": 1,
+      "leastPatchNumber": 0,
+      "lossNumber": 0,
+      "minPurchaseNum": 1,
+      "specialComponentFee": 0.0,
+      "assemblyMode": "smtWeld",
+      "assemblyProcess": "SMT",
+      "page_process": "SMT Assembly",
+      "page_service": "Economic and Standard",
+      "checked_search_PT": "2026-12-17T19:25:45-08:00",
+      "checked_detail_PT": "2026-12-17T19:23:04-08:00",
+      "checked_page_PT": "2026-12-17T19:23:11-08:00",
+      "part_page": "https://jlcpcb.com/partdetail/C3033018",
+      "price_bands_usd": [
+        {
+          "start": 1,
+          "end": 9,
+          "usd_per_piece": "2.5324"
+        },
+        {
+          "start": 10,
+          "end": 29,
+          "usd_per_piece": "2.1662"
+        },
+        {
+          "start": 30,
+          "end": 99,
+          "usd_per_piece": "1.9367"
+        },
+        {
+          "start": 100,
+          "end": 499,
+          "usd_per_piece": "1.7024"
+        },
+        {
+          "start": 500,
+          "end": 999,
+          "usd_per_piece": "1.5966"
+        },
+        {
+          "start": 1000,
+          "end": -1,
+          "usd_per_piece": "1.551"
+        }
+      ]
+    }
+  }
+}

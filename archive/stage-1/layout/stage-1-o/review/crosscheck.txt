@@ -1,0 +1,18 @@
+1n invalid or no fresh grant 176 Counter({'00': 168, '11': 8}) valid 16
+A high, B low, U32.4 forced high: ['1n', 'U32', '1-', '0111', 'new', '0', '10', '11', '11', '11', '00', '11', '11', '11']
+test invalid or no fresh grant 176 Counter({'00': 176}) valid 16
+A high, B low, U32.4 forced high: ['test', 'U32', '1-', '01', 'new', '0', '10', '00', '00', '00', '00', '11', '00', '00']
+raw device pin overrides reproduced; not equivalent to an ARM-only fault
+shared ARM total 54 plating 8 both lost 0
+split ARM total 54 plating 8 both lost 0
+shared RUN_A total 112 plating 20 both lost 0
+split RUN_A total 112 plating 20 both lost 0
+shared RUN_B total 99 plating 16 both lost 2
+split RUN_B total 100 plating 16 both lost 0
+shared cut histories 752 Counter({'00': 748, '10': 2, '11': 2})
+replay 1 affected histories (no row if no reader detached) [('0', '10'), ('1', '11')]
+replay 2 affected histories (no row if no reader detached) [('0', '10'), ('1', '11')]
+split cut histories 760 Counter({'00': 760})
+replay 1 affected histories (no row if no reader detached) []
+replay 2 affected histories (no row if no reader detached) []
+hold: joint, receiver, shared-source and timing faults remain

@@ -1,0 +1,5 @@
+board screening only. archive: bom/component-screen-01/thermal/findings.md and cart-sourcing-3Mx2PIte/thermal/ (historical-jlc.csv dated 2026-12-17 pt). no live stock check. use discrete pulls: the paired array showed no stock and shares package faults. count the dedicated output pull here only. expose five alarms, TS/MR and both pouch clearances to the pad lane.
+
+hold pouch. the example 10 kΩ 3450 K sensor gives 173.30–205.43 mV at 45 °C versus 125 mV maximum hot entry; cold entry also not guaranteed at 0 °C. no simple series or shunt fix. keep TS/MR supplemental; verify open clamp, short/factory mode, restart and actual pack limits. no dummy resistor.
+
+second external sensor is a missing prerequisite, not assumed fitted. comparator archive showed no stock. require independent coupling or bond-loss detection, full tolerance and lag margins, valid startup, broken-wire response and off-rail behavior. charge and output lanes must enforce applicable vetoes without firmware and retain faults through sensor recovery. thresholds are not approved limits.

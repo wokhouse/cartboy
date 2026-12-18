@@ -1,0 +1,18 @@
+1o U1.16 144 post-use next draw Counter({'00': 134, '11': 10})
+test U1.16 144 post-use next draw Counter({'00': 144})
+test U1.27 144 post-use next draw Counter({'00': 144})
+test both low 144 post-use next draw Counter({'00': 134, '11': 10})
+phase tests 36 next draw by state Counter({('active', '00'): 12, ('spent', '00'): 12, ('unused', '00'): 8, ('unused', '11'): 4}) healthy recovery Counter({'11': 36})
+unbiased arm inputs Counter({'ARM_A': 9, 'ARM_B': 2}) out of 62 arm cuts
+ARM_A barrel 48.6000 49.5000 R61.1 TP31.1 U1.16 / U20.13
+ARM_A barrel 51.2000 48.3000 R61.1 TP31.1 U1.16 / U20.13
+ARM_A strip L0 39.3500 49.9000 R61.1 U1.16 / TP31.1 U20.13
+ARM_A strip L0 42.7000 49.6000 R61.1 TP31.1 U1.16 / U20.13
+ARM_A strip L0 45.7000 49.4000 R61.1 TP31.1 U1.16 / U20.13
+ARM_A strip L3 49.2000 48.9000 R61.1 TP31.1 U1.16 / U20.13
+ARM_A strip L3 50.5000 48.3000 R61.1 TP31.1 U1.16 / U20.13
+ARM_A strip L0 51.7500 48.7500 R61.1 TP31.1 U1.16 / U20.13
+ARM_A strip L0 52.0200 48.9000 R61.1 TP31.1 U1.16 / U20.13
+ARM_B strip L0 61.4320 57.2320 R30.1 TP18.1 U1.27 / U23.13
+ARM_B strip L0 61.4500 57.2500 R30.1 TP18.1 U1.27 / U23.13
+REJECT: a break can leave an arm input without a defined voltage

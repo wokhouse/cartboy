@@ -1,0 +1,57 @@
+{
+  "key": "C20917",
+  "timestamp": "2026-12-18T12:48:15-08:00",
+  "status": 200,
+  "success": null,
+  "code": 200,
+  "message": null,
+  "total": 1,
+  "rows": [
+    {
+      "componentCode": "C20917",
+      "componentModelEn": "AO3400A",
+      "componentBrandEn": "Alpha & Omega Semicon",
+      "componentSpecificationEn": "SOT-23",
+      "componentProductType": 0,
+      "componentLibraryType": "base",
+      "componentPrices": [
+        {
+          "startNumber": 1,
+          "endNumber": 49,
+          "productPrice": 0.078
+        },
+        {
+          "startNumber": 50,
+          "endNumber": 149,
+          "productPrice": 0.0617
+        },
+        {
+          "startNumber": 150,
+          "endNumber": 499,
+          "productPrice": 0.0533
+        },
+        {
+          "startNumber": 500,
+          "endNumber": 2999,
+          "productPrice": 0.0463
+        },
+        {
+          "startNumber": 3000,
+          "endNumber": 5999,
+          "productPrice": 0.0438
+        },
+        {
+          "startNumber": 6000,
+          "endNumber": -1,
+          "productPrice": 0.0422
+        }
+      ],
+      "preferredComponentFlag": false,
+      "stockCount": 1318143,
+      "lossNumber": 4,
+      "leastPatchNumber": 5,
+      "minPurchaseNum": 1,
+      "componentNameEn": null
+    }
+  ]
+}

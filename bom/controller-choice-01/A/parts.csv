@@ -1,0 +1,8 @@
+block,part,qty,jlc,usd_each,package,status,source
+control,CSU32M11-SOP16,1,C914983,0.3272,SOP16-2,Extended SMT snapshot 2026-12-18 19:22:33 UTC,bom/commercial-510-01/factory/C914983.detail.json
+local bypass,CL05B104KO5NNNC,1,C1525,0.0021,0402,100 nF provisional snapshot 2026-12-17 22:57:21 PT,bom/stage-1-r1/assembly-stock.json
+additional supply filtering,?,?,?,?,?,gap mandate unknown,C914983 manual M11 application unconfirmed
+clock support,?,?,?,?,?,gap serial timing margin unknown,product-decisions.md h
+reset and boot bias,?,?,?,?,?,gap safe defaults unverified,C914983 manual M11 application unconfirmed
+programming isolation,?,?,?,?,?,gap pad sharing and recovery unknown,product-decisions.md next component decision
+GPIO or serial expansion,?,?,?,?,?,gap conditional on pin and timing fit,product-decisions.md f-h

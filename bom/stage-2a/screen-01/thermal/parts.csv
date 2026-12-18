@@ -1,0 +1,13 @@
+role,mpn,jlc,qty,package,status,reason,source
+port and charger windows,TMP390A2DRLR,C5219772,2,SOT-563,candidate,local hot and cold switch per area,thermal/findings.md [2]
+hot program,0603WAF2151T5E,C22901,2,0603,candidate,2.15 kΩ 1% per window selects nominal 40 °C,thermal/findings.md [2]
+cold program,0603WAF1872T5E,C22893,2,0603,candidate,18.7 kΩ 1% per window selects nominal 5 °C not 10,thermal/findings.md [2]
+output area trip,TMP302ADRLR,C2877557,1,SOT-563,candidate,ground straps select nominal 50 °C with 5 °C hysteresis,thermal/findings.md [3]
+board sensor bypass,CL05B104KO5NNNC,C1525,3,0402,candidate,100 nF local per sensor,historical-jlc.csv C32 C40 C28
+board alarm pulls,0603WAF1002T5E,C25804,5,0603,candidate,10 kΩ each for four separate window indications and dedicated output alarm,historical-jlc.csv R35 R36 R55 R56 R25
+pack NTC,?,?,1,pack integral,external,three-wire pack sensor to BQ25185DLHR TS/MR pin 6 with internal bias only pending pack curve,thermal/findings.md [1][15]
+independent pouch contact,?,?,1,?,external,separate bonded NTC missing from three-wire interface,thermal/findings.md alternative 6
+pouch window,TLV7032DDFR,C2871498,1,TSOT-23-8,hold,dual push-pull comparator for hot and cold clearance without MCU or TS bias loading,thermal/findings.md [20] and C2871498.md
+pouch window bypass,CL05B104KO5NNNC,C1525,1,0402,hold,100 nF local comparator supply bypass,thermal/findings.md alternative 6
+pouch NTC bias,?,?,1,?,hold,separate sensor divider requires curve and self-heating budget,thermal/findings.md alternative 6
+pouch window ladder,?,?,3,?,hold,two ratiometric trip references pending pack limits and error budget,thermal/findings.md alternative 6

@@ -1,0 +1,5 @@
+1l experimental alternative, not qualified for assembly. Datum: mm, front, +y down.
+Control 1k SHA256SUMS 5b77cf4a8817d01c5827bc0065bd78e5b431c8b929016bef23829ab6b08914dc.
+Only U2.1..20, U3.1..10: increase the short side from 0.20 to 0.25, fixed centers, retain length. Target +0.020 mask clearance per edge on these only. Keep every stencil opening unchanged.
+F.Cu and F.Mask change windows: U2 x=9.25..13.95 y=40.85..45.35 and U3 x=14.8..17.2 y=11.55..14.45. F.Silk: x=37..67 y=72..76 for revision; U2/U3 windows only for pin 1 cues. No change on remaining films or either drill set. Outside symmetric difference <1e-7 mm^2 per layer.
+No moves or substitutions. No change to copper classes, unconnected pins, vias, nets, process test faults, omissions or power permissions. Local F.Cu track changes only for U2. Maintain >=0.15 mm board different-net gap and >=0.10 mm mask web; inspect >=0.09 mm opening to neighbor traces. Zero DRC errors, warnings, exclusions and ignored classes.

@@ -1,0 +1,32 @@
+identical board.json 9c2bcfed0a25008bc4f94fff22ba7a0dabe59ada1ac20f4007fdd82ae57fd00f
+identical routes.json 4f8ba4b58aec74ab46c58ac375967635b2be336ba60bf1eee804d580d0391808
+identical envelopes.json 60e4f0098e136feb4b448d8cba7686387f1e41c2700f0722db49c352b47d4ebe
+identical review/terminals.csv 5903d82e2d9ab25df91ffc080b9fab2520b8b16ff114f2c55aec1ca92e27bcc7
+identical review/bench-cpl.csv eb50214a264448f18ca703b9101a4e209ce01baffd001d8f6d3c83b31f163bbb
+identical review/bench-bom.csv 61f566743602f4b711b910c739a6a1ede62a0bddbdf5f42a32a1e995a3474175
+identical review/omit.csv d9fac2e02d9f7e489ffa6b4c2507f9c52e0f276142727a408c73714ba13ae049
+identical review/probes.csv acb3272003420474dcc30bc601cc56684c7cbad0d882c955fad2e515a78140f3
+identical review/logic.csv a7698a2c7394cba7bf7d3041e641aa44a2f3e8710c092f50df4eb70846039ed0
+identical review/veto.csv bcf21e2cbafe6f6a4e047ecc36e541941a39fe756f988810d3af0d44f32d3b23
+identical review/release.csv 1400ab56511ddba10b6842fad4469b2ff52e4ba4c8e3db60e8573a5b9edfc6ba
+identical review/release-faults.csv 0ab73a5bb2c2cc59ff912454d7a5e6649c3cd3d2e71cd3f79307c7311950e2c0
+identical review/before-after.csv 8d3956eaf8a27066c3395ce85a32abc2d9019f889a4329d58175bedd611c2cb9
+identical review/charge-control.csv 7bc39c0c1232f53d4e24685b7490de371ccc0c326e9610bb7e3976b7b3edf55e
+identical review/charge-blind.csv d8000e68cab00f6cee04072f9a9971c37bf72d2402646d30a9399c187e9d08ea
+identical review/charge-faults.csv 7e33db306019024eb83a9b9ef21ac963b8c6b84bd23ea4ac66a5f229fecc831b
+identical review/thermal-pair.csv b406d89dd713526fd9ba00fd554ebcf05cf6ecc8cda053013ef9929d6ca5c3f9
+identical review/copper.json 8a61beb802828bb1141781bb0ba5fbb4e2ea7a08a6bfa50c3deaf56f209358b7
+identical review/readback.json 302eed27195d759843f42ec494d470d8d1b28ebfcb33b9fca789da880517fedc
+6814 native records identical; 268 lookup warnings match excluding IDs and order
+cart-B_Cu.gbl 1277 0 0
+cart-B_Mask.gbs 7 0 0
+cart-Edge_Cuts.gm1 6 0 0
+cart-F_Cu.gtl 4174 0 0
+cart-F_Mask.gts 637 0 0
+cart-F_Silkscreen.gto 1316 0 0
+cart-In1_Cu.g1 447 0 0
+cart-In2_Cu.g2 447 0 0
+cart-NPTH.drl 3 0 0
+cart-PTH.drl 446 0 0
+cart-f_paste.gtp 583 0 0
+decoded films and drill primitives match
