@@ -1,0 +1,10 @@
+ref,mpn,maker_pdf,sha256,scope
+U11,SN74HCS02DYYR,https://www.ti.com/lit/ds/symlink/sn74hcs02.pdf,e4ac5e76460cea7e421f30bcda9301ed09f1dc6d2ba240243ad4904df1e553d3,"SCLS776D pp3–5, 9–10; DYY pin assignments and NOR truth table. Does not list this suffix in its order addendum."
+U11,SN74HCS02DYYR,https://www.ti.com/lit/ds/symlink/sn74hc02.pdf,56000f899e5a5b71c5685e7271a594250a3d6704223c7a0ef464b97d7f0872d1,"SCLS076G PDF p18 order addendum 5 Dec 2026, pp24–25 DYY0014A 4224643/D. Order and mechanical evidence only; not the HC electrical table."
+U8,SN74HCS74DYYR,https://www.ti.com/lit/ds/symlink/sn74hcs74.pdf,eac261a31ca71eed79dd051ed66a03bbd5d837f88087023fd864a3599cfa95fa,"SCLS782D pp3, 5–6, 10; 1D, 2CLK, complementary Q, setup and asynchronous clears"
+U9,SN74LVC1G123DCUR,https://www.ti.com/lit/ds/symlink/sn74lvc1g123.pdf,7248ef0ff62af4d2da172bb2900f0f1f136a6ae90109a6485228e01269fa1c1d,"SCES586E pp3–7, 12–13; CLR pulse and trigger, retriggering and RC limitations"
+U10,LM339LVDYYR,https://www.ti.com/lit/ds/symlink/lm339lv.pdf,5c9acdfda744a95c4a0a8b08b8cfd28d4571c52e6a0139b350df4296cbf54876,"SNOSDA4D pp5–6,12–13,19–22; LM339LV inputs, open drains, DC limits and typical response"
+U7,TPS22965DSGR,https://www.ti.com/lit/ds/symlink/tps22965.pdf,3300eef743d7871f96c752227ae8f958006a902123ce2df351cf0772ec95a7e1,SLVSBJ0F pp4–8; ON threshold and conditional switching data
+U1,TPS62827ADMQR,https://www.ti.com/lit/ds/symlink/tps62827a.pdf,8a309f2a40486a380242d3f178eb4bda3ef4dca3deca647fa82f763d14866f63,"SLVSEF9I pp3–5; EN pin limits, not minimum detectable pulse"
+RN5,TC164-FR-0710KL,https://datasheet.octopart.com/TC164-FR-0710KL-Yageo-datasheet-182189746.pdf,7c4f223f6abae82a53ff40afd593f3fc89729fc828a05722c5eb664d919487fd,"YC/TC v9, p6 Fig 11 pin pairs checked visually; p8 tolerance"
+Q2,AO3400A,https://www.aosmd.com/sites/default/files/res/datasheets/AO3400A.pdf,9c60d0b6c1ddc7609a4b788a91181468d8ffe6c3e9ba425c3d8ffc5ba88c5033,p1 SOT23 top and bottom views; p2 bias limits
