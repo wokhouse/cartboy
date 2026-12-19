@@ -80,7 +80,7 @@ class Fixture:
         self.hw = Board(self.pins)
         self.elapsed = False
 
-    def solve(self, t, q, gate, extra):
+    def circuit(self, t, q, gate, extra=""):
         h = self.hw
         deck = self.b.deck(t, q, gate, (*h.q, not self.elapsed))
         assert deck.count(self.b.NET) == 1 and deck.count("\n.op\n") == 1
@@ -89,7 +89,10 @@ class Fixture:
                 "minimum-04 /", "rearm-01 /", 1
             )
             extra += f"\n.param latched={int(h.logic[self.pins['U11.6']])}\n" + NOR
-        self.sp.run(deck.replace("\n.op\n", "\n" + extra + "\n.op\n"))
+        return deck.replace("\n.op\n", "\n" + extra + "\n.op\n")
+
+    def solve(self, t, q, gate, extra):
+        self.sp.run(self.circuit(t, q, gate, extra))
 
     def v(self, node):
         return self.sp.vector(node)[0]
