@@ -1,0 +1,83 @@
+(footprint
+	"Probe"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Minimum-03 | REVIEW ONLY | no stencil, trial copper | Probe")
+	(property
+		"Reference"
+		"REF**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "f4c4ae80-c86e-4b9c-a428-f67e407dc354")
+		(effects
+			(font
+				(size 0.31 0.31)
+				(thickness 0.0465)
+			)
+		)
+	)
+	(property
+		"Value"
+		"Probe"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3dead874-4942-4727-a90a-d8c151fed4ab")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property
+		"Datasheet"
+		""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "62af17c3-da07-4939-b8a0-b60b391f3a7a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property
+		"Description"
+		""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4a74ff5b-ec2f-4273-8846-efac742a95fb")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.83 -0.83)
+		(end 0.83 0.83)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "fdfb9620-8351-45ff-b10e-8439633640b6")
+	)
+	(pad
+		"1"
+		smd
+		circle
+		(at 0 0)
+		(size 1.15 1.15)
+		(layers "F.Cu" "F.Mask")
+		(uuid "7bb79952-4789-45d1-935a-03020cb975cb")
+	)
+	(embedded_fonts no)
+)

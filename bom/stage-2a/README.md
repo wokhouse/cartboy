@@ -1,6 +1,28 @@
-# board 2a · pre-CAD
+# board 2a · minimum-function study
 
-[Latest review](prepcb-03/README.md) · [design specification](prepcb-01/DESIGN_SPEC.md) · [inventory](prepcb-01/bom.csv) · [workbook](prepcb-01/bom.xlsx) · [acceptance](acceptance-01/README.md)
+**route 02 · review only** · [board map](../../layout/stage-2a/route-02/map.png) · [editable project](../../layout/stage-2a/route-02/Minimum.kicad_pro) · [schematic](../../layout/stage-2a/route-02/Minimum.pdf) · [checks and limits](../../layout/stage-2a/route-02/README.md)
+
+[minimum-03](minimum-03/DESIGN_SPEC.md) uses the existing controller to detect usb power or a signal on either configuration pin. the simulation stops a draw before it permits charging. the 44-part board has no cover switch. it cannot identify every unpowered cable or stop a stalled controller independently. keep the battery and heater disconnected.
+
+[parts](minimum-03/parts.csv) · [workbook](minimum-03/non-passive-bom.xlsx) · [connections](minimum-03/terminals.csv) · [simulation trace](minimum-03/trace.csv)
+
+## earlier studies
+
+**route 01** · [open the KiCad project](../../layout/stage-2a/route-01/Minimum.kicad_pro) · [component and copper views](../../layout/stage-2a/route-01/view.png) · [routing results and safety failures](../../layout/stage-2a/route-01/README.md)
+
+the four-layer route connects the same 45 parts. the load and charging paths still lack independent shutdown. review only. do not order, build or power it.
+
+**placement baseline 01** · [open the KiCad project](../../layout/stage-2a/baseline-01/Minimum.kicad_pro) · [3d view and part map](../../layout/stage-2a/baseline-01/preview.png) · [schematic](../../layout/stage-2a/baseline-01/Minimum.pdf) · [checks and limits](../../layout/stage-2a/baseline-01/README.md)
+
+all 45 parts from `minimum-02` fit on one face of a 36 × 40 mm trial board. the board has no traces. do not order, build or power it.
+
+**functional checkpoint · minimum-02** · [design](minimum-02/DESIGN_SPEC.md) · [overview](minimum-02/overview.svg) · [parts](minimum-02/parts.csv) · [workbook](minimum-02/non-passive-bom.xlsx) · [simulation](minimum-02/results.json)
+
+the simulation covers phases 1–4. replay it from the project root with `bash bom/stage-2a/minimum-02/verify.sh`. the separate placement study does not change the model or close the safety review.
+
+## earlier pre-schematic handoff
+
+[earlier review](prepcb-03/README.md) · [design specification](prepcb-01/DESIGN_SPEC.md) · [inventory](prepcb-01/bom.csv) · [workbook](prepcb-01/bom.xlsx) · [acceptance](acceptance-01/README.md)
 
 ## Original selection draft · superseded
 

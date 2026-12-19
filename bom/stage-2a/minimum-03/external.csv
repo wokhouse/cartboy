@@ -1,0 +1,6 @@
+item,quantity,selection,scope,interface,price
+cell set,1,LPHD7430085,"2 Ah reference; protected 1S; detachable 22 AWG leads, NTC and 436450300 mate counted here once; check crimp and key",J2 POS / NTC / NEG,excluded
+socket set,1,ModMaker MM510 V2 Squonker ref 624,"16 mm panel body, insulated retention, nut, washer, two leads; use inert resistor in model",P+ / P-,excluded
+dry manifold,1 set,prototype concept,"sealed pressure takeoff, liquid isolator, restrictor, vent and sensor gasket; dry pressure transfer is an input",U4 upper pressure / lower reference,excluded
+external source,fixture,controlled 5 V Type-C,one advertised 1.5 A or 3 A orientation; no data or PD,J1,excluded
+programming,fixture,WCH-LinkE,isolated target-powered link; no programmer supply or game board in model,TP01–07,excluded

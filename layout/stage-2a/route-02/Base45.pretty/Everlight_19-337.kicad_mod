@@ -1,0 +1,167 @@
+(footprint
+	"Everlight_19-337"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Minimum-03 | REVIEW ONLY | no stencil, trial copper | Everlight_19-337")
+	(property
+		"Reference"
+		"REF**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "13a9d9d0-90c1-45b2-a793-a9a8dc9e3b64")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.06)
+			)
+		)
+	)
+	(property
+		"Value"
+		"Everlight_19-337"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f7ca43d4-fc27-4867-9a5c-3cd9e455ace5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property
+		"Datasheet"
+		""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "221c7bed-e8c0-41f0-9595-7b436282f99e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property
+		"Description"
+		""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c99d6135-dbe0-4b51-9f3d-48c0e3ee08d0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd exclude_from_pos_files)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.35 -1.18)
+		(end 1.35 1.18)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "ce409bb2-035d-4fe4-935f-5d3fe6f82714")
+	)
+	(fp_line
+		(start -0.8 -0.42)
+		(end -0.42 -0.8)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "ca1a88e3-6a97-4a77-81f1-ada677122f5f")
+	)
+	(fp_rect
+		(start -0.8 -0.8)
+		(end 0.8 0.8)
+		(stroke
+			(width 0.08)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "728df1ca-9f75-4b8e-bf90-1da2e01d6c40")
+	)
+	(pad
+		"1"
+		smd
+		rect
+		(at -0.675 -0.725)
+		(size 0.55 0.4)
+		(layers "F.Cu" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "845b7b8b-5bac-495e-9ab0-7f04cbb19bf6")
+	)
+	(pad
+		"2"
+		smd
+		rect
+		(at -0.75 0)
+		(size 0.7 0.5)
+		(layers "F.Cu" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "2900d2e9-7546-4fe3-9139-d461d150db61")
+	)
+	(pad
+		"3"
+		smd
+		rect
+		(at -0.675 0.725)
+		(size 0.55 0.4)
+		(layers "F.Cu" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "0677363a-bd93-4424-9c9d-98b387b348ec")
+	)
+	(pad
+		"4"
+		smd
+		rect
+		(at 0.675 -0.725)
+		(size 0.55 0.4)
+		(layers "F.Cu" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "520e3922-490c-4551-8807-43eed369b995")
+	)
+	(pad
+		"5"
+		smd
+		rect
+		(at 0.75 0)
+		(size 0.7 0.5)
+		(layers "F.Cu" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "fc9b1413-c508-413d-b494-1aab5ea1706d")
+	)
+	(pad
+		"6"
+		smd
+		rect
+		(at 0.675 0.725)
+		(size 0.55 0.4)
+		(layers "F.Cu" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "d3b9cda7-edcd-4e4c-99d2-f559d788d58f")
+	)
+	(embedded_fonts no)
+	(model
+		"${KIPRJMOD}/Shapes/Everlight_19-337.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
