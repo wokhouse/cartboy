@@ -38,8 +38,18 @@ def control_module():
     return module
 
 
+# Two isolated decoders. The 05b reader must reject the new timer; never
+# relax identification to a family prefix or modify the pinned helper.
+prior_decoder = control_module()
 control = control_module()
-export = control.export
+control.PARTS = {**control.PARTS, "U9": "CD74HC221M96", "U17": "LM339LVDYYR"}
+
+
+def export(directory):
+    decoder = prior_decoder if directory.resolve() == PRIOR else control
+    return decoder.export(directory)
+
+
 NATIVE = {"P+": "P1", "P-": "P2"}
 CHANGES = {
     "U9.1": ["seen", "0"],
