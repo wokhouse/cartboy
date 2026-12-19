@@ -1,6 +1,29 @@
-# gameyboy-cart · stage 2a · route 03c
+# gameyboy-cart · stage 2a · rearm-01 schematic / route 03c board
 
-**decision: hold. do not order, build or power this revision.** the disconnected study reached the release decision, not a validated prototype. no physical testing occurred. this page supersedes the milestone text in `README.md`. that file remains pinned by three historical design checks.
+**hold. no build, order or power.** the [new schematic](schematic/stage-2a/rearm-01/Minimum.pdf) records an enable loss and keeps the output switch off on retry. the [existing board](layout/stage-2a/route-03/Minimum.kicad_pcb) predates the change. there is no new layout. this page supersedes the root `README.md`, which is pinned by older checks.
+
+[rearm-01 decision and open faults](schematic/stage-2a/rearm-01/README.md) · [editable KiCad sheet](schematic/stage-2a/rearm-01/Minimum.kicad_pro) · [67-site inventory](schematic/stage-2a/rearm-01/parts.csv) · [workbook](schematic/stage-2a/rearm-01/non-passive-bom.xlsx) · [matched events](schematic/stage-2a/rearm-01/events.csv)
+
+## early restart · circuit changed, release still refused
+
+| settled inert-load model | existing 03c | rearm-01 |
+|---|---:|---:|
+| accepted draw | 2.0734 V | 2.0734 V |
+| enable drops, pressure held | 0 V | 0 V |
+| enable returns before expiry, still held | 2.0734 V | 0 V |
+| release, new pressure, fresh enable | 2.0734 V | 2.0734 V |
+
+`U11` and `C22` add two sites and $0.22582 per board in the five-board pooled model. the new sheet has 294 numbered terminals and 75 electrical groups. no existing copper or manufacturing files were modified. the prior routing checks apply only to 03c.
+
+**the limit is what the circuit can see.** if only the regulator input sees the drop, the same model restarts. the [pulse study](schematic/stage-2a/rearm-01/pulses.csv) is not a guaranteed detection limit. [all five requirements](schematic/stage-2a/rearm-01/outcomes.json) stay on hold. next: qualify supply and output loss detection, including partial resets. independent charge interruption, temperature limits and a healthy depleted-pack start must work together before another layout.
+
+```sh
+bash schematic/stage-2a/rearm-01/verify.sh
+```
+
+this runs the new sheet checks and 17 tests, including the original failure as a control. a successful regression includes the failed release decision. the commands and figures below refer to **03c**.
+
+## last routed board · 03c
 
 [open the KiCad project](layout/stage-2a/route-03/Minimum.kicad_pro) · [schematic PDF](layout/stage-2a/route-03/Minimum.pdf) · [part index](layout/stage-2a/route-03/parts.png) · [electrical design](bom/stage-2a/minimum-04/DESIGN_SPEC.md) · [review and decision](study/stage-2a/validation/review.md)
 
@@ -20,7 +43,7 @@
 | 11 · prototype preparation | [independent desk review](study/stage-2a/validation/review.md), [fixture matrix](study/stage-2a/validation/fixture.csv) and [blank measurement log](study/stage-2a/validation/blank-log.csv) | manufacturing files withheld. paste and assembly placement are deliberately absent |
 | 12 · validation | [disconnected regression results](study/stage-2a/validation/observations.json) | no powered simulator, cell, cartridge or physical fixture testing. separate approval required |
 
-## decision that changes the next revision
+## original 03c finding · superseded for the schematic above
 
 **remove the ability to restart within the original timer window.** after an accepted draw, the model drops from 2.0734 V to zero when enable falls, then returns to 2.0734 V if enable rises again before timer expiry. pressure never released. require a latched stop and fresh idle authorization, not just a lower command. separately, a simulated short on the charger enable still allows about 441 mA of charge when disabled. the [five hold cases](study/stage-2a/validation/README.md) need circuit or interface changes, not more routing alone.
 

@@ -1,5 +1,7 @@
 # board 2a · prototype review
 
+**rearm-01 · schematic only, on hold.** [new sheet](../../schematic/stage-2a/rearm-01/Minimum.pdf) · [decision and replay](../../schematic/stage-2a/rearm-01/README.md) · [67 placements](../../schematic/stage-2a/rearm-01/parts.csv) · [workbook](../../schematic/stage-2a/rearm-01/non-passive-bom.xlsx) · [pooled cost](../../schematic/stage-2a/rearm-01/pricing.csv). the two new components are not on 03c. do not mix this list with that board.
+
 **route 03c · on hold** · [current milestone](../../MILESTONE.md) · [board map](../../layout/stage-2a/route-03/map.png) · [editable project](../../layout/stage-2a/route-03/Minimum.kicad_pro) · [schematic](../../layout/stage-2a/route-03/Minimum.pdf)
 
 [minimum-04](minimum-04/DESIGN_SPEC.md) adds the independent series switch and the JST AUH interface. [parts](minimum-04/parts.csv) · [workbook](minimum-04/non-passive-bom.xlsx) · [assembly and cost review](../../study/stage-2a/assessment/README.md) · [release blockers](../../study/stage-2a/validation/README.md). do not buy, build or power. keep the cell and heater disconnected.
