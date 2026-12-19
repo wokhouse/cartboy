@@ -94,6 +94,8 @@ class Rig:
         grant=False,
         prime=False,
         ntc=10000,
+        adapter_ua=38,
+        contact=0.0,
         proof_hold=None,
         blank_hold=None,
         aged=False,
@@ -104,6 +106,19 @@ class Rig:
         # unused, positive Q: its complement drives the armed net.
         deck = b.deck(t, q, gate, (*h.q, h.window))
         deck = sub(deck, b.NET, self.net)
+        if not 36.5 <= adapter_ua <= 39.5 or not (
+            math.isfinite(contact) and contact >= 0
+        ):
+            raise ValueError("outside sensitivity range")
+        if contact:
+            if fault == "wire":
+                raise ValueError("conflicting contact models")
+            deck = sub(deck, "Rloop lead tip .020", f"Rloop lead tip {0.020 + contact}")
+        deck = sub(
+            deck,
+            "Bts g ts i={v(bus,g)>=4.6 ? 38u : 0}",
+            "Bts g ts i={v(bus,g)>=4.6 ? " + str(adapter_ua) + "u : 0}",
+        )
         # The event solver sets both Q states; check the asynchronous pins
         # after settling. Pulse masking has already been evaluated by Board.
         for a, z in [
@@ -232,6 +247,7 @@ class Rig:
         brief=False,
         carry=False,
         within=False,
+        contact=0.0,
         aged=False,
         miss_low=False,
     ):
@@ -314,6 +330,7 @@ class Rig:
                 fault=fault,
                 proof_hold=hold,
                 blank_hold=blank,
+                contact=contact,
                 aged=aged,
                 miss_low=miss_low,
             )

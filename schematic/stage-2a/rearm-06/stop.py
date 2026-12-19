@@ -60,6 +60,8 @@ class Board:
         high_current=False,
         aged=False,
         close=False,
+        expire_main_only=False,
+        miss=(),
     ):
         """Drive faults replace the pin, not storage. Drains can only sink."""
         p = self.p
@@ -76,14 +78,21 @@ class Board:
         veto = {"cc1": "U10.2", "cc2": "U10.1", "usb": "U10.14"}
         if port and port not in veto:
             raise ValueError(port)
-        if expire:
+        # Alternative order: end the main pulse with the aperture still live.
+        if expire and expire_main_only:
+            raise ValueError("duplicate expiry")
+        if not set(miss) <= {"U8.4", "U16.1", "U9.11", "U15.13"}:
+            raise ValueError("not a clear receiver")
+        if expire or expire_main_only:
             self.window = False
         if close or expire:
             self.early = False
         v = {"/0": False, "/v33": True, p["U4.2"]: bool(gate), p["U3.17"]: bool(want)}
 
         def at(pin):
-            return v[p[pin]]
+            # Failure to capture a low at this receiver only, not a high
+            # driven back into the net or a second clock at its source.
+            return pin in miss or v[p[pin]]
 
         def output(pin, bit):
             v[p[pin]] = bool(forced.get(pin, bit))

@@ -161,6 +161,7 @@ def transient(step_us):
         ("ok", "PWL(0 0 .25m 0 1.25m 1.4 1.31m 1.45)"),
         ("lag", "PWL(0 0 .75m 0 1.75m 1.4 1.81m 1.45)"),
         ("none", "0"),
+        ("early", "PWL(0 0 .25m 0 1m 1.45 1.001m 0 4.1m 0 4.101m 1.45)"),
         ("gap", "PWL(0 1.45 8m 1.45 8.001m 0 9.1m 0 9.101m 1.45)"),
     ]:
         deck.extend(
@@ -204,6 +205,8 @@ def transient(step_us):
         "delayed_min_mV": 1e3 * min(sp.vector("ylag")),
         "open_1ms_mV": 1e3 * sample("ynone", 1),
         "open_5ms_mV": 1e3 * sample("ynone", 5),
+        "return_2ms_mV": 1e3 * sample("yearly", 2),
+        "return_4ms_mV": 1e3 * sample("yearly", 4),
         "lost_9ms_mV": 1e3 * sample("ygap", 9),
         "lost_10ms_mV": 1e3 * sample("ygap", 10),
         "ts_open_10ms_V": sample("tsopen", 10),

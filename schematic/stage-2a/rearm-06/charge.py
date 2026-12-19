@@ -18,7 +18,8 @@ def ntc(temp):
 
 
 class Charge:
-    def __init__(self, f, voc, name, fault):
+    def __init__(self, f, voc, name, fault, *, adapter_ua=38):
+        self.adapter_ua = adapter_ua
         self.f = f
         f.reset()
         self.voc, self.name, self.fault = voc, name, fault
@@ -52,6 +53,7 @@ class Charge:
                 grant=grant,
                 feed=self.feed,
                 ntc=ohms,
+                adapter_ua=self.adapter_ua,
                 fault=self.fault,
             )
             assert f.v("v33") > 3
