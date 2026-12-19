@@ -19,6 +19,8 @@
   "FAULT": {
     "decision": "HOLD",
     "false_pressure_V": 2.0734195,
+    "starts_before_false_rest": 1,
+    "extra_starts_on_false_rest": 1,
     "bank_before_switch_uJ": 45.4824,
     "timer_starts_during_false_rest": 2,
     "post_expiry_V": 2.0734194,

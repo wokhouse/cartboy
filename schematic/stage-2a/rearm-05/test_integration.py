@@ -86,9 +86,10 @@ class Integration(unittest.TestCase):
             self.assertEqual(
                 data[name, "lost"]["trip"], int(name not in ("blink", "wire", "en-low"))
             )
-            self.assertEqual(
-                data[name, "back"]["tip"] > 2, name in ("blink", "wire", "en-low")
-            )
+            if name in ("blink", "wire", "en-low"):
+                self.assertGreater(data[name, "back"]["tip"], 2)
+            else:
+                self.assertLess(data[name, "back"]["tip"], 0.001)
             self.assertEqual(data[name, "back"]["starts"], 1)
 
     def test_reject_bad_gap_while_actually_running(self):
@@ -119,6 +120,7 @@ class Integration(unittest.TestCase):
 
     def test_host(self):
         host = {r["event"]: r for r in self.files["host.csv"]}
+        self.assertEqual(len(host), len(self.files["host.csv"]))
         self.assertEqual(host["boot"]["mode"], "locked")
         self.assertEqual(host["preheat"]["result"], "unsupported")
         powers = [host[name]["tip_V"] for name in ("low", "middle", "high")]

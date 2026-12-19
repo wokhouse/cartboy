@@ -1,0 +1,13 @@
+role,owner,related,status,finding
+"input fault isolation, surge and source compliance",inlet,J1 R9 R10 U3 U13 U14,HOLD,"raw bus can reach U13 outside limits; establish protected source, reverse isolation, inrush and independent loss-of-grant veto"
+"physical port vacancy and conditioning, including unpowered plug and withdrawal",interface,J1 U3 U10 U16,HOLD,no contact for a silent plug; prove occupancy without a cover switch or retain the prohibition as unresolved
+"independent pouch coverage, sensor-fault handling and thermal veto distribution incl charger TS",thermal,J2 U5 U12 R27 C26,HOLD,"false permission during bias transfer; separate pack and local coverage, validate actual sensor return, delay and coupling"
+lead and board protection coordination incl fuse decision,pack,J2 U5 U1,HOLD,external protection and 22 AWG contacts do not qualify leads or establish a fuse decision
+"charge permission, independent current interruption and recovery incl support",charge,U13 U14 U15 Q1 U5,HOLD,settled feed stop but a new raw clock can retry. caller study is not independent or persistent on hardware
+measurement isolation when unpowered,controls,U3 R5 R6 R7 R8,HOLD,injection via battery and inlet taps needs unpowered leakage and recovery evidence
+independent selected-level verification and refusal including preheat,load,U1 U2 U12,HOLD,no match between actual level and intent; host preheat forbidden on this hardware
+downstream short and current detection,load,U7 U12 R24,HOLD,no downstream current detector; a lead collapse is delayed and an open load can look healthy
+maintained deadline shared by draw and preheat with mode-appropriate bounds,timer,U8 U9 U11 U15 U16,HOLD,draw only; a falling mask can extend an accepted window; trigger spacing and maximum unqualified
+"physical interruption incl bias, terminations and residual energy",load,U1 U7 R21 C2 C3 U11 U16 RN1,HOLD,split commands do not bound stored energy; establish safe deadline and energy with actual loads
+"retained fault state through power cycling, veto and fresh authorization logic",recovery,U3 U8 U11 U15 U16,HOLD,false rest can restart before the voltage detector reacts. no physical fault record or qualified service lock
+"puff signal conditioning, polarity and default-off validation",air,U4 RN2 U8,HOLD,"pressure polarity, test pin and independent proof of demand missing; verify the dry pressure path and blockage"

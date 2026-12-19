@@ -180,7 +180,9 @@ def evaluate():
     assert len(cases) == len(points)
     by_name = {r["event"]: r for r in profile}
     assert len(by_name) == len(profile)
-    charging = {(r["voc"], r["trial"], r["event"]): r for r in trials(f)}
+    runs = trials(f)
+    charging = {(r["voc"], r["trial"], r["event"]): r for r in runs}
+    assert len(charging) == len(runs)
     restore = charging[3.6, "status", "restored"]
     assert (
         restore["eligible"] > 2.7
@@ -194,7 +196,9 @@ def evaluate():
     wrong = f.event(1, 1, bits="01")["tip"]
     resistance = f.b.Stimulus().ohms
     # Ideal stored energy only: not current limit or let-through energy.
-    inventory = {p["ref"]: p for p in rows(HERE / "parts.csv")}
+    parts = rows(HERE / "parts.csv")
+    inventory = {p["ref"]: p for p in parts}
+    assert len(parts) == len(inventory) == 87
     for ref in ("C2", "C3"):
         assert (
             inventory[ref]["code"] == "C15850"
@@ -222,6 +226,9 @@ def evaluate():
         },
         "FAULT": {
             "false_pressure_V": false,
+            "starts_before_false_rest": cases["idle-used", "start"]["starts"],
+            "extra_starts_on_false_rest": cases["idle-used", "inverted"]["starts"]
+            - cases["idle-used", "start"]["starts"],
             "bank_before_switch_uJ": round(
                 0.5 * 20 * cases["frozen-3", "before"]["out"] ** 2, 5
             ),
@@ -244,9 +251,8 @@ def evaluate():
             "wrong_W": round(wrong**2 / resistance, 7),
         },
     }
-    assert {
-        r["id"] for r in rows(ROOT / "bom/stage-2a/requirements-01/matrix.csv")
-    } == evidence.keys()
+    matrix = rows(ROOT / "bom/stage-2a/requirements-01/matrix.csv")
+    assert len(matrix) == len(evidence) and {r["id"] for r in matrix} == evidence.keys()
     # These are positive witnesses of failure, not criteria for a future pass.
     assert (
         evidence["USB"]["silent_V"] > 2
