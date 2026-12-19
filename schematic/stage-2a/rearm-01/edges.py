@@ -94,13 +94,21 @@ class Board:
         self.logic = {pins[y]: False for y, _, _ in NOR} if "U11.1" in pins else {}
         self.step(0, 0, port="usb")
 
-    def step(self, gate, en, port="", expire=False):
-        """Return U1.1 then U7.3; expire means a real elapsed timeout event."""
+    def step(self, gate, en, port="", expire=False, *, force_low=None):
+        """Return U1.1 then U7.3. Expire represents an elapsed timeout.
+
+        force_low drives one output low for this entire settled event. Repeat
+        it on every step for a stuck output. Neither fault sets the commands.
+        """
+        p = self.p
         if port not in ("", "cc1", "cc2", "usb"):
             raise ValueError(port)
+        if force_low is not None and (
+            force_low not in ("U10.13", "U11.10") or force_low not in p
+        ):
+            raise ValueError(f"unsupported output: {force_low}")
         if expire:
             self.window = False
-        p = self.p
         # Comparator inequalities for the isolated 5 V, CC-only or quiet cases.
         # The DC replay checks the divider voltages. No RC hold-off credited.
         v = {"/0": False, "/v33": True, p["U4.2"]: bool(gate), p["U3.17"]: bool(en)}
@@ -109,7 +117,7 @@ class Board:
             for name, pin in (("cc1", "U10.2"), ("cc2", "U10.1"), ("usb", "U10.14"))
             if port == name
         }
-        if not v[p["U10.11"]]:
+        if not v[p["U10.11"]] or force_low == "U10.13":
             low.add(p["U10.13"])
 
         def at(pin):
@@ -126,6 +134,9 @@ class Board:
             next_logic = (
                 {p[y]: not (at(a) or at(b)) for y, a, b in NOR} if self.logic else {}
             )
+            if force_low == "U11.10":
+                # Drive every receiver of blocked, including the feedback input.
+                next_logic[p[force_low]] = False
             clocks = (at("U8.3"), at("U8.11"))
             result = []
             for i, (pre, clr, d) in enumerate(
