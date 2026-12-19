@@ -89,7 +89,7 @@ def native(board, source):
             )
         else:
             assert t.GetLayer() in (p.F_Cu, p.B_Cu)
-    assert kinds == {"PCB_VIA": 166, "PCB_TRACK": 813}
+    assert kinds == {"PCB_VIA": 180, "PCB_TRACK": 839}
     new, old = indexed(board), indexed(source)
     assert set(old) <= set(new)
     assert len(new) == len(board.GetFootprints()) == 74 and len(old) == 53
@@ -180,7 +180,7 @@ def native(board, source):
     )
     assert point(j.GetPosition()) == (135250000, 89150000)
     print(
-        "65 parts + 9 contacts; 46 x 40 mm; 813 segments, 166 vias, 2 ground planes; no paste or placement output"
+        "65 parts + 9 contacts; 46 x 40 mm; 839 segments, 180 vias, 2 ground planes; no paste or placement output"
     )
 
 

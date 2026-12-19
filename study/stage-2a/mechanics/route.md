@@ -1,10 +1,10 @@
-# route 03b · dry access check
+# route 03c · dry access check
 
 [board](../../../layout/stage-2a/route-03/README.md) · [drawing and trial assumptions](README.md) · [overlay checker](board_fit.py)
 
 **no fit approval.** the board is a separate fixture zone. distances in mm from its upper left, x right, y down, as viewed from the component side. the board spans 46 × 40 with a 1.6 thickness setting. the header at (5.25, 4.15) exits left. the USB footprint origin is (13, 36.85), not the plug face. reserve the approach outside the y=40 edge. `P1/P2` are at (35.40, 2.15) and (39.55, 2.15). keep the external socket on its own panel, not on the PCB. do not assume a common enclosure height.
 
-| trial envelope | route 03 at `93fb58a` | route 03b |
+| trial envelope | route 03 at `93fb58a` | route 03b and 03c |
 |---|---:|---:|
 | 12 × 12 vertical JST tool to `L2` courtyard | −1.225 | +0.225 |
 | 9 × 8 installed plug projection to `L2` courtyard | +0.275 | +1.725 |

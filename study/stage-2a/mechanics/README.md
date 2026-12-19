@@ -1,6 +1,6 @@
 # 2a · phase 8 | mechanical and airflow contract
 
-**hold before mating or power.** [route 03b access results](route.md)
+**hold before mating or power.** [route 03c access results](route.md)
 
 - the reference pouch has the wrong plug and no verified signal-wire match for the proposed harness.[3][16]
 - the socket study cites 42 N typical spring force. the [cartridge reference](../../../references/cartridge/cartridge.md) gives no force limit.[6][17]

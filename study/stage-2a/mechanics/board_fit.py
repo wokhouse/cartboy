@@ -111,7 +111,7 @@ def measure(board):
     )
     assert pitch >= 1.999 and gap > 0
     assert min(tests) > 0, "interfering trial keepouts"
-    assert len(via) == 166 and pos["J2"] == (5.25, 4.15) and pos["J1"] == (13, 36.85)
+    assert len(via) == 180 and pos["J2"] == (5.25, 4.15) and pos["J1"] == (13, 36.85)
     print("nominal projected screen only; dimensions, fixtures and live work on HOLD")
 
 

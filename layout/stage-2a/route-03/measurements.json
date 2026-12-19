@@ -149,7 +149,7 @@
     "U2.4"
   ],
   "ideal_bank_uJ_nominal_C_at_high_corner": 91.189,
-  "inner_ground_mm2_each": 1673.41644,
+  "inner_ground_mm2_each": 1663.07194,
   "isolated_0.38mm_external_strip_sensitivity_K": {
     "25": 80.266,
     "35": 46.105,
@@ -228,7 +228,7 @@
   "plated_vias_by_net": {
     "/0": 78,
     "/a": 2,
-    "/accept": 2,
+    "/accept": 4,
     "/b": 3,
     "/bat_s": 2,
     "/blue": 2,
@@ -248,9 +248,9 @@
     "/red": 2,
     "/reset": 2,
     "/ts": 4,
-    "/usb": 5,
-    "/v33": 10,
-    "/window": 4
+    "/usb": 6,
+    "/v33": 20,
+    "/window": 5
   },
   "plot_checks_mm": {
     "B": {
@@ -296,8 +296,8 @@
   ],
   "terminal_groups": 71,
   "trace_count": {
-    "B": 155,
-    "F": 658
+    "B": 169,
+    "F": 670
   },
   "u1_face_just_outside_lands_mm": {
     "/0": 0.738597,

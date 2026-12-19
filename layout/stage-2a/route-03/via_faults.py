@@ -47,7 +47,9 @@ def check(folder):
             while True:
                 more = reach.copy()
                 for pt, ends in barrels.items():
-                    if pt != lost and reach.intersection(ends):
+                    if pt not in (
+                        lost if isinstance(lost, set) else {lost}
+                    ) and reach.intersection(ends):
                         more.update(ends)
                 if more == reach:
                     break
@@ -64,6 +66,8 @@ def check(folder):
         ("cc2", "J1.10"),
         ("clear", "U8.1"),
         ("window", "U7.3"),
+        ("accept", "U8.13"),
+        ("v33", "U6.1"),
     ]:
         barrels, connected = graph("/" + net)
         good = connected(None, pin)
@@ -74,15 +78,23 @@ def check(folder):
                 findings[net].append((xy, sorted(good - seen)))
             if net == "usb":
                 if seen & {"J1.2", "J1.11"}:
-                    assert seen & {"R7.1", "R15.1"}, (xy, seen)
+                    assert "R15.1" in seen, (xy, seen)
             elif net == "cc1":
                 assert seen & {"U3.10", "U10.4"}, (xy, seen)
             elif net == "cc2":
                 assert seen & {"U3.11", "U10.6"}, (xy, seen)
-            elif net == "clear":
+            elif net in ("clear", "accept"):
                 assert seen == good, (xy, seen)
+            elif net == "v33":
+                assert good == seen, (xy, seen)
             else:
-                assert seen & {"R21.1", "U9.5"}, (xy, seen)
+                assert "U9.5" in seen, (xy, seen)
+        if net == "accept":
+            for pair in [
+                {(40.55, 29.05), (39.71, 29.05)},
+                {(42.9, 12.2), (42.06, 12.2)},
+            ]:
+                assert pair <= barrels.keys() and "U10.13" not in connected(pair, pin)
         if net == "usb":
             assert (20.68, 29.5) in barrels
             loss = connected((20.68, 29.5), pin)
@@ -91,9 +103,13 @@ def check(folder):
             _, cut = graph("/usb", box(19.05, 29.18, 19.15, 29.82))
             loss = cut(None, pin)
             assert "R15.1" in loss and "R7.1" not in loss
-            # Separate stress: cut the first branch and open the other divider via. The test must fail.
+            # Separate stress: cut the first branch and open BOTH second branch barrels. The test must fail.
             _, twice = graph("/usb", box(19.05, 29.18, 19.15, 29.82))
-            assert not twice((39.175, 37.55), pin) & {"R7.1", "R15.1"}
+            assert not twice({(39.175, 37.55), (40.015, 37.55)}, pin) & {
+                "R7.1",
+                "R15.1",
+            }
+    assert total == 51
     print("single-barrel tests:", total, "; lost endpoints by net:", dict(findings))
     return total
 
