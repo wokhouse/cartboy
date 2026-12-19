@@ -96,6 +96,7 @@ class Rig:
         grant=False,
         prime=False,
         ntc=10000,
+        ts_hold=None,
         adapter_ua=38,
         contact=0.0,
         proof_hold=None,
@@ -104,7 +105,7 @@ class Rig:
         miss_low=False,
     ):
         b, h = self.b, self.h
-        # The old deck calls U8.5 armedbit. On 06 this is the
+        # The old deck calls U8.5 armedbit. On 06 and 07 this is the
         # unused, positive Q: its complement drives the armed net.
         deck = b.deck(t, q, gate, (*h.q, h.window))
         deck = sub(deck, b.NET, self.net)
@@ -150,7 +151,7 @@ class Rig:
             # Only U8.8 fails. The internal latch still responds to U8.13.
             deck = sub(deck, "Bqb2 qb2 g v={v(rail,q2)}", "Bqb2 qb2 g v=0")
         elif fault == "u8-active":
-            # 06: pin 5 is NC; 6 is armed. Hold 5/6/8/9 at 0101.
+            # 06 and 07: pin 5 is NC; 6 is armed. Hold 5/6/8/9 at 0101.
             deck = sub(deck, "Bq1 q1 g v={armedbit*v(rail,g)}", "Bq1 q1 g v=0")
             deck = sub(
                 deck, "Bq2 q2 g v={spentbit*v(rail,g)}", "Bq2 q2 g v={v(rail,g)}"
@@ -238,6 +239,10 @@ class Rig:
             deck = sub(deck, "Sclear y g g on qod", "Ropen y g 1e12")
         elif fault:
             raise ValueError(fault)
+        if ts_hold is not None:
+            if not 0 <= ts_hold <= 3.3:
+                raise ValueError("invalid capacitor snapshot")
+            extra += f"\nVts_hold ts 0 {ts_hold}"
         if miss_low:
             deck = sub(deck, "XU17 clear clear ", "XU17 clear low_unused ")
             extra += "\nRmiss low_unused 0 1e12"

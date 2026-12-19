@@ -40,6 +40,7 @@ class Charge:
         connected=True,
         miss_spend=False,
         spend_first=False,
+        ts_hold=None,
     ):
         f = self.f
         t = f.b.Stimulus(
@@ -59,6 +60,7 @@ class Charge:
                 ce_ok=self.ce_ok,
                 used=self.used,
                 ntc=ohms,
+                ts_hold=ts_hold,
                 adapter_ua=self.adapter_ua,
                 fault=self.fault,
             )

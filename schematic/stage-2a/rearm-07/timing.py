@@ -156,7 +156,7 @@ def transient(step_us):
     # Isolated copies; one delayed but valid start, open from t=0,
     # then a disappearance during a settled run. Ideal current steps at P2.
     sp = reference().sp.Spice()
-    deck = ["rearm-06 / passive response", "Vrail rail 0 3.3"]
+    deck = ["rearm-07 / passive response", "Vrail rail 0 3.3"]
     for key, trace in [
         ("ok", "PWL(0 0 .25m 0 1.25m 1.4 1.31m 1.45)"),
         ("lag", "PWL(0 0 .75m 0 1.75m 1.4 1.81m 1.45)"),
@@ -219,7 +219,7 @@ def discharge(uf, loop):
     if loop <= 0.03 or uf <= 0:
         raise ValueError("positive loop in addition to the shunt required")
     sp = reference().sp.Spice()
-    sp.run(f"""06 / stored bank only
+    sp.run(f"""07 / stored bank only
 Cbank out 0 {uf}u ic=2.1326602
 Rrest out rsock {loop - 0.03}
 R32 rsock 0 .030
