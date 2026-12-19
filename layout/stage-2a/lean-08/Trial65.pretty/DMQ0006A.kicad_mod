@@ -129,8 +129,8 @@
 		smd
 		roundrect
 		(at 0.45 0.5)
-		(size 1 0.2)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(size 1 0.25)
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.2)
 		(thermal_bridge_angle 45)
 		(uuid "484997dd-23ab-411c-8ce2-da9ad202d902")
@@ -140,8 +140,8 @@
 		smd
 		roundrect
 		(at 0.45 0)
-		(size 1 0.2)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(size 1 0.25)
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.2)
 		(thermal_bridge_angle 45)
 		(uuid "97e9f905-de13-4014-b9a5-38ed7a4ce9be")
@@ -151,8 +151,8 @@
 		smd
 		roundrect
 		(at 0.45 -0.5)
-		(size 1 0.2)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(size 1 0.25)
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.2)
 		(thermal_bridge_angle 45)
 		(uuid "2d742c36-684e-49cf-bf1b-1775166196b5")
@@ -169,5 +169,38 @@
 		(rotate
 			(xyz 0 0 0)
 		)
+	)
+	(pad
+		""
+		smd
+		roundrect
+		(at 0.45 0.5)
+		(size 1 0.2)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "3f9c3ae4-522e-42cc-88a5-c96a5d2b9b18")
+	)
+	(pad
+		""
+		smd
+		roundrect
+		(at 0.45 0)
+		(size 1 0.2)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "b52d129f-deb8-4a06-8985-498e69842100")
+	)
+	(pad
+		""
+		smd
+		roundrect
+		(at 0.45 -0.5)
+		(size 1 0.2)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "6c646918-7456-4cf2-847b-9fb86295bdbb")
 	)
 )

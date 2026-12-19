@@ -14,6 +14,7 @@ from shapely import LineString, Point, box
 
 from contract import bare, check, parts
 from films import LAYERS, drill_board, group, index, read_plot, xml
+from surface import screen
 
 
 def paste(root, mech):
@@ -56,7 +57,7 @@ def paste(root, mech):
         assert sorted(mech[r]["paste"]) == sorted(sites), r
     assert not read_plot(root / "Minimum-B_Paste.svg")[0]
     apertures = read_plot(root / "Minimum-F_Paste.svg")[0]
-    assert len(apertures) == sum(map(len, holes.values())) == 338
+    assert len(apertures) == sum(map(len, holes.values())) == 337
     assert len(holes["J1"]) == 12 and len(holes["U4"]) == 7
     return sh.union_all(apertures)
 
@@ -281,10 +282,11 @@ def inspect(root):
         ),
         "ink_to_drill_mm": round(min(paint.distance(drills), back.distance(drills)), 4),
         "pad_centres_mm": close,
-        "paste_flashes": {"front": 338, "rear": 0},
+        "paste_flashes": {"front": 337, "rear": 0},
         "placements": {"front": len(parts), "rear": 0},
         "negative_controls": ["P2 trace open", "R32 bypass"],
     }
+    stats.update(screen(root, mech, envelope, by))
     assert stats["paste_to_drill_mm"] >= 0.25
     assert all(v == [100.0, 100.0] for v in loops.values())
     assert stats["front_ink_to_mask_mm"] >= 0.2 and stats["ink_to_drill_mm"] >= 0.19

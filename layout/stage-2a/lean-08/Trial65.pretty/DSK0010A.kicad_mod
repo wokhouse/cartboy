@@ -228,19 +228,21 @@
 	(pad
 		""
 		smd
-		rect
-		(at 0 -0.51)
-		(size 1.02 0.74)
+		roundrect
+		(at 0 -0.55)
+		(size 1.13 .89)
 		(layers "F.Paste")
+		(roundrect_rratio 0.05618)
 		(uuid "4f5f01b5-25e4-4100-8b29-100eb0b420f5")
 	)
 	(pad
 		""
 		smd
-		rect
-		(at 0 0.51)
-		(size 1.02 0.74)
+		roundrect
+		(at 0 0.55)
+		(size 1.13 .89)
 		(layers "F.Paste")
+		(roundrect_rratio 0.05618)
 		(uuid "b017041e-30c2-4a86-b1d8-3c4900b5393f")
 	)
 )

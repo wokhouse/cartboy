@@ -9,7 +9,7 @@ scratch=$(mktemp -d "${TMPDIR:-$HOME/.cache}/08E-check.XXXXXXXX")
 trap 'rm -rf -- "$scratch"' EXIT
 for spin in saved refill; do
   mkdir "$scratch/$spin"
-  cp -R Minimum.kicad_{sch,pro,pcb} {sym,fp}-lib-table Trial65.kicad_sym Trial65.pretty Shapes "$scratch/$spin/"
+  cp -R Minimum.kicad_{sch,pro,pcb,dru} {sym,fp}-lib-table Trial65.kicad_sym Trial65.pretty Shapes "$scratch/$spin/"
   (
     cd "$scratch/$spin"
     cmp Minimum.kicad_pcb "$here/Minimum.kicad_pcb"
@@ -39,4 +39,4 @@ done
 uv run --no-project --offline --with shapely==2.2.0 python -B review.py "$scratch/saved" "$scratch/refill" > "$scratch/measured.json"
 cmp measurements.json "$scratch/measured.json"
 sha256sum --strict --quiet -c SHA256SUMS
-printf '%s\n' '08E: 65 top / 0 rear; 338 front paste flashes / 0 rear. Four drilled plots reproduce after refill. Review only.'
+printf '%s\n' '08E: 65 top / 0 rear; 337 front paste flashes / 0 rear. Four drilled plots reproduce after refill. Review only.'

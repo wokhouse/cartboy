@@ -40,13 +40,28 @@
     "PLATED": 4,
     "VIA": 213
   },
+  "economic_copper_paste_delta": [
+    "U1.4",
+    "U1.5",
+    "U1.6",
+    "U5.1",
+    "U5.10",
+    "U5.2",
+    "U5.3",
+    "U5.4",
+    "U5.5",
+    "U5.6",
+    "U5.7",
+    "U5.8",
+    "U5.9"
+  ],
   "fitted_bodies_min_mm": [
     0.825,
     "C11",
     "U13"
   ],
   "front_ink_to_body_mm": 0.2818,
-  "front_ink_to_mask_mm": 0.2526,
+  "front_ink_to_mask_mm": 0.2163,
   "front_return_links": {
     "C1.2": 2,
     "C10.2": 1,
@@ -139,11 +154,29 @@
     "C5",
     "U2"
   ],
+  "leadless_neighbours_mm": {
+    "U1": [
+      1.052,
+      "L1"
+    ],
+    "U5": [
+      1.045,
+      "C11"
+    ],
+    "U6": [
+      1.09,
+      "C14"
+    ],
+    "U7": [
+      1.06,
+      "C3"
+    ]
+  },
   "min_copper_to_profile_mm": 0.5005,
   "nearest_plotted_front_nets_mm": [
-    0.16311,
+    0.15,
     "/0",
-    "/v33"
+    "/ce_n"
   ],
   "negative_controls": [
     "P2 trace open",
@@ -151,9 +184,9 @@
   ],
   "pad_centres_mm": {
     "C1.1 to U1.6": 2.256,
-    "C10.1 to U5.10": 1.95,
-    "C11.1 to U5.1": 1.853,
-    "C12.1 to U5.2": 2.414,
+    "C10.1 to U5.10": 2.03,
+    "C11.1 to U5.1": 2.022,
+    "C12.1 to U5.2": 2.546,
     "C13.1 to U6.5": 2.301,
     "C14.1 to U6.8": 1.831,
     "C15.1 to U6.1": 2.301,
@@ -167,7 +200,7 @@
     "C9.1 to U4.3": 2.167
   },
   "paste_flashes": {
-    "front": 338,
+    "front": 337,
     "rear": 0
   },
   "paste_to_drill_mm": 0.25,
