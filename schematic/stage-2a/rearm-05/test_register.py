@@ -39,6 +39,19 @@ class Register(unittest.TestCase):
         )
         self.assertEqual(totals(offers), (D("12.1457"), D("13.76482")))
         self.assertEqual(offers["budget.csv"][-1]["positions"], 31)
+        self.assertEqual(
+            sum(b["cost_USD"] for b in offers["budget.csv"]), totals(offers)[0]
+        )
+
+    def test_outside_tier(self):
+        from register import price
+
+        t = [(1, 3, 3), (5, -1, 1)]
+        for n in (0, -1, 4, 7):
+            with self.assertRaises(ValueError):
+                price(t, n, 6)
+        with self.assertRaises(ValueError):
+            price(t + t, 1, 6)
 
     def test_integer_tier(self):
         from register import price

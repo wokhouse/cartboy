@@ -42,36 +42,49 @@ control = control_module()
 export = control.export
 NATIVE = {"P+": "P1", "P-": "P2"}
 CHANGES = {
+    "U8.1": ["clear", "v33"],
+    "U8.2": ["want_n", "want"],
+    "U8.4": ["v33", "clear"],
+    "U8.5": ["armed", "nc_deny"],
+    "U8.6": ["deny", "armed"],
     "U8.9": ["spent", "en"],
     "U8.11": ["ask", "want"],
-    "U9.1": ["seen", "0"],
-    "U9.2": ["spent", "token"],
+    "U9.2": ["spent", "start"],
+    "U11.1": ["want_n", "rest"],
+    "U11.3": ["0", "gate"],
     "U11.4": ["ask", "lost"],
     "U11.5": ["want_n", "want"],
     "U11.6": ["blocked", "token_n"],
-    "U11.8": ["spent_n", "lost"],
-    "U11.9": ["ask", "blocked"],
-    "U11.10": ["blocked", "survive"],
-    "U11.11": ["spent_n", "deny"],
-    "U11.12": ["blocked", "survive"],
-    "U11.13": ["en", "blocked"],
+    "U11.8": ["spent_n", "window"],
+    "U11.9": ["ask", "seen"],
+    "U11.10": ["blocked", "fresh"],
+    "U11.11": ["spent_n", "rest"],
+    "U11.12": ["blocked", "fresh"],
+    "U11.13": ["en", "seen"],
+    "Q2.1": ["deny", "lost"],
     "U15.8": ["nc_seen_n", "token_n"],
     "U15.9": ["seen", "token"],
     "U15.11": ["window", "want"],
     "U15.12": ["v33", "armed"],
     "U15.13": ["memory", "time_ok"],
-    "U16.4": ["want", "armed"],
-    "U16.5": ["en", "accept"],
-    "U16.6": ["matched", "ready"],
-    "U16.10": ["matched", "ready"],
-    "U16.13": ["accept", "survive"],
+    "U16.4": ["want", "en"],
+    "U16.5": ["en", "token"],
+    "U16.6": ["matched", "start"],
+    "U16.10": ["matched", "armed"],
 }
 REMOVE = {"C28", "R31"}
 
 
 def rows(path):
     with path.open(newline="") as f:
-        return list(csv.DictReader(f, strict=True))
+        table = csv.DictReader(f, strict=True)
+        names = table.fieldnames
+        if not names or len(set(names)) != len(names) or "" in names:
+            raise ValueError("invalid headers: " + path.name)
+        records = list(table)
+        if any(None in r or None in r.values() for r in records):
+            raise ValueError("wrong row width: " + path.name)
+        return records
 
 
 def numbers(ref):
@@ -119,7 +132,7 @@ def validate(pins):
     terms = rows(HERE / "terminals.csv")
     assert index(terms) == expected
     assert Counter(r["kind"] for r in terms) == {"board": 382, "bare": 9}
-    assert pins.keys() == expected.keys() and len(pins) == 391
+    assert pins.keys() == expected.keys() and len(pins) == 391, "numbered terminal set"
     counts = Counter(expected.values())
     for pin, net in expected.items():
         actual = pins[pin]
@@ -196,7 +209,11 @@ def check(xml):
     comps = {c.get("ref"): c for c in doc.findall("./components/comp")}
     parts = rows(HERE / "parts.csv")
     owners = {p["ref"] for p in parts}
-    prior = {p["ref"] for p in rows(PRIOR / "parts.csv")}
+    previous = rows(PRIOR / "parts.csv")
+    identities = {p["ref"]: (p["mpn"], p["code"]) for p in previous}
+    prior = set(identities)
+    assert len(prior) == len(previous)
+    assert all(identities[p["ref"]] == (p["mpn"], p["code"]) for p in parts)
     assert len(owners) == len(parts) == 87 and owners == prior - REMOVE
     assert len(comps) == 96 and set(comps) - owners == {
         "P1",
@@ -319,7 +336,7 @@ def main():
             )
             pro.write_text(json.dumps(cfg))
     print(
-        "rearm-05: 87 parts + 9 contacts; 391 pins, 91 groups, 23 prior net label changes. U13/U14 lands withheld. ERC: 0 findings, 0 checks skipped on second run."
+        "rearm-05b: 87 parts + 9 contacts; 391 pins, 91 groups, 29 prior net label changes. U13/U14 lands withheld. ERC: 0 findings, 0 checks skipped on second run."
     )
 
 

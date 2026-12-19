@@ -90,7 +90,10 @@ def quotes(parts, data):
 
 def tables(parts):
     data = catalog()
-    expected = {x["ref"]: x["code"] for x in rows(PRIOR / "parts.csv")}
+    previous = rows(PRIOR / "parts.csv")
+    expected = {x["ref"]: x["code"] for x in previous}
+    if len(previous) != len(expected):
+        raise ValueError("duplicate prior reference")
     del expected["R31"], expected["C28"]
     if len(parts) != len(expected) or {x["ref"]: x["code"] for x in parts} != expected:
         raise ValueError("incomplete or duplicate population")
@@ -140,7 +143,7 @@ def totals(result):
 
 def pretty(rows):
     use = ["ref", "block", "mpn", "code", "purpose", "status"]
-    text = "# rearm-05 · non-passives · review only\n\n[all placements](parts.csv) · [outside the board](../../../bom/stage-2a/minimum-04/external.csv) · [pooled pricing](pricing.csv)\n\n"
+    text = "# rearm-05b · non-passives · review only\n\n[all placements](parts.csv) · [outside the board](../../../bom/stage-2a/minimum-04/external.csv) · [pooled pricing](pricing.csv)\n\n"
     text += "| " + " | ".join(use) + " |\n|" + "---|" * len(use) + "\n"
     return text + "".join("| " + " | ".join(x[k] for k in use) + " |\n" for x in rows)
 

@@ -1,4 +1,4 @@
-# rearm-05 · non-passives · review only
+# rearm-05b · non-passives · review only
 
 [all placements](parts.csv) · [outside the board](../../../bom/stage-2a/minimum-04/external.csv) · [pooled pricing](pricing.csv)
 
@@ -16,13 +16,13 @@
 | Q1 | charge | AO3400A | C20917 | active-high charge request to low CE | simulation |
 | U6 | logic | TPS63031DSKR | C15516 | logic from higher of cable or SYS through U13 | simulation |
 | U7 | stop | TPS22965DSGR | C122837 | independent series output switch after C2 and C3 | review only |
-| U8 | stop | SN74HCS74DYYR | C5212335 | sample idle on pressure; raw request clocks regulator enable | review only |
-| U9 | stop | SN74LVC1G123DCUR | C352969 | token starts timer; time_ok low cancels an active pulse | review only |
+| U8 | stop | SN74HCS74DYYR | C5212335 | sample raw request on pressure; preset denies; raw rising request latches EN | review only |
+| U9 | stop | SN74LVC1G123DCUR | C352969 | start edge launches timer; seen masks retrigger; time_ok cancels pulse | review only |
 | U10 | stop | LM339LVDYYR | C19269772 | three live port vetoes and accepted request loss sink clear | review only |
-| U11 | stop | SN74HCS02DYYR | C42406136 | idle inversion and withdrawal memory; no generated request clock | review only |
-| Q2 | stop | AO3400A | C20917 | clamp the second clear low if the first grant is missing | review only |
-| U12 | stop | LM339LVDYYR | C19269772 | backup accept sink, lost lead and thermistor window | review only |
+| U11 | stop | SN74HCS02DYYR | C42406136 | joint rest resets window memory; detect withdrawal during token | review only |
+| Q2 | stop | AO3400A | C20917 | pull accept low on request withdrawal with active token | review only |
+| U12 | stop | LM339LVDYYR | C19269772 | accept sink on denied arm, lead drop and thermistor window | review only |
 | U13 | logic | TPS2116DRLR | C3235557 | logic-only selector ahead of the charge feed | review only; footprint withheld |
 | U14 | charge | TPS22916CYFPR | C2680319 | series break ahead of charger input and C10 | review only; footprint withheld |
 | U15 | charge | SN74HCS74DYYR | C5212335 | charge permission and separate raw request token for timer B | review only |
-| U16 | stop | SN74HCS08DYYR | C5217079 | live pressure, port, permission and withdrawal veto timer and token together | review only |
+| U16 | stop | SN74HCS08DYYR | C5217079 | compare both grants and qualify common timer and token clear | review only |

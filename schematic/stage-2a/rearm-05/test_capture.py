@@ -1,5 +1,6 @@
 """The held 04 control must actually fail before crediting the new wiring."""
 
+import re
 import subprocess
 import sys
 import unittest
@@ -14,7 +15,7 @@ class Capture(unittest.TestCase):
 
     def test_controls(self):
         previous = export(PRIOR)
-        with self.assertRaises(AssertionError):
+        with self.assertRaisesRegex(AssertionError, "numbered terminal set"):
             validate(previous)
         with self.assertRaises(ValueError):
             land(HERE, "../../rearm-02/Trial65.pretty/Lead")
@@ -45,16 +46,16 @@ class Capture(unittest.TestCase):
             ("R24.1", "/out"),
             ("U13.5", "/usb"),
         ]:
-            with self.assertRaisesRegex(ValueError, pin):
+            with self.assertRaisesRegex(ValueError, "^" + re.escape(pin) + ":"):
                 validate({**self.p, pin: net})
 
     def test_backup_sink(self):
         p = self.p
         self.assertEqual(
             {k for k, v in p.items() if v == p["U8.13"]},
-            {"RN5.5", "Q2.3", "U8.13", "U12.2", "U16.5"},
+            {"RN5.5", "Q2.3", "U8.13", "U12.2", "U16.13"},
         )
-        self.assertEqual(p["U12.5"], p["U8.5"])
+        self.assertEqual(p["U12.5"], p["U8.6"])
         self.assertEqual(p["U12.4"], p["U10.10"])
 
     def test_lead_not_enable(self):
@@ -64,7 +65,7 @@ class Capture(unittest.TestCase):
         self.assertEqual(
             {p[i] for i in ("R24.2", "R25.2", "C23.1", "U12.7")}, {"/proof"}
         )
-        self.assertEqual(p["U12.1"], p["U8.1"])
+        self.assertEqual(p["U12.1"], p["U8.4"])
         self.assertEqual(p["U12.6"], p["RN6.3"])
 
     def test_feed_and_bootstrap(self):
@@ -97,10 +98,11 @@ class Capture(unittest.TestCase):
 
     def test_raw_edge(self):
         p = self.p
-        for pin in ("U8.11", "U15.11", "RN1.1", "U11.2", "U11.5", "R22.1"):
+        for pin in ("U8.2", "U8.11", "U15.11", "RN1.1", "U11.2", "U11.5", "R22.1"):
             self.assertEqual(p[pin], p["U3.17"], pin)
-        self.assertEqual(p["U9.1"], "/0")
-        self.assertEqual(p["U9.2"], p["U15.9"])
+        self.assertEqual(p["U8.1"], "/v33")
+        self.assertEqual(p["U9.1"], p["U11.13"])
+        self.assertEqual(p["U9.2"], p["U16.6"])
         self.assertEqual(p["U9.3"], p["U15.13"])
         self.assertEqual(p["U9.3"], p["U16.11"])
         self.assertNotEqual(p["U15.13"], p["U8.13"])
@@ -113,19 +115,32 @@ class Capture(unittest.TestCase):
         p = self.p
         for x, y in (
             ("U11.6", "U15.8"),
-            ("U11.8", "U11.4"),
+            ("U11.8", "U9.5"),
+            ("Q2.1", "U11.4"),
             ("U11.9", "U11.13"),
-            ("U11.11", "U8.6"),
+            ("U11.11", "U11.1"),
+            ("U11.3", "U4.2"),
             ("U11.12", "U11.10"),
-            ("U16.13", "U11.10"),
+            ("U16.13", "U8.13"),
             ("U16.1", "U10.14"),
             ("U16.2", "U4.2"),
-            ("U16.4", "U8.5"),
-            ("U16.5", "U8.13"),
+            ("U16.4", "U8.9"),
+            ("U16.5", "U15.9"),
             ("U16.9", "U16.3"),
-            ("U16.10", "U16.6"),
+            ("U16.10", "U8.6"),
             ("U16.12", "U16.8"),
-            ("U15.12", "U8.5"),
-            ("U8.12", "U8.5"),
+            ("U15.12", "U8.6"),
+            ("U8.12", "U8.6"),
         ):
             self.assertEqual(p[x], p[y], x)
+
+    def test_width(self):
+        import tempfile
+        from pathlib import Path
+
+        with tempfile.TemporaryDirectory() as root:
+            path = Path(root) / "test.csv"
+            for raw in ("a,a\n1,2", "a,b\n1,2,3", "a,b\n1"):
+                path.write_text(raw)
+                with self.assertRaises(ValueError):
+                    rows(path)

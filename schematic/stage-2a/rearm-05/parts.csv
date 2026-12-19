@@ -44,8 +44,8 @@ logic,C13,1,C15850,CL21A106KAYNNNE,Samsung Electro-Mechanics,0805,10 µF X5R ±1
 logic,C14,1,C1525,CL05B104KO5NNNC,Samsung Electro-Mechanics,0402,100 nF X7R ±10%,aux 0,U6 analog supply bypass,simulation
 logic,C15,1,C15850,CL21A106KAYNNNE,Samsung Electro-Mechanics,0805,10 µF X5R ±10%,v33 0,local logic output filter,simulation
 stop,U7,1,C122837,TPS22965DSGR,Texas Instruments,UDFN-8-EP(2x2),WSON 6 A; QOD variant,out out window pack 0 nc_ct lead lead 0,independent series output switch after C2 and C3,review only
-stop,U8,1,C5212335,SN74HCS74DYYR,Texas Instruments,SOT-23-14-THIN,dual rising-edge Schmitt DFF,clear want_n gate v33 armed deny 0 spent_n en v33 want armed accept v33,sample idle on pressure; raw request clocks regulator enable,review only
-stop,U9,1,C352969,SN74LVC1G123DCUR,Texas Instruments,VSSOP-8-0.5mm,RC monostable; trigger on clear release,0 token time_ok 0 window tc tr v33,token starts timer; time_ok low cancels an active pulse,review only
+stop,U8,1,C5212335,SN74HCS74DYYR,Texas Instruments,SOT-23-14-THIN,dual rising-edge Schmitt DFF,v33 want gate clear nc_deny armed 0 spent_n en v33 want armed accept v33,sample raw request on pressure; preset denies; raw rising request latches EN,review only
+stop,U9,1,C352969,SN74LVC1G123DCUR,Texas Instruments,VSSOP-8-0.5mm,RC monostable; trigger on clear release,seen start time_ok 0 window tc tr v33,start edge launches timer; seen masks retrigger; time_ok cancels pulse,review only
 stop,U10,1,C19269772,LM339LVDYYR,Texas Instruments,SOT-23-14,quad open drain comparator,clear clear v33 cc1 trip cc2 trip bus_hw trip third loss 0 clear clear,three live port vetoes and accepted request loss sink clear,review only
 stop,C16,1,C1525,CL05B104KO5NNNC,Samsung Electro-Mechanics,0402,100 nF X7R ±10%,pack 0,U7 bias bypass,review only
 stop,C17,1,C1525,CL05B104KO5NNNC,Samsung Electro-Mechanics,0402,100 nF X7R ±10%,v33 0,U8 bypass,review only
@@ -63,11 +63,11 @@ stop,R20,1,C23178,0603WAF4703T5E,UNI-ROYAL(Uniroyal Elec),0603,470 kΩ ±1%,v33 
 stop,R21,1,C95204,RT0603BRD0710KL,YAGEO,0603,10 kΩ ±0.1%,window 0,U7 default off,review only
 stop,R22,1,C25803,0603WAF1003T5E,UNI-ROYAL(Uniroyal Elec),0603,100 kΩ ±1%,want loss,sense raw request before its two clock receivers,review only
 stop,R23,1,C25803,0603WAF1003T5E,UNI-ROYAL(Uniroyal Elec),0603,100 kΩ ±1%,spent_n loss,detect request withdrawal while the regulator grant is active,review only
-stop,U11,1,C42406136,SN74HCS02DYYR,Texas Instruments,SOT-23-THIN-14,quad NOR; cross-coupled stop memory,want_n want 0 lost want token_n 0 lost blocked survive deny survive blocked v33,idle inversion and withdrawal memory; no generated request clock,review only
+stop,U11,1,C42406136,SN74HCS02DYYR,Texas Instruments,SOT-23-THIN-14,quad NOR; cross-coupled stop memory,rest want gate lost want token_n 0 window seen fresh rest fresh seen v33,joint rest resets window memory; detect withdrawal during token,review only
 stop,C22,1,C1525,CL05B104KO5NNNC,Samsung Electro-Mechanics,0402,100 nF X7R ±10%,v33 0,U11 bypass,review only
-stop,Q2,1,C20917,AO3400A,Alpha & Omega Semicon,SOT-23,N-channel,deny 0 accept,clamp the second clear low if the first grant is missing,review only
+stop,Q2,1,C20917,AO3400A,Alpha & Omega Semicon,SOT-23,N-channel,lost 0 accept,pull accept low on request withdrawal with active token,review only
 stop,RN5,1,C874126,TC164-FR-0710KL,YAGEO,0603x4,4 × 10 kΩ ±1% isolated,v33 two third gate accept 0 third two,three equal sections set a one-third reference; fourth couples GATE to accept,review only
-stop,U12,1,C19269772,LM339LVDYYR,Texas Instruments,SOT-23-14,quad open drain comparator,clear accept v33 third armed cold proof ts cold hot ts 0 eligible eligible,"backup accept sink, lost lead and thermistor window",review only
+stop,U12,1,C19269772,LM339LVDYYR,Texas Instruments,SOT-23-14,quad open drain comparator,clear accept v33 third armed cold proof ts cold hot ts 0 eligible eligible,"accept sink on denied arm, lead drop and thermistor window",review only
 logic,U13,1,C3235557,TPS2116DRLR,Texas Instruments,SOT-583,"1.6–5.5 V, 2.5 A selector",0 aux usb 0 0 sys aux eligible,logic-only selector ahead of the charge feed,review only; footprint withheld
 charge,U14,1,C2680319,TPS22916CYFPR,Texas Instruments,DSBGA-4(0.7x0.7),"1–5.5 V, 2 A active high, discharge",vinchg usb 0 feed,series break ahead of charger input and C10,review only; footprint withheld
 stop,C23,1,C1525,CL05B104KO5NNNC,Samsung Electro-Mechanics,0402,100 nF X7R ±10%,proof 0,lead decay filter: timing unqualified,review only
@@ -84,5 +84,5 @@ charge,R29,1,C25803,0603WAF1003T5E,UNI-ROYAL(Uniroyal Elec),0603,100 kΩ ±1%,gr
 charge,U15,1,C5212335,SN74HCS74DYYR,Texas Instruments,SOT-23-14-THIN,dual rising-edge Schmitt DFF,eligible v33 grant v33 feed nc_feed_n 0 token_n token v33 want armed time_ok v33,charge permission and separate raw request token for timer B,review only
 charge,C27,1,C1525,CL05B104KO5NNNC,Samsung Electro-Mechanics,0402,100 nF X7R ±10%,v33 0,U15 bypass,review only
 charge,R30,1,C25803,0603WAF1003T5E,UNI-ROYAL(Uniroyal Elec),0603,100 kΩ ±1%,feed 0,switch command bias off,review only
-stop,U16,1,C5217079,SN74HCS08DYYR,Texas Instruments,SOT-23-14-THIN(DYY),quad two-input Schmitt AND,clear gate port_air armed accept ready 0 allowed port_air ready time_ok allowed survive v33,"live pressure, port, permission and withdrawal veto timer and token together",review only
+stop,U16,1,C5217079,SN74HCS08DYYR,Texas Instruments,SOT-23-14-THIN(DYY),quad two-input Schmitt AND,clear gate port_air en token start 0 allowed port_air armed time_ok allowed accept v33,compare both grants and qualify common timer and token clear,review only
 stop,C29,1,C1525,CL05B104KO5NNNC,Samsung Electro-Mechanics,0402,100 nF X7R ±10%,v33 0,U16 local bypass,review only

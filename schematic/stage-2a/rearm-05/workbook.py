@@ -41,7 +41,7 @@ def build():
         {"in_memory": True, "strings_to_urls": False, "strings_to_formulas": False},
     )
     book.set_properties(
-        {"title": "rearm-05 | held schematic", "created": datetime(2026, 12, 19)}
+        {"title": "rearm-05b | held schematic", "created": datetime(2026, 12, 19)}
     )
 
     def fmt(**kw):
@@ -79,7 +79,7 @@ def build():
             0,
             0,
             last,
-            "rearm-05   /   " + name + "    ·    review only",
+            "rearm-05b   /   " + name + "    ·    review only",
             title,
         )
         w.set_landscape()
@@ -230,7 +230,7 @@ def verify(source):
         for rn, row in enumerate(rows, 3):
             for col, val in enumerate(row.values(), 1):
                 got = w.cell(rn, col).value
-                if isinstance(got, (float, int)):
+                if type(got) in (float, int):
                     assert abs(got - float(val)) < 1e-9
                 else:
                     assert got == val, (rn, col, got, val)
