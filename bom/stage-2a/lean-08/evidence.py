@@ -55,6 +55,15 @@ def screens():
     hot_a_min = 3.267 * 9900 / (9900 + 1.01 * (100000 + 30000)) - 0.003
     cold_max = 3.333 * 20200 / (20200 + 120000 * 0.99) + 0.003
     cold_ts = (36.5 - 2 - 2) * 1e-6 * ntc(10) * 0.99
+    # Before feed, only PB9 drives TS. The 2.9 V case tests sensitivity,
+    # not a prediction at this load (CH32X035 V2.3, table 3-14 at 6 mA).
+    warm = round(ntc(30))
+    prime = m.ohm("RN9")
+    upper = m.ohm("R13")
+    lower = m.ohm("RN10")
+    nominal = v * warm / (warm + prime) - v * lower / (upper + lower)
+    stress = 2.9 * warm / (warm + 1.01 * prime)
+    stress -= v * (1.01 * lower) / (0.99 * upper + 1.01 * lower)
     rc = m.ohm("R38") * 10e-6
 
     def duration(fraction):
@@ -63,6 +72,8 @@ def screens():
     vmax = m.sim.m.bus("high", "max")
     return dict(
         previous_hot_A=float(previous["cell_A"]),
+        warm_nominal_mV=1000 * nominal,
+        warm_stress_mV=1000 * stress,
         hot_feed_margin_mV=(hot_b_min - hot_ts) * 1000,
         hot_CE_margin_mV=(hot_a_min - hot_ts) * 1000,
         cold_CE_margin_mV=(cold_ts - cold_max) * 1000,
@@ -148,9 +159,7 @@ def reports():
         ("U10.13", 4700),
         ("feed-weld", 4700),
         ("CE-ground", 4700),
-        ("U12.14", 18410),
-        ("CE-ground", 18410),
-        ("none", 18410),
+        *product(("U12.14", "CE-ground", "none"), (18410, 15000, round(ntc(5)))),
         ("none", 1),
         ("none", 1e9),
         ("prime-stuck", 4700),

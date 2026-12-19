@@ -2,7 +2,9 @@
 
 **Start with [lean 08](bom/stage-2a/lean-08/DESIGN_SPEC.md) for new design work.** The standalone proposal uses 65 placements, down from 109. Target 50. Above 65, revisit the architecture before adding more. [Parts](bom/stage-2a/lean-08/parts.csv) · [budget](bom/stage-2a/lean-08/budget.csv) · [behavior](bom/stage-2a/lean-08/ux.csv) · [risks](bom/stage-2a/lean-08/risks.csv) · [replay](bom/stage-2a/lean-08/evidence.md).
 
-The model accepts three levels, stops on port activity and requires a new unlock. Separate hot detectors stop the earlier open-output case. The first decision is now cold charging with a failed enable or detector: the host stops the feed, but the delay and actual cell current before it acts are unknown. Resolve that case before capture. Run `bash bom/stage-2a/lean-08/verify.sh`. No change to the schematic or route.
+The [standalone model](bom/stage-2a/lean-08/ux.csv) accepts three levels, stops on port activity and requires a new unlock. It refuses an unavailable high setting without changing the accepted level. The controller cancels socket permission before it withdraws the regulator request. This prevents the [restart after a lost feedback pulse](bom/stage-2a/lean-08/evidence.md#review-findings) without another component.
+
+**Next decision before capture:** can the existing feed switch also stop cold charging without controller action? Both hot stops work in the nominal model. At 5 °C, the controller refuses to start charging. Once charging starts at room temperature, either a grounded enable or an open cold detector can defeat the cold stop. Test a separate cold decision against the same startup and recovery cases before adding a part. Run `bash bom/stage-2a/lean-08/verify.sh`. No change to the schematic or route.
 
 ## 07 schematic record · historical for design decisions
 
@@ -32,7 +34,7 @@ With the feed switch welded, [07 drops charge on hot demand](schematic/stage-2a/
 |---|---|---|
 | 1 · load | [reference](references/cartridge/cartridge.md) and inert electrical models | no qualified cartridge limits |
 | 2 · regulation | [low, middle, high](schematic/stage-2a/rearm-07/host.csv) at 2.0311, 2.4273 and 2.8235 V | wrong selector can change power without independent refusal |
-| 3 · draw | [raw clocks, late launch, stops](schematic/stage-2a/rearm-07/test_stop.py) | false pressure and early contact return remain possible |
+| 3 · draw | [raw clocks, late start, stops](schematic/stage-2a/rearm-07/test_stop.py) | false pressure and early contact return remain possible |
 | 4 · charging | [240 charge observations](schematic/stage-2a/rearm-07/charge.csv), [30 entry samples](schematic/stage-2a/rearm-07/entry.csv), [182 caller observations](schematic/stage-2a/rearm-07/guard.csv) | shared hot detector, command cycling, initial current and bias timing not resolved |
 | 5 · protection | [704 fault inputs](schematic/stage-2a/rearm-07/vectors.csv), [current, pressure and thermal screens](schematic/stage-2a/rearm-07/timing.json) | five safety outcomes open. no cover switch. silent plug still undetectable |
 | 6 · controls | [locked validation host](schematic/stage-2a/rearm-07/integration.py) and [keyboard simulator](study/stage-2a/features/README.md) | no charge authorization. game and preheat virtual only. no target firmware |

@@ -218,6 +218,12 @@ class Guard:
         self.gate, self.want = gate, want
         return str(int(want)) + str(int(self.b))
 
+    def withdraw(self, *, gate, **inputs):
+        """Host action: hold kill across the falling request, even without U11.1."""
+        after_kill = self.edge(gate, self.want, kill=True, **inputs)
+        off = self.edge(gate, False, kill=True, **inputs)
+        return after_kill, off
+
 
 @lru_cache(maxsize=256)
 def socket(pair, level, ohms=1.4, *, weld=False, pack=3.6):
@@ -327,13 +333,18 @@ def experience():
             severe=last_check == "refuse",
         )
         status = cpu.step(event, local=action)
-        pair = g.edge(
-            gate,
-            status.mode == "draw",
-            kill=status.mode not in ("idle", "select", "draw"),
-            usb=usb,
-            cc1=cc,
-        )
+        request = status.mode == "draw"
+        after_kill = ""
+        if g.want and not request:
+            after_kill, pair = g.withdraw(gate=gate, usb=usb, cc1=cc)
+        else:
+            pair = g.edge(
+                gate,
+                request,
+                kill=status.mode not in ("idle", "select", "draw"),
+                usb=usb,
+                cc1=cc,
+            )
         pt = socket(pair, physical or status.level, pack=pack)
         check = observe(pt, status.level if status.mode == "draw" else None)
         rest = (
@@ -354,6 +365,7 @@ def experience():
             pack_adc=raw,
             reason=status.cause,
             prior=prior,
+            after_kill=after_kill,
             pair=pair,
             tip_V=round(pt["load_V"], 6),
             check=check,

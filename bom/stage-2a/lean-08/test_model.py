@@ -283,3 +283,106 @@ class Transition(unittest.TestCase):
         self.assertEqual(ux["wrong"]["check"], "refuse")
         self.assertEqual(ux["trip"]["pair"], "00")
         self.assertEqual(ux["trip"]["mode"], "service")
+
+
+class Review(unittest.TestCase):
+    def test_ordered_withdrawal_without_feedback(self):
+        import model as m
+
+        self.assertTrue(hasattr(m.Guard, "withdraw"), "no ordered host withdrawal")
+        rev = m.Guard()
+        self.assertEqual([rev.edge(False, True), rev.edge(True, True)], ["10", "10"])
+        g = m.Guard()
+        self.assertEqual([g.edge(True, False), g.edge(True, True)], ["00", "11"])
+        self.assertEqual(g.withdraw(gate=True, miss_loss=True), ("10", "00"))
+        self.assertTrue(g.gate)
+        self.assertEqual(g.edge(True, True, miss_loss=True), "10")
+        self.assertEqual(g.edge(False, False, kill=True), "00")
+        g.edge(False, False)
+        g.edge(True, False)
+        self.assertEqual(g.edge(True, True), "11")
+        self.assertEqual(g.starts, 2)
+        ux = m.experience()
+        for name, prior in [("trip", "11"), ("release-low", "10"), ("attach", "10")]:
+            row = ux[name]
+            self.assertEqual(
+                (row["prior"], row["after_kill"], row["pair"]), (prior, "10", "00")
+            )
+
+    def test_pressure_release_at_withdrawal_permits_a_fresh_draw(self):
+        import model as m
+
+        g = m.Guard()
+        self.assertEqual(g.edge(True, False), "00")
+        self.assertEqual(g.edge(True, True), "11")
+        # No extra low-pressure sample between withdrawal and the next rise.
+        self.assertEqual(g.withdraw(gate=False, miss_loss=True), ("10", "00"))
+        self.assertFalse(g.gate)
+        self.assertEqual(g.edge(True, False), "00")
+        self.assertEqual(g.edge(True, True), "11")
+        self.assertEqual(g.starts, 2)
+
+    def test_cold_fault_after_normal_admission(self):
+        import csv
+        import io
+
+        import evidence as e
+        import model as m
+
+        # The 15 kΩ challenge trips the external limit but is still inside the pack range.
+        sensor = round(e.ntc(5))
+        for fault in ("none", "U12.14", "CE-ground"):
+            with self.subTest(cold_start=fault):
+                self.assertIsNone(m.admit(sensor, fault))
+                self.assertLess(m.admit(10000, fault)["cell_A"], -0.4)
+        currents = {}
+        for row in csv.DictReader(io.StringIO(e.reports()["charge.csv"])):
+            key = (row["trial"], row["event"])
+            self.assertNotIn(key, currents)
+            currents[key] = float(row["cell_A"])
+        for ohms in (15000, sensor):
+            for fault in ("none", "U12.14", "CE-ground"):
+                with self.subTest(sensor=ohms, fault=fault):
+                    held = f"held/{fault}/{ohms}"
+                    sampled = f"sampled/{fault}/{ohms}"
+                    # A grounded enable starts charging before normal permission.
+                    if fault == "CE-ground":
+                        self.assertLess(currents[held, "overlap"], -0.4)
+                    else:
+                        self.assertGreaterEqual(currents[held, "overlap"], 0)
+                    self.assertLess(currents[held, "active"], -0.4)
+                    self.assertLess(currents[sampled, "active"], -0.4)
+                    if fault == "none":
+                        self.assertGreaterEqual(currents[held, "trip"], 0)
+                        self.assertGreaterEqual(currents[sampled, "demand"], 0)
+                    else:
+                        self.assertLess(currents[held, "trip"], -0.4)
+                        self.assertLess(currents[sampled, "demand"], -0.4)
+                    # Even a healthy stop releases when the requests stay high.
+                    self.assertLess(currents[held, "held"], -0.4)
+                    self.assertGreaterEqual(currents[held, "withdraw"], 0)
+                    self.assertGreaterEqual(currents[sampled, "stop"], 0)
+                    self.assertGreaterEqual(currents[sampled, "return"], 0)
+
+    def test_sampled_stop_before_pack_boundary(self):
+        import evidence as e
+        import model as m
+
+        for fault in ("U12.14", "CE-ground"):
+            with self.subTest(fault=fault):
+                warm = m.supervised(fault, e.ntc(20))
+                cool = m.supervised(fault, e.ntc(19))
+                self.assertLess(warm["stop"]["cell_A"], -0.4)
+                self.assertLess(cool["demand"]["cell_A"], -0.4)
+                self.assertGreaterEqual(cool["stop"]["cell_A"], 0)
+                self.assertGreaterEqual(cool["return"]["cell_A"], 0)
+
+    def test_warm_start_margin(self):
+        import evidence as e
+        import model as m
+
+        self.assertLess(m.admit(8269)["cell_A"], -0.4)
+        margins = e.screens()
+        self.assertIn("warm_stress_mV", margins)
+        self.assertAlmostEqual(margins["warm_stress_mV"], -20.67, places=2)
+        self.assertAlmostEqual(margins["warm_nominal_mV"], 16.32, places=2)
