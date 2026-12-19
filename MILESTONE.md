@@ -21,7 +21,10 @@
 
 - `U11.1` falsely reports idle. when the signal recovers under pressure, the circuit creates a clock edge. the [simulation](schematic/stage-2a/rearm-04/review.md#the-timer-can-restart-after-the-stop) shows both an unintended first start and a restart.
 - an independent reviewer found a restart when `U8` holds all four active outputs. pressure returns before the circuit detects the voltage drop. the model restarts after 3 ms but not after 7 ms. neither time is a safety limit.
-- the [charge trials](schematic/stage-2a/rearm-04/charge.csv) still show a retry after a thermal trip. a disconnected sensor can look valid at startup. the host keeps the charge feed off.
+- a brief false reset at `U9.3` can start a second timer window while pressure and request stay high. the reset driver is `U11.13` in [03](schematic/stage-2a/rearm-03/test_stop.py) and `U16.11` in [04](schematic/stage-2a/rearm-04/test_stop.py). if `U15` misses the first start, the regulator and switch commands go `11 → 10 → 11` before the voltage detector reacts. if `U15` records it, they stay at `10` after the stop. the model tests this order, not physical timing.
+- a [1 ms loss of regulator power or a break beyond the voltage pickup](schematic/stage-2a/rearm-04/load.csv) leaves both commands high. the simulated load returns to 2.0734 V within the **first** window. counting timer starts alone misses this failure.
+- with `U5.4` shorted low, a held grant leaves the [charge feed](schematic/stage-2a/rearm-04/charge.csv) off after a thermal trip. a new grant edge restores charge once the sensor looks valid. the host keeps the feed off.
+- an open sensor can look valid at startup. during the change of sensor supply, [04](schematic/stage-2a/rearm-04/timing.json) reproduces the [03 stress case](schematic/stage-2a/rearm-03/review.md#the-sensor-can-look-valid-for-part-of-a-fault) for a connected sensor. with 2 µA of assumed leakage, the voltage reaches the lower limit in 0.518 ms. this is not a guaranteed minimum.
 
 ## where the plan stands
 
@@ -39,7 +42,7 @@
 
 ## what would change the decision
 
-1. require a fresh raw request after idle and pressure. separate that observation from the gate that generates the clock. reject both [recovery cases](schematic/stage-2a/rearm-04/review.md#why-a-longer-delay-or-a-wire-change-is-insufficient) and retain normal operation.
+1. require a fresh raw request after idle and pressure. separate that observation from the gate that generates the clock. reject [false idle and latch recovery](schematic/stage-2a/rearm-04/review.md#why-a-longer-delay-or-a-wire-change-is-insufficient). test a false timer reset with and without a recorded first start. a valid fresh draw must still work.
 2. prove actual contact and current beyond the voltage pickup. bound energy, stop time and any retry. a silent plug remains a separate unresolved case. no cover switch.
 3. exclude a broken thermistor lead during startup. prevent another charge attempt after a fault. bound battery current through the first pulse and cutoff.
 4. resolve the pressure sensor test pin, factory process and actual pack wiring. dry interface checks and powered work require separate approval.
