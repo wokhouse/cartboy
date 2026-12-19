@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+# File-level, disconnected review only. No devices or physical fixture.
+set -euo pipefail
+unset PYTHONPATH PYTHONOPTIMIZE
+export PYTHONDONTWRITEBYTECODE=1
+cd -- "$(dirname -- "$0")"
+check() {
+  sha256sum --strict --quiet -c SHA256SUMS inputs.sha256
+  (cd ../../../bom/stage-2a/minimum-01 && sha256sum --strict --quiet -c SHA256SUMS)
+  (cd ../../../bom/stage-2a/minimum-04 && sha256sum --strict --quiet -c SHA256SUMS inputs.sha256)
+  (cd ../../../study/stage-2a && sha256sum --strict --quiet -c SHA256SUMS)
+  (cd ../../../layout/stage-2a/route-03 && sha256sum --strict --quiet -c SHA256SUMS)
+}
+check
+python3 -B check.py
+python3 -B -m unittest discover -q
+python3 -B dc.py
+python3 -B challenges.py
+python3 -B register.py
+uv run --offline --no-project --with openpyxl --with xlsxwriter python -B workbook.py
+python3 -B acceptance.py
+rc=0
+python3 -B acceptance.py --require-release >/dev/null || rc=$?
+if [[ $rc != 2 ]]; then
+    printf 'unexpected release exit: %s\n' "$rc" >&2
+    exit 1
+fi
+check
+printf '%s\n' 'rearm-01 evidence reproduced. release exit 2 (HOLD). schematic only.'
