@@ -160,7 +160,8 @@ def intent():
         {
             f"U9.{n}": name
             for n, name in enumerate(
-                "seen start time_ok nc_window_n early ec er v33".split(), 9
+                ["seen", "start", "time_ok", "nc_window_n", "early", "ec", "er", "v33"],
+                9,
             )
         }
     )
@@ -306,7 +307,7 @@ def check(xml):
             x.get("pin"): x.get("pintype").split("+")[0]
             for x in doc.findall(f'./nets/net/node[@ref="{ref}"]')
         }
-        keys = dict(i="input", o="output", c="open_collector", w="power_in") | {
+        keys = {"i": "input", "o": "output", "c": "open_collector", "w": "power_in"} | {
             "-": "passive"
         }
         assert types == {str(i): keys[t] for i, t in enumerate(expected, 1)}, types

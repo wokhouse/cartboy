@@ -22,8 +22,8 @@ class Timing(unittest.TestCase):
         self.assertEqual(w["cases"], 2**15)
 
     def test_endpoints_track_resistors(self):
-        from timing import corners
         from check import HERE, rows
+        from timing import corners
 
         p = rows(HERE / "parts.csv")
         with self.assertRaisesRegex(ValueError, "R40"):
@@ -43,7 +43,7 @@ class Timing(unittest.TestCase):
         self.assertAlmostEqual(c["nominal_top_A"], 3.3 * 2550 / 102550 / 0.030)
 
     def test_pressure_deadline(self):
-        from timing import pressure, deadlines
+        from timing import deadlines, pressure
 
         self.assertAlmostEqual(pressure(3.3, 2.2), 4.7 * math.log(3))
         self.assertIsNone(pressure(2.2, 2.2))

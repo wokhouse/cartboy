@@ -6,10 +6,11 @@ example is at 4.5 V, not an HC221 model at the board supply.
 """
 
 import json
-from itertools import product
 import math
 import sys
 from bisect import bisect_left
+from itertools import product
+
 from analog import reference
 from charge import ntc
 from check import HERE, rows
@@ -112,16 +113,16 @@ def currents():
         delay.append(
             1000 * vary(10, 1e-6, 0.10) * par(a, b + c + sh) * math.log(initial / floor)
         )
-    return dict(
-        cases=len(low),
-        nominal_top_A=3.3 * 2550 / 102550 / 0.03,
-        min_floor_A=min(low),
-        max_floor_A=max(low),
-        min_top_A=min(high),
-        max_top_A=max(high),
-        allow_min_ms=min(delay),
-        allow_max_ms=max(delay),
-    )
+    return {
+        "cases": len(low),
+        "nominal_top_A": 3.3 * 2550 / 102550 / 0.03,
+        "min_floor_A": min(low),
+        "max_floor_A": max(low),
+        "min_top_A": min(high),
+        "max_top_A": max(high),
+        "allow_min_ms": min(delay),
+        "allow_max_ms": max(delay),
+    }
 
 
 def pressure(gate, threshold, r=470000, c=10e-6, initial=0):
@@ -140,15 +141,15 @@ def deadlines():
         results.append(
             pressure(3.3, threshold, 470000 * (1 + 0.01 * f), 10e-6 * (1 + 0.1 * g))
         )
-    return dict(
-        early_4V5_ms=0.7 * 1e4 * 100e-9 * 1000,
-        main_4V5_ms=0.7 * 470000 * 10e-6 * 1000,
-        pressure_3V3_s=[min(results), max(results)],
-        pressure_2V5_s=pressure(2.5, 2.2),
-        pressure_2V1_s=pressure(2.1, 2.2),
-        pressure_half_charged_s=pressure(3.3, 2.2, initial=1.65),
-        qualified_ms=None,
-    )
+    return {
+        "early_4V5_ms": 0.7 * 1e4 * 100e-9 * 1000,
+        "main_4V5_ms": 0.7 * 470000 * 10e-6 * 1000,
+        "pressure_3V3_s": [min(results), max(results)],
+        "pressure_2V5_s": pressure(2.5, 2.2),
+        "pressure_2V1_s": pressure(2.1, 2.2),
+        "pressure_half_charged_s": pressure(3.3, 2.2, initial=1.65),
+        "qualified_ms": None,
+    }
 
 
 def transient(step_us):
@@ -198,16 +199,16 @@ def transient(step_us):
         a = (ms / 1000 - times[i - 1]) / (times[i] - times[i - 1])
         return seq[i - 1] + a * (seq[i] - seq[i - 1])
 
-    return dict(
-        healthy_min_mV=1e3 * min(sp.vector("yok")),
-        delayed_min_mV=1e3 * min(sp.vector("ylag")),
-        open_1ms_mV=1e3 * sample("ynone", 1),
-        open_5ms_mV=1e3 * sample("ynone", 5),
-        lost_9ms_mV=1e3 * sample("ygap", 9),
-        lost_10ms_mV=1e3 * sample("ygap", 10),
-        ts_open_10ms_V=sample("tsopen", 10),
-        gap_4ms_V=sample("tsdrop", 4),
-    )
+    return {
+        "healthy_min_mV": 1e3 * min(sp.vector("yok")),
+        "delayed_min_mV": 1e3 * min(sp.vector("ylag")),
+        "open_1ms_mV": 1e3 * sample("ynone", 1),
+        "open_5ms_mV": 1e3 * sample("ynone", 5),
+        "lost_9ms_mV": 1e3 * sample("ygap", 9),
+        "lost_10ms_mV": 1e3 * sample("ygap", 10),
+        "ts_open_10ms_V": sample("tsopen", 10),
+        "gap_4ms_V": sample("tsdrop", 4),
+    }
 
 
 def discharge(uf, loop):
@@ -226,25 +227,25 @@ R32 rsock 0 .030
     i = [2.1326602 / loop] + [v / 0.03 for v in sp.vector("rsock")]
     assert t[-1] >= 31.99e-6 and len(t) == len(i) and min(i) >= -1e-7
     i2t = sum((b - a) * (x * x + y * y) / 2 for a, b, x, y in zip(t, t[1:], i, i[1:]))
-    return dict(
-        uf=uf,
-        loop_ohm=loop,
-        peak_A=max(i[1:]),
-        initial_uJ=0.5 * uf * 2.1326602**2,
-        shunt_uJ=i2t * 0.03 * 1e6,
-        I2t_A2s=i2t,
-        final_V=sp.vector("out")[-1],
-    )
+    return {
+        "uf": uf,
+        "loop_ohm": loop,
+        "peak_A": max(i[1:]),
+        "initial_uJ": 0.5 * uf * 2.1326602**2,
+        "shunt_uJ": i2t * 0.03 * 1e6,
+        "I2t_A2s": i2t,
+        "final_V": sp.vector("out")[-1],
+    }
 
 
 def evaluate():
-    return dict(
-        worst=corners(),
-        current=currents(),
-        limits=deadlines(),
-        passive=transient(1),
-        bank=[discharge(c, r) for c in (10, 20) for r in (0.07, 0.15)],
-    )
+    return {
+        "worst": corners(),
+        "current": currents(),
+        "limits": deadlines(),
+        "passive": transient(1),
+        "bank": [discharge(c, r) for c in (10, 20) for r in (0.07, 0.15)],
+    }
 
 
 if __name__ == "__main__":

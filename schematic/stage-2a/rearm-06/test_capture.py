@@ -14,7 +14,7 @@ class Capture(unittest.TestCase):
         cls.p = export(HERE)
 
     def test_controls(self):
-        from check import prior_decoder, control
+        from check import control, prior_decoder
 
         with self.assertRaisesRegex(ValueError, "CD74HC221M96"):
             prior_decoder.export(HERE)
