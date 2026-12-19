@@ -1,27 +1,30 @@
-# gameyboy-cart · stage 2a · rearm-01 schematic / route 03c board
+# gameyboy-cart · stage 2a · rearm-02 schematic / route 03c board
 
-**hold. no build, order or power.** the [new schematic](schematic/stage-2a/rearm-01/Minimum.pdf) blocks the original retry in simulation. the [independent review and replay](schematic/stage-2a/rearm-01/review.md) found two separate faults that can still allow a restart. the [existing board](layout/stage-2a/route-03/Minimum.kicad_pcb) predates the change. there is no new layout. this page supersedes the root `README.md`, which is pinned by older checks.
+**hold. no build, order or power.** the [new schematic](schematic/stage-2a/rearm-02/Minimum.pdf) blocks both restart cases from the [01 review](schematic/stage-2a/rearm-01/review.md) in simulation. an open `Q2` can still defeat the independent port stop. the [03c board](layout/stage-2a/route-03/Minimum.kicad_pcb) predates both changes. this page supersedes the root `README.md`, which remains a pinned input.
 
-[rearm-01 decision and open faults](schematic/stage-2a/rearm-01/README.md) · [editable KiCad sheet](schematic/stage-2a/rearm-01/Minimum.kicad_pro) · [67-site inventory](schematic/stage-2a/rearm-01/parts.csv) · [workbook](schematic/stage-2a/rearm-01/non-passive-bom.xlsx) · [matched events](schematic/stage-2a/rearm-01/events.csv)
+[decision and replay](schematic/stage-2a/rearm-02/README.md) · [independent findings](schematic/stage-2a/rearm-02/review.md) · [editable KiCad sheet](schematic/stage-2a/rearm-02/Minimum.kicad_pro) · [68 placements](schematic/stage-2a/rearm-02/parts.csv) · [workbook](schematic/stage-2a/rearm-02/non-passive-bom.xlsx) · [future test points](schematic/stage-2a/rearm-02/fixture.csv)
 
-## early restart · circuit changed, release still refused
+## enable returns while pressure stays high
 
-| settled inert-load model | existing 03c | rearm-01 |
-|---|---:|---:|
-| accepted draw | 2.0734 V | 2.0734 V |
-| enable drops, pressure held | 0 V | 0 V |
-| enable returns before expiry, still held | 2.0734 V | 0 V |
-| release, new pressure, fresh enable | 2.0734 V | 2.0734 V |
+| inert-load model, before timeout | 03c | rearm-01 | rearm-02 |
+|---|---:|---:|---:|
+| ordinary retry | 2.0734 V | 0 V | 0 V |
+| feedback output stuck low | no `U11` | 2.0734 V | 0 V |
+| false `U10.13` pulse during the drop | not compared | 2.0734 V | 0 V |
+| release, fresh pressure, new enable | 2.0734 V | 2.0734 V | 2.0734 V |
 
-`U11` and `C22` add two sites and $0.22582 per board in the five-board pooled model. the new sheet has 294 numbered terminals and 75 electrical groups. no existing copper or manufacturing files were modified. the prior routing checks apply only to 03c.
+[the paired tests](schematic/stage-2a/rearm-02/faults.csv) distinguish resuming a timer from starting another one. [the ordinary retry](schematic/stage-2a/rearm-02/events.csv) checks the old board separately. `Q2` and `RN5` replace `R17` for one net placement. [archived pooled pricing](schematic/stage-2a/rearm-02/pricing.csv) increases by $0.0688 to $11.8509 per board at five. no new layout or stock check.
 
-**the limit is what the circuit can see.** if only the regulator input sees the drop, the same model restarts. the [pulse study](schematic/stage-2a/rearm-01/pulses.csv) is not a guaranteed detection limit. [all five requirements](schematic/stage-2a/rearm-01/outcomes.json) stay on hold. next: qualify supply and output loss detection, including partial resets. independent charge interruption, temperature limits and a healthy depleted-pack start must work together before another layout.
+the [power study](schematic/stage-2a/rearm-02/power.csv) shows why sensing enable alone is insufficient. if only the regulator loses power, output returns when power recovers. the timer does not restart. a hypothetical charge-feed break prevents charge but leaves the depleted controller without power. a separate logic source alone still leaves temperature unknown. [all five release requirements](schematic/stage-2a/rearm-02/outcomes.json) remain open.
+
+**next decision:** require port cancellation with the clamp open and a maintained stop after loss of actual output. resolve depleted startup and independent charge inhibition together before layout. [review and limits](schematic/stage-2a/rearm-02/review.md).
 
 ```sh
+bash schematic/stage-2a/rearm-02/verify.sh
 bash schematic/stage-2a/rearm-01/verify.sh
 ```
 
-the 21 tests include the original failure as a control. [four review tests](schematic/stage-2a/rearm-01/test_review.py) cover the order of port signals, invalid fault selections and two ways to restart. if `U11.10` sticks low, the original window can resume. a false pressure release at `U10.13` can let the next enable edge start a second window. the tests pass when they reproduce these faults and the release check refuses approval.
+the first command runs 24 tests. the second runs 21. each checks that the release decision still refuses a build.
 
 the commands and figures below refer to **03c**.
 
@@ -47,9 +50,9 @@ the commands and figures below refer to **03c**.
 
 ## original 03c finding · superseded for the schematic above
 
-**remove the ability to restart within the original timer window.** after an accepted draw, the model drops from 2.0734 V to zero when enable falls, then returns to 2.0734 V if enable rises again before timer expiry. pressure never released. require a latched stop and fresh idle authorization, not just a lower command. separately, a simulated short on the charger enable still allows about 441 mA of charge when disabled. the [five hold cases](study/stage-2a/validation/README.md) need circuit or interface changes, not more routing alone.
+**remove the ability to restart within the original timer window.** when enable falls, the model drops from 2.0734 V to zero. it returns to 2.0734 V if enable rises again before timer expiry. pressure never released. require a latched stop and fresh idle authorization, not just a lower command. separately, a simulated short on the charger enable still allows about 441 mA of charge when disabled. the [five hold cases](study/stage-2a/validation/README.md) need circuit or interface changes, not more routing alone.
 
-the independent reviewer found a shared copper fault that could blind both bus-voltage observers. the revised route splits the branches. the new downstream switch interrupts a frozen enable in the settled model when either configuration pin or bus voltage is present. a silent plug is still indistinguishable from an empty port. there is no cover switch. the JST AUH header is a board-side selection; no matching protected pack has been verified.
+the independent reviewer found a shared copper fault that could blind both bus-voltage observers. the revised route splits the branches. the new downstream switch interrupts a frozen enable in the settled model when either configuration pin or bus voltage is present. a silent plug is still indistinguishable from an empty port. there is no cover switch. the board uses a JST AUH header. the pack harness remains unverified.
 
 ## inspect or replay locally
 
@@ -58,6 +61,6 @@ bash study/stage-2a/verify.sh
 python3 -B study/stage-2a/features/screen.py --virtual
 ```
 
-the first command checks hashes, the circuit and host tests, archived pricing, the workbook, mechanical projections, exported schematic pins, design rules and drilled copper before and after plane refill. it runs 110 unit tests across four suites. **success means the evidence reproduced, including known failures.** `python3 -B study/stage-2a/validation/outcomes.py --require-release` must return 2 for this held revision. the second command is a local keyboard simulator, not a connection to hardware.
+the first command checks hashes, circuit and host tests, archived pricing, the workbook and mechanical projections. it also checks exported pins, design rules and drilled copper before and after plane refill. it runs 110 unit tests across four suites. **success means the evidence reproduced, including known failures.** `python3 -B study/stage-2a/validation/outcomes.py --require-release` must return 2 for this held revision. the second command is a local keyboard simulator, not a connection to hardware.
 
 tested on KiCad 10.0.6 with `/usr/bin/python3` and `pcbnew`, libngspice and offline `uv` caches for `shapely==2.2.0`, `openpyxl` and `xlsxwriter`. see [all placements](bom/stage-2a/minimum-04/parts.csv), [workbook](bom/stage-2a/minimum-04/non-passive-bom.xlsx) and [pooled cost model](study/stage-2a/assessment/README.md). archived five-board pricing is $11.55628 per board including modeled loss and minimums. board, assembly, setup and the external hardware are not priced.

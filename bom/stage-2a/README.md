@@ -1,6 +1,6 @@
 # board 2a · prototype review
 
-**rearm-01 · schematic only, on hold.** [new sheet](../../schematic/stage-2a/rearm-01/Minimum.pdf) · [decision and replay](../../schematic/stage-2a/rearm-01/README.md) · [67 placements](../../schematic/stage-2a/rearm-01/parts.csv) · [workbook](../../schematic/stage-2a/rearm-01/non-passive-bom.xlsx) · [pooled cost](../../schematic/stage-2a/rearm-01/pricing.csv). the two new components are not on 03c. do not mix this list with that board.
+**rearm-02 · schematic only, on hold.** [new sheet](../../schematic/stage-2a/rearm-02/Minimum.pdf) · [decision and replay](../../schematic/stage-2a/rearm-02/README.md) · [68 placements](../../schematic/stage-2a/rearm-02/parts.csv) · [workbook](../../schematic/stage-2a/rearm-02/non-passive-bom.xlsx) · [pooled cost](../../schematic/stage-2a/rearm-02/pricing.csv). this revision blocks the [two prior restart cases](../../schematic/stage-2a/rearm-01/review.md) in simulation. the [new review](../../schematic/stage-2a/rearm-02/review.md) still rejects release. do not mix this list with the 03c board.
 
 **route 03c · on hold** · [current milestone](../../MILESTONE.md) · [board map](../../layout/stage-2a/route-03/map.png) · [editable project](../../layout/stage-2a/route-03/Minimum.kicad_pro) · [schematic](../../layout/stage-2a/route-03/Minimum.pdf)
 
