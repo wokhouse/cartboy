@@ -417,6 +417,7 @@ class Rig:
             int(v("window") > 1.1)
         )
         return dict(
+            ohms=t.ohms,
             load_A=round((v("tip") - v("rsock")) / t.ohms, 7),
             tip=round(v("tip") - v("rsock"), 7),
             before_A=round(before_A, 7),
