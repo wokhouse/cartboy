@@ -1,0 +1,76 @@
+{
+  "03c": {
+    "transitions": 184,
+    "starts": 2,
+    "expiry": 2,
+    "stop": 12,
+    "fresh_after_stop": 1,
+    "retry": 5,
+    "states": 46,
+    "violations": [
+      {
+        "path": [
+          "pressure",
+          "enable",
+          "enable"
+        ],
+        "actual": "01",
+        "wanted": "00",
+        "extra_grants": 0
+      },
+      {
+        "path": [
+          "enable",
+          "pressure",
+          "enable",
+          "enable"
+        ],
+        "actual": "11",
+        "wanted": "10",
+        "extra_grants": 1
+      },
+      {
+        "path": [
+          "pressure",
+          "enable",
+          "pressure",
+          "pressure",
+          "enable",
+          "enable"
+        ],
+        "actual": "11",
+        "wanted": "10",
+        "extra_grants": 1
+      },
+      {
+        "path": [
+          "pressure",
+          "enable",
+          "pressure",
+          "enable",
+          "pressure",
+          "enable",
+          "enable"
+        ],
+        "actual": "01",
+        "wanted": "00",
+        "extra_grants": 0
+      }
+    ]
+  },
+  "rearm": {
+    "transitions": 169,
+    "starts": 2,
+    "expiry": 2,
+    "stop": 12,
+    "fresh_after_stop": 1,
+    "retry": 3,
+    "states": 43,
+    "violations": []
+  },
+  "sensitivity": {
+    "coherent_clear": "10",
+    "lost_stop_bit": "11",
+    "false_timer_edge": "11"
+  }
+}
