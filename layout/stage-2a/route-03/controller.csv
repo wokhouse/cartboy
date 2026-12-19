@@ -1,0 +1,29 @@
+pin,pad,net,boot_or_use
+1,PC19_DCK,clk,debug clock only
+2,PC16_PC11,nc2,input; alias PC11 floating
+3,PC17_PC10,boot,boot pull-down; PC10 floats
+4,PA12_PC14,nc4,unused PA12 and PC14 high impedance
+5,PA13_PC15,nc5,unused PA13 and PC15 high impedance
+6,VDD,v33,3V3
+7,GND,0,return
+8,PC3_NRST,reset,reset only after option configuration
+9,PA0_A0,bat_s,ADC0 pack / 2
+10,PA1_A1,cc1,ADC1 CC1 no internal pulls
+11,PA2,cc2,ADC2 CC2 no internal pulls
+12,PA3,red,red drive off
+13,PA6,usb_s,ADC6 VBUS / 2
+14,PB0,button,button active low
+15,PA4,a,select A low
+16,PA5,b,select B low
+17,PA7,en,buck enable low before changing level
+18,PB3,green,green drive off
+19,PB4,blue,blue drive off
+20,PB1_PB5,gate,pressure input; PB5 floats
+21,PB6,chg,charge request low
+22,PB7,force,force PWM low
+23,PB8,nc23,unused input
+24,PB9,nc24,unused input
+25,PB10,tx,USART1 TX high impedance without peer
+26,PB11,rx,USART1 RX idle without peer
+27,PB12,nc27,unused input
+28,PC18_DIO,dio,debug data only
