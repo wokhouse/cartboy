@@ -1,6 +1,6 @@
 # gameyboy-cart · stage 2a · rearm-01 schematic / route 03c board
 
-**hold. no build, order or power.** the [new schematic](schematic/stage-2a/rearm-01/Minimum.pdf) records an enable loss and keeps the output switch off on retry. the [existing board](layout/stage-2a/route-03/Minimum.kicad_pcb) predates the change. there is no new layout. this page supersedes the root `README.md`, which is pinned by older checks.
+**hold. no build, order or power.** the [new schematic](schematic/stage-2a/rearm-01/Minimum.pdf) blocks the original retry in simulation. the [independent review and replay](schematic/stage-2a/rearm-01/review.md) found two separate faults that can still allow a restart. the [existing board](layout/stage-2a/route-03/Minimum.kicad_pcb) predates the change. there is no new layout. this page supersedes the root `README.md`, which is pinned by older checks.
 
 [rearm-01 decision and open faults](schematic/stage-2a/rearm-01/README.md) · [editable KiCad sheet](schematic/stage-2a/rearm-01/Minimum.kicad_pro) · [67-site inventory](schematic/stage-2a/rearm-01/parts.csv) · [workbook](schematic/stage-2a/rearm-01/non-passive-bom.xlsx) · [matched events](schematic/stage-2a/rearm-01/events.csv)
 
@@ -21,7 +21,9 @@
 bash schematic/stage-2a/rearm-01/verify.sh
 ```
 
-this runs the new sheet checks and 17 tests, including the original failure as a control. a successful regression includes the failed release decision. the commands and figures below refer to **03c**.
+the 21 tests include the original failure as a control. [four review tests](schematic/stage-2a/rearm-01/test_review.py) cover the order of port signals, invalid fault selections and two ways to restart. if `U11.10` sticks low, the original window can resume. a false pressure release at `U10.13` can let the next enable edge start a second window. the tests pass when they reproduce these faults and the release check refuses approval.
+
+the commands and figures below refer to **03c**.
 
 ## last routed board · 03c
 
