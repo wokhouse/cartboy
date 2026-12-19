@@ -1,30 +1,53 @@
-# gameyboy-cart · stage 2a · rearm-02 schematic / route 03c board
+# gameyboy-cart · stage 2a · rearm-03 schematic / route 03c board
 
-**hold. no build, order or power.** the [new schematic](schematic/stage-2a/rearm-02/Minimum.pdf) blocks both restart cases from the [01 review](schematic/stage-2a/rearm-01/review.md) in simulation. an open `Q2` can still defeat the independent port stop. the [03c board](layout/stage-2a/route-03/Minimum.kicad_pcb) predates both changes. this page supersedes the root `README.md`, which remains a pinned input.
+**hold. no layout transfer, purchase, assembly or power.** the [new schematic](schematic/stage-2a/rearm-03/Minimum.pdf) can stop a sustained loss. a brief interruption can still restart the load. a disconnected temperature sensor can look valid during startup. keep the cell and heater disconnected. this page supersedes the pinned root `README.md`.
 
-[decision and replay](schematic/stage-2a/rearm-02/README.md) · [independent findings](schematic/stage-2a/rearm-02/review.md) · [editable KiCad sheet](schematic/stage-2a/rearm-02/Minimum.kicad_pro) · [68 placements](schematic/stage-2a/rearm-02/parts.csv) · [workbook](schematic/stage-2a/rearm-02/non-passive-bom.xlsx) · [future test points](schematic/stage-2a/rearm-02/fixture.csv)
+[decision and replay](schematic/stage-2a/rearm-03/README.md) · [independent reviews](schematic/stage-2a/rearm-03/review.md) · [editable project](schematic/stage-2a/rearm-03/Minimum.kicad_pro) · [parts](schematic/stage-2a/rearm-03/parts.csv) · [workbook](schematic/stage-2a/rearm-03/non-passive-bom.xlsx) · [release failures](schematic/stage-2a/rearm-03/outcomes.json)
 
-## enable returns while pressure stays high
+## what changed at the load
 
-| inert-load model, before timeout | 03c | rearm-01 | rearm-02 |
-|---|---:|---:|---:|
-| ordinary retry | 2.0734 V | 0 V | 0 V |
-| feedback output stuck low | no `U11` | 2.0734 V | 0 V |
-| false `U10.13` pulse during the drop | not compared | 2.0734 V | 0 V |
-| release, fresh pressure, new enable | 2.0734 V | 2.0734 V | 2.0734 V |
+| simulated event with pressure and enable held | rearm-02 | rearm-03 |
+|---|---:|---:|
+| live port, `Q2` open | 2.0734 V | 23 µV |
+| regulator power restored after sustained loss | 2.0734 V | 23 µV |
+| power restored after a 1 ms loss | not compared | 2.0734 V |
+| contact restored beyond the pickup | not compared | 2.0734 V |
+| release, fresh pressure and enable | 2.0734 V | 2.0734 V |
 
-[the paired tests](schematic/stage-2a/rearm-02/faults.csv) distinguish resuming a timer from starting another one. [the ordinary retry](schematic/stage-2a/rearm-02/events.csv) checks the old board separately. `Q2` and `RN5` replace `R17` for one net placement. [archived pooled pricing](schematic/stage-2a/rearm-02/pricing.csv) increases by $0.0688 to $11.8509 per board at five. no new layout or stock check.
+[02 control](schematic/stage-2a/rearm-02/power.csv) · [03 comparison](schematic/stage-2a/rearm-03/load.csv). these are voltages across an inert load at the low preset. a new timer mask works only if the first start reaches memory. it does not establish a maximum duration.
 
-the [power study](schematic/stage-2a/rearm-02/power.csv) shows why sensing enable alone is insufficient. if only the regulator loses power, output returns when power recovers. the timer does not restart. a hypothetical charge-feed break prevents charge but leaves the depleted controller without power. a separate logic source alone still leaves temperature unknown. [all five release requirements](schematic/stage-2a/rearm-02/outcomes.json) remain open.
+the [charge study](schematic/stage-2a/rearm-03/charge.csv) starts logic with a depleted simulated pack before applying input power to the charger. opening the feed stops steady charge even with the enable shorted. closing it under the same fault allows current before the normal charge command. the [startup study](schematic/stage-2a/rearm-03/timing.json) shows why a single temperature check cannot authorize this transition.
 
-**next decision:** require port cancellation with the clamp open and a maintained stop after loss of actual output. resolve depleted startup and independent charge inhibition together before layout. [review and limits](schematic/stage-2a/rearm-02/review.md).
+## where the plan stands
+
+| phase | evidence | remaining decision |
+|---|---|---|
+| 1–4 · minimum functions | [reference and regulated presets](bom/stage-2a/minimum-01/DESIGN_SPEC.md), [automatic draw](schematic/stage-2a/rearm-03/host.csv), [separate charge model](schematic/stage-2a/rearm-03/charge.csv) | no operating limits for a real cartridge or battery |
+| 5 · protection | [port, output and charge interruption](schematic/stage-2a/rearm-03/review.md) | all five release requirements remain open |
+| 6 · controls | [locked validation profile](schematic/stage-2a/rearm-03/integration.py) and [keyboard simulator](study/stage-2a/features/README.md) | host blocks charge pending qualification. preheat and game link remain virtual. no firmware |
+| 7 · schematic | [379 terminals](schematic/stage-2a/rearm-03/terminals.csv) in 88 groups, no electrical rule findings | `U13/U14` footprints withheld. sensor test pin, reset options, harness polarity and service access remain open |
+| 8 · mechanics | [dry interface drawing](study/stage-2a/mechanics/interfaces.svg) and [03c access study](study/stage-2a/mechanics/route.md) | the old board cannot establish fit for 03. no installed pressure, contact or seal proof |
+| 9 · freeze | [87 trial placements, 35 codes](schematic/stage-2a/rearm-03/pricing.csv), [12 functions](schematic/stage-2a/rearm-03/coverage.csv), [nine comparison sites](schematic/stage-2a/rearm-03/sites.csv) | refused. prices use archived tiers. no live availability or assembly approval |
+| 10 · routing | [last board: route 03c](layout/stage-2a/route-03/README.md) | no new route. the board predates all three rearm studies |
+| 11 · prototype preparation | [11 observation cases](schematic/stage-2a/rearm-03/fixture.csv) and [empty measurement log](schematic/stage-2a/rearm-03/blank-log.csv) | no manufacturing package. no verified physical fixture |
+| 12 · validation | [disconnected regression](schematic/stage-2a/rearm-03/verify.sh) and independent electrical review | no powered validation or release. physical work needs separate approval |
+
+## what would change the decision
+
+1. require a temperature check that cannot mistake a broken wire or changing bias for a healthy pack. reject another charge clock after a failed attempt. bound actual cell current from first power through denial.
+2. require proof of contact and actual current beyond the voltage pickup. establish a permissible interruption time and energy before choosing a filter or timer. keep the unpowered-plug case separate from the live port test. no cover switch.
+3. resolve the sensor test pin and assembly process, actual pack wiring and dry pressure transfer. do not advance the footprint or layout on simulation alone.
+
+## replay from the project root
 
 ```sh
+bash schematic/stage-2a/rearm-03/verify.sh
 bash schematic/stage-2a/rearm-02/verify.sh
 bash schematic/stage-2a/rearm-01/verify.sh
+bash study/stage-2a/verify.sh
 ```
 
-the first command runs 24 tests. the second runs 21. each checks that the release decision still refuses a build.
+the four checks run 38, 24, 21 and 110 tests respectively. they pass only if the evidence reproduces, including the expected refusals. the 03 release command is `python3 -B schematic/stage-2a/rearm-03/integration.py --require-release`. it must return 2. [02](schematic/stage-2a/rearm-02/README.md) and [01](schematic/stage-2a/rearm-01/README.md) remain separate controls.
 
 the commands and figures below refer to **03c**.
 
@@ -33,20 +56,6 @@ the commands and figures below refer to **03c**.
 [open the KiCad project](layout/stage-2a/route-03/Minimum.kicad_pro) · [schematic PDF](layout/stage-2a/route-03/Minimum.pdf) · [part index](layout/stage-2a/route-03/parts.png) · [electrical design](bom/stage-2a/minimum-04/DESIGN_SPEC.md) · [review and decision](study/stage-2a/validation/review.md)
 
 [![labeled front view of the standalone review board](layout/stage-2a/route-03/map.png)](layout/stage-2a/route-03/map.png)
-
-## where the plan stands
-
-| phase | delivered | not established |
-|---|---|---|
-| 1–4 · minimum circuit | [three presets, automatic draw, simulated battery and charger](bom/stage-2a/minimum-04/results.json) | actual cartridge performance or battery qualification |
-| 5 · protection | [downstream switch, port veto and 29 fault endpoints](bom/stage-2a/minimum-04/faults.csv) | independent charge interruption, bounded stop time, short protection and persistent shutdown |
-| 6 · controls | [keyboard screen, lock, status, checked peer messages and virtual preheat](study/stage-2a/features/README.md) | production firmware or hardware preheat. no game processor on this board |
-| 7 · schematic | [native capture and pin assignments](layout/stage-2a/route-03/pins.md) | sensor test-pin disposition, reset option and physical harness polarity |
-| 8 · mechanics | [dimensioned interface study](study/stage-2a/mechanics/interfaces.svg) and [access check](study/stage-2a/mechanics/route.md) | installed tolerances, pressure response, seal, socket force and final fit |
-| 9 · freeze | [32 order lines assessed](study/stage-2a/assessment/README.md) | freeze refused. unresolved sensor assembly process, harness, stock and manufacturing costs |
-| 10 · routing | [46 × 40 mm, four layers, 65 placements and nine bare contacts](layout/stage-2a/route-03/README.md) | operating current, heat rise, fab process and tolerance qualification |
-| 11 · prototype preparation | [independent desk review](study/stage-2a/validation/review.md), [fixture matrix](study/stage-2a/validation/fixture.csv) and [blank measurement log](study/stage-2a/validation/blank-log.csv) | manufacturing files withheld. paste and assembly placement are deliberately absent |
-| 12 · validation | [disconnected regression results](study/stage-2a/validation/observations.json) | no powered simulator, cell, cartridge or physical fixture testing. separate approval required |
 
 ## original 03c finding · superseded for the schematic above
 
