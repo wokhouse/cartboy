@@ -112,7 +112,7 @@ def catalog():
         (OLD.with_name("rearm-01") / "C42406136.json", {"C42406136"}),
         (
             HERE.parent / "r02/evidence/catalog.jsonl",
-            {"C2680319", "C3235557", "C173315", "C5217079"},
+            {"C2680319", "C3235557", "C173315", "C5217079", "C22795"},
         ),
         (HERE.parent / "r03/evidence/added.jsonl", {"C304388"}),
         (HERE.parent / "r05/evidence/added.jsonl", {"C133954"}),

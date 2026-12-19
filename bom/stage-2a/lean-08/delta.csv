@@ -45,7 +45,7 @@ R1,C861534,C861534,C861534,local match,local match,base of the upper leg
 R10,C23186,C23186,C23186,local match,local match,second orientation sink termination
 R11,C25803,C25803,C25803,local match,local match,4.10 V and 1050 mA nominal input class
 R12,C23228,C23228,C23228,local match,local match,nominal current programming
-R13,C25803,C25803,C25803,rewire,rewire,feed hot upper resistor separate from CE ladder
+R13,C25803,C25803,C22795,replace,replace,feed cutoff upper resistor; separate from CE ladder
 R14,C326728,C326728,C326728,local match,local match,"CC, bus threshold and overcurrent reference bottom"
 R15,C25803,C25803,-,retire,retire,RN9 and RN8 form separate hardware VBUS divider at 1:11
 R16,C25803,C25803,-,retire,retire,RN9 and RN8 form separate hardware VBUS divider at 1:11
@@ -85,7 +85,7 @@ R7,C95204,C95204,-,retire,retire,RN5 replaces four divider arms; change voltage 
 R8,C95204,C95204,-,retire,retire,RN5 replaces four divider arms; change voltage acceptance for 1% arms
 R9,C23186,C23186,C23186,local match,local match,first orientation sink termination
 RN1,C874126,C874126,C874126,rewire,rewire,off bias on both actuators and idle selector defaults
-RN10,-,-,C874126,add,add,post-switch ADC; separate feed hot threshold lower arms
+RN10,-,-,C874126,add,add,post-switch ADC; separate feed cutoff lower arm; third arm parked
 RN2,C874126,C874126,C874126,local match,local match,"boot and GATE pull down, reset and button pull up"
 RN3,C425239,C425239,C425239,rewire,rewire,three LED channels; fourth limits charge veto sink current
 RN4,C874126,C874126,C874126,rewire,rewire,CE pull-up; CE driver and feed default off; shunt ADC series arm

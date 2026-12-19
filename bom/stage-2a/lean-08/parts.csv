@@ -51,7 +51,7 @@ stop,U10,1,C19269772,LM339LVDYYR,Texas Instruments,SOT-23-14,quad open drain com
 stop,C19,1,C1525,CL05B104KO5NNNC,Samsung Electro-Mechanics,0402,100 nF X7R ±10%,v33 0,U10 bypass,candidate
 stop,U12,1,C19269772,LM339LVDYYR,Texas Instruments,SOT-23-14,quad open drain comparator,clear clear v33 age two bus_hw trip ts cold hot ts 0 ce_gate ce_gate,time and VBUS clear; cold and hot override CE independently of feed,candidate
 stop,C24,1,C1525,CL05B104KO5NNNC,Samsung Electro-Mechanics,0402,100 nF X7R ±10%,v33 0,U12 bypass,candidate
-charge,R13,1,C25803,0603WAF1003T5E,UNI-ROYAL(Uniroyal Elec),0603,100 kΩ ±1%,v33 hb1,feed hot upper resistor separate from CE ladder,candidate
+charge,R13,1,C22795,0603WAF1303T5E,UNI-ROYAL(Uniroyal Elec),0603,130 kΩ ±1%,v33 hot_b,feed cutoff upper resistor; separate from CE ladder,candidate
 stop,R14,1,C326728,RT0603BRD072K55L,YAGEO,0603,2.55 kΩ ±0.1%,trip 0,"CC, bus threshold and overcurrent reference bottom",candidate
 stop,R32,1,C304388,LR2512-22R030F4,RALEC,2512,30 mΩ ±1% 2 W,rsock 0,socket return current; Kelvin routing required; never bypass,candidate
 stop,R38,1,C23178,0603WAF4703T5E,UNI-ROYAL(Uniroyal Elec),0603,470 kΩ ±1%,armed age,elapsed time from first pressure; not clocked by firmware,candidate
@@ -63,4 +63,4 @@ stop,RN7,1,C874126,TC164-FR-0710KL,YAGEO,0603x4,4 × 10 kΩ ±1% isolated,v33 tw
 stop,RN8,1,C874126,TC164-FR-0710KL,YAGEO,0603x4,4 × 10 kΩ ±1% isolated,kill feed_req age bus_hw 0 bleed feed v33,kill by default; feed drive; timer discharge; hardware bus return,candidate
 charge,RN9,1,C173315,4D03WGF1003T5E,UNI-ROYAL(Uniroyal Elec),0603x4,4 × 100 kΩ ±1% isolated,v33 v33 prime usb bus_hw ts high4 trip,trip and CE ladder tops; preflight only; separate hardware bus tap,candidate
 stop,Q2,1,C20917,AO3400A,Alpha & Omega Semicon,SOT-23,N-channel,deny 0 bleed,reset timer storage through limited path while A is cleared,candidate
-stop,RN10,1,C874126,TC164-FR-0710KL,YAGEO,0603x4,4 × 10 kΩ ±1% isolated,lead lead_s hb1 hot_b 0 hot_b 0 lead_s,post-switch ADC; separate feed hot threshold lower arms,candidate
+stop,RN10,1,C874126,TC164-FR-0710KL,YAGEO,0603x4,4 × 10 kΩ ±1% isolated,lead lead_s 0 hot_b 0 0 0 lead_s,post-switch ADC; separate feed cutoff lower arm; third arm parked,candidate
