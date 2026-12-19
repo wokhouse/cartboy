@@ -1,0 +1,144 @@
+id,group,family,quantity,mpn,code,manufacturer,package,gap,purpose,decision
+U1,01 core,S,1,CH32X035G8R6,C49118551,WCH(Jiangsu Qin Heng),QSOP28,policy,controller and normal firmware,carry
+U3,01 core,S,1,YLLCGQ-01-2718-DA1,C49230424,YTL,"SMD-4P,2.7x1.8mm",12,conditional SMD TM and GATE evidence outstanding,carry
+U4,01 core,S,1,BQ25185DLHR,C19725033,Texas Instruments,WSON-10-EP(2.2x2),5,cell charger plus SYS,carry
+U6,01 core,S,1,TPS63031DSKR,C15516,Texas Instruments,SON-10-EP(2.5x2.5),supply,3V3 forced PWM validation,carry
+U11,01 core,S,1,TPS62827ADMQR,C3189972,Texas Instruments,VSON-6(1.5x1.5),7 10,three-level regulated characterization,carry
+SW1,01 core,N,1,TS-1187A-B-A-B,C318884,XKB Connection,"SMD-4P,5.1x5.1mm",policy,idle control,carry
+D1,01 core,N,1,19-337/R6GHBHC-A01/2T,C264519,Everlight Elec,"SMD-6P,1.6x1.6mm",policy,shared indicator,carry
+J1,01 core,N,1,TYPE-C-31-M-12,C165948,Korean Hroparts Elec,SMD,1 2,charging only,carry
+J2,01 core,N,1,436500324,C587667,MOLEX,"SMD,P=3mm",4 3,Micro-Fit board connector,carry
+C1,01 core,P,1,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,0402,policy,local VDD,carry
+C2,01 core,P,1,CL21A475KAQNNNE,C1779,Samsung Electro-Mechanics,0805,policy,bulk VDD,carry
+C5,01 core,P,1,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,0402,12,sensor bypass,carry
+C6,01 core,P,1,CL21A475KAQNNNE,C1779,Samsung Electro-Mechanics,0805,5,charger input,carry
+C7,01 core,P,1,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,0805,5,10 uF BAT,carry
+C8,01 core,P,1,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,0805,5,10 uF SYS,carry
+R12,01 core,P,1,0603WAF1303T5E,C22795,UNI-ROYAL(Uniroyal Elec),0603,5,voltage and input limit class,carry
+R13,01 core,P,1,0603WAF6800T5E,C23228,UNI-ROYAL(Uniroyal Elec),0603,5,fast current program,carry
+L1,01 core,P,1,FXL0630-1R5-M,C167217,cjiang (Changjiang Microelectronics Tech),"SMD,7x6.6mm",supply,logic magnetic,carry
+C10,01 core,P,1,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,0805,supply,input and output pair,carry
+C11,01 core,P,1,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,0805,supply,input and output pair,carry
+C12,01 core,P,1,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,0805,supply,input and output pair,carry
+C13,01 core,P,1,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,0402,supply,100 nF VINA,carry
+L2,01 core,P,1,TFM201610ALC-R47MTAA,C2045043,TDK,0806,7,buck magnetic,carry
+C18,01 core,P,1,CL21A475KAQNNNE,C1779,Samsung Electro-Mechanics,0805,7,buck input,carry
+C19,01 core,P,1,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,0805,7,first 10 uF of paired output bank,carry
+R36,01 core,P,1,RT0603BRD0710KL,C95204,YAGEO,0603,7,10k 0.1% fixed lower leg,replace
+C22,01 core,P,1,CL10B152KB8NNNC,C37788,Samsung Electro-Mechanics,0603,7,1.5nF feed-forward compromise; all-code stability required,replace
+C20,01 core,P,1,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,0805,7,second 10 uF of paired output bank,carry
+R35,01 core,P,1,TD03G3482BT,C667093,FH (Guangdong Fenghua Advanced Tech),0603,7,34.8k 0.1% to keep both gates over 2.5V when admitted,replace
+R1,02 policy,P,1,0603WAF1002T5E,C25804,UNI-ROYAL(Uniroyal Elec),0603,policy,boot bias PC17,carry
+C3,02 policy,P,1,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,0402,policy,reset filter timing trial,carry
+RNled,02 policy,P,1,4D03WGF1001T5E,C425239,UNI-ROYAL(Uniroyal Elec),0603x4,policy,three independent 1 k LED current limits; fourth leg unused,carry
+U2,02 policy,S,1,TPS3808G33DBVR,C43698,Texas Instruments,SOT-23-6,11,external rail supervisor (not internal reset detection),carry
+C4,02 policy,P,1,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,0402,11,supervisor bypass,carry
+R2,02 policy,P,1,0603WAF1872T5E,C22893,UNI-ROYAL(Uniroyal Elec),0603,11,reset pull,carry
+Ucc,03 inlet,S,1,TUSB320LAIRWBR,C132554,Texas Instruments,X2-QFN-12(1.6x1.6),1,CC orientation and current classification,carry
+Rvbus,03 inlet,P,1,RC0603FR-07887KL,C246015,YAGEO,0603,1,887 k VBUS detect series,carry
+D2,03 inlet,S,1,TPD1E10B06DPYR,C48260,Texas Instruments,X1-SON-2(0.6x1),1,individual CC transient clamps not DC protection,carry
+D3,03 inlet,S,1,TPD1E10B06DPYR,C48260,Texas Instruments,X1-SON-2(0.6x1),1,individual CC transient clamps not DC protection,carry
+Uin,03 inlet,S,1,TPS259474LRPWR,C2864845,Texas Instruments,VQFN-10-HR(2x2),1,"474L breaker, require full detach after trip",replace
+Ruv,03 inlet,P,1,0603WAF2612T5E,C23356,UNI-ROYAL(Uniroyal Elec),0603,1,UV 26.1 k top trial,carry
+Ruvb,03 inlet,P,1,0603WAF1002T5E,C25804,UNI-ROYAL(Uniroyal Elec),0603,1,10 k bottom trial,carry
+Rilim,03 inlet,P,1,0603WAF3321T5E,C22995,UNI-ROYAL(Uniroyal Elec),0603,1,3.32 k threshold trial,carry
+Cin,03 inlet,P,1,CL05A105KA5NQNC,C52923,Samsung Electro-Mechanics,0402,1,raw bus bypass 1 uF,carry
+C9,03 inlet,P,1,CL21A475KAQNNNE,C1779,Samsung Electro-Mechanics,0805,1 5,protected charge branch input; verify inrush,carry
+Umux,03 inlet,S,1,TPS2116DRLR,C3235557,Texas Instruments,SOT-583,1 5 11,SYS vs protected bus rail selection for logic only,carry
+Ccc,03 inlet,P,1,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,0402,support,local CC supply,allocate
+Fusb,03 inlet,N,1,046701.5NR,C99559,Littelfuse,0603,1,1.5A raw branch; not foldback protection,allocate
+D4,03 inlet,S,1,SMBJ6.0A,C83270,Littelfuse,DO-214AA,1,6V transient shunt after fuse; not DC clamp,allocate
+Rov,03 inlet,P,1,RT0603BRD0733K2L,C705767,YAGEO,0603,1,33.2k 0.1% OV high leg,replace
+Rovb,03 inlet,P,1,RT0603BRD0710KL,C95204,YAGEO,0603,1,10k 0.1% OV low leg,replace
+Cslow,03 inlet,P,1,CL10B472KB8NNNC,C1621,Samsung Electro-Mechanics,0603,1,4.7nF dVdt,resolve
+Rpg,03 inlet,P,1,0603WAF2612T5E,C23356,UNI-ROYAL(Uniroyal Elec),0603,support,26.1k protected PGTH high leg,allocate
+Rpgb,03 inlet,P,1,0603WAF1002T5E,C25804,UNI-ROYAL(Uniroyal Elec),0603,support,10k PGTH low leg,allocate
+RNsrc,03 inlet,P,1,4D03WGF4701T5E,C66697,UNI-ROYAL(Uniroyal Elec),0603x4,support,"PG, OUT1, OUT2, OC_N pull-ups",replace
+U5,04 charge,S,1,TPS22916CYFPR,C2680319,Texas Instruments,DSBGA-4(0.7x0.7),5,independent input interrupt requires clamped source,carry
+Q1,04 charge,S,1,AO3400A,C20917,Alpha & Omega Semicon,SOT-23,5,charge permission drain,carry
+Rce,04 charge,P,1,0603WAF1002T5E,C25804,UNI-ROYAL(Uniroyal Elec),0603,5,10 k CE top from switched input; equal ratio trial,carry
+Rceb,04 charge,P,1,0603WAF1002T5E,C25804,UNI-ROYAL(Uniroyal Elec),0603,5,10 k CE divider bottom,carry
+U5A,04 charge,S,1,TPS22916CYFPR,C2680319,Texas Instruments,DSBGA-4(0.7x0.7),5,second physical charge break independent of CE threshold,allocate
+Cmid,04 charge,P,1,CL05A105KA5NQNC,C52923,Samsung Electro-Mechanics,0402,support,1uF between feed stops,allocate
+F1,04 charge,N,1,0467004.NRHF,C187606,Littelfuse,0603,4,4A board branch only; PCM and lead still mandatory,resolve
+Ubat,04 charge,S,1,INA190A2IDCKR,C2870223,Texas Instruments,SC-70-6,4/5,signed current at common pack positive (A2 x50),allocate
+Rbat,04 charge,P,1,RLM12FTCMR010,C188070,TA-I Tech,1206,support,10mohm four-track sense high side,allocate
+Cbat,04 charge,P,1,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,0402,support,Ubat supply,allocate
+SW2,05 controls,N,1,ESE18L11A,C2828253,PANASONIC,"SMD,4.4x4mm",2,normally open separate closed-cover witnesses,carry
+SW3,05 controls,N,1,ESE18L11A,C2828253,PANASONIC,"SMD,4.4x4mm",2,normally open separate closed-cover witnesses,carry
+R7,05 controls,P,1,0603WAF1002T5E,C25804,UNI-ROYAL(Uniroyal Elec),0603,12,GATE idle bias trial; weak-pull configuration cannot authorize heating,replace
+U12,05 controls,S,1,SN74LVC2G66DCTR,C2651913,Texas Instruments,MSOP-8,7,two channel selector,carry
+C21,05 controls,P,1,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,0402,7,selector local bypass,carry
+RNsel,05 controls,P,1,4D03WGF1001T5E,C425239,UNI-ROYAL(Uniroyal Elec),0603x4,7,"1k control A/B defaults, link clock, unused",replace
+RNvac,05 controls,P,1,4D03WGF1001T5E,C425239,UNI-ROYAL(Uniroyal Elec),0603x4,support,"1k down vacancy A, shoe, local bare service, spare",replace
+SW4,05 controls,N,1,ESE18L11A,C2828253,PANASONIC,"SMD,4.4x4mm",3,positive pouch shoe compression proof,allocate
+R37,05 controls,P,1,RT0603BRD0764K9L,C861510,YAGEO,0603,7,"64.9k 0.1% matched by limits, not nominal code",replace
+R38,05 controls,P,1,RT0603BRD0764K9L,C861510,YAGEO,0603,7,"64.9k 0.1% matched by limits, not nominal code",replace
+RNm,05 controls,P,1,4D03WGF1001T5E,C425239,UNI-ROYAL(Uniroyal Elec),0603x4,support,"1k down: A feed, A socket, probe A, Q1",allocate
+RNb,05 controls,P,1,4D03WGF1001T5E,C425239,UNI-ROYAL(Uniroyal Elec),0603x4,support,"1k down: B feed, B socket, B probe, A time-live",allocate
+R34,05 controls,P,1,0603WAF1001T5E,C21190,UNI-ROYAL(Uniroyal Elec),0603,9,1k U11 EN down,replace
+RNextra,05 controls,P,1,4D03WGF1001T5E,C425239,UNI-ROYAL(Uniroyal Elec),0603x4,support,"link data down, live charge A, vacancy B, spare",replace
+U13,06 monitoring,S,1,TMUX1511PWR,C2866750,Texas Instruments,TSSOP-14,6,unpowered analog isolation,carry
+RN1,06 monitoring,P,1,TC164-FR-0710KL,C874126,YAGEO,0603x4,6,10k isolated pairs for BAT/2 and V+/2,replace
+RN2,06 monitoring,P,1,TC164-FR-0710KL,C874126,YAGEO,0603x4,support,10k isolated pairs for VREG/2 and return biased by V33,replace
+RN3,06 monitoring,P,1,TC164-FR-0710KL,C874126,YAGEO,0603x4,support,10k isolated pairs for charge IN/2 and protected bus/2,replace
+Rrefa,06 monitoring,P,1,RT0603BRD0710KL,C95204,YAGEO,0603,support,10k precision half supply reference,allocate
+Rrefb,06 monitoring,P,1,RT0603BRD0710KL,C95204,YAGEO,0603,support,10k precision half supply reference,allocate
+Uadc,06 monitoring,S,1,ADC128S102CIMTX/NOPB,C179666,Texas Instruments,TSSOP-16,1/3/5/6/7/8/10,12-bit x8 sample guard observations,allocate
+Cva,06 monitoring,P,1,CL05A105KA5NQNC,C52923,Samsung Electro-Mechanics,0402,support,1uF analog bypass,allocate
+Uscan,06 monitoring,S,1,TMUX1308PWR,C970231,Texas Instruments,TSSOP-16-175mil,1/3,"8:1 slow input sampling, no grant from pull-ups",allocate
+Ub1,06 monitoring,S,1,TLV9064IDR,C388176,Texas Instruments,SOIC-14,6,"quad unity followers: four each, see sense map",replace
+Ub2,06 monitoring,S,1,TLV9064IDR,C388176,Texas Instruments,SOIC-14,6,"quad unity followers: four each, see sense map",replace
+RNiso1,06 monitoring,P,1,4D03WGF330JT5E,C425214,UNI-ROYAL(Uniroyal Elec),0603x4,support,33 ohm each ADC drive isolation,allocate
+RNiso2,06 monitoring,P,1,4D03WGF330JT5E,C425214,UNI-ROYAL(Uniroyal Elec),0603x4,support,33 ohm each ADC drive isolation,allocate
+TH1,06 monitoring,P,1,NCP18XH103F03RB,C13564,Murata Electronics,0603,3,"NCP18 port, charger, load and pouch shoe respectively",allocate
+TH2,06 monitoring,P,1,NCP18XH103F03RB,C13564,Murata Electronics,0603,3,"NCP18 port, charger, load and pouch shoe respectively",allocate
+TH3,06 monitoring,P,1,NCP18XH103F03RB,C13564,Murata Electronics,0603,3,"NCP18 port, charger, load and pouch shoe respectively",allocate
+TH4,06 monitoring,P,1,NCP18XH103F03RB,C13564,Murata Electronics,0603,3,"NCP18 port, charger, load and pouch shoe respectively",allocate
+CA4,06 monitoring,P,1,CA0612KRX7R9BB104,C541605,YAGEO,0603x4,support,"VA, VD, Ub1 and Ub2 100nF; physical loop-length test",allocate
+CA5,06 monitoring,P,1,CA0612KRX7R9BB104,C541605,YAGEO,0603x4,support,"Uscan, U13, two spare sections; do not move to remote nodes",allocate
+RNt,06 monitoring,P,1,TC164-FR-0733KL,C872198,YAGEO,1206,support,"33k x4 pack, port, charger and load excitation; verify common failure",replace
+UpA,07 socket,S,1,TPS22916CNYFPR,C2655476,Texas Instruments,DSBGA-4(0.7x0.7),7,"two independent active-high, no discharge probe switches",allocate
+UpB,07 socket,S,1,TPS22916CNYFPR,C2655476,Texas Instruments,DSBGA-4(0.7x0.7),7,"two independent active-high, no discharge probe switches",allocate
+Cp1,07 socket,P,1,CL05A105KA5NQNC,C52923,Samsung Electro-Mechanics,0402,support,probe decoupling before first and between,allocate
+Cp2,07 socket,P,1,CL05A105KA5NQNC,C52923,Samsung Electro-Mechanics,0402,support,probe decoupling before first and between,allocate
+RpA,07 socket,P,1,1206W4F680JT5E,C17976,UNI-ROYAL(Uniroyal Elec),1206,support,68 ohm 250mW independent probe limits,allocate
+RpB,07 socket,P,1,1206W4F680JT5E,C17976,UNI-ROYAL(Uniroyal Elec),1206,support,68 ohm 250mW independent probe limits,allocate
+U17,07 socket,S,1,CSD25404Q3,C2865523,Texas Instruments,VSON-CLIP-8(3.3x3.3),8/10,separate P channel poles after bank: source upstream,replace
+U17B,07 socket,S,1,CSD25404Q3,C2865523,Texas Instruments,VSON-CLIP-8(3.3x3.3),8/10,separate P channel poles after bank: source upstream,replace
+Rbleed,07 socket,P,1,0603WAF1001T5E,C21190,UNI-ROYAL(Uniroyal Elec),0603,support,"1k reservoir discharge, independent of U11",allocate
+Rtail,07 socket,P,1,0603WAF1002T5E,C25804,UNI-ROYAL(Uniroyal Elec),0603,support,10k terminal discharge,allocate
+Rmid,07 socket,P,1,0603WAF1001T5E,C21190,UNI-ROYAL(Uniroyal Elec),0603,support,1k inter-switch discharge,allocate
+U15,07 socket,S,1,INA301A1IDGKR,C471062,Texas Instruments,VSSOP-8,8,x20 shunt readout and sticky hardware trip,replace
+C27,07 socket,P,1,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,0402,support,shunt monitor bypass,allocate
+R49,07 socket,P,1,RT0603BRD0720K5L,C705746,YAGEO,0603,8,20.5k 0.1% threshold,replace
+R50,07 socket,P,1,LR2512-22R030F4,C304388,RALEC,2512,8,30mohm 2W four-track current measurement and bounded cap discharge,replace
+Rlat,07 socket,P,1,0603WAF1002T5E,C25804,UNI-ROYAL(Uniroyal Elec),0603,support,"10k hardware latch mode, reset low at service only",allocate
+Qa,07 socket,S,1,AO3400A,C20917,Alpha & Omega Semicon,SOT-23,8/9/10,individual active-high sink to enable P gate,allocate
+Qb,07 socket,S,1,AO3400A,C20917,Alpha & Omega Semicon,SOT-23,8/9/10,individual active-high sink to enable P gate,allocate
+Rga,07 socket,P,1,0603WAF2200T5E,C22962,UNI-ROYAL(Uniroyal Elec),0603,support,220 ohm source-gate return; default off,allocate
+Rgb,07 socket,P,1,0603WAF2200T5E,C22962,UNI-ROYAL(Uniroyal Elec),0603,support,220 ohm source-gate return; default off,allocate
+Rda,07 socket,P,1,0603WAF1001T5E,C21190,UNI-ROYAL(Uniroyal Elec),0603,support,sink gate pulldowns after logic on separate packages,allocate
+Rdb,07 socket,P,1,0603WAF1001T5E,C21190,UNI-ROYAL(Uniroyal Elec),0603,support,sink gate pulldowns after logic on separate packages,allocate
+Rpgout,07 socket,P,1,0603WAF1002T5E,C25804,UNI-ROYAL(Uniroyal Elec),0603,support,"10k U11 PG, collapse veto only, not level proof",allocate
+Ua,08 enforcement,S,1,SN74HCS08DYYR,C5217079,Texas Instruments,SOT-23-14-THIN(DYY),1/2/5/7/8/9,separate 4-gate physical veto packages; see logic table,allocate
+Ub,08 enforcement,S,1,SN74HCS08DYYR,C5217079,Texas Instruments,SOT-23-14-THIN(DYY),1/2/5/7/8/9,separate 4-gate physical veto packages; see logic table,allocate
+Uc,08 enforcement,S,1,SN74HCS08DYYR,C5217079,Texas Instruments,SOT-23-14-THIN(DYY),1/2/5/7/8/9,separate 4-gate physical veto packages; see logic table,allocate
+Ug,08 enforcement,S,1,LCMXO2-2000HC-4TG100C,C1521632,Lattice,TQFP-100(14x14),1/2/3/5/6/7/8/9/10/11/12,conditional hardware-only interlock; architecture exception,allocate
+Yg,08 enforcement,S,1,X1G0044510028,C32540,Seiko Epson,SMD5032-4P,9,12 MHz CMOS guard time base,allocate
+CA1,08 enforcement,P,1,CA0612KRX7R9BB104,C541605,YAGEO,0603x4,support,"100nF x4: 2 core, 9 I/O pins, 1 spare; proximity condition",allocate
+CA2,08 enforcement,P,1,CA0612KRX7R9BB104,C541605,YAGEO,0603x4,support,"100nF x4: 2 core, 9 I/O pins, 1 spare; proximity condition",allocate
+CA3,08 enforcement,P,1,CA0612KRX7R9BB104,C541605,YAGEO,0603x4,support,"100nF x4: 2 core, 9 I/O pins, 1 spare; proximity condition",allocate
+CG1,08 enforcement,P,1,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,0805,support,10uF each: two core + six banks,allocate
+CG2,08 enforcement,P,1,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,0805,support,10uF each: two core + six banks,allocate
+CG3,08 enforcement,P,1,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,0805,support,10uF each: two core + six banks,allocate
+CG4,08 enforcement,P,1,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,0805,support,10uF each: two core + six banks,allocate
+CG5,08 enforcement,P,1,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,0805,support,10uF each: two core + six banks,allocate
+CG6,08 enforcement,P,1,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,0805,support,10uF each: two core + six banks,allocate
+CG7,08 enforcement,P,1,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,0805,support,10uF each: two core + six banks,allocate
+CG8,08 enforcement,P,1,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,0805,support,10uF each: two core + six banks,allocate
+RNpg1,08 enforcement,P,1,4D03WGF4701T5E,C66697,UNI-ROYAL(Uniroyal Elec),0603x4,support,"PROGRAMN, INITN, DONE and SN 4.7k up",replace
+RNpg2,08 enforcement,P,1,4D03WGF4701T5E,C66697,UNI-ROYAL(Uniroyal Elec),0603x4,support,"TCK down, SDA SCL and FRAM CS up 4.7k",replace
+Umem,08 enforcement,S,1,MB85RS16PNF-G-JNERE1,C38647,RAMXEED/FUJITSU,SOIC-8,11,hardware-only nonvolatile deny record,replace
+Cmem,08 enforcement,P,1,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,0402,support,record memory bypass,allocate
+CA6,08 enforcement,P,1,CA0612KRX7R9BB104,C541605,YAGEO,0603x4,support,"100nF per Ua, Ub, Uc and Yg; qualify loop lengths, separate rails by section",allocate

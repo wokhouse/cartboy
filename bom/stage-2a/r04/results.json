@@ -1,0 +1,225 @@
+{
+  "charging": [
+    {
+      "abort_slack_us": 7.589999999999918,
+      "bus_mA": 403.06666666666666,
+      "fall_to_10pct_us": 284.5995174940641,
+      "including_live_mA": 25.005154639175256,
+      "raw_and_store_mA": 21.432989690721648,
+      "remaining_during_clock_mA": 11.422680412371136,
+      "settle_us": [
+        24.218228693439936,
+        198.92652597685483
+      ]
+    },
+    {
+      "abort_slack_us": 16.15999999999992,
+      "bus_mA": 403.06666666666666,
+      "fall_to_10pct_us": 284.5995174940641,
+      "including_live_mA": 25.005154639175256,
+      "raw_and_store_mA": 21.432989690721648,
+      "remaining_during_clock_mA": 11.422680412371136,
+      "settle_us": [
+        24.218228693439936,
+        198.92652597685483
+      ]
+    }
+  ],
+  "clock_glitch": {
+    "back": "11",
+    "back2": "10",
+    "first": "00",
+    "lost": "01",
+    "lost2": "10",
+    "new": "11",
+    "off": "00",
+    "start": "11"
+  },
+  "cold": [
+    {
+      "abort_slack_us": 67.57999999999984,
+      "cap_uF": 14,
+      "cmax_uF": 20,
+      "cmin_uF": 6.114352392065353,
+      "conditional": true,
+      "erratum30_nominal_mV": 2.571000000000101,
+      "fall_us_per_V": 700.0,
+      "falling_min_V": 2.8714,
+      "load_mA": 20,
+      "original_release_mV": -58.95124999999935,
+      "por_demand_mA": 72.03633333333332,
+      "por_excess_vs_95_max_mA": -22.963666666666683,
+      "por_reserve_mA": 17.963666666666683,
+      "ramp_ms": 1.2,
+      "release_mV": 101.57099999999986
+    },
+    {
+      "abort_slack_us": 84.71999999999983,
+      "cap_uF": 16,
+      "cmax_uF": 20,
+      "cmin_uF": 6.114352392065353,
+      "conditional": true,
+      "erratum30_nominal_mV": 2.571000000000101,
+      "fall_us_per_V": 800.0,
+      "falling_min_V": 2.8714,
+      "load_mA": 20,
+      "original_release_mV": -58.95124999999935,
+      "por_demand_mA": 77.96533333333333,
+      "por_excess_vs_95_max_mA": -17.034666666666666,
+      "por_reserve_mA": 12.034666666666666,
+      "ramp_ms": 1.2,
+      "release_mV": 101.57099999999986
+    }
+  ],
+  "comparison_only": true,
+  "corrected": {
+    "back": "01",
+    "back2": "00",
+    "first": "00",
+    "lost": "01",
+    "lost2": "00",
+    "new": "11",
+    "off": "00",
+    "start": "11"
+  },
+  "differences": {
+    "add": 28,
+    "reassign": 12,
+    "replace": 3,
+    "retire": 33,
+    "same": 95
+  },
+  "excess_load": {
+    "corners": 32,
+    "ok": false,
+    "ov_fall": [
+      4.948221482868526,
+      5.442738987148594
+    ],
+    "ov_rise": [
+      5.079249371314742,
+      5.482632963052208
+    ],
+    "uv_fall": [
+      4.213356533864542,
+      4.588359477911647
+    ],
+    "uv_rise": [
+      4.2461174900398415,
+      4.699162690763052
+    ]
+  },
+  "exposed": 19,
+  "grant_history": {
+    "admit": "11",
+    "after_local": "locked",
+    "bias_cell_path": false,
+    "both_before_enable": "11",
+    "clean_boot": "locked",
+    "detach": "00",
+    "dirty_boot": "service",
+    "false_return": "00",
+    "first": "00",
+    "power_lost": "00",
+    "remote": false,
+    "strap": false
+  },
+  "immediate_reconnects": 0,
+  "negative_controls": 25,
+  "original_reassert": [
+    "11",
+    "01",
+    "11"
+  ],
+  "power": {
+    "cap_energy_lost_uJ": 10.572836010000003,
+    "cap_excess_uC": 3.0032200000000007,
+    "cap_mismatch_uJ": 1.8634980100000007,
+    "cap_peak_A_at_100mOhm": 12.41,
+    "cell_margin_mV": 59.00000000000016,
+    "crossover_us": 1.1144511850091183,
+    "cv_headroom_mV": 137.784,
+    "demand_mA": 382.5333333333334,
+    "dropout_needed_V": 3.883429,
+    "error_suggested_A": 0.0015,
+    "fast_current_max_mA": 352.00000000000006,
+    "held_5h_mAh": 1760.0000000000002,
+    "input_margin_mA": 4,
+    "oc_one_ms_mC": 0.35200000000000004,
+    "raw_cap_uF": 1.1,
+    "reserve_mV_fast_pair": 16.571,
+    "restart_level_V": 3.8949999999999996,
+    "return_mV": {
+      "3.3": -583.4290000000002,
+      "3.6": -283.4289999999999,
+      "4.1": 216.57099999999963
+    },
+    "thermal_W": 0.7568,
+    "vset_kohm": [
+      326.7,
+      333.3
+    ]
+  },
+  "preexisting_start_denied": 5,
+  "previous_rail": {
+    "abort_slack_us": -18.12000000000004,
+    "cap_uF": 30,
+    "cmax_uF": -24.962050936076906,
+    "cmin_uF": 45.857642940490145,
+    "conditional": false,
+    "erratum30_nominal_mV": 2.571000000000101,
+    "fall_us_per_V": 200.0,
+    "falling_min_V": 2.8714,
+    "load_mA": 150,
+    "original_release_mV": -58.95124999999935,
+    "por_demand_mA": 252.935,
+    "por_excess_vs_95_max_mA": 157.935,
+    "por_reserve_mA": -162.935,
+    "ramp_ms": 1.2,
+    "release_mV": 101.57099999999986
+  },
+  "raw_releases": 192,
+  "reconnects_extra_clock": 192,
+  "source_window": {
+    "corners": 32,
+    "ok": true,
+    "ov_fall": [
+      5.061765482868525,
+      5.328282987148595
+    ],
+    "ov_rise": [
+      5.192793371314742,
+      5.368176963052209
+    ],
+    "uv_fall": [
+      4.326900533864541,
+      4.473903477911646
+    ],
+    "uv_rise": [
+      4.359661490039841,
+      4.584706690763053
+    ]
+  },
+  "trials_at_trip": 70,
+  "verdict": "HOLD",
+  "wrong_1pct": {
+    "corners": 32,
+    "ok": false,
+    "ov_fall": [
+      5.005947430693069,
+      5.387726358585859
+    ],
+    "ov_rise": [
+      5.135531589108911,
+      5.428065752525253
+    ],
+    "uv_fall": [
+      4.2799711386138615,
+      4.522999141414143
+    ],
+    "uv_rise": [
+      4.312377079207921,
+      4.635019343434344
+    ]
+  }
+}

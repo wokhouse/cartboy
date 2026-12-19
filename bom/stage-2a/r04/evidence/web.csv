@@ -1,0 +1,38 @@
+id,url,title,scope
+W01,https://docs.nordicsemi.com/r/bundle/ps_npm1300/page/chapters/core_components/buck/doc/frontpage.html-output-voltage,Output voltage selection,BUCK2 boot: 250 to 500 kohm selects 3.3 V; strap unused VSET
+W02,https://docs.nordicsemi.com/r/bundle/ps_npm1300/page/vbusin.html,SYSREG — System regulator,VBUS connects to VSYS; no external rail
+W03,https://docs.nordicsemi.com/r/bundle/ps_npm1300/page/chapters/core_components/sysreg/doc/el_spec.html,SYSREG - System regulator,100/500 mA limits; CC thresholds; OVP; table 1
+W04,https://docs.nordicsemi.com/r/bundle/ps_npm1300/page/chapters/core_components/buck/doc/el_spec.html,BUCK - Buck regulators,BUCK derating; 5% DC; startup time and dropout are typical
+W05,https://docs.nordicsemi.com/r/bundle/ps_npm1300/page/product_overview.html,Product overview,"power path, system limits"
+W06,https://docs.nordicsemi.com/r/bundle/ps_npm1300/page/chapters/abs_max_ratings/doc/abs_max_ratings.html,Absolute maximum ratings,22 V VBUS transient ceiling; CC/VSYS 5.5 V; TWI clamps
+W07,https://docs.nordicsemi.com/r/bundle/ps_npm1300/page/chapters/charger.html-charging-current,Charge current limit (ICHG),2 mA steps; disable before programming
+W08,https://docs.nordicsemi.com/r/bundle/ps_npm1300/page/chapters/charger.html-dynamic-power-path,Dynamic power-path management,"battery supplement, VSYS must not be externally driven"
+W09,https://docs.nordicsemi.com/r/bundle/ps_npm1300/page/chapters/charger.html-termination-voltage,Termination voltage (VTERMSET),two charge termination regions
+W10,https://docs.nordicsemi.com/r/bundle/ps_npm1300/page/chapters/core_components/bcharger/doc/el_spec.html,CHARGER - Battery charger,"termination, current error, dropout, VBAT, timer"
+W11,https://docs.nordicsemi.com/r/bundle/ps_npm1300/page/chapters/core_components/buck/doc/frontpage.html-ext-components,Component selection,"inductor, ESR, effective capacitor floor"
+W12,https://docs.nordicsemi.com/r/bundle/ps_npm1300/page/chapters/core_components/ctrl_reg/doc/charger-registers.html-register.bchgenableset,BCHGENABLESET,ENABLECHARGING reset 0
+W13,https://docs.nordicsemi.com/r/bundle/ps_npm1300/page/chapters/hw_layout/ref_circuitry/frontpage.html,Reference circuitry,configurations 1/2 use other regulator defaults
+W14,https://docs.nordicsemi.com/r/bundle/ps_npm1300/page/chapters/hw_layout/ref_circuitry/frontpage.html-unique_1553406594,Configuration 2,"reference support quantities, table 3"
+W15,https://docs.nordicsemi.com/r/bundle/ps_npm1300/page/chapters/recommended_op_conditions/doc/recommended_op_conditions.html,Recommended operating conditions,operating ranges and VDDIO
+W16,https://docs.nordicsemi.com/r/bundle/ps_npm1300/page/pin.html-wlcsp,CSP ball assignments,CSP35 ball table
+W17,https://docs.nordicsemi.com/r/bundle/ps_npm1300/page/vbusin.html-usb-port-detection,USB port detection,"advertisement, default after reset or reconnect"
+W18,https://docs.nordicsemi.com/r/bundle/ps_npm1300/page/vbusin.html-vbus-current-limiter,VBUS input current limiter,default 100 mA; write plus update task
+W19,https://docs.nordicsemi.com/r/bundle/ps_npm1300/page/chapters/core_components/ctrl_reg/doc/twi_elspec.html,Electrical specification,TWI operating rate and setup/hold
+W20,https://docs.nordicsemi.com/r/bundle/ps_npm1300/page/chapters/charger.html-battery-temp-monitoring,Monitor battery temperature,"NTC type, capacitor limit, default four zones, status"
+W21,https://docs.nordicsemi.com/r/bundle/ps_npm1300/page/chapters/core_components/ctrl_reg/doc/frontpage.html,TWI — I2C compatible two-wire interface,"VDDIO, TWI addressing and supply"
+W22,https://docs.nordicsemi.com/r/bundle/ps_npm1300/page/chapters/core_components/ctrl_reg/doc/charger-registers.html-register.bchgvterm,BCHGVTERM,normal termination field code 6
+W23,https://docs.nordicsemi.com/r/bundle/ps_npm1300/page/chapters/core_components/ctrl_reg/doc/sysreg-registers.html-register.usbcdetectstatus,USBCDETECTSTATUS,"CC1, CC2 field encodings"
+W24,https://docs.nordicsemi.com/r/bundle/ps_npm1300/page/chapters/core_components/ctrl_reg/doc/charger-registers.html-register.bchgvtermr,BCHGVTERMR,warm termination field code 6
+W25,https://docs.nordicsemi.com/r/bundle/nwp_050/page/wp/nwp_050/vsys_output_capacitor.html,VSYS output capacitor,VSYS and PVDD separate local bypass
+W26,https://docs.nordicsemi.com/r/bundle/nwp_050/page/wp/nwp_050/vbus_capacitor.html,VBUS capacitor,input bypass
+W27,https://docs.nordicsemi.com/r/bundle/nwp_050/page/wp/nwp_050/vbat_capacitor.html,VBAT capacitor,2.2 uF VBAT
+W28,https://docs.nordicsemi.com/r/bundle/nwp_050/page/wp/nwp_050/buck_output_capacitor.html,BUCK DC/DC regulator output capacitor,4 to 20 uF output capacitance
+W29,https://docs.nordicsemi.com/r/bundle/errata_npm1300_rev1/page/err/npm1300/rev1/latest/anomaly_300_36.html,[36] CHARGER: CHARGER does not charge for certain types of PCM,"erratum 36, overdischarged pack release"
+W30,https://docs.nordicsemi.com/r/bundle/ps_npm1300/page/chapters/charger.html-charger_error_cond,Charger error conditions,timer and automatic error clearing
+W31,https://docs.nordicsemi.com/r/bundle/ps_npm1300/page/chapters/core_components/ctrl_reg/doc/sysreg-registers.html-register.vbusinilim0,VBUSINILIM0,VBUSINILIM0 coding
+W32,https://docs.nordicsemi.com/r/bundle/errata_npm1300_rev1/page/err/npm1300/rev1/latest/anomaly_300_28.html,[28] BUCK: BUCK mode transition is outside of specification,Revision 1 anomaly 28
+W33,https://docs.nordicsemi.com/r/bundle/errata_npm1300_rev1/page/err/npm1300/rev1/latest/anomaly_300_30.html,[30] BUCK: BUCK output voltage accuracy is outside specification,Revision 1 anomaly 30
+W34,https://docs.nordicsemi.com/r/bundle/errata_npm1300_rev1/page/err/npm1300/rev1/latest/anomaly_300_32.html,[32] BUCK: Reduced BUCK Hysteretic efficiency,Revision 1 anomaly 32
+W35,https://docs.nordicsemi.com/r/bundle/errata_npm1300_rev1/page/err/npm1300/rev1/latest/anomaly_300_34.html,[34] BUCK: BUCK output voltage accuracy is outside of specification in Hysteretic mode,Revision 1 anomaly 34
+W36,https://assets.nexperia.com/documents/data-sheet/PMEG2010EA.pdf,Product photo of a black SOD323 surface-mount Schottky diode with two metal leads and ,"PMEG2010EA table of characteristics: pulse, leakage and pin labels"
+W37,https://assets.nexperia.com/documents/data-sheet/PMEG1030EJ.pdf,"### PMEG1030EJ 10 V, 3 A ultra low VF Schottky barrier rectifier 8 October 2024 Produc",PMEG1030EJ alternate: leakage and Vf

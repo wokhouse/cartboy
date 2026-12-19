@@ -1,0 +1,45 @@
+references,sections,assignment
+Ucc,1 2 3 4 5 7 8 11 12,"CC1 CC2, sink, VBUS_DET, ADDR open, OUT1_N and OUT2_N, enable low, logic supply. No PD."
+Uin,1 2 3 4 5 6 7 8 9 10,r03 UV OV PG PGTH IN OUT dVdt ground ILM ITIMER. Not a guaranteed no-retry breaker.
+Umux,3 6 2 7 4 5,"Protected inlet and U4 SYS, selected rail pair to U6. Both control pins low."
+U6,5 8 6 7 1 10,"VIN VINA, enable high, forced PWM, fixed output and sense. Not from the switched feed."
+U5A U5,A2 A1 B2,Series at charger input. ON from UfA.5 and UfB.5 respectively. Cmid between switches.
+U4,10 4 2 1 6 7 8,"Switched IN, active low CE via Q1, BAT and SYS, separate TH4 TS, voltage and current programming."
+U11,1 2 3 5 6,"REG_ON, PG_OUT, programmed feedback, switch to L2, separate fused pack supply."
+Ubat,1 4 5 6,"Buffered half logic supply, shunt high side board then pack, signed amplifier output. Positive into pack."
+Uout,14 11 12 15 1 2 3 4 5 6 7,"Serial data, serial clock, frame. QA-C scan address, QD-F RGB, QG high intent bit, QH low intent bit. Not actuator clocks."
+Ustat,11 12 13 14 3 4 5 6 9 1 2,"A-H: physical feed ON A/B, Qa/Qb gates, SW2/SW3, OUT1_N, service. QH data, frame, clock. Inhibit low."
+Uscan UscanB,13 14 15 12 1 5 2 4,"Eight paired slots: POS/2 and R50, bank/2 and BAT/2, IN/2 and protected/2, CC1 CC2, pouch and port, charger and output, TS and signed pack, Uref and OUT2_N."
+Uscan UscanB,3 6 11 10 9,"Follower input, enable low, A0 A1 A2. Sample as a pair. Reject stale, missing or uncalibrated results."
+U13,2 5 9 12,"Divided battery, bank, switched charger input and protected inlet. SEL only with valid logic. Check dead rail injection."
+Ub1,A B C D,"Two scan followers to U1 via RNiso1, half rail buffer and spare follower tied to valid bias."
+Uhot Ucold,2 1 14 13,"Pack, port, charger, output. Each hot comparison plus sensor, minus low reference. Each cold comparison reversed at high reference. All sinks on THERM."
+Ubus,2 1 14 13,"First two sink on high CC1 or CC2, wired weak. Third releases B delay on high UfB.9 versus half rail. Fourth sinks MASK_B at expiry."
+Uref,1 2 3,"Logic, 2.5 V reference and ground. Never the sole means to detect source loss."
+UfastA UfastB,3 2 1 5 6 7,"Trip reference plus, R50 minus, OC_OK. R50 plus, minimum reference minus, PRESENT. Separate Kelvin pairs."
+Ulevel,2 1 14 13,"POS/2 above first, second and third taps. POS/2 below fourth. First and fourth join open-drain MATCH. Second and third go separately to Umatch."
+Umatch,1 2 3 / 5 6 4 / 8 9 10 / 12 13 11,"Second boundary equals QH, third equals QG. Compare wired weak CC to zero for CC_OK. Fourth compares CURRENT_OK to one. Outputs 3,4,11 join MATCH."
+Ublank,2 1 14 13,"First two sink for bus low or high, wired window. Third releases A delay on high UfA.9 versus half rail. Fourth sinks MASK_A at expiry."
+UxA UxB,1 2 4 5 / 6,RAW_A RAW_B RESET_OK THERM / COMMON_i. Separate physical packages and receiving pins.
+UxA UxB,9 10 12 13 / 8,COMMON_i SOURCE NOT_REG IN_PG / CF_i
+Ua Ub,1 2 13 / 12,COMMON_i EMPTY_i PAIR_i / READY_i
+Ua Ub,3 4 5 / 6,READY_i OC_OK_i REG / PRE_i
+Ua Ub,9 10 11 / 8,PRE_i PG_QUIET MON_i / LF_i
+UfA UfB,1 2 3 4 5 / 13 12 11 10 9,CF_i CREDIT_i ST_i high feed_ON_i / LF_i CREDIT_i ST_i high sink_i. Unused inverted outputs open.
+Utoken,1 2 3 4 5 / 13 12 11 10 9,KEEP_A not-BUSY not-ST_A high CREDIT_A / same for B. Clear has priority. Falling strobe spends. No common RC clock.
+Ufp,1 2 3 4 5 / 13 12 11 10 9,PRE_A high PROBE high PROBE_GRANT_A / same for B. Invalidate on PRE loss.
+Uor,3 6 8 11,Either raw gives BUSY. CS_N or BUSY deselects memory. MASK_A or MATCH gives MON_A. Ustay.6 or PREP gives KEEP_B.
+Ustay,3 6 8 11,"CF_A or PRE_A, CF_B or PRE_B, first or PREP gives KEEP_A, MASK_B or MATCH gives MON_B."
+Uinv,2 4 6 8 10 12,Invert OUT1_N REG ST_A ST_B BUSY PROBE in that order.
+Uc,3 6 8 11,REG and READY_A for REG_ON. CE_GATE and UfB.5 for Q1. TIME_A and TIME_B for PAIR_A. PG_OUT and not PROBE for PG_QUIET.
+Uqual,12 6 8,CLASS and CC_OK and window for SOURCE. PROBE_GRANT_B and probe timer B and PROBE for UpB. TIME_A and TIME_B and RESET_OK for PAIR_B.
+Uvalid,12 6 8,PRESENT_A and PRESENT_B and one for CURRENT_OK. PROBE_GRANT_A and probe timer A and PROBE for UpA. RESET_OK and THERM and PROBE for PREP.
+Ut,1 2 3 13 14 15 / 9 10 11 5 6 7,"Low, rising RAW_A, RESET_OK, TIME_A, CtimeA and RC. Second half low, PROBE, RESET_OK, probe timer A, CptA and RC."
+Utp,1 2 3 13 14 15 / 9 10 11 5 6 7,"Low, rising RAW_B, RESET_OK, TIME_B, CtimeB and RC. Second half low, PROBE, RESET_OK, probe timer B, CptB and RC."
+Umem,CS SCK SI SO,"Uor.6 select, shared clock and MOSI, dedicated SO. Qualify WP, HOLD, voltage loss and startup. No bare service write command."
+U1,1-28,"See pins.csv. Never grant on power-up, register reset or programmer activity."
+U3,TM GATE,Pin 1 conflict persists. Read dry pressure only. No direct hardware permission.
+U2,reset,"Use r03 reset class. All vetoes see external reset. Test programming, internal resets and filter delay."
+U12,two sections,Separate physical selector legs from PA4 PA5. Not the reference bits at Umatch.
+UpA UpB,B2,Probe A and B from Uvalid.6 and Uqual.6 respectively. Two series current limits after switches.
+U17 U17B,S G D,P sources face bank. Independent source-gate returns. Separate Qa Qb gate sinks. No reverse isolation claim.

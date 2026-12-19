@@ -1,0 +1,471 @@
+base,id,change,old,trial,before,after
+r03,C1,same,C1525,C1525,local VDD,local VDD
+r03,C10,changed role,C15850,C15850,input and output pair,10uF U6 input
+r03,C11,changed role,C15850,C15850,input and output pair,10uF U6 output 1
+r03,C12,changed role,C15850,C15850,input and output pair,10uF U6 output 2
+r03,C13,same,C1525,C1525,100 nF VINA,100 nF VINA
+r03,C18,same,C1779,C1779,buck input,buck input
+r03,C19,same,C15850,C15850,first 10 uF of paired output bank,first 10 uF of paired output bank
+r03,C2,same,C1779,C1779,bulk VDD,bulk VDD
+r03,C20,same,C15850,C15850,second 10 uF of paired output bank,second 10 uF of paired output bank
+r03,C21,same,C1525,C1525,selector local bypass,selector local bypass
+r03,C22,same,C37788,C37788,1.5nF feed-forward compromise; all-code stability required,1.5nF feed-forward compromise; all-code stability required
+r03,C27,removed,C1525,,shunt monitor bypass,
+r03,C3,changed role,C1525,C1525,reset filter timing trial,"100nF reset filter trial, delay and recovery unverified"
+r03,C4,same,C1525,C1525,supervisor bypass,supervisor bypass
+r03,C5,same,C1525,C1525,sensor bypass,sensor bypass
+r03,C6,same,C1779,C1779,charger input,charger input
+r03,C7,same,C15850,C15850,10 uF BAT,10 uF BAT
+r03,C8,same,C15850,C15850,10 uF SYS,10 uF SYS
+r03,C9,same,C1779,C1779,protected charge branch input; verify inrush,protected charge branch input; verify inrush
+r03,CA1,removed,C541605,,"100nF x4: 2 core, 9 I/O pins, 1 spare; proximity condition",
+r03,CA2,removed,C541605,,"100nF x4: 2 core, 9 I/O pins, 1 spare; proximity condition",
+r03,CA3,removed,C541605,,"100nF x4: 2 core, 9 I/O pins, 1 spare; proximity condition",
+r03,CA4,removed,C541605,,"VA, VD, Ub1 and Ub2 100nF; physical loop-length test",
+r03,CA5,removed,C541605,,"Uscan, U13, two spare sections; do not move to remote nodes",
+r03,CA6,removed,C541605,,"100nF per Ua, Ub, Uc and Yg; qualify loop lengths, separate rails by section",
+r03,CG1,removed,C15850,,10uF each: two core + six banks,
+r03,CG2,removed,C15850,,10uF each: two core + six banks,
+r03,CG3,removed,C15850,,10uF each: two core + six banks,
+r03,CG4,removed,C15850,,10uF each: two core + six banks,
+r03,CG5,removed,C15850,,10uF each: two core + six banks,
+r03,CG6,removed,C15850,,10uF each: two core + six banks,
+r03,CG7,removed,C15850,,10uF each: two core + six banks,
+r03,CG8,removed,C15850,,10uF each: two core + six banks,
+r03,Cbank1,added,,C541605,,100nF each: U13 Uscan UscanB Ub1
+r03,Cbank2,added,,C541605,,100nF each: Uout Ustat Uref Ubus
+r03,Cbank3,added,,C541605,,100nF each: Uhot Ucold Ulevel Umatch
+r03,Cbank4,added,,C541605,,100nF each: UfastA UfastB Ublank Uvalid
+r03,Cbank5,added,,C541605,,100nF each: UfA UxA Ua Utoken
+r03,Cbank6,added,,C541605,,100nF each: UfB UxB Ub Ufp
+r03,Cbank7,added,,C541605,,100nF each: Uc Uor Ustay Uinv
+r03,Cbank8,added,,C541605,,100nF each: Uqual Ut Utp
+r03,Cbat,same,C1525,C1525,Ubat supply,Ubat supply
+r03,Ccc,same,C1525,C1525,local CC supply,local CC supply
+r03,CdelayA,added,,C85980,,4.7nF 5 percent C0G
+r03,CdelayB,added,,C85980,,4.7nF 5 percent C0G
+r03,Cin,same,C52923,C52923,raw bus bypass 1 uF,raw bus bypass 1 uF
+r03,Cmem,same,C1525,C1525,record memory bypass,record memory bypass
+r03,Cmid,same,C52923,C52923,1uF between feed stops,1uF between feed stops
+r03,Cp1,same,C52923,C52923,probe decoupling before first and between,probe decoupling before first and between
+r03,Cp2,same,C52923,C52923,probe decoupling before first and between,probe decoupling before first and between
+r03,CptA,added,,C85980,,4.7nF probe timer trial
+r03,CptB,added,,C85980,,4.7nF probe timer trial
+r03,Crefo,added,,C52923,,1uF local Uref output
+r03,Cslow,same,C1621,C1621,4.7nF dVdt,4.7nF dVdt
+r03,CtimeA,added,,C52923,,1uF load timer trial
+r03,CtimeB,added,,C52923,,1uF load timer trial
+r03,Cva,removed,C52923,,1uF analog bypass,
+r03,D1,same,C264519,C264519,shared indicator,shared indicator
+r03,D2,same,C48260,C48260,individual CC transient clamps not DC protection,individual CC transient clamps not DC protection
+r03,D3,same,C48260,C48260,individual CC transient clamps not DC protection,individual CC transient clamps not DC protection
+r03,D4,same,C83270,C83270,6V transient shunt after fuse; not DC clamp,6V transient shunt after fuse; not DC clamp
+r03,Dfree,added,,C154714,,"cathode toward poles, anode toward socket, across Lguard"
+r03,F1,same,C187606,C187606,4A board branch only; PCM and lead still mandatory,4A board branch only; PCM and lead still mandatory
+r03,Fusb,same,C99559,C99559,1.5A raw branch; not foldback protection,1.5A raw branch; not foldback protection
+r03,J1,same,C165948,C165948,charging only,charging only
+r03,J2,same,C587667,C587667,Micro-Fit board connector,Micro-Fit board connector
+r03,L1,same,C167217,C167217,logic magnetic,logic magnetic
+r03,L2,same,C2045043,C2045043,buck magnetic,buck magnetic
+r03,Lguard,added,,C2041319,,"4.7uH series after both poles, separate from L2"
+r03,Q1,same,C20917,C20917,charge permission drain,charge permission drain
+r03,Qa,same,C20917,C20917,individual active-high sink to enable P gate,individual active-high sink to enable P gate
+r03,Qb,same,C20917,C20917,individual active-high sink to enable P gate,individual active-high sink to enable P gate
+r03,R1,same,C25804,C25804,boot bias PC17,boot bias PC17
+r03,R12,same,C22795,C22795,voltage and input limit class,voltage and input limit class
+r03,R13,same,C23228,C23228,fast current program,fast current program
+r03,R2,same,C22893,C22893,reset pull,reset pull
+r03,R34,same,C21190,C21190,1k U11 EN down,1k U11 EN down
+r03,R35,changed role,C667093,C667093,34.8k 0.1% to keep both gates over 2.5V when admitted,"34.8k upper feedback, gate drive at low code requires test"
+r03,R36,same,C95204,C95204,10k 0.1% fixed lower leg,10k 0.1% fixed lower leg
+r03,R37,same,C861510,C861510,"64.9k 0.1% matched by limits, not nominal code","64.9k 0.1% matched by limits, not nominal code"
+r03,R38,same,C861510,C861510,"64.9k 0.1% matched by limits, not nominal code","64.9k 0.1% matched by limits, not nominal code"
+r03,R49,removed,C705746,,20.5k 0.1% threshold,
+r03,R50,changed role,C304388,C304388,30mohm 2W four-track current measurement and bounded cap discharge,"30mOhm Kelvin socket return, no common chassis bypass"
+r03,R7,changed role,C25804,C25804,GATE idle bias trial; weak-pull configuration cannot authorize heating,"10k GATE bias trial, polarity unconfirmed"
+r03,RN1,changed role,C874126,C874126,10k isolated pairs for BAT/2 and V+/2,two independent 10k divider pairs for BAT and VREG
+r03,RN2,removed,C874126,,10k isolated pairs for VREG/2 and return biased by V33,
+r03,RN3,same,C874126,C874126,10k isolated pairs for charge IN/2 and protected bus/2,10k isolated pairs for charge IN/2 and protected bus/2
+r03,RNb,changed role,C425239,C425239,"1k down: B feed, B socket, B probe, A time-live","1k down request B, strobe B, UpB command and U5 command"
+r03,RNextra,changed role,C425239,C425239,"link data down, live charge A, vacancy B, spare","1k down vacancy B, CE_GATE, Q1 gate and spare"
+r03,RNh,added,,C66697,,"4.7k up: memory /CS, two delayed mask flags, U1 button"
+r03,RNiso1,changed role,C425214,C425214,33 ohm each ADC drive isolation,"two 33 ohm ADC isolation legs, two unused"
+r03,RNiso2,removed,C425214,,33 ohm each ADC drive isolation,
+r03,RNled,changed role,C425239,C425239,three independent 1 k LED current limits; fourth leg unused,"RGB series resistors 1k from Uout, spare unused"
+r03,RNlevel,added,,C66697,,"4.7k up: two class bits, open-drain MATCH, raw CC common node"
+r03,RNm,changed role,C425239,C425239,"1k down: A feed, A socket, probe A, Q1","1k down request A, strobe A, UpA command and U5A command"
+r03,RNpg1,removed,C66697,,"PROGRAMN, INITN, DONE and SN 4.7k up",
+r03,RNpg2,removed,C66697,,"TCK down, SDA SCL and FRAM CS up 4.7k",
+r03,RNsel,changed role,C425239,C425239,"1k control A/B defaults, link clock, unused","1k down at selector A, selector B, PROBE and REG"
+r03,RNspi,added,,C874126,,"10k down: serial clock, data out, data in and frame"
+r03,RNsrc,changed role,C66697,C66697,"PG, OUT1, OUT2, OC_N pull-ups","4.7k up: Uin PG, OUT1, OUT2 and Ubus open collector window"
+r03,RNt,same,C872198,C872198,"33k x4 pack, port, charger and load excitation; verify common failure","33k x4 pack, port, charger and load excitation; verify common failure"
+r03,RNvac,changed role,C425239,C425239,"1k down vacancy A, shoe, local bare service, spare","1k down vacancy A, service, spare, spare"
+r03,RbaseA,added,,C110776,,1k peak threshold to ground
+r03,RbaseB,added,,C110776,,1k peak threshold to ground
+r03,Rbat,same,C188070,C188070,10mohm four-track sense high side,10mohm four-track sense high side
+r03,Rbin,added,,C667093,,34.8k bus ladder bottom
+r03,Rblank1,added,,C95204,,10k timing divider top
+r03,Rblank2,added,,C705767,,33.2k timing divider bottom
+r03,Rbleed,same,C21190,C21190,"1k reservoir discharge, independent of U11","1k reservoir discharge, independent of U11"
+r03,Rbmid,added,,C861538,,6.81k bus ladder middle
+r03,Rbond,added,,C21190,,1k from compression proof to THERM
+r03,Rbtop,added,,C705767,,33.2k bus ladder top
+r03,Rccbot,added,,C861274,,27.4k bottom CC threshold
+r03,Rcctop,added,,C861510,,64.9k top CC threshold
+r03,Rce,same,C25804,C25804,10 k CE top from switched input; equal ratio trial,10 k CE top from switched input; equal ratio trial
+r03,Rceb,same,C25804,C25804,10 k CE divider bottom,10 k CE divider bottom
+r03,Rcold,added,,C667093,,34.8k thermal ladder top
+r03,Rda,changed role,C21190,C21190,sink gate pulldowns after logic on separate packages,1k local pulldown at Qa
+r03,Rdb,changed role,C21190,C21190,sink gate pulldowns after logic on separate packages,1k local pulldown at Qb
+r03,RdisA,added,,C22962,,220 ohm sink current limit
+r03,RdisB,added,,C22962,,220 ohm sink current limit
+r03,Rga,replaced,C22962,C17987,220 ohm source-gate return; default off,"source return, 75 ohm 250mW, verify derating"
+r03,Rgb,replaced,C22962,C17987,220 ohm source-gate return; default off,"source return, 75 ohm 250mW, verify derating"
+r03,Rhot,added,,C861565,,7.87k thermal ladder bottom
+r03,Rilim,same,C22995,C22995,3.32 k threshold trial,3.32 k threshold trial
+r03,Rl1,added,,C705767,,33.2k bottom
+r03,Rl2,added,,C705746,,20.5k first tap after this leg
+r03,Rl3,added,,C861538,,6.81k inner taps
+r03,Rl4,added,,C861538,,6.81k inner taps
+r03,Rl5,added,,C861565,,7.87k last tap
+r03,Rl6,added,,C667093,,34.8k to Uref
+r03,Rlat,removed,C25804,,"10k hardware latch mode, reset low at service only",
+r03,Rmid,changed role,C21190,C21190,1k inter-switch discharge,1k at midpoint between both P poles
+r03,Rmin1,added,,C25803,,100k from logic rail to shared minimum threshold
+r03,Rmin2,added,,C21190,,1k minimum threshold bottom
+r03,Rov,same,C705767,C705767,33.2k 0.1% OV high leg,33.2k 0.1% OV high leg
+r03,Rovb,same,C95204,C95204,10k 0.1% OV low leg,10k 0.1% OV low leg
+r03,RpA,same,C17976,C17976,68 ohm 250mW independent probe limits,68 ohm 250mW independent probe limits
+r03,RpB,same,C17976,C17976,68 ohm 250mW independent probe limits,68 ohm 250mW independent probe limits
+r03,Rpg,same,C23356,C23356,26.1k protected PGTH high leg,26.1k protected PGTH high leg
+r03,Rpgb,same,C25804,C25804,10k PGTH low leg,10k PGTH low leg
+r03,Rpgout,same,C25804,C25804,"10k U11 PG, collapse veto only, not level proof","10k U11 PG, collapse veto only, not level proof"
+r03,RptA,added,,C25803,,100k probe timer trial
+r03,RptB,added,,C25803,,100k probe timer trial
+r03,Rrefa,changed role,C95204,C95204,10k precision half supply reference,"half supply for signed Ubat, top"
+r03,Rrefb,changed role,C95204,C95204,10k precision half supply reference,"half supply for signed Ubat, bottom"
+r03,RriseA,added,,C705789,,5.62k to logic supply
+r03,RriseB,added,,C705789,,5.62k to logic supply
+r03,Rshoe,added,,C25804,,10k THERM down when compression absent
+r03,Rsock1,added,,C95204,,precision half positive terminal
+r03,Rsock2,added,,C95204,,precision half positive terminal
+r03,Rspan,added,,C861538,,6.81k thermal ladder span
+r03,Rtail,same,C25804,C25804,10k terminal discharge,10k terminal discharge
+r03,RtimeA,added,,C25803,,100k dual load timer trial
+r03,RtimeB,added,,C25803,,100k dual load timer trial
+r03,RtopA,added,,C23356,,26.1k from reference to peak threshold
+r03,RtopB,added,,C23356,,26.1k from reference to peak threshold
+r03,Ruv,same,C23356,C23356,UV 26.1 k top trial,UV 26.1 k top trial
+r03,Ruvb,same,C25804,C25804,10 k bottom trial,10 k bottom trial
+r03,Rvbus,same,C246015,C246015,887 k VBUS detect series,887 k VBUS detect series
+r03,SW1,same,C318884,C318884,idle control,idle control
+r03,SW2,same,C2828253,C2828253,normally open separate closed-cover witnesses,normally open separate closed-cover witnesses
+r03,SW3,same,C2828253,C2828253,normally open separate closed-cover witnesses,normally open separate closed-cover witnesses
+r03,SW4,changed role,C2828253,C2828253,positive pouch shoe compression proof,"compression witness feeds THERM pull, not proof of bonding"
+r03,TH1,changed role,C13564,C13564,"NCP18 port, charger, load and pouch shoe respectively",port NTC
+r03,TH2,changed role,C13564,C13564,"NCP18 port, charger, load and pouch shoe respectively",charger NTC
+r03,TH3,changed role,C13564,C13564,"NCP18 port, charger, load and pouch shoe respectively",output NTC
+r03,TH4,changed role,C13564,C13564,"NCP18 port, charger, load and pouch shoe respectively",shoe NTC into U4 TS
+r03,U1,changed role,C49118551,C49118551,controller and normal firmware,"policy, two gated strobes, accepted setting, samples, deny journal. No independent software credit"
+r03,U11,changed role,C3189972,C3189972,three-level regulated characterization,"regulated reservoir, four selector codes, never sole cutoff"
+r03,U12,same,C2651913,C2651913,two channel selector,two channel selector
+r03,U13,changed role,C2866750,C2866750,unpowered analog isolation,"isolate BAT/2, VREG/2, charge IN/2, protected bus/2"
+r03,U15,removed,C471062,,x20 shunt readout and sticky hardware trip,
+r03,U17,changed role,C2865523,C2865523,separate P channel poles after bank: source upstream,"after bank, first high-side P pole"
+r03,U17B,changed role,C2865523,C2865523,separate P channel poles after bank: source upstream,"after first pole, before choke"
+r03,U2,same,C43698,C43698,external rail supervisor (not internal reset detection),external rail supervisor (not internal reset detection)
+r03,U3,same,C49230424,C49230424,conditional SMD TM and GATE evidence outstanding,conditional SMD TM and GATE evidence outstanding
+r03,U4,same,C19725033,C19725033,cell charger plus SYS,cell charger plus SYS
+r03,U5,changed role,C2680319,C2680319,independent input interrupt requires clamped source,"second feed, UfB.5 controls B2. Default off"
+r03,U5A,changed role,C2680319,C2680319,second physical charge break independent of CE threshold,"first feed, UfA.5 controls B2. Default off"
+r03,U6,same,C15516,C15516,3V3 forced PWM validation,3V3 forced PWM validation
+r03,Ua,replaced,C5217079,C4471174,separate 4-gate physical veto packages; see logic table,separate load qualifiers and retained clear paths
+r03,Uadc,removed,C179666,,12-bit x8 sample guard observations,
+r03,Ub,replaced,C5217079,C4471174,separate 4-gate physical veto packages; see logic table,separate load qualifiers and retained clear paths
+r03,Ub1,changed role,C388176,C388176,"quad unity followers: four each, see sense map","two ADC followers, Ubat half rail, grounded spare follower"
+r03,Ub2,removed,C388176,,"quad unity followers: four each, see sense map",
+r03,Ubat,same,C2870223,C2870223,signed current at common pack positive (A2 x50),signed current at common pack positive (A2 x50)
+r03,Ublank,added,,C3658338,,bus window and local delay lane A
+r03,Ubus,added,,C3658338,,"either CC, release sink B and delay threshold B"
+r03,Uc,changed role,C5217079,C5217079,separate 4-gate physical veto packages; see logic table,"regulator, CE, lane A timer vote and PG excluding probe"
+r03,Ucc,same,C132554,C132554,CC orientation and current classification,CC orientation and current classification
+r03,Ucold,added,,C3658338,,"4 independent comparator channels per temperature direction, wired veto"
+r03,UfA,added,,C350561,,"independent positive clocks, charge and load stores per lane"
+r03,UfB,added,,C350561,,"independent positive clocks, charge and load stores per lane"
+r03,UfastA,added,,C129325,,"dual comparator, R50 peak and current presence at each lane"
+r03,UfastB,added,,C129325,,"dual comparator, R50 peak and current presence at each lane"
+r03,Ufp,added,,C2919014,,probe edge stores cleared by PRE per side
+r03,Ug,removed,C1521632,,conditional hardware-only interlock; architecture exception,
+r03,Uhot,added,,C3658338,,"4 independent comparator channels per temperature direction, wired veto"
+r03,Uin,same,C2864845,C2864845,"474L breaker, require full detach after trip","474L breaker, require full detach after trip"
+r03,Uinv,added,,C2866133,,"invert OUT1, REG, each strobe, BUSY and PROBE"
+r03,Ulevel,added,,C3658338,,four physical socket positive boundaries
+r03,Umatch,added,,C2867921,,"two inner bins, invert raw CC and enforce current on MATCH"
+r03,Umem,changed role,C38647,C38647,hardware-only nonvolatile deny record,"SPI denial before exposure, CS blocked by BUSY, no independent write verification"
+r03,Umux,same,C3235557,C3235557,SYS vs protected bus rail selection for logic only,SYS vs protected bus rail selection for logic only
+r03,Uor,added,,C5211450,,"BUSY, memory disable, MON_A and KEEP_B"
+r03,Uout,added,,C273642,,"independent intent bits, analog scan index and RGB"
+r03,UpA,same,C2655476,C2655476,"two independent active-high, no discharge probe switches","two independent active-high, no discharge probe switches"
+r03,UpB,same,C2655476,C2655476,"two independent active-high, no discharge probe switches","two independent active-high, no discharge probe switches"
+r03,Uqual,added,,C4471174,,"source vote, B probe and B timer vote"
+r03,Uref,added,,C11334,,"2.5V voltage reference for ADC check, input, level and fast trip"
+r03,Uscan,changed role,C970231,C970231,"8:1 slow input sampling, no grant from pull-ups","even ADC bank: paired samples, see ports.csv"
+r03,UscanB,added,,C970231,,odd ADC bank paired with Uscan
+r03,Ustat,added,,C61060,,"both actual feed and load command taps, both barriers, class, local service"
+r03,Ustay,added,,C5211450,,"two sustaining paths, KEEP_A and MON_B"
+r03,Ut,added,,C133954,,"lane A load timer and lane A probe timer, non-retriggerable"
+r03,Utoken,added,,C2919014,,"falling edge spends the prepared token, both requests off to prepare"
+r03,Utp,added,,C133954,,"lane B load timer and lane B probe timer, non-retriggerable"
+r03,Uvalid,added,,C4471174,,"current presence, A probe, preparation"
+r03,UxA,added,,C2866212,,both raw inputs and separate charge clears
+r03,UxB,added,,C2866212,,both raw inputs and separate charge clears
+r03,Yg,removed,C32540,,12 MHz CMOS guard time base,
+r04,C1,same,C1525,C1525,local VDD,local VDD
+r04,C10,added,,C15850,,10uF U6 input
+r04,C11,added,,C15850,,10uF U6 output 1
+r04,C12,added,,C15850,,10uF U6 output 2
+r04,C13,added,,C1525,,100 nF VINA
+r04,C18,same,C1779,C1779,buck input,buck input
+r04,C19,same,C15850,C15850,first 10 uF of paired output bank,first 10 uF of paired output bank
+r04,C2,same,C1779,C1779,bulk VDD,bulk VDD
+r04,C20,same,C15850,C15850,second 10 uF of paired output bank,second 10 uF of paired output bank
+r04,C21,same,C1525,C1525,selector local bypass,selector local bypass
+r04,C22,same,C37788,C37788,1.5nF feed-forward compromise; all-code stability required,1.5nF feed-forward compromise; all-code stability required
+r04,C27,removed,C1525,,shunt monitor bypass,
+r04,C3,changed role,C1525,C1525,reset filter timing trial,"100nF reset filter trial, delay and recovery unverified"
+r04,C4,same,C1525,C1525,supervisor bypass,supervisor bypass
+r04,C5,same,C1525,C1525,sensor bypass,sensor bypass
+r04,C6,added,,C1779,,charger input
+r04,C7,added,,C15850,,10 uF BAT
+r04,C8,added,,C15850,,10 uF SYS
+r04,C9,added,,C1779,,protected charge branch input; verify inrush
+r04,CA1,removed,C541605,,"100nF x4: 2 core, 9 I/O pins, 1 spare; proximity condition",
+r04,CA2,removed,C541605,,"100nF x4: 2 core, 9 I/O pins, 1 spare; proximity condition",
+r04,CA3,removed,C541605,,"100nF x4: 2 core, 9 I/O pins, 1 spare; proximity condition",
+r04,CA4,removed,C541605,,"VA, VD, Ub1 and Ub2 100nF; physical loop-length test",
+r04,CA5,removed,C541605,,"Uscan, U13, two spare sections; do not move to remote nodes",
+r04,CA6,removed,C541605,,"100nF per Ua, Ub, Uc and Yg. No discharge logic on the spare input.",
+r04,CG1,removed,C15850,,10uF each: two core + six banks,
+r04,CG2,removed,C15850,,10uF each: two core + six banks,
+r04,CG3,removed,C15850,,10uF each: two core + six banks,
+r04,CG4,removed,C15850,,10uF each: two core + six banks,
+r04,CG5,removed,C15850,,10uF each: two core + six banks,
+r04,CG6,removed,C15850,,10uF each: two core + six banks,
+r04,CG7,removed,C15850,,10uF each: two core + six banks,
+r04,CG8,removed,C15850,,10uF each: two core + six banks,
+r04,Cbank1,added,,C541605,,100nF each: U13 Uscan UscanB Ub1
+r04,Cbank2,added,,C541605,,100nF each: Uout Ustat Uref Ubus
+r04,Cbank3,added,,C541605,,100nF each: Uhot Ucold Ulevel Umatch
+r04,Cbank4,added,,C541605,,100nF each: UfastA UfastB Ublank Uvalid
+r04,Cbank5,added,,C541605,,100nF each: UfA UxA Ua Utoken
+r04,Cbank6,added,,C541605,,100nF each: UfB UxB Ub Ufp
+r04,Cbank7,added,,C541605,,100nF each: Uc Uor Ustay Uinv
+r04,Cbank8,added,,C541605,,100nF each: Uqual Ut Utp
+r04,Cbat,same,C1525,C1525,Ubat supply,Ubat supply
+r04,Cbus,removed,C5673,,VBUS 1uF 25V,
+r04,Ccc,added,,C1525,,local CC supply
+r04,CdelayA,added,,C85980,,4.7nF 5 percent C0G
+r04,CdelayB,added,,C85980,,4.7nF 5 percent C0G
+r04,CfA,removed,C1525,,permit store 100nF A,
+r04,CfB,removed,C1525,,permit store 100nF B,
+r04,Cin,added,,C52923,,raw bus bypass 1 uF
+r04,Cio,removed,C1525,,VDDIO 100nF,
+r04,Clog,removed,C96446,,BUCK2 VOUT2 10uF,
+r04,Cmem,same,C1525,C1525,record memory bypass,record memory bypass
+r04,Cmid,added,,C52923,,1uF between feed stops
+r04,Cp1,same,C52923,C52923,probe decoupling before first and between,probe decoupling before first and between
+r04,Cp2,same,C52923,C52923,probe decoupling before first and between,probe decoupling before first and between
+r04,CptA,added,,C85980,,4.7nF probe timer trial
+r04,CptB,added,,C85980,,4.7nF probe timer trial
+r04,Cpv,removed,C96446,,PVDD 10uF,
+r04,Crefo,added,,C52923,,1uF local Uref output
+r04,Cslow,added,,C1621,,4.7nF dVdt
+r04,Csys,removed,C96446,,VSYS 10uF,
+r04,Cterm,removed,C57895,,VBAT terminal 2.2uF PMIC side only,
+r04,CtimeA,added,,C52923,,1uF load timer trial
+r04,CtimeB,added,,C52923,,1uF load timer trial
+r04,Cva,removed,C52923,,1uF analog bypass,
+r04,Cwin,removed,C1525,,100nF local,
+r04,Cx1,removed,C5673,,reserve 1uF auxiliary per configuration 2,
+r04,Cx2,removed,C5673,,reserve 1uF auxiliary per configuration 2,
+r04,D1,same,C264519,C264519,shared indicator,shared indicator
+r04,D2,same,C48260,C48260,individual CC transient clamps not DC protection,individual CC transient clamps not DC protection
+r04,D3,same,C48260,C48260,individual CC transient clamps not DC protection,individual CC transient clamps not DC protection
+r04,D4,same,C83270,C83270,6V transient shunt after fuse; not DC clamp,6V transient shunt after fuse; not DC clamp
+r04,Dfree,added,,C154714,,"cathode toward poles, anode toward socket, across Lguard"
+r04,DrA,removed,C193668,,isolated discharge return around QPA; K toward PMIC. No mechanical bypass.,
+r04,DrB,removed,C193668,,isolated discharge return around QPB; K toward PMIC. No mechanical bypass.,
+r04,F1,same,C187606,C187606,4A board branch only; PCM and lead still mandatory,4A board branch only; PCM and lead still mandatory
+r04,Fusb,same,C99559,C99559,1.5A raw branch; not foldback protection,1.5A raw branch; not foldback protection
+r04,J1,same,C165948,C165948,charging only,charging only
+r04,J2,same,C587667,C587667,Micro-Fit board connector,Micro-Fit board connector
+r04,L1,added,,C167217,,logic magnetic
+r04,L2,same,C2045043,C2045043,buck magnetic,buck magnetic
+r04,Lguard,added,,C2041319,,"4.7uH series after both poles, separate from L2"
+r04,Lpm,removed,C5128251,,BUCK2 nominal 2.2uH; rating and slope unqualified,
+r04,Q1,added,,C20917,,charge permission drain
+r04,QNA,removed,C112133,,"separate per side, two series N sinks: physical request AND stored permit A",
+r04,QNB,removed,C112133,,"separate per side, two series N sinks: physical request AND stored permit B",
+r04,QPA,removed,C2872850,,"PMIC-to-cell P pole, body diode points toward PMIC A",
+r04,QPB,removed,C2872850,,"PMIC-to-cell P pole, body diode points toward PMIC B",
+r04,Qa,same,C20917,C20917,individual active-high sink to enable P gate,individual active-high sink to enable P gate
+r04,Qb,same,C20917,C20917,individual active-high sink to enable P gate,individual active-high sink to enable P gate
+r04,R1,same,C25804,C25804,boot bias PC17,boot bias PC17
+r04,R12,added,,C22795,,voltage and input limit class
+r04,R13,added,,C23228,,fast current program
+r04,R2,same,C22893,C22893,reset pull,reset pull
+r04,R34,same,C21190,C21190,1k U11 EN down,1k U11 EN down
+r04,R35,changed role,C667093,C667093,34.8k 0.1% to keep both gates over 2.5V when admitted,"34.8k upper feedback, gate drive at low code requires test"
+r04,R36,same,C95204,C95204,10k 0.1% fixed lower leg,10k 0.1% fixed lower leg
+r04,R37,same,C861510,C861510,"64.9k 0.1% matched by limits, not nominal code","64.9k 0.1% matched by limits, not nominal code"
+r04,R38,same,C861510,C861510,"64.9k 0.1% matched by limits, not nominal code","64.9k 0.1% matched by limits, not nominal code"
+r04,R49,removed,C705746,,20.5k 0.1% threshold,
+r04,R50,changed role,C304388,C304388,30mohm 2W four-track current measurement and bounded cap discharge,"30mOhm Kelvin socket return, no common chassis bypass"
+r04,R7,changed role,C25804,C25804,GATE idle bias trial; weak-pull configuration cannot authorize heating,"10k GATE bias trial, polarity unconfirmed"
+r04,RN1,changed role,C874126,C874126,10k isolated pairs for BAT/2 and V+/2,two independent 10k divider pairs for BAT and VREG
+r04,RN2,removed,C874126,,10k isolated pairs for VREG/2 and return biased by V33,
+r04,RN3,changed role,C874126,C874126,"VBAT PMIC side plus VSYS, 1:2",10k isolated pairs for charge IN/2 and protected bus/2
+r04,RNb,changed role,C425239,C425239,"1k down B raw, B run, B probe and time-live","1k down request B, strobe B, UpB command and U5 command"
+r04,RNextra,changed role,C425239,C425239,"1k down link, charge live, vacancy B, Q of UfB","1k down vacancy B, CE_GATE, Q1 gate and spare"
+r04,RNh,added,,C66697,,"4.7k up: memory /CS, two delayed mask flags, U1 button"
+r04,RNiso1,changed role,C425214,C425214,33 ohm each ADC drive isolation,"two 33 ohm ADC isolation legs, two unused"
+r04,RNiso2,removed,C425214,,33 ohm each ADC drive isolation,
+r04,RNled,changed role,C425239,C425239,three independent 1 k LED current limits; fourth leg unused,"RGB series resistors 1k from Uout, spare unused"
+r04,RNlevel,added,,C66697,,"4.7k up: two class bits, open-drain MATCH, raw CC common node"
+r04,RNm,changed role,C425239,C425239,"1k down A raw, A run, A probe, Q of UfA","1k down request A, strobe A, UpA command and U5A command"
+r04,RNpg1,removed,C66697,,"PROGRAMN, INITN, DONE and SN 4.7k up",
+r04,RNpg2,removed,C66697,,"TCK down, SDA SCL and FRAM CS up 4.7k",
+r04,RNsel,changed role,C425239,C425239,"1k control A/B defaults, link clock, unused","1k down at selector A, selector B, PROBE and REG"
+r04,RNspi,added,,C874126,,"10k down: serial clock, data out, data in and frame"
+r04,RNsrc,changed role,C66697,C66697,"4.7k x4: SCL, SDA, bus window, U15 alert. Check array faults.","4.7k up: Uin PG, OUT1, OUT2 and Ubus open collector window"
+r04,RNt,same,C872198,C872198,"33k x4 pack, port, charger and load excitation; verify common failure","33k x4 pack, port, charger and load excitation; verify common failure"
+r04,RNvac,changed role,C425239,C425239,"1k down vacancy A, shoe, local bare service, spare","1k down vacancy A, service, spare, spare"
+r04,RbaseA,added,,C110776,,1k peak threshold to ground
+r04,RbaseB,added,,C110776,,1k peak threshold to ground
+r04,Rbat,same,C188070,C188070,10mohm four-track sense high side,10mohm four-track sense high side
+r04,Rbin,added,,C667093,,34.8k bus ladder bottom
+r04,Rblank1,added,,C95204,,10k timing divider top
+r04,Rblank2,added,,C705767,,33.2k timing divider bottom
+r04,Rbleed,same,C21190,C21190,"1k reservoir discharge, independent of U11","1k reservoir discharge, independent of U11"
+r04,Rbmid,added,,C861538,,6.81k bus ladder middle
+r04,Rbond,added,,C21190,,1k from compression proof to THERM
+r04,Rboot,removed,C23137,,330k VSET2 startup; VSET1 off,
+r04,Rbtop,added,,C705767,,33.2k bus ladder top
+r04,Rccbot,added,,C861274,,27.4k bottom CC threshold
+r04,Rcctop,added,,C861510,,64.9k top CC threshold
+r04,Rce,added,,C25804,,10 k CE top from switched input; equal ratio trial
+r04,Rceb,added,,C25804,,10 k CE divider bottom
+r04,Rcold,added,,C667093,,34.8k thermal ladder top
+r04,Rda,changed role,C21190,C21190,sink gate pulldowns after logic on separate packages,1k local pulldown at Qa
+r04,Rdb,changed role,C21190,C21190,sink gate pulldowns after logic on separate packages,1k local pulldown at Qb
+r04,RdisA,added,,C22962,,220 ohm sink current limit
+r04,RdisB,added,,C22962,,220 ohm sink current limit
+r04,Rga,replaced,C22962,C17987,220 ohm source-gate return; default off,"source return, 75 ohm 250mW, verify derating"
+r04,Rgb,replaced,C22962,C17987,220 ohm source-gate return; default off,"source return, 75 ohm 250mW, verify derating"
+r04,RgsA,removed,C25804,,10k source-gate off bias A,
+r04,RgsB,removed,C25804,,10k source-gate off bias B,
+r04,Rhot,added,,C861565,,7.87k thermal ladder bottom
+r04,Rilim,added,,C22995,,3.32 k threshold trial
+r04,Rl,removed,C95204,,INB to GND 10k,
+r04,Rl1,added,,C705767,,33.2k bottom
+r04,Rl2,added,,C705746,,20.5k first tap after this leg
+r04,Rl3,added,,C861538,,6.81k inner taps
+r04,Rl4,added,,C861538,,6.81k inner taps
+r04,Rl5,added,,C861565,,7.87k last tap
+r04,Rl6,added,,C667093,,34.8k to Uref
+r04,Rlat,removed,C25804,,"10k hardware latch mode, reset low at service only",
+r04,Rm,removed,C728588,,INA to INB 2k,
+r04,Rmid,changed role,C21190,C21190,1k inter-switch discharge,1k at midpoint between both P poles
+r04,Rmin1,added,,C25803,,100k from logic rail to shared minimum threshold
+r04,Rmin2,added,,C21190,,1k minimum threshold bottom
+r04,Rov,added,,C705767,,33.2k 0.1% OV high leg
+r04,Rovb,added,,C95204,,10k 0.1% OV low leg
+r04,RpA,same,C17976,C17976,68 ohm 250mW independent probe limits,68 ohm 250mW independent probe limits
+r04,RpB,same,C17976,C17976,68 ohm 250mW independent probe limits,68 ohm 250mW independent probe limits
+r04,Rpg,added,,C23356,,26.1k protected PGTH high leg
+r04,Rpgb,added,,C25804,,10k PGTH low leg
+r04,Rpgout,same,C25804,C25804,"10k U11 PG, collapse veto only, not level proof","10k U11 PG, collapse veto only, not level proof"
+r04,RptA,added,,C25803,,100k probe timer trial
+r04,RptB,added,,C25803,,100k probe timer trial
+r04,Rrefa,changed role,C95204,C95204,10k precision half supply reference,"half supply for signed Ubat, top"
+r04,Rrefb,changed role,C95204,C95204,10k precision half supply reference,"half supply for signed Ubat, bottom"
+r04,RriseA,added,,C705789,,5.62k to logic supply
+r04,RriseB,added,,C705789,,5.62k to logic supply
+r04,Rshoe,added,,C25804,,10k THERM down when compression absent
+r04,Rsock1,added,,C95204,,precision half positive terminal
+r04,Rsock2,added,,C95204,,precision half positive terminal
+r04,Rspan,added,,C861538,,6.81k thermal ladder span
+r04,Rt,removed,C705720,,VBUS to INA 120k,
+r04,Rtail,same,C25804,C25804,10k terminal discharge,10k terminal discharge
+r04,RtimeA,added,,C25803,,100k dual load timer trial
+r04,RtimeB,added,,C25803,,100k dual load timer trial
+r04,RtopA,added,,C23356,,26.1k from reference to peak threshold
+r04,RtopB,added,,C23356,,26.1k from reference to peak threshold
+r04,Ruv,added,,C23356,,UV 26.1 k top trial
+r04,Ruvb,added,,C25804,,10 k bottom trial
+r04,Rvbus,added,,C246015,,887 k VBUS detect series
+r04,SW1,same,C318884,C318884,idle control,idle control
+r04,SW2,same,C2828253,C2828253,normally open separate closed-cover witnesses,normally open separate closed-cover witnesses
+r04,SW3,same,C2828253,C2828253,normally open separate closed-cover witnesses,normally open separate closed-cover witnesses
+r04,SW4,changed role,C2828253,C2828253,positive pouch shoe compression proof,"compression witness feeds THERM pull, not proof of bonding"
+r04,TH1,changed role,C13564,C13564,"NCP18 port, charger, load and pouch shoe respectively",port NTC
+r04,TH2,changed role,C13564,C13564,"NCP18 port, charger, load and pouch shoe respectively",charger NTC
+r04,TH3,changed role,C13564,C13564,"NCP18 port, charger, load and pouch shoe respectively",output NTC
+r04,TH4,changed role,C13564,C13564,"PMIC shoe NTC 10k, separate pack thermistor retained",shoe NTC into U4 TS
+r04,U1,changed role,C49118551,C49118551,"policy, TWI via two released pins, one normal charge request. No autonomous permission","policy, two gated strobes, accepted setting, samples, deny journal. No independent software credit"
+r04,U11,changed role,C3189972,C3189972,three-level regulated characterization,"regulated reservoir, four selector codes, never sole cutoff"
+r04,U12,same,C2651913,C2651913,two channel selector,two channel selector
+r04,U13,changed role,C2866750,C2866750,unpowered analog isolation,"isolate BAT/2, VREG/2, charge IN/2, protected bus/2"
+r04,U15,removed,C471062,,x20 shunt readout and sticky hardware trip,
+r04,U17,changed role,C2865523,C2865523,separate P channel poles after bank: source upstream,"after bank, first high-side P pole"
+r04,U17B,changed role,C2865523,C2865523,separate P channel poles after bank: source upstream,"after first pole, before choke"
+r04,U2,replaced,C1852114,C43698,TLV803E 2.93 V low open-drain. No MR. Require valid hardware reset and timing,external rail supervisor (not internal reset detection)
+r04,U3,same,C49230424,C49230424,conditional SMD TM and GATE evidence outstanding,conditional SMD TM and GATE evidence outstanding
+r04,U4,added,,C19725033,,cell charger plus SYS
+r04,U5,added,,C2680319,,"second feed, UfB.5 controls B2. Default off"
+r04,U5A,added,,C2680319,,"first feed, UfA.5 controls B2. Default off"
+r04,U6,added,,C15516,,3V3 forced PWM validation
+r04,Ua,changed role,C4471174,C4471174,"3x three-input AND: local charge clear, socket precondition and run A",separate load qualifiers and retained clear paths
+r04,Uadc,removed,C179666,,12-bit x8 sample guard observations,
+r04,Ub,changed role,C4471174,C4471174,"3x three-input AND: local charge clear, socket precondition and run B",separate load qualifiers and retained clear paths
+r04,Ub1,changed role,C388176,C388176,"quad unity followers: four each, see sense map","two ADC followers, Ubat half rail, grounded spare follower"
+r04,Ub2,removed,C388176,,"retain four functions, reuse U4 IN follower on PMIC VBAT/2",
+r04,Ubat,same,C2870223,C2870223,signed current at common pack positive (A2 x50),signed current at common pack positive (A2 x50)
+r04,Ublank,added,,C3658338,,bus window and local delay lane A
+r04,Ubus,added,,C3658338,,"either CC, release sink B and delay threshold B"
+r04,Uc,changed role,C5217079,C5217079,"probe A and B gates plus regulator qualifier, spare inputs fixed","regulator, CE, lane A timer vote and PG excluding probe"
+r04,Ucc,added,,C132554,,CC orientation and current classification
+r04,Ucold,added,,C3658338,,"4 independent comparator channels per temperature direction, wired veto"
+r04,UfA,replaced,C2919014,C350561,rising-edge permit and asynchronous clear; one package per pole A,"independent positive clocks, charge and load stores per lane"
+r04,UfB,replaced,C2919014,C350561,rising-edge permit and asynchronous clear; one package per pole B,"independent positive clocks, charge and load stores per lane"
+r04,UfastA,added,,C129325,,"dual comparator, R50 peak and current presence at each lane"
+r04,UfastB,added,,C129325,,"dual comparator, R50 peak and current presence at each lane"
+r04,Ufp,added,,C2919014,,probe edge stores cleared by PRE per side
+r04,Ug,removed,C1521632,,"rejected comparator ONLY, independent logic still unallocated. Revised roles in ports.csv",
+r04,Uhot,added,,C3658338,,"4 independent comparator channels per temperature direction, wired veto"
+r04,Uin,added,,C2864845,,"474L breaker, require full detach after trip"
+r04,Uinv,added,,C2866133,,"invert OUT1, REG, each strobe, BUSY and PROBE"
+r04,Ulevel,added,,C3658338,,four physical socket positive boundaries
+r04,Umatch,added,,C2867921,,"two inner bins, invert raw CC and enforce current on MATCH"
+r04,Umem,changed role,C38647,C38647,hardware-only nonvolatile deny record,"SPI denial before exposure, CS blocked by BUSY, no independent write verification"
+r04,Umux,added,,C3235557,,SYS vs protected bus rail selection for logic only
+r04,Uor,added,,C5211450,,"BUSY, memory disable, MON_A and KEEP_B"
+r04,Uout,added,,C273642,,"independent intent bits, analog scan index and RGB"
+r04,UpA,same,C2655476,C2655476,"two independent active-high, no discharge probe switches","two independent active-high, no discharge probe switches"
+r04,UpB,same,C2655476,C2655476,"two independent active-high, no discharge probe switches","two independent active-high, no discharge probe switches"
+r04,Upm,removed,C25346894,,"CSP35 sink, power path, charger and BUCK2. U4 and U6 conflict with consolidation.",
+r04,Uqual,added,,C4471174,,"source vote, B probe and B timer vote"
+r04,Uref,added,,C11334,,"2.5V voltage reference for ADC check, input, level and fast trip"
+r04,Uscan,changed role,C970231,C970231,"0-3 unchanged, 4/5 CC1/CC2, 6 Uwin INA, 7 VSYS/2. TH4 goes to PMIC only","even ADC bank: paired samples, see ports.csv"
+r04,UscanB,added,,C970231,,odd ADC bank paired with Uscan
+r04,Ustat,added,,C61060,,"both actual feed and load command taps, both barriers, class, local service"
+r04,Ustay,added,,C5211450,,"two sustaining paths, KEEP_A and MON_B"
+r04,Ut,added,,C133954,,"lane A load timer and lane A probe timer, non-retriggerable"
+r04,Utoken,added,,C2919014,,"falling edge spends the prepared token, both requests off to prepare"
+r04,Utp,added,,C133954,,"lane B load timer and lane B probe timer, non-retriggerable"
+r04,Uvalid,added,,C4471174,,"current presence, A probe, preparation"
+r04,Uwin,removed,C132788,,"TPS3701: two thresholds, one common indication",
+r04,UxA,added,,C2866212,,both raw inputs and separate charge clears
+r04,UxB,added,,C2866212,,both raw inputs and separate charge clears
+r04,Yg,removed,C32540,,12 MHz CMOS guard time base,

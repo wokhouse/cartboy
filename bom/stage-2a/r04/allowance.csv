@@ -1,0 +1,7 @@
+added,scope,case,placements,chips,nonpassive,codes,non_USD,all_USD,five_USD,short,placement_room,nonpassive_room,chip_room,non_USD_room,all_USD_room
+U1 U3 SW1 D1 J1 J2 C1 C2 C5 R1 C3 RNled U2 C4 R2,controller and interfaces,consumed,15,3,7,12,2.8005,2.8528,14.2640,,50,13,12,5.1995,9.1472
+SW2 SW3 SW4 R7 F1 Fusb TH1 TH2 TH3 TH4 RNt,"plus mechanical, sensing sites, fuses",consumed,26,3,12,17,4.5617,4.7667,23.8335,,39,8,12,3.4383,7.2333
+D2 D3 D4,plus port clamps,consumed,29,6,15,19,4.8762,5.0812,25.4060,,36,5,9,3.1238,6.9188
+U11 L2 C18 C19 C20 C22 R35 R36 U12 C21 R37 R38,plus converter and selection,consumed,41,8,17,27,6.7835,7.3503,36.7515,,24,3,7,1.2165,4.6497
+U4 C6 C7 C8 R12 R13,plus original charger alone,consumed,47,9,18,30,8.3866,9.0203,45.1015,,18,2,6,-0.3866,2.9797
+U6 L1 C10 C11 C12 C13,plus original logic supply,consumed,53,10,19,32,9.3599,10.1669,50.8345,,12,1,5,-1.3599,1.8331

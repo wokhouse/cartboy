@@ -1,0 +1,5 @@
+scenario,pieces,nonpassive_five_USD,parts_five_USD,nonpassive_per_board_USD,parts_per_board_USD,stock_short
+consumed,515,93.7140,99.7680,18.7428,19.9536,-
+pooled,779,96.3706,104.0958,19.27412,20.81916,-
+after_min,906,96.3706,104.8046,19.27412,20.96092,-
+purchase,791,102.4540,110.1792,20.4908,22.03584,C1848416

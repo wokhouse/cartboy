@@ -1,0 +1,162 @@
+id,group,family,quantity,mpn,code,manufacturer,package,gap,purpose,decision
+U3,01 physical interfaces,S,1,YLLCGQ-01-2718-DA1,C49230424,YTL,"SMD-4P,2.7x1.8mm",12,conditional SMD TM and GATE evidence outstanding,conditional
+C5,01 physical interfaces,P,1,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,0402,12,sensor bypass,conditional
+SW1,01 physical interfaces,N,1,TS-1187A-B-A-B,C318884,XKB Connection,"SMD-4P,5.1x5.1mm",policy,idle control,conditional
+D1,01 physical interfaces,N,1,19-337/R6GHBHC-A01/2T,C264519,Everlight Elec,"SMD-6P,1.6x1.6mm",policy,shared indicator,conditional
+J1,01 physical interfaces,N,1,TYPE-C-31-M-12,C165948,Korean Hroparts Elec,SMD,1 2,charging only,conditional
+J2,01 physical interfaces,N,1,436500324,C587667,MOLEX,"SMD,P=3mm",4 3,Micro-Fit board connector,conditional
+SW2,01 physical interfaces,N,1,ESE18L11A,C2828253,PANASONIC,"SMD,4.4x4mm",2,normally open separate closed-cover witnesses,conditional
+SW3,01 physical interfaces,N,1,ESE18L11A,C2828253,PANASONIC,"SMD,4.4x4mm",2,normally open separate closed-cover witnesses,conditional
+SW4,01 physical interfaces,N,1,ESE18L11A,C2828253,PANASONIC,"SMD,4.4x4mm",3,"compression witness feeds THERM pull, not proof of bonding",conditional
+R7,01 physical interfaces,P,1,0603WAF1002T5E,C25804,UNI-ROYAL(Uniroyal Elec),0603,12,"10k GATE bias trial, polarity unconfirmed",conditional
+RNled,01 physical interfaces,P,1,4D03WGF1001T5E,C425239,UNI-ROYAL(Uniroyal Elec),0603x4,support,1k series from U1 to each LED; spare unused,conditional
+RNvac,01 physical interfaces,P,1,TC164-FR-0710KL,C874126,YAGEO,0603x4,support,"10k down vacancy A, vacancy B, service pad and U1 boot invoke",conditional
+RbootB,01 physical interfaces,P,1,0603WAF1002T5E,C25804,UNI-ROYAL(Uniroyal Elec),0603,support,Uv boot invoke low,conditional
+Fusb,02 input and supply,N,1,046701.5NR,C99559,Littelfuse,0603,1,1.5A raw branch; not foldback protection,conditional
+D4,02 input and supply,S,1,SMBJ6.0A,C83270,Littelfuse,DO-214AA,1,6V transient shunt after fuse; not DC clamp,conditional
+D2,02 input and supply,S,1,TPD1E10B06DPYR,C48260,Texas Instruments,X1-SON-2(0.6x1),1,individual CC transient clamps not DC protection,conditional
+D3,02 input and supply,S,1,TPD1E10B06DPYR,C48260,Texas Instruments,X1-SON-2(0.6x1),1,individual CC transient clamps not DC protection,conditional
+Uin,02 input and supply,S,1,TPS259474LRPWR,C2864845,Texas Instruments,VQFN-10-HR(2x2),1,"474L breaker, require full detach after trip",conditional
+Ruv,02 input and supply,P,1,0603WAF2612T5E,C23356,UNI-ROYAL(Uniroyal Elec),0603,1,UV 26.1 k top trial,conditional
+Ruvb,02 input and supply,P,1,0603WAF1002T5E,C25804,UNI-ROYAL(Uniroyal Elec),0603,1,10 k bottom trial,conditional
+Rilim,02 input and supply,P,1,0603WAF3321T5E,C22995,UNI-ROYAL(Uniroyal Elec),0603,1,3.32 k threshold trial,conditional
+Rov,02 input and supply,P,1,RT0603BRD0733K2L,C705767,YAGEO,0603,1,33.2k 0.1% OV high leg,conditional
+Rovb,02 input and supply,P,1,RT0603BRD0710KL,C95204,YAGEO,0603,1,10k 0.1% OV low leg,conditional
+Cslow,02 input and supply,P,1,CL10B472KB8NNNC,C1621,Samsung Electro-Mechanics,0603,1,4.7nF dVdt,conditional
+Rpg,02 input and supply,P,1,0603WAF2612T5E,C23356,UNI-ROYAL(Uniroyal Elec),0603,support,26.1k protected PGTH high leg,conditional
+Rpgb,02 input and supply,P,1,0603WAF1002T5E,C25804,UNI-ROYAL(Uniroyal Elec),0603,support,10k PGTH low leg,conditional
+Cin,02 input and supply,P,1,CL05A105KA5NQNC,C52923,Samsung Electro-Mechanics,0402,1,raw bus bypass 1 uF,conditional
+C9,02 input and supply,P,1,CL21A475KAQNNNE,C1779,Samsung Electro-Mechanics,0805,1 5,protected charge branch input; verify inrush,conditional
+Rd1,02 input and supply,P,1,0603WAF5101T5E,C23186,UNI-ROYAL(Uniroyal Elec),0603,1,5k1 fixed sink CC1,conditional
+Rd2,02 input and supply,P,1,0603WAF5101T5E,C23186,UNI-ROYAL(Uniroyal Elec),0603,1,5k1 fixed sink CC2,conditional
+Ubus,02 input and supply,S,1,LM339LVPWR,C3658338,Texas Instruments,TSSOP-14,1,weak wired-low on either strong CC; dual overrange veto to SOURCE,conditional
+Q1,02 input and supply,S,1,AO3400A,C20917,Alpha & Omega Semicon,SOT-23,1,"weak high forces SOURCE low, not a charger enable",conditional
+Rccl,02 input and supply,P,1,RT0603BRD0710KL,C95204,YAGEO,0603,support,10k CC grant bottom,conditional
+Rcch,02 input and supply,P,1,RT0603BRD0731K6L,C705766,YAGEO,0603,support,31k6 CC grant top,conditional
+Rccm,02 input and supply,P,1,RT0603BRD0710KL,C95204,YAGEO,0603,support,10k upper threshold bottom,conditional
+Rccn,02 input and supply,P,1,0603WAF4701T5E,C23162,UNI-ROYAL(Uniroyal Elec),0603,support,4k7 upper threshold top,conditional
+RNsrc,02 input and supply,P,1,4D03WGF4701T5E,C66697,UNI-ROYAL(Uniroyal Elec),0603x4,support,"4k7 up WEAK, SOURCE (also PG), buck PG and button",conditional
+Umux,02 input and supply,S,1,TPS2116DRLR,C3235557,Texas Instruments,SOT-583,1,"higher protected input or pack rail, bypasses both charge poles",conditional
+U6,02 input and supply,S,1,TPS7A2031PDBVR,C2877858,Texas Instruments,SOT-23-5,1,3.1 V LDO from Umux; not on heater path,conditional
+C10,02 input and supply,P,1,CL21A475KAQNNNE,C1779,Samsung Electro-Mechanics,0805,support,4u7 LDO input,conditional
+C11,02 input and supply,P,1,CL21A475KAQNNNE,C1779,Samsung Electro-Mechanics,0805,support,4u7 LDO output,conditional
+U2,02 input and supply,S,1,TPS3808G30DBVR,C189211,Texas Instruments,SOT-23-6,11,"nominal 2.79 V common reset, check POR/skew",conditional
+C4,02 input and supply,P,1,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,0402,11,supervisor bypass,conditional
+R2,02 input and supply,P,1,0603WAF4702T5E,C25819,UNI-ROYAL(Uniroyal Elec),0603,support,"47k common NRST pull high, CT open",conditional
+C3,02 input and supply,P,1,CL05B103KB5NNNC,C15195,Samsung Electro-Mechanics,0402,support,"10n common NRST, joint debug reset",conditional
+F1,03 charge and pack,N,1,0467004.NRHF,C187606,Littelfuse,0603,4,4A board branch only; PCM and lead still mandatory,conditional
+Ubat,03 charge and pack,S,1,INA190A2IDCKR,C2870223,Texas Instruments,SC-70-6,4/5,signed current at common pack positive (A2 x50),conditional
+Rbat,03 charge and pack,P,1,RLM12FTCMR010,C188070,TA-I Tech,1206,support,10mohm four-track sense high side,conditional
+Cbat,03 charge and pack,P,1,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,0402,support,Ubat supply,conditional
+U5A,03 charge and pack,S,1,TPS22916CYFPR,C2680319,Texas Instruments,DSBGA-4(0.7x0.7),5,"first feed, UfA.5 controls B2. Default off",conditional
+U5,03 charge and pack,S,1,TPS22916CYFPR,C2680319,Texas Instruments,DSBGA-4(0.7x0.7),5,"second feed, UfB.5 controls B2. Default off",conditional
+Cmid,03 charge and pack,P,1,CL05A105KA5NQNC,C52923,Samsung Electro-Mechanics,0402,support,1uF between feed stops,conditional
+C6,03 charge and pack,P,1,CL21A475KAQNNNE,C1779,Samsung Electro-Mechanics,0805,5,charger input,conditional
+C7,03 charge and pack,P,1,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,0805,5,10 uF BAT,conditional
+U4,03 charge and pack,S,1,BQ25170DSGR,C5208201,Texas Instruments,WSON-8(2x2),5,"standalone linear charger behind both feeds, no SYS or CE pin",conditional
+R12,03 charge and pack,P,1,0603WAF3602T5E,C23147,UNI-ROYAL(Uniroyal Elec),0603,support,36k 4.10 V program,conditional
+R13,03 charge and pack,P,1,0603WAF1501T5E,C22843,UNI-ROYAL(Uniroyal Elec),0603,support,1k5 lower current trial,conditional
+Rrefa,03 charge and pack,P,1,RT0603BRD0710KL,C95204,YAGEO,0603,support,"half supply for signed Ubat, top",conditional
+Rrefb,03 charge and pack,P,1,RT0603BRD0710KL,C95204,YAGEO,0603,support,"half supply for signed Ubat, bottom",conditional
+Ub1,03 charge and pack,S,1,TLV9064IDR,C388176,Texas Instruments,SOIC-14,6,"buffer Ubat midpoint, bank, mid-pole and pack sense",conditional
+TH1,04 thermal,P,1,NCP18XH103F03RB,C13564,Murata Electronics,0603,3,port NTC,conditional
+TH2,04 thermal,P,1,NCP18XH103F03RB,C13564,Murata Electronics,0603,3,charger NTC,conditional
+TH3,04 thermal,P,1,NCP18XH103F03RB,C13564,Murata Electronics,0603,3,output NTC,conditional
+TH4,04 thermal,P,1,NCP18XH103F03RB,C13564,Murata Electronics,0603,3,shoe NTC into U4 TS,conditional
+RNt,04 thermal,P,1,TC164-FR-0733KL,C872198,YAGEO,1206,support,"33k x4 pack, port, charger and load excitation; verify common failure",conditional
+Uhot,04 thermal,S,1,LM339LVPWR,C3658338,Texas Instruments,TSSOP-14,3,"4 independent comparator channels per temperature direction, wired veto",conditional
+Ucold,04 thermal,S,1,LM339LVPWR,C3658338,Texas Instruments,TSSOP-14,3,"4 independent comparator channels per temperature direction, wired veto",conditional
+Rhot,04 thermal,P,1,RT0603BRD077K87L,C861565,YAGEO,0603,3,7.87k thermal ladder bottom,conditional
+Rspan,04 thermal,P,1,RT0603BRD076K81L,C861538,YAGEO,0603,3,6.81k thermal ladder span,conditional
+Rcold,04 thermal,P,1,TD03G3482BT,C667093,FH (Guangdong Fenghua Advanced Tech),0603,3,34.8k thermal ladder top,conditional
+Rshoe,04 thermal,P,1,0603WAF1002T5E,C25804,UNI-ROYAL(Uniroyal Elec),0603,3,10k THERM down when compression absent,conditional
+Rbond,04 thermal,P,1,0603WAF1001T5E,C21190,UNI-ROYAL(Uniroyal Elec),0603,3,1k from compression proof to THERM,conditional
+U11,05 regulated bank and interface,S,1,TPS62827ADMQR,C3189972,Texas Instruments,VSON-6(1.5x1.5),7 10,"regulated reservoir, four selector codes, never sole cutoff",conditional
+L2,05 regulated bank and interface,P,1,TFM201610ALC-R47MTAA,C2045043,TDK,0806,7,buck magnetic,conditional
+C18,05 regulated bank and interface,P,1,CL21A475KAQNNNE,C1779,Samsung Electro-Mechanics,0805,7,buck input,conditional
+C19,05 regulated bank and interface,P,1,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,0805,7,first 10 uF of paired output bank,conditional
+C20,05 regulated bank and interface,P,1,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,0805,7,second 10 uF of paired output bank,conditional
+C22,05 regulated bank and interface,P,1,CL10B152KB8NNNC,C37788,Samsung Electro-Mechanics,0603,7,1.5nF feed-forward compromise; all-code stability required,conditional
+R36,05 regulated bank and interface,P,1,RT0603BRD0710KL,C95204,YAGEO,0603,7,10k 0.1% fixed lower leg,conditional
+U12,05 regulated bank and interface,S,1,SN74LVC2G66DCTR,C2651913,Texas Instruments,MSOP-8,7,two channel selector,conditional
+C21,05 regulated bank and interface,P,1,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,0402,7,selector local bypass,conditional
+R35,05 regulated bank and interface,P,1,RT0603BRD0734KL,C705770,YAGEO,0603,support,34k upper FB,conditional
+R37,05 regulated bank and interface,P,1,RT0603BRD0751K1L,C861457,YAGEO,0603,support,51k1 bit 0,conditional
+R38,05 regulated bank and interface,P,1,RT0603BRD0746K4L,C861420,YAGEO,0603,support,46k4 bit 1,conditional
+RNsel,05 regulated bank and interface,P,1,TC164-FR-0710KL,C874126,YAGEO,0603x4,support,"10k down SEL0, SEL1, REG_EN, spare",conditional
+U13,05 regulated bank and interface,S,1,TMUX1511PWR,C2866750,Texas Instruments,TSSOP-14,6,"isolate CC1, CC2, inlet monitor plus pulse A",conditional
+U13B,05 regulated bank and interface,S,1,TMUX1511PWR,C2866750,Texas Instruments,TSSOP-14,6,"isolate battery, bank, mid-pole plus pulse B",conditional
+RN1,05 regulated bank and interface,P,1,TC164-FR-0710KL,C874126,YAGEO,0603x4,support,four independent 10k elements: 1/2 protected inlet and pack,conditional
+RN3,05 regulated bank and interface,P,1,TC164-FR-0710KL,C874126,YAGEO,0603x4,support,four independent 10k elements: 1/2 bank and mid-pole,conditional
+RpA,05 regulated bank and interface,P,1,1206W4F2200T5E,C17957,UNI-ROYAL(Uniroyal Elec),1206,7,220 ohm independent probe limit A,conditional
+RpB,05 regulated bank and interface,P,1,1206W4F2200T5E,C17957,UNI-ROYAL(Uniroyal Elec),1206,7,220 ohm independent probe limit B,conditional
+RpC,05 regulated bank and interface,P,1,0603WAF1001T5E,C21190,UNI-ROYAL(Uniroyal Elec),0603,7,1k bleed on load-side tap before RpB; dead bias,conditional
+U17,06 terminal interruption,S,1,CSD25404Q3,C2865523,Texas Instruments,VSON-CLIP-8(3.3x3.3),8/10,"after bank, first high-side P pole",conditional
+U17B,06 terminal interruption,S,1,CSD25404Q3,C2865523,Texas Instruments,VSON-CLIP-8(3.3x3.3),8/10,"after first pole, before choke",conditional
+Rbleed,06 terminal interruption,P,1,0603WAF1001T5E,C21190,UNI-ROYAL(Uniroyal Elec),0603,support,"1k reservoir discharge, independent of U11",conditional
+Rmid,06 terminal interruption,P,1,0603WAF1001T5E,C21190,UNI-ROYAL(Uniroyal Elec),0603,support,1k at midpoint between both P poles,conditional
+Rtail,06 terminal interruption,P,1,0603WAF1002T5E,C25804,UNI-ROYAL(Uniroyal Elec),0603,support,10k terminal discharge,conditional
+R50,06 terminal interruption,P,1,LR2512-22R030F4,C304388,RALEC,2512,8,"30mOhm Kelvin socket return, no common chassis bypass",conditional
+Qa,06 terminal interruption,S,1,AO3400A,C20917,Alpha & Omega Semicon,SOT-23,8/9/10,individual active-high sink to enable P gate,conditional
+Qb,06 terminal interruption,S,1,AO3400A,C20917,Alpha & Omega Semicon,SOT-23,8/9/10,individual active-high sink to enable P gate,conditional
+Rda,06 terminal interruption,P,1,0603WAF1001T5E,C21190,UNI-ROYAL(Uniroyal Elec),0603,support,1k local pulldown at Qa,conditional
+Rdb,06 terminal interruption,P,1,0603WAF1001T5E,C21190,UNI-ROYAL(Uniroyal Elec),0603,support,1k local pulldown at Qb,conditional
+Lguard,06 terminal interruption,P,1,SRP1038A-4R7M,C2041319,BOURNS,"SMD,11x10mm",8/10,"4.7uH series after both poles, separate from L2",conditional
+Dfree,06 terminal interruption,S,1,PDS1040L-13,C154714,Diodes Incorporated,Power-DI-5,8/10,"cathode toward poles, anode toward socket, across Lguard",conditional
+Rga,06 terminal interruption,P,1,25121WF750JT4E,C620893,UNI-ROYAL(Uniroyal Elec),2512,support,"75 ohm source gate return, larger body; check pulse and heating",conditional
+Rgb,06 terminal interruption,P,1,25121WF750JT4E,C620893,UNI-ROYAL(Uniroyal Elec),2512,support,"75 ohm source gate return, larger body; check pulse and heating",conditional
+U1,07 policy and trip A,S,1,MSPM0G3507SPTR,C22362630,Texas Instruments,LQFP-48(7x7),11,only policy owner; isolated timer trip and local journal,conditional
+ChA,07 policy and trip A,P,1,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,0402,support,VDD high frequency,conditional
+CpA,07 policy and trip A,P,1,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,0805,support,VDD 10u bulk,conditional
+CvA,07 policy and trip A,P,1,CL05A474KA5NNNC,C92361,Samsung Electro-Mechanics,0402,support,VCORE 470nF,conditional
+CrA,07 policy and trip A,P,1,CL05A105KA5NQNC,C52923,Samsung Electro-Mechanics,0402,support,VREF 1uF,conditional
+UfastA,07 policy and trip A,S,1,TLV3202AIDR,C129325,Texas Instruments,SOIC-8,8,peak good to FAL1; minimum-current fault to UwA,conditional
+UwA,07 policy and trip A,S,1,SN74LVC1G3208DCKT,C2864980,Texas Instruments,SC-70-6,7,(minimum current fault or low output) AND timer evaluate,conditional
+UxA,07 policy and trip A,S,1,SN74HCS21PWR,C2866212,Texas Instruments,TSSOP-14,2,local vacancy/authentication interlock and charge clear,conditional
+UfA,07 policy and trip A,S,1,SN74LVC74APWR,C350561,Texas Instruments,TSSOP-14,5,"charge permit and spent state, CLK only from this lane",conditional
+RtopA,07 policy and trip A,P,1,RT0603BRD0731K6L,C705766,YAGEO,0603,support,31k6 peak top,conditional
+RbaseA,07 policy and trip A,P,1,RT0603BRD071KL,C110776,YAGEO,0603,support,1k peak bottom,conditional
+RminTA,07 policy and trip A,P,1,0603WAF1003T5E,C25803,UNI-ROYAL(Uniroyal Elec),0603,support,100k minimum top,conditional
+RminBA,07 policy and trip A,P,1,0603WAF1001T5E,C21190,UNI-ROYAL(Uniroyal Elec),0603,support,1k minimum bottom,conditional
+RvsTA,07 policy and trip A,P,1,RT0603BRD075K62L,C705789,YAGEO,0603,support,5k62 local socket sense top,conditional
+RvsBA,07 policy and trip A,P,1,RT0603BRD0710KL,C95204,YAGEO,0603,support,10k local socket sense bottom,conditional
+RNcA,07 policy and trip A,P,1,TC164-FR-0710KL,C874126,YAGEO,0603x4,support,"10k down ARM, AUTH, CLK, feed command",conditional
+RNeA,07 policy and trip A,P,1,TC164-FR-0710KL,C874126,YAGEO,0603x4,support,"10k down EVAL, PREP_N, test command, VLOW at reset",conditional
+Uv,08 independent veto B,S,1,MSPM0G3507SPTR,C22362630,Texas Instruments,LQFP-48(7x7),11,veto only; no game or level drive; isolated timer trip and local journal,conditional
+ChB,08 independent veto B,P,1,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,0402,support,VDD high frequency,conditional
+CpB,08 independent veto B,P,1,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,0805,support,VDD 10u bulk,conditional
+CvB,08 independent veto B,P,1,CL05A474KA5NNNC,C92361,Samsung Electro-Mechanics,0402,support,VCORE 470nF,conditional
+CrB,08 independent veto B,P,1,CL05A105KA5NQNC,C52923,Samsung Electro-Mechanics,0402,support,VREF 1uF,conditional
+UfastB,08 independent veto B,S,1,TLV3202AIDR,C129325,Texas Instruments,SOIC-8,8,peak good to FAL1; minimum-current fault to UwB,conditional
+UwB,08 independent veto B,S,1,SN74LVC1G3208DCKT,C2864980,Texas Instruments,SC-70-6,7,(minimum current fault or low output) AND timer evaluate,conditional
+UxB,08 independent veto B,S,1,SN74HCS21PWR,C2866212,Texas Instruments,TSSOP-14,2,local vacancy/authentication interlock and charge clear,conditional
+UfB,08 independent veto B,S,1,SN74LVC74APWR,C350561,Texas Instruments,TSSOP-14,5,"charge permit and spent state, CLK only from this lane",conditional
+RtopB,08 independent veto B,P,1,RT0603BRD0731K6L,C705766,YAGEO,0603,support,31k6 peak top,conditional
+RbaseB,08 independent veto B,P,1,RT0603BRD071KL,C110776,YAGEO,0603,support,1k peak bottom,conditional
+RminTB,08 independent veto B,P,1,0603WAF1003T5E,C25803,UNI-ROYAL(Uniroyal Elec),0603,support,100k minimum top,conditional
+RminBB,08 independent veto B,P,1,0603WAF1001T5E,C21190,UNI-ROYAL(Uniroyal Elec),0603,support,1k minimum bottom,conditional
+RvsTB,08 independent veto B,P,1,RT0603BRD075K62L,C705789,YAGEO,0603,support,5k62 local socket sense top,conditional
+RvsBB,08 independent veto B,P,1,RT0603BRD0710KL,C95204,YAGEO,0603,support,10k local socket sense bottom,conditional
+RNcB,08 independent veto B,P,1,TC164-FR-0710KL,C874126,YAGEO,0603x4,support,"10k down ARM, AUTH, CLK, feed command",conditional
+RNeB,08 independent veto B,P,1,TC164-FR-0710KL,C874126,YAGEO,0603x4,support,"10k down EVAL, PREP_N, test command, VLOW at reset",conditional
+C_Ubus,09 bypass,P,1,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,0402,support,100n local Ubus,conditional
+C_Ub1,09 bypass,P,1,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,0402,support,100n local Ub1,conditional
+C_Uhot,09 bypass,P,1,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,0402,support,100n local Uhot,conditional
+C_Ucold,09 bypass,P,1,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,0402,support,100n local Ucold,conditional
+C_U13,09 bypass,P,1,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,0402,support,100n local U13,conditional
+C_U13B,09 bypass,P,1,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,0402,support,100n local U13B,conditional
+C_UfastA,09 bypass,P,1,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,0402,support,100n local UfastA,conditional
+C_UfastB,09 bypass,P,1,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,0402,support,100n local UfastB,conditional
+C_UwA,09 bypass,P,1,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,0402,support,100n local UwA,conditional
+C_UwB,09 bypass,P,1,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,0402,support,100n local UwB,conditional
+C_UxA,09 bypass,P,1,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,0402,support,100n local UxA,conditional
+C_UxB,09 bypass,P,1,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,0402,support,100n local UxB,conditional
+C_UfA,09 bypass,P,1,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,0402,support,100n local UfA,conditional
+C_UfB,09 bypass,P,1,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,0402,support,100n local UfB,conditional
+RNthA,10 sense isolation,P,1,4D03WGF1004T5E,C474257,UNI-ROYAL(Uniroyal Elec),0603x4,3,1M series from each physical thermal tap to A ADC; settle separately,conditional
+RNkeyA,10 sense isolation,P,1,4D03WGF1003T5E,C173315,UNI-ROYAL(Uniroyal Elec),0603x4,12,"100k A inputs: puff, button, service and feed receiver readback",conditional
+RNrawA,10 sense isolation,P,1,4D03WGF1003T5E,C173315,UNI-ROYAL(Uniroyal Elec),0603x4,1,"100k A taps: CC1, CC2, divided inlet, local physical gate feedback",conditional
+RNthB,10 sense isolation,P,1,4D03WGF1004T5E,C474257,UNI-ROYAL(Uniroyal Elec),0603x4,3,1M series from each physical thermal tap to B ADC; settle separately,conditional
+RNkeyB,10 sense isolation,P,1,4D03WGF1003T5E,C173315,UNI-ROYAL(Uniroyal Elec),0603x4,12,"100k B inputs: puff, button, service and feed receiver readback",conditional
+RNrawB,10 sense isolation,P,1,4D03WGF1003T5E,C173315,UNI-ROYAL(Uniroyal Elec),0603x4,1,"100k B taps: CC1, CC2, divided inlet, local physical gate feedback",conditional
+RNpeer,10 sense isolation,P,1,4D03WGF1003T5E,C173315,UNI-ROYAL(Uniroyal Elec),0603x4,6,"100k Uv read-only feedback: gate A, feed A, SEL0 and SEL1",conditional

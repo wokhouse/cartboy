@@ -1,0 +1,88 @@
+id,r05_code,disposition
+C1,C1525,"new controller pair supply supports and boot straps, not WCH pinout"
+C2,C1779,"new controller pair supply supports and boot straps, not WCH pinout"
+R1,C25804,"new controller pair supply supports and boot straps, not WCH pinout"
+C8,C15850,"no charger SYS; LDO replaces buck-boost, separately screened lower limit"
+L1,C167217,"no charger SYS; LDO replaces buck-boost, separately screened lower limit"
+C12,C15850,"no charger SYS; LDO replaces buck-boost, separately screened lower limit"
+C13,C1525,"no charger SYS; LDO replaces buck-boost, separately screened lower limit"
+Ucc,C132554,"fixed Rd plus dual readings, coarse hardware CC veto and Uin; lose TUSB exact indication, no PD"
+Rvbus,C246015,"fixed Rd plus dual readings, coarse hardware CC veto and Uin; lose TUSB exact indication, no PD"
+Ccc,C1525,"fixed Rd plus dual readings, coarse hardware CC veto and Uin; lose TUSB exact indication, no PD"
+Rccbot,C861274,"fixed Rd plus dual readings, coarse hardware CC veto and Uin; lose TUSB exact indication, no PD"
+Rcctop,C861510,"fixed Rd plus dual readings, coarse hardware CC veto and Uin; lose TUSB exact indication, no PD"
+Rbin,C667093,"fixed Rd plus dual readings, coarse hardware CC veto and Uin; lose TUSB exact indication, no PD"
+Rbmid,C861538,"fixed Rd plus dual readings, coarse hardware CC veto and Uin; lose TUSB exact indication, no PD"
+Rbtop,C705767,"fixed Rd plus dual readings, coarse hardware CC veto and Uin; lose TUSB exact indication, no PD"
+Rce,C25804,no enable pin; two physical feed switches retained
+Rceb,C25804,no enable pin; two physical feed switches retained
+RNm,C425239,local permit bias and new RNsrc/RNsel functions replace shared networks
+RNb,C425239,local permit bias and new RNsrc/RNsel functions replace shared networks
+RNextra,C425239,local permit bias and new RNsrc/RNsel functions replace shared networks
+R34,C21190,local permit bias and new RNsrc/RNsel functions replace shared networks
+Rpgout,C25804,local permit bias and new RNsrc/RNsel functions replace shared networks
+RNlevel,C66697,local permit bias and new RNsrc/RNsel functions replace shared networks
+Uscan,C970231,"direct I/O, dedicated ADC inputs and private UART frames; no shared status register or FRAM bus"
+RNiso1,C425214,"direct I/O, dedicated ADC inputs and private UART frames; no shared status register or FRAM bus"
+UscanB,C970231,"direct I/O, dedicated ADC inputs and private UART frames; no shared status register or FRAM bus"
+Uout,C273642,"direct I/O, dedicated ADC inputs and private UART frames; no shared status register or FRAM bus"
+Ustat,C61060,"direct I/O, dedicated ADC inputs and private UART frames; no shared status register or FRAM bus"
+RNh,C66697,"direct I/O, dedicated ADC inputs and private UART frames; no shared status register or FRAM bus"
+RNspi,C874126,"direct I/O, dedicated ADC inputs and private UART frames; no shared status register or FRAM bus"
+Uref,C11334,lane-specific 2.5V internal references and decoupling; peak ratios now track logic rail
+Crefo,C52923,lane-specific 2.5V internal references and decoupling; peak ratios now track logic rail
+UpA,C2655476,two distinct isolation IC spare channels; no capacitors past probe limits
+UpB,C2655476,two distinct isolation IC spare channels; no capacitors past probe limits
+Cp1,C52923,two distinct isolation IC spare channels; no capacitors past probe limits
+Cp2,C52923,two distinct isolation IC spare channels; no capacitors past probe limits
+Rmin1,C25803,"per-lane socket taps, independent minimum dividers and local comparator windows"
+Rmin2,C21190,"per-lane socket taps, independent minimum dividers and local comparator windows"
+Ulevel,C3658338,"per-lane socket taps, independent minimum dividers and local comparator windows"
+Umatch,C2867921,"per-lane socket taps, independent minimum dividers and local comparator windows"
+Rsock1,C95204,"per-lane socket taps, independent minimum dividers and local comparator windows"
+Rsock2,C95204,"per-lane socket taps, independent minimum dividers and local comparator windows"
+Rl1,C705767,"per-lane socket taps, independent minimum dividers and local comparator windows"
+Rl2,C705746,"per-lane socket taps, independent minimum dividers and local comparator windows"
+Rl3,C861538,"per-lane socket taps, independent minimum dividers and local comparator windows"
+Rl4,C861538,"per-lane socket taps, independent minimum dividers and local comparator windows"
+Rl5,C861565,"per-lane socket taps, independent minimum dividers and local comparator windows"
+Rl6,C667093,"per-lane socket taps, independent minimum dividers and local comparator windows"
+Ublank,C3658338,two local compare events gate UwA and UwB; never blank peak or high voltage
+Rblank1,C95204,two local compare events gate UwA and UwB; never blank peak or high voltage
+Rblank2,C705767,two local compare events gate UwA and UwB; never blank peak or high voltage
+RriseA,C705789,two local compare events gate UwA and UwB; never blank peak or high voltage
+RriseB,C705789,two local compare events gate UwA and UwB; never blank peak or high voltage
+CdelayA,C85980,two local compare events gate UwA and UwB; never blank peak or high voltage
+CdelayB,C85980,two local compare events gate UwA and UwB; never blank peak or high voltage
+RdisA,C22962,two local compare events gate UwA and UwB; never blank peak or high voltage
+RdisB,C22962,two local compare events gate UwA and UwB; never blank peak or high voltage
+Umem,C38647,one independent internal flash log each; no verified lifetime or atomicity
+Cmem,C1525,one independent internal flash log each; no verified lifetime or atomicity
+Ua,C4471174,"UxA/B, on-die latches/timers, UwA/B, paired intent. No product credit before peripheral proof"
+Ub,C4471174,"UxA/B, on-die latches/timers, UwA/B, paired intent. No product credit before peripheral proof"
+Utoken,C2919014,"UxA/B, on-die latches/timers, UwA/B, paired intent. No product credit before peripheral proof"
+Ufp,C2919014,"UxA/B, on-die latches/timers, UwA/B, paired intent. No product credit before peripheral proof"
+Uor,C5211450,"UxA/B, on-die latches/timers, UwA/B, paired intent. No product credit before peripheral proof"
+Ustay,C5211450,"UxA/B, on-die latches/timers, UwA/B, paired intent. No product credit before peripheral proof"
+Uinv,C2866133,"UxA/B, on-die latches/timers, UwA/B, paired intent. No product credit before peripheral proof"
+Uc,C5217079,"UxA/B, on-die latches/timers, UwA/B, paired intent. No product credit before peripheral proof"
+Uqual,C4471174,"UxA/B, on-die latches/timers, UwA/B, paired intent. No product credit before peripheral proof"
+Uvalid,C4471174,"UxA/B, on-die latches/timers, UwA/B, paired intent. No product credit before peripheral proof"
+Ut,C133954,two timer domains in separate packages with one main and one probe counter each
+Utp,C133954,two timer domains in separate packages with one main and one probe counter each
+RtimeA,C25803,two timer domains in separate packages with one main and one probe counter each
+RtimeB,C25803,two timer domains in separate packages with one main and one probe counter each
+CtimeA,C52923,two timer domains in separate packages with one main and one probe counter each
+CtimeB,C52923,two timer domains in separate packages with one main and one probe counter each
+RptA,C25803,two timer domains in separate packages with one main and one probe counter each
+RptB,C25803,two timer domains in separate packages with one main and one probe counter each
+CptA,C85980,two timer domains in separate packages with one main and one probe counter each
+CptB,C85980,two timer domains in separate packages with one main and one probe counter each
+Cbank1,C541605,"individual local bypass, not a multi-package array assumption"
+Cbank2,C541605,"individual local bypass, not a multi-package array assumption"
+Cbank3,C541605,"individual local bypass, not a multi-package array assumption"
+Cbank4,C541605,"individual local bypass, not a multi-package array assumption"
+Cbank5,C541605,"individual local bypass, not a multi-package array assumption"
+Cbank6,C541605,"individual local bypass, not a multi-package array assumption"
+Cbank7,C541605,"individual local bypass, not a multi-package array assumption"
+Cbank8,C541605,"individual local bypass, not a multi-package array assumption"

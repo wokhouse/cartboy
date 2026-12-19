@@ -1,0 +1,261 @@
+case,code,mpn,family,refs,consumption,minimum,loss,purchase_min,units,rate,five,search,detail,enough,service,process,PT,link
+consumed,C112133,AO6800,S,QNA QNB,10,5,2,1,10,0.2445,2.4450,1322,1322,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T18:11:18-08:00,https://jlcpcb.com/partdetail/C112133
+consumed,C132788,TPS3701DDCR,S,Uwin,5,1,0,1,5,0.6462,3.2310,19561,19561,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:35:50-08:00,https://jlcpcb.com/partdetail/C132788
+consumed,C13564,NCP18XH103F03RB,P,TH1 TH2 TH3 TH4,20,5,4,1,20,0.0363,0.7260,407659,407659,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:36-08:00,https://jlcpcb.com/partdetail/C13564
+consumed,C1521632,LCMXO2-2000HC-4TG100C,S,Ug,5,1,0,1,5,16.8867,84.4335,202,202,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:05-08:00,https://jlcpcb.com/partdetail/C1521632
+consumed,C1525,CL05B104KO5NNNC,P,C1 C5 Cio C3 C4 Cwin Cbat CfA CfB C21 C27 Cmem,60,20,15,1,60,0.0021,0.1260,29828647,29828647,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:33:49-08:00,https://jlcpcb.com/partdetail/C1525
+consumed,C15850,CL21A106KAYNNNE,P,C19 C20 CG1 CG2 CG3 CG4 CG5 CG6 CG7 CG8,50,20,10,1,50,0.022,1.100,6956045,6956045,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:33:55-08:00,https://jlcpcb.com/partdetail/C15850
+consumed,C165948,TYPE-C-31-M-12,N,J1,5,2,0,1,5,0.1859,0.9295,260576,260576,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:33:44-08:00,https://jlcpcb.com/partdetail/C165948
+consumed,C1779,CL21A475KAQNNNE,P,C2 C18,10,20,10,1,10,0.0194,0.1940,1592921,1592921,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:33:52-08:00,https://jlcpcb.com/partdetail/C1779
+consumed,C179666,ADC128S102CIMTX/NOPB,S,Uadc,5,1,0,1,5,2.7,13.5,3862,3862,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:15-08:00,https://jlcpcb.com/partdetail/C179666
+consumed,C17976,1206W4F680JT5E,P,RpA RpB,10,15,10,1,10,0.0135,0.1350,64432,64432,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:56-08:00,https://jlcpcb.com/partdetail/C17976
+consumed,C1852114,TLV803EA29DBZR,S,U2,5,5,0,1,5,0.7487,3.7435,1777,1777,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T18:02:14-08:00,https://jlcpcb.com/partdetail/C1852114
+consumed,C187606,0467004.NRHF,N,F1,5,5,4,1,5,0.0583,0.2915,14901,14901,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:38:30-08:00,https://jlcpcb.com/partdetail/C187606
+consumed,C188070,RLM12FTCMR010,P,Rbat,5,5,4,1,5,0.0404,0.2020,309998,309998,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:26-08:00,https://jlcpcb.com/partdetail/C188070
+consumed,C193668,"PMEG2010EA,115",S,DrA DrB,10,5,6,1,10,0.0759,0.7590,13265,13265,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T18:14:57-08:00,https://jlcpcb.com/partdetail/C193668
+consumed,C2045043,TFM201610ALC-R47MTAA,P,L2,5,5,0,1,5,0.1558,0.7790,18072,18072,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:34:07-08:00,https://jlcpcb.com/partdetail/C2045043
+consumed,C20917,AO3400A,S,Qa Qb,10,5,4,1,10,0.078,0.780,1317472,1317472,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:35:04-08:00,https://jlcpcb.com/partdetail/C20917
+consumed,C21190,0603WAF1001T5E,P,R34 Rbleed Rmid Rda Rdb,25,20,10,1,25,0.0015,0.0375,31592116,31592116,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:37:35-08:00,https://jlcpcb.com/partdetail/C21190
+consumed,C22893,0603WAF1872T5E,P,R2,5,20,10,1,5,0.0018,0.0090,73210,73210,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:34:50-08:00,https://jlcpcb.com/partdetail/C22893
+consumed,C22962,0603WAF2200T5E,P,Rga Rgb,10,20,10,1,10,0.0016,0.0160,2882747,2882747,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:28:17-08:00,https://jlcpcb.com/partdetail/C22962
+consumed,C23137,0603WAF3303T5E,P,Rboot,5,20,10,1,5,0.0017,0.0085,581655,581655,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:58:23-08:00,https://jlcpcb.com/partdetail/C23137
+consumed,C25346894,NPM1300-CAAA-R7,S,Upm,5,1,0,3,5,3.1167,15.5835,6,6,True,SMT Assembly / Standard Only,SMT,2026-12-18T17:54:07-08:00,https://jlcpcb.com/partdetail/C25346894
+consumed,C25804,0603WAF1002T5E,P,R1 RgsA RgsB R7 Rtail Rlat Rpgout,35,20,10,1,35,0.0017,0.0595,41656989,41656989,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:34:40-08:00,https://jlcpcb.com/partdetail/C25804
+consumed,C264519,19-337/R6GHBHC-A01/2T,N,D1,5,5,4,1,5,0.0708,0.3540,11875,11875,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:33:41-08:00,https://jlcpcb.com/partdetail/C264519
+consumed,C2651913,SN74LVC2G66DCTR,S,U12,5,5,2,1,5,0.3172,1.5860,6026,6026,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:35:14-08:00,https://jlcpcb.com/partdetail/C2651913
+consumed,C2655476,TPS22916CNYFPR,S,UpA UpB,10,5,0,1,10,0.5729,5.7290,3077,3077,True,SMT Assembly / Standard Only,SMT,2026-12-18T17:17:13-08:00,https://jlcpcb.com/partdetail/C2655476
+consumed,C2828253,ESE18L11A,N,SW2 SW3 SW4,15,2,0,1,15,0.542,8.130,2095,2095,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:35:12-08:00,https://jlcpcb.com/partdetail/C2828253
+consumed,C2865523,CSD25404Q3,S,U17 U17B,10,1,0,16,10,0.5778,5.7780,911,911,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:27:59-08:00,https://jlcpcb.com/partdetail/C2865523
+consumed,C2866750,TMUX1511PWR,S,U13,5,5,0,1,5,0.5257,2.6285,29648,29648,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:35:26-08:00,https://jlcpcb.com/partdetail/C2866750
+consumed,C2870223,INA190A2IDCKR,S,Ubat,5,1,0,1,5,1.966,9.830,3355,3355,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:18:57-08:00,https://jlcpcb.com/partdetail/C2870223
+consumed,C2872850,CSD25481F4,S,QPA QPB,10,5,2,1,10,0.1138,1.1380,3013,3013,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T18:03:40-08:00,https://jlcpcb.com/partdetail/C2872850
+consumed,C2919014,SN74HCS74BQAR,S,UfA UfB,10,5,0,1,10,0.1701,1.7010,28784,28784,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:35:56-08:00,https://jlcpcb.com/partdetail/C2919014
+consumed,C304388,LR2512-22R030F4,P,R50,5,5,4,1,5,0.0944,0.4720,2736,2736,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:28:14-08:00,https://jlcpcb.com/partdetail/C304388
+consumed,C318884,TS-1187A-B-A-B,N,SW1,5,5,8,1,5,0.0196,0.0980,697013,697013,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:33:38-08:00,https://jlcpcb.com/partdetail/C318884
+consumed,C3189972,TPS62827ADMQR,S,U11,5,2,0,1,5,1.5901,7.9505,4237,4237,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:33:36-08:00,https://jlcpcb.com/partdetail/C3189972
+consumed,C32540,X1G0044510028,S,Yg,5,2,0,1,5,0.9082,4.5410,907,907,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:08-08:00,https://jlcpcb.com/partdetail/C32540
+consumed,C37788,CL10B152KB8NNNC,P,C22,5,20,10,1,5,0.0118,0.0590,5029,5029,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:24:19-08:00,https://jlcpcb.com/partdetail/C37788
+consumed,C38647,MB85RS16PNF-G-JNERE1,S,Umem,5,1,0,1,5,0.7764,3.8820,20756,20756,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:11-08:00,https://jlcpcb.com/partdetail/C38647
+consumed,C388176,TLV9064IDR,S,Ub1 Ub2,10,1,0,1,10,0.3223,3.2230,108662,108662,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:23:36-08:00,https://jlcpcb.com/partdetail/C388176
+consumed,C425214,4D03WGF330JT5E,P,RNiso1 RNiso2,10,1,0,1,10,0.014,0.140,23774,23774,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:15:35-08:00,https://jlcpcb.com/partdetail/C425214
+consumed,C425239,4D03WGF1001T5E,P,RNled RNsel RNvac RNm RNb RNextra,30,1,0,1,30,0.021,0.630,7964,7964,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:32:18-08:00,https://jlcpcb.com/partdetail/C425239
+consumed,C4471174,SN74HCS11PWR,S,Ua Ub,10,5,0,1,10,0.2943,2.9430,143,143,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T18:09:29-08:00,https://jlcpcb.com/partdetail/C4471174
+consumed,C471062,INA301A1IDGKR,S,U15,5,1,0,1,5,2.8123,14.0615,958,958,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:22-08:00,https://jlcpcb.com/partdetail/C471062
+consumed,C48260,TPD1E10B06DPYR,S,D2 D3,10,5,8,1,10,0.0599,0.5990,2878,2878,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:34:53-08:00,https://jlcpcb.com/partdetail/C48260
+consumed,C49118551,CH32X035G8R6,S,U1,5,1,0,1,5,0.5387,2.6935,903,903,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:31:24-08:00,https://jlcpcb.com/partdetail/C49118551
+consumed,C49230424,YLLCGQ-01-2718-DA1,S,U3,5,2,0,1,5,0.161,0.805,20,20,True,Economic and Standard / Wave Soldering,THT,2026-12-18T15:31:27-08:00,https://jlcpcb.com/partdetail/C49230424
+consumed,C5128251,TFM201610ALC-2R2MTAA,P,Lpm,5,5,2,1,5,0.0713,0.3565,556,556,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:57:58-08:00,https://jlcpcb.com/partdetail/C5128251
+consumed,C5217079,SN74HCS08DYYR,S,Uc,5,5,2,1,5,0.1586,0.7930,1533,1533,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:35:53-08:00,https://jlcpcb.com/partdetail/C5217079
+consumed,C52923,CL05A105KA5NQNC,P,Cva Cp1 Cp2,15,20,12,1,15,0.0044,0.0660,11562941,11562941,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:32:23-08:00,https://jlcpcb.com/partdetail/C52923
+consumed,C541605,CA0612KRX7R9BB104,P,CA4 CA5 CA1 CA2 CA3 CA6,30,1,1,1,30,0.183,5.490,10040,10040,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:15:21-08:00,https://jlcpcb.com/partdetail/C541605
+consumed,C5673,CL10A105KA8NNNC,P,Cbus Cx1 Cx2,15,20,10,1,15,0.0129,0.1935,6122691,6122691,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:58:05-08:00,https://jlcpcb.com/partdetail/C5673
+consumed,C57895,CL10A225KA8NNNC,P,Cterm,5,20,10,1,5,0.012,0.060,877161,877161,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:58:11-08:00,https://jlcpcb.com/partdetail/C57895
+consumed,C587667,436500324,N,J2,5,1,0,1,5,1.0758,5.3790,1712,1712,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:33:46-08:00,https://jlcpcb.com/partdetail/C587667
+consumed,C66697,4D03WGF4701T5E,P,RNsrc RNpg1 RNpg2,15,1,2,1,15,0.0145,0.2175,32254,32254,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:59-08:00,https://jlcpcb.com/partdetail/C66697
+consumed,C667093,TD03G3482BT,P,R35,5,20,8,1,5,0.024,0.120,3489,3489,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:29:38-08:00,https://jlcpcb.com/partdetail/C667093
+consumed,C705720,RT0603BRD07120KL,P,Rt,5,20,8,1,5,0.0292,0.1460,51404,51404,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T18:06:29-08:00,https://jlcpcb.com/partdetail/C705720
+consumed,C705746,RT0603BRD0720K5L,P,R49,5,20,8,1,5,0.0305,0.1525,2112,2112,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:29:42-08:00,https://jlcpcb.com/partdetail/C705746
+consumed,C728588,RT0603BRD072KL,P,Rm,5,20,8,1,5,0.0349,0.1745,472605,472605,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T18:06:33-08:00,https://jlcpcb.com/partdetail/C728588
+consumed,C83270,SMBJ6.0A,S,D4,5,5,2,1,5,0.1947,0.9735,4458,4458,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:47-08:00,https://jlcpcb.com/partdetail/C83270
+consumed,C861510,RT0603BRD0764K9L,P,R37 R38,10,20,8,1,10,0.0406,0.4060,10160,10160,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:28:59-08:00,https://jlcpcb.com/partdetail/C861510
+consumed,C872198,TC164-FR-0733KL,P,RNt,5,1,0,1,5,0.0058,0.0290,30,30,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:23:39-08:00,https://jlcpcb.com/partdetail/C872198
+consumed,C874126,TC164-FR-0710KL,P,RN1 RN2 RN3,15,1,0,1,15,0.0143,0.2145,51718,51718,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:41:50-08:00,https://jlcpcb.com/partdetail/C874126
+consumed,C95204,RT0603BRD0710KL,P,R36 Rl Rrefa Rrefb,20,20,10,1,20,0.0235,0.4700,1786695,1786695,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:19:10-08:00,https://jlcpcb.com/partdetail/C95204
+consumed,C96446,CL10A106MA8NRNC,P,Csys Cpv Clog,15,20,8,1,15,0.0243,0.3645,4883268,4883268,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:58:17-08:00,https://jlcpcb.com/partdetail/C96446
+consumed,C970231,TMUX1308PWR,S,Uscan,5,5,0,1,5,0.2525,1.2625,10540,10540,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:18-08:00,https://jlcpcb.com/partdetail/C970231
+consumed,C99559,046701.5NR,N,Fusb,5,5,2,1,5,0.0769,0.3845,5000,5000,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:38:33-08:00,https://jlcpcb.com/partdetail/C99559
+pooled,C112133,AO6800,S,QNA QNB,10,5,2,1,12,0.2445,2.9340,1322,1322,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T18:11:18-08:00,https://jlcpcb.com/partdetail/C112133
+pooled,C132788,TPS3701DDCR,S,Uwin,5,1,0,1,5,0.6462,3.2310,19561,19561,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:35:50-08:00,https://jlcpcb.com/partdetail/C132788
+pooled,C13564,NCP18XH103F03RB,P,TH1 TH2 TH3 TH4,20,5,4,1,24,0.0363,0.8712,407659,407659,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:36-08:00,https://jlcpcb.com/partdetail/C13564
+pooled,C1521632,LCMXO2-2000HC-4TG100C,S,Ug,5,1,0,1,5,16.8867,84.4335,202,202,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:05-08:00,https://jlcpcb.com/partdetail/C1521632
+pooled,C1525,CL05B104KO5NNNC,P,C1 C5 Cio C3 C4 Cwin Cbat CfA CfB C21 C27 Cmem,60,20,15,1,75,0.0021,0.1575,29828647,29828647,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:33:49-08:00,https://jlcpcb.com/partdetail/C1525
+pooled,C15850,CL21A106KAYNNNE,P,C19 C20 CG1 CG2 CG3 CG4 CG5 CG6 CG7 CG8,50,20,10,1,60,0.022,1.320,6956045,6956045,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:33:55-08:00,https://jlcpcb.com/partdetail/C15850
+pooled,C165948,TYPE-C-31-M-12,N,J1,5,2,0,1,5,0.1859,0.9295,260576,260576,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:33:44-08:00,https://jlcpcb.com/partdetail/C165948
+pooled,C1779,CL21A475KAQNNNE,P,C2 C18,10,20,10,1,20,0.0194,0.3880,1592921,1592921,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:33:52-08:00,https://jlcpcb.com/partdetail/C1779
+pooled,C179666,ADC128S102CIMTX/NOPB,S,Uadc,5,1,0,1,5,2.7,13.5,3862,3862,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:15-08:00,https://jlcpcb.com/partdetail/C179666
+pooled,C17976,1206W4F680JT5E,P,RpA RpB,10,15,10,1,20,0.0135,0.2700,64432,64432,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:56-08:00,https://jlcpcb.com/partdetail/C17976
+pooled,C1852114,TLV803EA29DBZR,S,U2,5,5,0,1,5,0.7487,3.7435,1777,1777,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T18:02:14-08:00,https://jlcpcb.com/partdetail/C1852114
+pooled,C187606,0467004.NRHF,N,F1,5,5,4,1,9,0.0583,0.5247,14901,14901,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:38:30-08:00,https://jlcpcb.com/partdetail/C187606
+pooled,C188070,RLM12FTCMR010,P,Rbat,5,5,4,1,9,0.0404,0.3636,309998,309998,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:26-08:00,https://jlcpcb.com/partdetail/C188070
+pooled,C193668,"PMEG2010EA,115",S,DrA DrB,10,5,6,1,16,0.0759,1.2144,13265,13265,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T18:14:57-08:00,https://jlcpcb.com/partdetail/C193668
+pooled,C2045043,TFM201610ALC-R47MTAA,P,L2,5,5,0,1,5,0.1558,0.7790,18072,18072,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:34:07-08:00,https://jlcpcb.com/partdetail/C2045043
+pooled,C20917,AO3400A,S,Qa Qb,10,5,4,1,14,0.078,1.092,1317472,1317472,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:35:04-08:00,https://jlcpcb.com/partdetail/C20917
+pooled,C21190,0603WAF1001T5E,P,R34 Rbleed Rmid Rda Rdb,25,20,10,1,35,0.0015,0.0525,31592116,31592116,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:37:35-08:00,https://jlcpcb.com/partdetail/C21190
+pooled,C22893,0603WAF1872T5E,P,R2,5,20,10,1,20,0.0018,0.0360,73210,73210,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:34:50-08:00,https://jlcpcb.com/partdetail/C22893
+pooled,C22962,0603WAF2200T5E,P,Rga Rgb,10,20,10,1,20,0.0016,0.0320,2882747,2882747,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:28:17-08:00,https://jlcpcb.com/partdetail/C22962
+pooled,C23137,0603WAF3303T5E,P,Rboot,5,20,10,1,20,0.0017,0.0340,581655,581655,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:58:23-08:00,https://jlcpcb.com/partdetail/C23137
+pooled,C25346894,NPM1300-CAAA-R7,S,Upm,5,1,0,3,5,3.1167,15.5835,6,6,True,SMT Assembly / Standard Only,SMT,2026-12-18T17:54:07-08:00,https://jlcpcb.com/partdetail/C25346894
+pooled,C25804,0603WAF1002T5E,P,R1 RgsA RgsB R7 Rtail Rlat Rpgout,35,20,10,1,45,0.0017,0.0765,41656989,41656989,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:34:40-08:00,https://jlcpcb.com/partdetail/C25804
+pooled,C264519,19-337/R6GHBHC-A01/2T,N,D1,5,5,4,1,9,0.0708,0.6372,11875,11875,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:33:41-08:00,https://jlcpcb.com/partdetail/C264519
+pooled,C2651913,SN74LVC2G66DCTR,S,U12,5,5,2,1,7,0.3172,2.2204,6026,6026,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:35:14-08:00,https://jlcpcb.com/partdetail/C2651913
+pooled,C2655476,TPS22916CNYFPR,S,UpA UpB,10,5,0,1,10,0.5729,5.7290,3077,3077,True,SMT Assembly / Standard Only,SMT,2026-12-18T17:17:13-08:00,https://jlcpcb.com/partdetail/C2655476
+pooled,C2828253,ESE18L11A,N,SW2 SW3 SW4,15,2,0,1,15,0.542,8.130,2095,2095,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:35:12-08:00,https://jlcpcb.com/partdetail/C2828253
+pooled,C2865523,CSD25404Q3,S,U17 U17B,10,1,0,16,10,0.5778,5.7780,911,911,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:27:59-08:00,https://jlcpcb.com/partdetail/C2865523
+pooled,C2866750,TMUX1511PWR,S,U13,5,5,0,1,5,0.5257,2.6285,29648,29648,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:35:26-08:00,https://jlcpcb.com/partdetail/C2866750
+pooled,C2870223,INA190A2IDCKR,S,Ubat,5,1,0,1,5,1.966,9.830,3355,3355,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:18:57-08:00,https://jlcpcb.com/partdetail/C2870223
+pooled,C2872850,CSD25481F4,S,QPA QPB,10,5,2,1,12,0.1138,1.3656,3013,3013,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T18:03:40-08:00,https://jlcpcb.com/partdetail/C2872850
+pooled,C2919014,SN74HCS74BQAR,S,UfA UfB,10,5,0,1,10,0.1701,1.7010,28784,28784,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:35:56-08:00,https://jlcpcb.com/partdetail/C2919014
+pooled,C304388,LR2512-22R030F4,P,R50,5,5,4,1,9,0.0944,0.8496,2736,2736,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:28:14-08:00,https://jlcpcb.com/partdetail/C304388
+pooled,C318884,TS-1187A-B-A-B,N,SW1,5,5,8,1,13,0.0196,0.2548,697013,697013,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:33:38-08:00,https://jlcpcb.com/partdetail/C318884
+pooled,C3189972,TPS62827ADMQR,S,U11,5,2,0,1,5,1.5901,7.9505,4237,4237,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:33:36-08:00,https://jlcpcb.com/partdetail/C3189972
+pooled,C32540,X1G0044510028,S,Yg,5,2,0,1,5,0.9082,4.5410,907,907,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:08-08:00,https://jlcpcb.com/partdetail/C32540
+pooled,C37788,CL10B152KB8NNNC,P,C22,5,20,10,1,20,0.0118,0.2360,5029,5029,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:24:19-08:00,https://jlcpcb.com/partdetail/C37788
+pooled,C38647,MB85RS16PNF-G-JNERE1,S,Umem,5,1,0,1,5,0.7764,3.8820,20756,20756,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:11-08:00,https://jlcpcb.com/partdetail/C38647
+pooled,C388176,TLV9064IDR,S,Ub1 Ub2,10,1,0,1,10,0.3223,3.2230,108662,108662,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:23:36-08:00,https://jlcpcb.com/partdetail/C388176
+pooled,C425214,4D03WGF330JT5E,P,RNiso1 RNiso2,10,1,0,1,10,0.014,0.140,23774,23774,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:15:35-08:00,https://jlcpcb.com/partdetail/C425214
+pooled,C425239,4D03WGF1001T5E,P,RNled RNsel RNvac RNm RNb RNextra,30,1,0,1,30,0.021,0.630,7964,7964,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:32:18-08:00,https://jlcpcb.com/partdetail/C425239
+pooled,C4471174,SN74HCS11PWR,S,Ua Ub,10,5,0,1,10,0.2943,2.9430,143,143,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T18:09:29-08:00,https://jlcpcb.com/partdetail/C4471174
+pooled,C471062,INA301A1IDGKR,S,U15,5,1,0,1,5,2.8123,14.0615,958,958,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:22-08:00,https://jlcpcb.com/partdetail/C471062
+pooled,C48260,TPD1E10B06DPYR,S,D2 D3,10,5,8,1,18,0.0599,1.0782,2878,2878,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:34:53-08:00,https://jlcpcb.com/partdetail/C48260
+pooled,C49118551,CH32X035G8R6,S,U1,5,1,0,1,5,0.5387,2.6935,903,903,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:31:24-08:00,https://jlcpcb.com/partdetail/C49118551
+pooled,C49230424,YLLCGQ-01-2718-DA1,S,U3,5,2,0,1,5,0.161,0.805,20,20,True,Economic and Standard / Wave Soldering,THT,2026-12-18T15:31:27-08:00,https://jlcpcb.com/partdetail/C49230424
+pooled,C5128251,TFM201610ALC-2R2MTAA,P,Lpm,5,5,2,1,7,0.0713,0.4991,556,556,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:57:58-08:00,https://jlcpcb.com/partdetail/C5128251
+pooled,C5217079,SN74HCS08DYYR,S,Uc,5,5,2,1,7,0.1586,1.1102,1533,1533,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:35:53-08:00,https://jlcpcb.com/partdetail/C5217079
+pooled,C52923,CL05A105KA5NQNC,P,Cva Cp1 Cp2,15,20,12,1,27,0.0044,0.1188,11562941,11562941,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:32:23-08:00,https://jlcpcb.com/partdetail/C52923
+pooled,C541605,CA0612KRX7R9BB104,P,CA4 CA5 CA1 CA2 CA3 CA6,30,1,1,1,31,0.183,5.673,10040,10040,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:15:21-08:00,https://jlcpcb.com/partdetail/C541605
+pooled,C5673,CL10A105KA8NNNC,P,Cbus Cx1 Cx2,15,20,10,1,25,0.0129,0.3225,6122691,6122691,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:58:05-08:00,https://jlcpcb.com/partdetail/C5673
+pooled,C57895,CL10A225KA8NNNC,P,Cterm,5,20,10,1,20,0.012,0.240,877161,877161,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:58:11-08:00,https://jlcpcb.com/partdetail/C57895
+pooled,C587667,436500324,N,J2,5,1,0,1,5,1.0758,5.3790,1712,1712,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:33:46-08:00,https://jlcpcb.com/partdetail/C587667
+pooled,C66697,4D03WGF4701T5E,P,RNsrc RNpg1 RNpg2,15,1,2,1,17,0.0145,0.2465,32254,32254,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:59-08:00,https://jlcpcb.com/partdetail/C66697
+pooled,C667093,TD03G3482BT,P,R35,5,20,8,1,20,0.024,0.480,3489,3489,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:29:38-08:00,https://jlcpcb.com/partdetail/C667093
+pooled,C705720,RT0603BRD07120KL,P,Rt,5,20,8,1,20,0.0292,0.5840,51404,51404,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T18:06:29-08:00,https://jlcpcb.com/partdetail/C705720
+pooled,C705746,RT0603BRD0720K5L,P,R49,5,20,8,1,20,0.0305,0.6100,2112,2112,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:29:42-08:00,https://jlcpcb.com/partdetail/C705746
+pooled,C728588,RT0603BRD072KL,P,Rm,5,20,8,1,20,0.0349,0.6980,472605,472605,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T18:06:33-08:00,https://jlcpcb.com/partdetail/C728588
+pooled,C83270,SMBJ6.0A,S,D4,5,5,2,1,7,0.1947,1.3629,4458,4458,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:47-08:00,https://jlcpcb.com/partdetail/C83270
+pooled,C861510,RT0603BRD0764K9L,P,R37 R38,10,20,8,1,20,0.0406,0.8120,10160,10160,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:28:59-08:00,https://jlcpcb.com/partdetail/C861510
+pooled,C872198,TC164-FR-0733KL,P,RNt,5,1,0,1,5,0.0058,0.0290,30,30,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:23:39-08:00,https://jlcpcb.com/partdetail/C872198
+pooled,C874126,TC164-FR-0710KL,P,RN1 RN2 RN3,15,1,0,1,15,0.0143,0.2145,51718,51718,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:41:50-08:00,https://jlcpcb.com/partdetail/C874126
+pooled,C95204,RT0603BRD0710KL,P,R36 Rl Rrefa Rrefb,20,20,10,1,30,0.0235,0.7050,1786695,1786695,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:19:10-08:00,https://jlcpcb.com/partdetail/C95204
+pooled,C96446,CL10A106MA8NRNC,P,Csys Cpv Clog,15,20,8,1,23,0.0243,0.5589,4883268,4883268,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:58:17-08:00,https://jlcpcb.com/partdetail/C96446
+pooled,C970231,TMUX1308PWR,S,Uscan,5,5,0,1,5,0.2525,1.2625,10540,10540,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:18-08:00,https://jlcpcb.com/partdetail/C970231
+pooled,C99559,046701.5NR,N,Fusb,5,5,2,1,7,0.0769,0.5383,5000,5000,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:38:33-08:00,https://jlcpcb.com/partdetail/C99559
+after_min,C112133,AO6800,S,QNA QNB,10,5,2,1,12,0.2445,2.9340,1322,1322,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T18:11:18-08:00,https://jlcpcb.com/partdetail/C112133
+after_min,C132788,TPS3701DDCR,S,Uwin,5,1,0,1,5,0.6462,3.2310,19561,19561,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:35:50-08:00,https://jlcpcb.com/partdetail/C132788
+after_min,C13564,NCP18XH103F03RB,P,TH1 TH2 TH3 TH4,20,5,4,1,24,0.0363,0.8712,407659,407659,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:36-08:00,https://jlcpcb.com/partdetail/C13564
+after_min,C1521632,LCMXO2-2000HC-4TG100C,S,Ug,5,1,0,1,5,16.8867,84.4335,202,202,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:05-08:00,https://jlcpcb.com/partdetail/C1521632
+after_min,C1525,CL05B104KO5NNNC,P,C1 C5 Cio C3 C4 Cwin Cbat CfA CfB C21 C27 Cmem,60,20,15,1,75,0.0021,0.1575,29828647,29828647,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:33:49-08:00,https://jlcpcb.com/partdetail/C1525
+after_min,C15850,CL21A106KAYNNNE,P,C19 C20 CG1 CG2 CG3 CG4 CG5 CG6 CG7 CG8,50,20,10,1,60,0.022,1.320,6956045,6956045,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:33:55-08:00,https://jlcpcb.com/partdetail/C15850
+after_min,C165948,TYPE-C-31-M-12,N,J1,5,2,0,1,5,0.1859,0.9295,260576,260576,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:33:44-08:00,https://jlcpcb.com/partdetail/C165948
+after_min,C1779,CL21A475KAQNNNE,P,C2 C18,10,20,10,1,30,0.0194,0.5820,1592921,1592921,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:33:52-08:00,https://jlcpcb.com/partdetail/C1779
+after_min,C179666,ADC128S102CIMTX/NOPB,S,Uadc,5,1,0,1,5,2.7,13.5,3862,3862,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:15-08:00,https://jlcpcb.com/partdetail/C179666
+after_min,C17976,1206W4F680JT5E,P,RpA RpB,10,15,10,1,25,0.0135,0.3375,64432,64432,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:56-08:00,https://jlcpcb.com/partdetail/C17976
+after_min,C1852114,TLV803EA29DBZR,S,U2,5,5,0,1,5,0.7487,3.7435,1777,1777,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T18:02:14-08:00,https://jlcpcb.com/partdetail/C1852114
+after_min,C187606,0467004.NRHF,N,F1,5,5,4,1,9,0.0583,0.5247,14901,14901,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:38:30-08:00,https://jlcpcb.com/partdetail/C187606
+after_min,C188070,RLM12FTCMR010,P,Rbat,5,5,4,1,9,0.0404,0.3636,309998,309998,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:26-08:00,https://jlcpcb.com/partdetail/C188070
+after_min,C193668,"PMEG2010EA,115",S,DrA DrB,10,5,6,1,16,0.0759,1.2144,13265,13265,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T18:14:57-08:00,https://jlcpcb.com/partdetail/C193668
+after_min,C2045043,TFM201610ALC-R47MTAA,P,L2,5,5,0,1,5,0.1558,0.7790,18072,18072,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:34:07-08:00,https://jlcpcb.com/partdetail/C2045043
+after_min,C20917,AO3400A,S,Qa Qb,10,5,4,1,14,0.078,1.092,1317472,1317472,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:35:04-08:00,https://jlcpcb.com/partdetail/C20917
+after_min,C21190,0603WAF1001T5E,P,R34 Rbleed Rmid Rda Rdb,25,20,10,1,35,0.0015,0.0525,31592116,31592116,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:37:35-08:00,https://jlcpcb.com/partdetail/C21190
+after_min,C22893,0603WAF1872T5E,P,R2,5,20,10,1,30,0.0018,0.0540,73210,73210,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:34:50-08:00,https://jlcpcb.com/partdetail/C22893
+after_min,C22962,0603WAF2200T5E,P,Rga Rgb,10,20,10,1,30,0.0016,0.0480,2882747,2882747,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:28:17-08:00,https://jlcpcb.com/partdetail/C22962
+after_min,C23137,0603WAF3303T5E,P,Rboot,5,20,10,1,30,0.0017,0.0510,581655,581655,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:58:23-08:00,https://jlcpcb.com/partdetail/C23137
+after_min,C25346894,NPM1300-CAAA-R7,S,Upm,5,1,0,3,5,3.1167,15.5835,6,6,True,SMT Assembly / Standard Only,SMT,2026-12-18T17:54:07-08:00,https://jlcpcb.com/partdetail/C25346894
+after_min,C25804,0603WAF1002T5E,P,R1 RgsA RgsB R7 Rtail Rlat Rpgout,35,20,10,1,45,0.0017,0.0765,41656989,41656989,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:34:40-08:00,https://jlcpcb.com/partdetail/C25804
+after_min,C264519,19-337/R6GHBHC-A01/2T,N,D1,5,5,4,1,9,0.0708,0.6372,11875,11875,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:33:41-08:00,https://jlcpcb.com/partdetail/C264519
+after_min,C2651913,SN74LVC2G66DCTR,S,U12,5,5,2,1,7,0.3172,2.2204,6026,6026,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:35:14-08:00,https://jlcpcb.com/partdetail/C2651913
+after_min,C2655476,TPS22916CNYFPR,S,UpA UpB,10,5,0,1,10,0.5729,5.7290,3077,3077,True,SMT Assembly / Standard Only,SMT,2026-12-18T17:17:13-08:00,https://jlcpcb.com/partdetail/C2655476
+after_min,C2828253,ESE18L11A,N,SW2 SW3 SW4,15,2,0,1,15,0.542,8.130,2095,2095,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:35:12-08:00,https://jlcpcb.com/partdetail/C2828253
+after_min,C2865523,CSD25404Q3,S,U17 U17B,10,1,0,16,10,0.5778,5.7780,911,911,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:27:59-08:00,https://jlcpcb.com/partdetail/C2865523
+after_min,C2866750,TMUX1511PWR,S,U13,5,5,0,1,5,0.5257,2.6285,29648,29648,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:35:26-08:00,https://jlcpcb.com/partdetail/C2866750
+after_min,C2870223,INA190A2IDCKR,S,Ubat,5,1,0,1,5,1.966,9.830,3355,3355,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:18:57-08:00,https://jlcpcb.com/partdetail/C2870223
+after_min,C2872850,CSD25481F4,S,QPA QPB,10,5,2,1,12,0.1138,1.3656,3013,3013,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T18:03:40-08:00,https://jlcpcb.com/partdetail/C2872850
+after_min,C2919014,SN74HCS74BQAR,S,UfA UfB,10,5,0,1,10,0.1701,1.7010,28784,28784,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:35:56-08:00,https://jlcpcb.com/partdetail/C2919014
+after_min,C304388,LR2512-22R030F4,P,R50,5,5,4,1,9,0.0944,0.8496,2736,2736,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:28:14-08:00,https://jlcpcb.com/partdetail/C304388
+after_min,C318884,TS-1187A-B-A-B,N,SW1,5,5,8,1,13,0.0196,0.2548,697013,697013,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:33:38-08:00,https://jlcpcb.com/partdetail/C318884
+after_min,C3189972,TPS62827ADMQR,S,U11,5,2,0,1,5,1.5901,7.9505,4237,4237,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:33:36-08:00,https://jlcpcb.com/partdetail/C3189972
+after_min,C32540,X1G0044510028,S,Yg,5,2,0,1,5,0.9082,4.5410,907,907,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:08-08:00,https://jlcpcb.com/partdetail/C32540
+after_min,C37788,CL10B152KB8NNNC,P,C22,5,20,10,1,30,0.0118,0.3540,5029,5029,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:24:19-08:00,https://jlcpcb.com/partdetail/C37788
+after_min,C38647,MB85RS16PNF-G-JNERE1,S,Umem,5,1,0,1,5,0.7764,3.8820,20756,20756,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:11-08:00,https://jlcpcb.com/partdetail/C38647
+after_min,C388176,TLV9064IDR,S,Ub1 Ub2,10,1,0,1,10,0.3223,3.2230,108662,108662,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:23:36-08:00,https://jlcpcb.com/partdetail/C388176
+after_min,C425214,4D03WGF330JT5E,P,RNiso1 RNiso2,10,1,0,1,10,0.014,0.140,23774,23774,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:15:35-08:00,https://jlcpcb.com/partdetail/C425214
+after_min,C425239,4D03WGF1001T5E,P,RNled RNsel RNvac RNm RNb RNextra,30,1,0,1,30,0.021,0.630,7964,7964,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:32:18-08:00,https://jlcpcb.com/partdetail/C425239
+after_min,C4471174,SN74HCS11PWR,S,Ua Ub,10,5,0,1,10,0.2943,2.9430,143,143,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T18:09:29-08:00,https://jlcpcb.com/partdetail/C4471174
+after_min,C471062,INA301A1IDGKR,S,U15,5,1,0,1,5,2.8123,14.0615,958,958,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:22-08:00,https://jlcpcb.com/partdetail/C471062
+after_min,C48260,TPD1E10B06DPYR,S,D2 D3,10,5,8,1,18,0.0599,1.0782,2878,2878,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:34:53-08:00,https://jlcpcb.com/partdetail/C48260
+after_min,C49118551,CH32X035G8R6,S,U1,5,1,0,1,5,0.5387,2.6935,903,903,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:31:24-08:00,https://jlcpcb.com/partdetail/C49118551
+after_min,C49230424,YLLCGQ-01-2718-DA1,S,U3,5,2,0,1,5,0.161,0.805,20,20,True,Economic and Standard / Wave Soldering,THT,2026-12-18T15:31:27-08:00,https://jlcpcb.com/partdetail/C49230424
+after_min,C5128251,TFM201610ALC-2R2MTAA,P,Lpm,5,5,2,1,7,0.0713,0.4991,556,556,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:57:58-08:00,https://jlcpcb.com/partdetail/C5128251
+after_min,C5217079,SN74HCS08DYYR,S,Uc,5,5,2,1,7,0.1586,1.1102,1533,1533,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:35:53-08:00,https://jlcpcb.com/partdetail/C5217079
+after_min,C52923,CL05A105KA5NQNC,P,Cva Cp1 Cp2,15,20,12,1,32,0.0044,0.1408,11562941,11562941,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:32:23-08:00,https://jlcpcb.com/partdetail/C52923
+after_min,C541605,CA0612KRX7R9BB104,P,CA4 CA5 CA1 CA2 CA3 CA6,30,1,1,1,31,0.183,5.673,10040,10040,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:15:21-08:00,https://jlcpcb.com/partdetail/C541605
+after_min,C5673,CL10A105KA8NNNC,P,Cbus Cx1 Cx2,15,20,10,1,30,0.0129,0.3870,6122691,6122691,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:58:05-08:00,https://jlcpcb.com/partdetail/C5673
+after_min,C57895,CL10A225KA8NNNC,P,Cterm,5,20,10,1,30,0.012,0.360,877161,877161,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:58:11-08:00,https://jlcpcb.com/partdetail/C57895
+after_min,C587667,436500324,N,J2,5,1,0,1,5,1.0758,5.3790,1712,1712,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:33:46-08:00,https://jlcpcb.com/partdetail/C587667
+after_min,C66697,4D03WGF4701T5E,P,RNsrc RNpg1 RNpg2,15,1,2,1,17,0.0145,0.2465,32254,32254,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:59-08:00,https://jlcpcb.com/partdetail/C66697
+after_min,C667093,TD03G3482BT,P,R35,5,20,8,1,28,0.024,0.672,3489,3489,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:29:38-08:00,https://jlcpcb.com/partdetail/C667093
+after_min,C705720,RT0603BRD07120KL,P,Rt,5,20,8,1,28,0.0292,0.8176,51404,51404,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T18:06:29-08:00,https://jlcpcb.com/partdetail/C705720
+after_min,C705746,RT0603BRD0720K5L,P,R49,5,20,8,1,28,0.0305,0.8540,2112,2112,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:29:42-08:00,https://jlcpcb.com/partdetail/C705746
+after_min,C728588,RT0603BRD072KL,P,Rm,5,20,8,1,28,0.0349,0.9772,472605,472605,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T18:06:33-08:00,https://jlcpcb.com/partdetail/C728588
+after_min,C83270,SMBJ6.0A,S,D4,5,5,2,1,7,0.1947,1.3629,4458,4458,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:47-08:00,https://jlcpcb.com/partdetail/C83270
+after_min,C861510,RT0603BRD0764K9L,P,R37 R38,10,20,8,1,28,0.0406,1.1368,10160,10160,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:28:59-08:00,https://jlcpcb.com/partdetail/C861510
+after_min,C872198,TC164-FR-0733KL,P,RNt,5,1,0,1,5,0.0058,0.0290,30,30,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:23:39-08:00,https://jlcpcb.com/partdetail/C872198
+after_min,C874126,TC164-FR-0710KL,P,RN1 RN2 RN3,15,1,0,1,15,0.0143,0.2145,51718,51718,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:41:50-08:00,https://jlcpcb.com/partdetail/C874126
+after_min,C95204,RT0603BRD0710KL,P,R36 Rl Rrefa Rrefb,20,20,10,1,30,0.0235,0.7050,1786695,1786695,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:19:10-08:00,https://jlcpcb.com/partdetail/C95204
+after_min,C96446,CL10A106MA8NRNC,P,Csys Cpv Clog,15,20,8,1,28,0.0243,0.6804,4883268,4883268,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:58:17-08:00,https://jlcpcb.com/partdetail/C96446
+after_min,C970231,TMUX1308PWR,S,Uscan,5,5,0,1,5,0.2525,1.2625,10540,10540,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:18-08:00,https://jlcpcb.com/partdetail/C970231
+after_min,C99559,046701.5NR,N,Fusb,5,5,2,1,7,0.0769,0.5383,5000,5000,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:38:33-08:00,https://jlcpcb.com/partdetail/C99559
+purchase,C112133,AO6800,S,QNA QNB,10,5,2,1,12,0.2445,2.9340,1322,1322,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T18:11:18-08:00,https://jlcpcb.com/partdetail/C112133
+purchase,C132788,TPS3701DDCR,S,Uwin,5,1,0,1,5,0.6462,3.2310,19561,19561,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:35:50-08:00,https://jlcpcb.com/partdetail/C132788
+purchase,C13564,NCP18XH103F03RB,P,TH1 TH2 TH3 TH4,20,5,4,1,24,0.0363,0.8712,407659,407659,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:36-08:00,https://jlcpcb.com/partdetail/C13564
+purchase,C1521632,LCMXO2-2000HC-4TG100C,S,Ug,5,1,0,1,5,16.8867,84.4335,202,202,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:05-08:00,https://jlcpcb.com/partdetail/C1521632
+purchase,C1525,CL05B104KO5NNNC,P,C1 C5 Cio C3 C4 Cwin Cbat CfA CfB C21 C27 Cmem,60,20,15,1,75,0.0021,0.1575,29828647,29828647,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:33:49-08:00,https://jlcpcb.com/partdetail/C1525
+purchase,C15850,CL21A106KAYNNNE,P,C19 C20 CG1 CG2 CG3 CG4 CG5 CG6 CG7 CG8,50,20,10,1,60,0.022,1.320,6956045,6956045,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:33:55-08:00,https://jlcpcb.com/partdetail/C15850
+purchase,C165948,TYPE-C-31-M-12,N,J1,5,2,0,1,5,0.1859,0.9295,260576,260576,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:33:44-08:00,https://jlcpcb.com/partdetail/C165948
+purchase,C1779,CL21A475KAQNNNE,P,C2 C18,10,20,10,1,20,0.0194,0.3880,1592921,1592921,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:33:52-08:00,https://jlcpcb.com/partdetail/C1779
+purchase,C179666,ADC128S102CIMTX/NOPB,S,Uadc,5,1,0,1,5,2.7,13.5,3862,3862,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:15-08:00,https://jlcpcb.com/partdetail/C179666
+purchase,C17976,1206W4F680JT5E,P,RpA RpB,10,15,10,1,20,0.0135,0.2700,64432,64432,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:56-08:00,https://jlcpcb.com/partdetail/C17976
+purchase,C1852114,TLV803EA29DBZR,S,U2,5,5,0,1,5,0.7487,3.7435,1777,1777,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T18:02:14-08:00,https://jlcpcb.com/partdetail/C1852114
+purchase,C187606,0467004.NRHF,N,F1,5,5,4,1,9,0.0583,0.5247,14901,14901,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:38:30-08:00,https://jlcpcb.com/partdetail/C187606
+purchase,C188070,RLM12FTCMR010,P,Rbat,5,5,4,1,9,0.0404,0.3636,309998,309998,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:26-08:00,https://jlcpcb.com/partdetail/C188070
+purchase,C193668,"PMEG2010EA,115",S,DrA DrB,10,5,6,1,16,0.0759,1.2144,13265,13265,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T18:14:57-08:00,https://jlcpcb.com/partdetail/C193668
+purchase,C2045043,TFM201610ALC-R47MTAA,P,L2,5,5,0,1,5,0.1558,0.7790,18072,18072,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:34:07-08:00,https://jlcpcb.com/partdetail/C2045043
+purchase,C20917,AO3400A,S,Qa Qb,10,5,4,1,14,0.078,1.092,1317472,1317472,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:35:04-08:00,https://jlcpcb.com/partdetail/C20917
+purchase,C21190,0603WAF1001T5E,P,R34 Rbleed Rmid Rda Rdb,25,20,10,1,35,0.0015,0.0525,31592116,31592116,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:37:35-08:00,https://jlcpcb.com/partdetail/C21190
+purchase,C22893,0603WAF1872T5E,P,R2,5,20,10,1,20,0.0018,0.0360,73210,73210,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:34:50-08:00,https://jlcpcb.com/partdetail/C22893
+purchase,C22962,0603WAF2200T5E,P,Rga Rgb,10,20,10,1,20,0.0016,0.0320,2882747,2882747,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:28:17-08:00,https://jlcpcb.com/partdetail/C22962
+purchase,C23137,0603WAF3303T5E,P,Rboot,5,20,10,1,20,0.0017,0.0340,581655,581655,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:58:23-08:00,https://jlcpcb.com/partdetail/C23137
+purchase,C25346894,NPM1300-CAAA-R7,S,Upm,5,1,0,3,5,3.1167,15.5835,6,6,True,SMT Assembly / Standard Only,SMT,2026-12-18T17:54:07-08:00,https://jlcpcb.com/partdetail/C25346894
+purchase,C25804,0603WAF1002T5E,P,R1 RgsA RgsB R7 Rtail Rlat Rpgout,35,20,10,1,45,0.0017,0.0765,41656989,41656989,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:34:40-08:00,https://jlcpcb.com/partdetail/C25804
+purchase,C264519,19-337/R6GHBHC-A01/2T,N,D1,5,5,4,1,9,0.0708,0.6372,11875,11875,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:33:41-08:00,https://jlcpcb.com/partdetail/C264519
+purchase,C2651913,SN74LVC2G66DCTR,S,U12,5,5,2,1,7,0.3172,2.2204,6026,6026,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:35:14-08:00,https://jlcpcb.com/partdetail/C2651913
+purchase,C2655476,TPS22916CNYFPR,S,UpA UpB,10,5,0,1,10,0.5729,5.7290,3077,3077,True,SMT Assembly / Standard Only,SMT,2026-12-18T17:17:13-08:00,https://jlcpcb.com/partdetail/C2655476
+purchase,C2828253,ESE18L11A,N,SW2 SW3 SW4,15,2,0,1,15,0.542,8.130,2095,2095,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:35:12-08:00,https://jlcpcb.com/partdetail/C2828253
+purchase,C2865523,CSD25404Q3,S,U17 U17B,10,1,0,16,16,0.5778,9.2448,911,911,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:27:59-08:00,https://jlcpcb.com/partdetail/C2865523
+purchase,C2866750,TMUX1511PWR,S,U13,5,5,0,1,5,0.5257,2.6285,29648,29648,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:35:26-08:00,https://jlcpcb.com/partdetail/C2866750
+purchase,C2870223,INA190A2IDCKR,S,Ubat,5,1,0,1,5,1.966,9.830,3355,3355,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:18:57-08:00,https://jlcpcb.com/partdetail/C2870223
+purchase,C2872850,CSD25481F4,S,QPA QPB,10,5,2,1,12,0.1138,1.3656,3013,3013,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T18:03:40-08:00,https://jlcpcb.com/partdetail/C2872850
+purchase,C2919014,SN74HCS74BQAR,S,UfA UfB,10,5,0,1,10,0.1701,1.7010,28784,28784,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:35:56-08:00,https://jlcpcb.com/partdetail/C2919014
+purchase,C304388,LR2512-22R030F4,P,R50,5,5,4,1,9,0.0944,0.8496,2736,2736,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:28:14-08:00,https://jlcpcb.com/partdetail/C304388
+purchase,C318884,TS-1187A-B-A-B,N,SW1,5,5,8,1,13,0.0196,0.2548,697013,697013,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:33:38-08:00,https://jlcpcb.com/partdetail/C318884
+purchase,C3189972,TPS62827ADMQR,S,U11,5,2,0,1,5,1.5901,7.9505,4237,4237,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:33:36-08:00,https://jlcpcb.com/partdetail/C3189972
+purchase,C32540,X1G0044510028,S,Yg,5,2,0,1,5,0.9082,4.5410,907,907,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:08-08:00,https://jlcpcb.com/partdetail/C32540
+purchase,C37788,CL10B152KB8NNNC,P,C22,5,20,10,1,20,0.0118,0.2360,5029,5029,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:24:19-08:00,https://jlcpcb.com/partdetail/C37788
+purchase,C38647,MB85RS16PNF-G-JNERE1,S,Umem,5,1,0,1,5,0.7764,3.8820,20756,20756,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:11-08:00,https://jlcpcb.com/partdetail/C38647
+purchase,C388176,TLV9064IDR,S,Ub1 Ub2,10,1,0,1,10,0.3223,3.2230,108662,108662,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:23:36-08:00,https://jlcpcb.com/partdetail/C388176
+purchase,C425214,4D03WGF330JT5E,P,RNiso1 RNiso2,10,1,0,1,10,0.014,0.140,23774,23774,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:15:35-08:00,https://jlcpcb.com/partdetail/C425214
+purchase,C425239,4D03WGF1001T5E,P,RNled RNsel RNvac RNm RNb RNextra,30,1,0,1,30,0.021,0.630,7964,7964,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:32:18-08:00,https://jlcpcb.com/partdetail/C425239
+purchase,C4471174,SN74HCS11PWR,S,Ua Ub,10,5,0,1,10,0.2943,2.9430,143,143,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T18:09:29-08:00,https://jlcpcb.com/partdetail/C4471174
+purchase,C471062,INA301A1IDGKR,S,U15,5,1,0,1,5,2.8123,14.0615,958,958,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:22-08:00,https://jlcpcb.com/partdetail/C471062
+purchase,C48260,TPD1E10B06DPYR,S,D2 D3,10,5,8,1,18,0.0599,1.0782,2878,2878,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:34:53-08:00,https://jlcpcb.com/partdetail/C48260
+purchase,C49118551,CH32X035G8R6,S,U1,5,1,0,1,5,0.5387,2.6935,903,903,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:31:24-08:00,https://jlcpcb.com/partdetail/C49118551
+purchase,C49230424,YLLCGQ-01-2718-DA1,S,U3,5,2,0,1,5,0.161,0.805,20,20,True,Economic and Standard / Wave Soldering,THT,2026-12-18T15:31:27-08:00,https://jlcpcb.com/partdetail/C49230424
+purchase,C5128251,TFM201610ALC-2R2MTAA,P,Lpm,5,5,2,1,7,0.0713,0.4991,556,556,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:57:58-08:00,https://jlcpcb.com/partdetail/C5128251
+purchase,C5217079,SN74HCS08DYYR,S,Uc,5,5,2,1,7,0.1586,1.1102,1533,1533,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:35:53-08:00,https://jlcpcb.com/partdetail/C5217079
+purchase,C52923,CL05A105KA5NQNC,P,Cva Cp1 Cp2,15,20,12,1,27,0.0044,0.1188,11562941,11562941,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:32:23-08:00,https://jlcpcb.com/partdetail/C52923
+purchase,C541605,CA0612KRX7R9BB104,P,CA4 CA5 CA1 CA2 CA3 CA6,30,1,1,1,31,0.183,5.673,10040,10040,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:15:21-08:00,https://jlcpcb.com/partdetail/C541605
+purchase,C5673,CL10A105KA8NNNC,P,Cbus Cx1 Cx2,15,20,10,1,25,0.0129,0.3225,6122691,6122691,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:58:05-08:00,https://jlcpcb.com/partdetail/C5673
+purchase,C57895,CL10A225KA8NNNC,P,Cterm,5,20,10,1,20,0.012,0.240,877161,877161,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:58:11-08:00,https://jlcpcb.com/partdetail/C57895
+purchase,C587667,436500324,N,J2,5,1,0,1,5,1.0758,5.3790,1712,1712,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:33:46-08:00,https://jlcpcb.com/partdetail/C587667
+purchase,C66697,4D03WGF4701T5E,P,RNsrc RNpg1 RNpg2,15,1,2,1,17,0.0145,0.2465,32254,32254,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:59-08:00,https://jlcpcb.com/partdetail/C66697
+purchase,C667093,TD03G3482BT,P,R35,5,20,8,1,20,0.024,0.480,3489,3489,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:29:38-08:00,https://jlcpcb.com/partdetail/C667093
+purchase,C705720,RT0603BRD07120KL,P,Rt,5,20,8,1,20,0.0292,0.5840,51404,51404,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T18:06:29-08:00,https://jlcpcb.com/partdetail/C705720
+purchase,C705746,RT0603BRD0720K5L,P,R49,5,20,8,1,20,0.0305,0.6100,2112,2112,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:29:42-08:00,https://jlcpcb.com/partdetail/C705746
+purchase,C728588,RT0603BRD072KL,P,Rm,5,20,8,1,20,0.0349,0.6980,472605,472605,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T18:06:33-08:00,https://jlcpcb.com/partdetail/C728588
+purchase,C83270,SMBJ6.0A,S,D4,5,5,2,1,7,0.1947,1.3629,4458,4458,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:47-08:00,https://jlcpcb.com/partdetail/C83270
+purchase,C861510,RT0603BRD0764K9L,P,R37 R38,10,20,8,1,20,0.0406,0.8120,10160,10160,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:28:59-08:00,https://jlcpcb.com/partdetail/C861510
+purchase,C872198,TC164-FR-0733KL,P,RNt,5,1,0,1,5,0.0058,0.0290,30,30,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:23:39-08:00,https://jlcpcb.com/partdetail/C872198
+purchase,C874126,TC164-FR-0710KL,P,RN1 RN2 RN3,15,1,0,1,15,0.0143,0.2145,51718,51718,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:41:50-08:00,https://jlcpcb.com/partdetail/C874126
+purchase,C95204,RT0603BRD0710KL,P,R36 Rl Rrefa Rrefb,20,20,10,1,30,0.0235,0.7050,1786695,1786695,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:19:10-08:00,https://jlcpcb.com/partdetail/C95204
+purchase,C96446,CL10A106MA8NRNC,P,Csys Cpv Clog,15,20,8,1,23,0.0243,0.5589,4883268,4883268,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:58:17-08:00,https://jlcpcb.com/partdetail/C96446
+purchase,C970231,TMUX1308PWR,S,Uscan,5,5,0,1,5,0.2525,1.2625,10540,10540,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T17:13:18-08:00,https://jlcpcb.com/partdetail/C970231
+purchase,C99559,046701.5NR,N,Fusb,5,5,2,1,7,0.0769,0.5383,5000,5000,True,Economic and Standard / SMT Assembly,SMT,2026-12-18T15:38:33-08:00,https://jlcpcb.com/partdetail/C99559

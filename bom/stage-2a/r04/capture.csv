@@ -1,0 +1,14 @@
+references,section,role
+UfA UfB,1 2 3 4 5,"local window/reset/live clear, data high, raw clock, preset high, first Q. Pins 6 and 8 unused."
+UfA UfB,13 12 11 10 9,"raw low clears this half, D=local first Q, delayed BOTH clock, preset high, second Q. Do not park."
+QNA QNB,1 3,upper gate reads local first Q and lower gate reads local second Q. Not the raw request.
+Uc,12 13 11,first QA AND first QB feeds delayed clock. Other three channels unchanged.
+RNled,section 4,1k series clock delay. First three sections stay on RGB.
+CA5,section 3,100 nF clock to ground only. Sections 1/2 stay on scan and isolation; 4 unused.
+RNsel,section 4,1k down at second Q A. Check coupled selector fault.
+RNvac,section 4,1k down at second Q B. Check coupled vacancy fault.
+RNm,sections 1 4,1k down at raw A and first Q A.
+RNextra,section 4,1k down at first Q B.
+RNb,section 1,1k down at raw B.
+Ug,51 52 84 87,"first Q A/B, second Q A/B. Held comparison only. A raw observed on 41 and B on 58."
+Ua Ub,1 2 13 / 12 | 3 4 5 / 6 | 9 10 11 / 8,"empty, OC_OK, time_live (B: reset_ok) / qualified | qualified, raw_run, reset_ok / run | window, reset_ok, charge_live / local clear_n"

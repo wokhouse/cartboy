@@ -1,0 +1,9 @@
+reason,weld,commands,ideal_paths,series_off
+temp,A,00,10,True
+temp,B,00,01,True
+source,A,00,10,True
+source,B,00,01,True
+authA,A,00,10,True
+authA,B,00,01,True
+authB,A,00,10,True
+authB,B,00,01,True
