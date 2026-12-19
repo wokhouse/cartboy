@@ -1,12 +1,16 @@
-# board 2a · minimum-function study
+# board 2a · prototype review
+
+**route 03c · on hold** · [current milestone](../../MILESTONE.md) · [board map](../../layout/stage-2a/route-03/map.png) · [editable project](../../layout/stage-2a/route-03/Minimum.kicad_pro) · [schematic](../../layout/stage-2a/route-03/Minimum.pdf)
+
+[minimum-04](minimum-04/DESIGN_SPEC.md) adds the independent series switch and the JST AUH interface. [parts](minimum-04/parts.csv) · [workbook](minimum-04/non-passive-bom.xlsx) · [assembly and cost review](../../study/stage-2a/assessment/README.md) · [release blockers](../../study/stage-2a/validation/README.md). do not buy, build or power. keep the cell and heater disconnected.
+
+## previous board studies
 
 **route 02 · review only** · [board map](../../layout/stage-2a/route-02/map.png) · [editable project](../../layout/stage-2a/route-02/Minimum.kicad_pro) · [schematic](../../layout/stage-2a/route-02/Minimum.pdf) · [checks and limits](../../layout/stage-2a/route-02/README.md)
 
 [minimum-03](minimum-03/DESIGN_SPEC.md) uses the existing controller to detect usb power or a signal on either configuration pin. the simulation stops a draw before it permits charging. the 44-part board has no cover switch. it cannot identify every unpowered cable or stop a stalled controller independently. keep the battery and heater disconnected.
 
 [parts](minimum-03/parts.csv) · [workbook](minimum-03/non-passive-bom.xlsx) · [connections](minimum-03/terminals.csv) · [simulation trace](minimum-03/trace.csv)
-
-## earlier studies
 
 **route 01** · [open the KiCad project](../../layout/stage-2a/route-01/Minimum.kicad_pro) · [component and copper views](../../layout/stage-2a/route-01/view.png) · [routing results and safety failures](../../layout/stage-2a/route-01/README.md)
 
