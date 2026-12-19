@@ -1,0 +1,61 @@
+Minimum-01 | phases 1-2 | inert load, averaged model, NOT vendor silicon
+* Standalone example: middle, driven enable at 3.6 V loaded. run the .op
+* simulate.py replaces only stimuli, analysis and sensitivity parameters.
+.param BAT=3.6 OHMS=1.4 A=0 B=1 RUN=1
+.param RPATH=.020 RHI=.026 DCR=.020 RON=12 VREF=.6 LEAK=0
+.param RT=6490 STEP_R=1780 RB=2550
+Vpack pack 0 {BAT}
+Va a 0 {A*BAT}
+Vb b 0 {B*BAT}
+Vcmd en 0 {RUN*BAT}
+
+* U1 TPS62827ADMQR, pin order 1..6; PG intentionally unused
+XU1 en pg fb 0 sw pack buck
+C1 pack 0 10u
+L1 sw end_l 470n
+Rdcr end_l out {DCR}
+C2 out 0 10u
+C3 out 0 10u
+* U2 SN74LVC2G66DCTR, pin order 1..8. shorts individual steps, not the load
+XU2 top mid b 0 mid fb a pack shunts
+C5 pack 0 100n
+R1 out top {RT}
+R2 top mid {STEP_R}
+R3 mid fb {STEP_R}
+R4 fb 0 {RB}
+C4 out fb 4.7n
+* TC164 isolated 1-8 and 2-7 bias enable, 3-6 and 4-5 bias A and B
+XRN1 en en a b 0 0 0 0 pulls
+* external loop loss and two-terminal phase 1 model; not placements
+Rloop out tip {RPATH}
+Rdummy tip 0 {OHMS}
+
+.subckt buck en pg fb g sw vin
+* Analog error integrator with arbitrary compensation and windup clamp.
+* This is a DC transfer model extended to exercise enable and shutdown,
+* not a prediction of real time response. Drive cannot exceed the input.
+Berr g ctrl I={v(en,g)>1 ? VREF-v(fb,g)-max(0,v(ctrl,g)-v(vin,g)) : -v(ctrl,g)}
+Cservo ctrl g 60u
+Rgain ctrl g 1meg
+Bavg src g V={v(en,g)>1 ? min(v(vin,g),max(v(ctrl,g),0)) : 0}
+Rhs src sw {RHI}
+Ierr fb g {LEAK}
+Rnc pg g 1e12
+.ends buck
+
+.subckt shunts x1 y1 c2 g x2 y2 c1 vcc
+B1 gate1 g V={v(c1,g)-v(vcc,g)/2}
+B2 gate2 g V={v(c2,g)-v(vcc,g)/2}
+S1 x1 y1 gate1 g channel
+S2 x2 y2 gate2 g channel
+.model channel sw(ron={RON} roff=1e12 vt=0 vh=0)
+.ends shunts
+
+.subckt pulls p1 p2 p3 p4 p5 p6 p7 p8
+Rp1 p1 p8 10k
+Rp2 p2 p7 10k
+Rp3 p3 p6 10k
+Rp4 p4 p5 10k
+.ends pulls
+.op
+.end

@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="950" viewBox="0 0 1400 950" font-family="DejaVu Sans,sans-serif"><title>minimum-01 — simulated selectable step-down circuit</title><desc>two switches bypass steps in a feedback divider. both closed gives low. voltage and watts are for inert loads only.</desc>
+<rect x="0" y="0" width="1400" height="950" rx="0" fill="#fcfdfa" stroke="none" stroke-width="2.2"/>
+<text x="48" y="48" text-anchor="start" font-size="34" fill="#102c41" font-weight="700">three-level power stage</text>
+<text x="48" y="82" text-anchor="start" font-size="18" fill="#496473" font-weight="400">minimum-01    /    steady electrical model    /    inert load only</text>
+<text x="1352" y="56" text-anchor="end" font-size="19" fill="#006859" font-weight="700">phases 1 + 2</text>
+<path d="M48 106H1352" fill="none" stroke="#cfdbdc" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="251" y="137" width="232" height="229" rx="6" fill="#eaf3f1" stroke="#102c41" stroke-width="2.2"/>
+<text x="367" y="227" text-anchor="middle" font-size="26" fill="#102c41" font-weight="700">U1</text>
+<text x="367" y="253" text-anchor="middle" font-size="17" fill="#102c41" font-weight="700">TPS62827ADMQR</text>
+<text x="367" y="276" text-anchor="middle" font-size="15" fill="#496473" font-weight="400">step-down</text>
+<text x="264" y="186" text-anchor="start" font-size="16" fill="#102c41" font-weight="400">6  VIN</text>
+<text x="470" y="186" text-anchor="end" font-size="16" fill="#102c41" font-weight="400">SW  5</text>
+<text x="264" y="306" text-anchor="start" font-size="16" fill="#102c41" font-weight="400">1  EN</text>
+<text x="264" y="345" text-anchor="start" font-size="16" fill="#102c41" font-weight="400">2  PG</text>
+<text x="470" y="306" text-anchor="end" font-size="16" fill="#102c41" font-weight="400">FB  3</text>
+<text x="367" y="350" text-anchor="middle" font-size="16" fill="#102c41" font-weight="400">GND  4</text>
+<path d="M52 180H251 M483 180H541 a14 14 0 0 1 28 0 a14 14 0 0 1 28 0 a14 14 0 0 1 28 0 a14 14 0 0 1 28 0 H1115" fill="none" stroke="#006859" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="52" cy="180" r="5" fill="#fcfdfa" stroke="#006859" stroke-width="2"/>
+<text x="48" y="156" text-anchor="start" font-size="17" fill="#006859" font-weight="700">loaded pack</text>
+<text x="598" y="142" text-anchor="middle" font-size="17" fill="#006859" font-weight="700">L1   470 nH</text>
+<path d="M115 180V225m-16 0h32m-32 10h32m-16 0V257" fill="none" stroke="#102c41" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M102 257h26 m-21 6h16 m-11 6h6" fill="none" stroke="#102c41" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="139" y="226" text-anchor="start" font-size="16" fill="#102c41" font-weight="700">C1</text>
+<text x="139" y="248" text-anchor="start" font-size="16" fill="#496473" font-weight="400">10 µF</text>
+<circle cx="115" cy="180" r="4.5" fill="#006859" stroke="#006859" stroke-width="2"/>
+<path d="M735 180V235m-16 0h32m-32 10h32m-16 0V308" fill="none" stroke="#102c41" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M722 308h26 m-21 6h16 m-11 6h6" fill="none" stroke="#102c41" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="759" y="236" text-anchor="start" font-size="16" fill="#102c41" font-weight="700">C2</text>
+<text x="759" y="258" text-anchor="start" font-size="16" fill="#496473" font-weight="400">10 µF</text>
+<circle cx="735" cy="180" r="4.5" fill="#006859" stroke="#006859" stroke-width="2"/>
+<path d="M861 180V235m-16 0h32m-32 10h32m-16 0V308" fill="none" stroke="#102c41" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M848 308h26 m-21 6h16 m-11 6h6" fill="none" stroke="#102c41" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="885" y="236" text-anchor="start" font-size="16" fill="#102c41" font-weight="700">C3</text>
+<text x="885" y="258" text-anchor="start" font-size="16" fill="#496473" font-weight="400">10 µF</text>
+<circle cx="861" cy="180" r="4.5" fill="#006859" stroke="#006859" stroke-width="2"/>
+<text x="1028" y="153" text-anchor="middle" font-size="16" fill="#006859" font-weight="700">out</text>
+<path d="M367 366V396" fill="none" stroke="#102c41" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M354 396h26 m-21 6h16 m-11 6h6" fill="none" stroke="#102c41" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M52 300H251" fill="none" stroke="#225dc1" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="52" cy="300" r="5" fill="#fcfdfa" stroke="#225dc1" stroke-width="2"/>
+<text x="48" y="285" text-anchor="start" font-size="16" fill="#225dc1" font-weight="700">enable</text>
+<path d="M251 339H216m-5 -5l10 10m0 -10l-10 10" fill="none" stroke="#496473" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="197" y="344" text-anchor="end" font-size="15" fill="#496473" font-weight="400">unused</text>
+<path d="M1115 180H1240V232 M1240 304V336" fill="none" stroke="#ae4f10" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1108" y="170" width="74" height="20" rx="0" fill="#fcfdfa" stroke="#ae4f10" stroke-width="2.2"/>
+<text x="1145" y="157" text-anchor="middle" font-size="17" fill="#ae4f10" font-weight="700">loop</text>
+<text x="1145" y="219" text-anchor="middle" font-size="17" fill="#496473" font-weight="400">20 mΩ</text>
+<circle cx="1240" cy="180" r="4.5" fill="#ae4f10" stroke="#ae4f10" stroke-width="2"/>
+<text x="1260" y="186" text-anchor="start" font-size="16" fill="#ae4f10" font-weight="400">tip</text>
+<rect x="1229" y="232" width="22" height="72" rx="0" fill="#fcfdfa" stroke="#ae4f10" stroke-width="2.2"/>
+<text x="1210" y="263" text-anchor="end" font-size="17" fill="#ae4f10" font-weight="700">dummy</text>
+<text x="1210" y="287" text-anchor="end" font-size="16" fill="#496473" font-weight="400">1.3–1.5 Ω</text>
+<path d="M1227 336h26 m-21 6h16 m-11 6h6" fill="none" stroke="#102c41" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M483 300H547V472 H1030V180 M547 472H367V543 M367 563V590" fill="none" stroke="#102c41" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1030" cy="180" r="4.5" fill="#006859" stroke="#006859" stroke-width="2"/>
+<circle cx="547" cy="472" r="4.5" fill="#102c41" stroke="#102c41" stroke-width="2"/>
+<path d="M354 590h26 m-21 6h16 m-11 6h6" fill="none" stroke="#102c41" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="357" y="493" width="20" height="70" rx="0" fill="#fcfdfa" stroke="#102c41" stroke-width="2.2"/>
+<text x="341" y="525" text-anchor="end" font-size="17" fill="#102c41" font-weight="700">R4</text>
+<text x="341" y="549" text-anchor="end" font-size="16" fill="#496473" font-weight="400">2.55 kΩ</text>
+<text x="535" y="453" text-anchor="end" font-size="16" fill="#102c41" font-weight="700">fb</text>
+<rect x="590" y="462" width="74" height="20" rx="0" fill="#fcfdfa" stroke="#102c41" stroke-width="2.2"/>
+<text x="627" y="449" text-anchor="middle" font-size="17" fill="#102c41" font-weight="700">R3</text>
+<text x="627" y="511" text-anchor="middle" font-size="17" fill="#496473" font-weight="400">1.78 kΩ</text>
+<rect x="750" y="462" width="74" height="20" rx="0" fill="#fcfdfa" stroke="#102c41" stroke-width="2.2"/>
+<text x="787" y="449" text-anchor="middle" font-size="17" fill="#102c41" font-weight="700">R2</text>
+<text x="787" y="511" text-anchor="middle" font-size="17" fill="#496473" font-weight="400">1.78 kΩ</text>
+<rect x="910" y="462" width="74" height="20" rx="0" fill="#fcfdfa" stroke="#102c41" stroke-width="2.2"/>
+<text x="947" y="449" text-anchor="middle" font-size="17" fill="#102c41" font-weight="700">R1</text>
+<text x="947" y="511" text-anchor="middle" font-size="17" fill="#496473" font-weight="400">6.49 kΩ</text>
+<path d="M547 387H780 M780 371V403 M790 371V403 M790 387H1030" fill="none" stroke="#102c41" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="547" cy="387" r="4.5" fill="#102c41" stroke="#102c41" stroke-width="2"/>
+<circle cx="1030" cy="387" r="4.5" fill="#102c41" stroke="#102c41" stroke-width="2"/>
+<text x="785" y="365" text-anchor="middle" font-size="16" fill="#102c41" font-weight="700">C4   4.7 nF</text>
+<path d="M547 472V557h60l37 -23m3 23h60V472" fill="none" stroke="#225dc1" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="607" cy="557" r="4" fill="#fcfdfa" stroke="#225dc1" stroke-width="2"/>
+<circle cx="647" cy="557" r="4" fill="#fcfdfa" stroke="#225dc1" stroke-width="2"/>
+<circle cx="707" cy="472" r="4.5" fill="#102c41" stroke="#102c41" stroke-width="2"/>
+<text x="627" y="586" text-anchor="middle" font-size="16" fill="#225dc1" font-weight="700">U2b   6–5   /   B</text>
+<path d="M707 472V557h60l37 -23m3 23h60V472" fill="none" stroke="#225dc1" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="767" cy="557" r="4" fill="#fcfdfa" stroke="#225dc1" stroke-width="2"/>
+<circle cx="807" cy="557" r="4" fill="#fcfdfa" stroke="#225dc1" stroke-width="2"/>
+<circle cx="867" cy="472" r="4.5" fill="#102c41" stroke="#102c41" stroke-width="2"/>
+<text x="787" y="586" text-anchor="middle" font-size="16" fill="#225dc1" font-weight="700">U2a   2–1   /   A</text>
+<text x="48" y="411" text-anchor="start" font-size="18" fill="#225dc1" font-weight="700">selector</text>
+<text x="48" y="439" text-anchor="start" font-size="17" fill="#102c41" font-weight="400">U2   SN74LVC2G66DCTR</text>
+<text x="48" y="467" text-anchor="start" font-size="16" fill="#496473" font-weight="400">8 → pack   ·   4 → ground</text>
+<text x="48" y="492" text-anchor="start" font-size="16" fill="#496473" font-weight="400">7 → A   ·   3 → B</text>
+<text x="48" y="517" text-anchor="start" font-size="16" fill="#496473" font-weight="400">C5    100 nF at U2 supply</text>
+<text x="48" y="570" text-anchor="start" font-size="16" fill="#102c41" font-weight="700">RN1   4 × 10 kΩ to ground</text>
+<text x="48" y="595" text-anchor="start" font-size="15" fill="#496473" font-weight="400">2 on enable, 1 each on A and B</text>
+<rect x="1082" y="402" width="270" height="201" rx="8" fill="#edf3fe" stroke="none" stroke-width="2.2"/>
+<text x="1103" y="439" text-anchor="start" font-size="18" fill="#225dc1" font-weight="700">two bypasses</text>
+<text x="1103" y="474" text-anchor="start" font-size="17" fill="#102c41" font-weight="400">each closed switch</text>
+<text x="1103" y="502" text-anchor="start" font-size="17" fill="#102c41" font-weight="400">skips one resistor.</text>
+<text x="1103" y="530" text-anchor="start" font-size="17" fill="#102c41" font-weight="400">both closed: low.</text>
+<text x="1103" y="558" text-anchor="start" font-size="17" fill="#102c41" font-weight="400">both open: high.</text>
+<path d="M48 641H1352" fill="none" stroke="#cfdbdc" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="48" y="689" text-anchor="start" font-size="24" fill="#102c41" font-weight="700">at the dummy load</text>
+<text x="1352" y="689" text-anchor="end" font-size="17" fill="#496473" font-weight="400">1.40 Ω nominal    /    20 mΩ loop</text>
+<text x="48" y="736" text-anchor="start" font-size="17" fill="#496473" font-weight="400">level</text>
+<text x="249" y="736" text-anchor="start" font-size="17" fill="#496473" font-weight="400">A B</text>
+<text x="404" y="736" text-anchor="start" font-size="17" fill="#496473" font-weight="400">load volts</text>
+<text x="615" y="736" text-anchor="start" font-size="17" fill="#496473" font-weight="400">load amps</text>
+<text x="829" y="736" text-anchor="start" font-size="17" fill="#496473" font-weight="400">load watts</text>
+<text x="1101" y="736" text-anchor="start" font-size="17" fill="#496473" font-weight="400">loaded pack¹</text>
+<path d="M48 750H1352" fill="none" stroke="#cfdbdc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="48" y="779" text-anchor="start" font-size="19" fill="#102c41" font-weight="700">low</text>
+<text x="249" y="779" text-anchor="start" font-size="19" fill="#102c41" font-weight="400">1 1</text>
+<text x="404" y="779" text-anchor="start" font-size="19" fill="#102c41" font-weight="400">2.10 V</text>
+<text x="615" y="779" text-anchor="start" font-size="19" fill="#102c41" font-weight="400">1.50 A</text>
+<text x="829" y="779" text-anchor="start" font-size="19" fill="#006859" font-weight="700">3.16 W</text>
+<text x="1101" y="779" text-anchor="start" font-size="19" fill="#102c41" font-weight="400">2.75 V</text>
+<path d="M48 794H1352" fill="none" stroke="#cfdbdc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="48" y="823" text-anchor="start" font-size="19" fill="#102c41" font-weight="700">middle</text>
+<text x="249" y="823" text-anchor="start" font-size="19" fill="#102c41" font-weight="400">0 1</text>
+<text x="404" y="823" text-anchor="start" font-size="19" fill="#102c41" font-weight="400">2.51 V</text>
+<text x="615" y="823" text-anchor="start" font-size="19" fill="#102c41" font-weight="400">1.79 A</text>
+<text x="829" y="823" text-anchor="start" font-size="19" fill="#006859" font-weight="700">4.51 W</text>
+<text x="1101" y="823" text-anchor="start" font-size="19" fill="#102c41" font-weight="400">2.85 V</text>
+<path d="M48 838H1352" fill="none" stroke="#cfdbdc" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="48" y="867" text-anchor="start" font-size="19" fill="#102c41" font-weight="700">high</text>
+<text x="249" y="867" text-anchor="start" font-size="19" fill="#102c41" font-weight="400">0 0</text>
+<text x="404" y="867" text-anchor="start" font-size="19" fill="#102c41" font-weight="400">2.92 V</text>
+<text x="615" y="867" text-anchor="start" font-size="19" fill="#102c41" font-weight="400">2.09 A</text>
+<text x="829" y="867" text-anchor="start" font-size="19" fill="#006859" font-weight="700">6.10 W</text>
+<text x="1101" y="867" text-anchor="start" font-size="19" fill="#102c41" font-weight="400">3.30 V</text>
+<text x="48" y="920" text-anchor="start" font-size="16" fill="#496473" font-weight="400">¹ first supported point in the 50 mV sweep.  1 = bypass closed.  enable is separate.  the simulation supplies all three controls.</text>
+</svg>

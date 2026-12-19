@@ -1,0 +1,14 @@
+ref,qty,code,mpn,maker,package,rating,pins_by_number,purpose,status
+U1,1,C3189972,TPS62827ADMQR,Texas Instruments,VSON-6(1.5x1.5),4 A adjustable forced PWM,en pg fb 0 sw pack,regulated step-down and enable; PG open,simulation
+L1,1,C2045043,TFM201610ALC-R47MTAA,TDK,0806,470 nH ±20% 25 mΩ max,sw out,output inductor; Rdcr belongs to L1,simulation
+C1,1,C15850,CL21A106KAYNNNE,Samsung Electro-Mechanics,0805,10 µF 25 V X5R ±10%,pack 0,input reservoir,simulation
+C2,1,C15850,CL21A106KAYNNNE,Samsung Electro-Mechanics,0805,10 µF 25 V X5R ±10%,out 0,output filter 1 of 2,simulation
+C3,1,C15850,CL21A106KAYNNNE,Samsung Electro-Mechanics,0805,10 µF 25 V X5R ±10%,out 0,output filter 2 of 2,simulation
+C4,1,C85980,GRM1885C1H472JA01D,Murata Electronics,0603,4.7 nF C0G ±5%,out fb,feed-forward across complete upper leg,simulation
+R1,1,C861534,RT0603BRD076K49L,YAGEO,0603,6.49 kΩ ±0.1%,out top,base of the upper leg,simulation
+R2,1,C861207,RT0603BRD071K78L,YAGEO,0603,1.78 kΩ ±0.1%,top mid,first step; bypass with A,simulation
+R3,1,C861207,RT0603BRD071K78L,YAGEO,0603,1.78 kΩ ±0.1%,mid fb,second step; bypass with B,simulation
+R4,1,C326728,RT0603BRD072K55L,YAGEO,0603,2.55 kΩ ±0.1%,fb 0,fixed lower leg,simulation
+U2,1,C2651913,SN74LVC2G66DCTR,Texas Instruments,MSOP-8,two low-current analog switches,top mid b 0 mid fb a pack,select feedback ratio; no load current,simulation
+C5,1,C1525,CL05B104KO5NNNC,Samsung Electro-Mechanics,0402,100 nF X7R ±10%,pack 0,U2 local bypass,simulation
+RN1,1,C874126,TC164-FR-0710KL,YAGEO,0603x4,4 × 10 kΩ ±1% isolated,en en a b 0 0 0 0,"input bias: enable 5 kΩ, A and B each 10 kΩ",simulation
