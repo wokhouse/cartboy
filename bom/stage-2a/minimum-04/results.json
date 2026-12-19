@@ -1,0 +1,109 @@
+{
+  "scope": "minimum functional design / simulated only",
+  "placements": 65,
+  "codes": 32,
+  "nonpassives": 15,
+  "semiconductor_packages": 11,
+  "terminals": {
+    "board": 269,
+    "bare": 9
+  },
+  "blocks": [
+    {
+      "block": "levels",
+      "positions": 13,
+      "cost_USD": "2.3003",
+      "zones_mm2": 87.55
+    },
+    {
+      "block": "controls",
+      "positions": 10,
+      "cost_USD": "0.7350",
+      "zones_mm2": 190.72
+    },
+    {
+      "block": "draw",
+      "positions": 2,
+      "cost_USD": "0.1631",
+      "zones_mm2": 26.6
+    },
+    {
+      "block": "charge",
+      "positions": 14,
+      "cost_USD": "2.7679",
+      "zones_mm2": 246.56
+    },
+    {
+      "block": "logic",
+      "positions": 5,
+      "cost_USD": "1.1246",
+      "zones_mm2": 93.6
+    },
+    {
+      "block": "stop",
+      "positions": 21,
+      "cost_USD": "3.1140",
+      "zones_mm2": 120.22
+    }
+  ],
+  "cost_per_board": {
+    "consumed": "10.2049",
+    "pooled": "11.55628",
+    "after": "11.78406",
+    "with_patch": "11.55628",
+    "purchase": "11.55628"
+  },
+  "area_mm2": {
+    "zones": 765.25,
+    "contacts": 48,
+    "planning": 1356,
+    "dense": 1162,
+    "loose": 1627
+  },
+  "conditional": [
+    "C49230424"
+  ],
+  "grid": {
+    "depleted": 216,
+    "unavailable": 324,
+    "draw": 270
+  },
+  "levels": {
+    "low": 117,
+    "middle": 99,
+    "high": 54
+  },
+  "first_open_V": {
+    "low": 3.6,
+    "middle": 3.7,
+    "high": 3.95
+  },
+  "loaded_min_V": {
+    "low": 3.37446,
+    "middle": 3.37927,
+    "high": 3.53596
+  },
+  "max_pack_A": 2.07022,
+  "standby_uA": 530.37,
+  "awake_idle_mA": 7.136,
+  "charge_mA": 441.176,
+  "pre_mA": 88.235,
+  "termination_mA": 44.118,
+  "cc_margin_mA": 489.804,
+  "cv_max_V": 4.1205,
+  "typical_curve_minutes": 278.667,
+  "slowest_curve_minutes": 323.167,
+  "ngspice": {
+    "states": 145,
+    "normal_dc_solves": 435,
+    "pack_error_V": 7.074e-06,
+    "output_error_V": 1.4699e-05,
+    "battery_error_A": 7.0739e-05,
+    "input_error_A": 1.134e-06,
+    "levels_W": {
+      "low": 3.0708,
+      "middle": 4.3856,
+      "high": 5.9342
+    }
+  }
+}

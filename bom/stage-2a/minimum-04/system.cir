@@ -1,0 +1,213 @@
+minimum-04 / inert DC / pin-ordered behavioral model, not for construction
+.param vopen=4.0 rsrc=0.1 ohms=1.4 vbus_in=0
+.param rup1=1000000000000.0 rup2=1000000000000.0 advert=5 active=1
+.param da=0 db=1 runbit=1 permit=0 puffbit=1 keybit=0
+.param redbit=0 greenbit=0 bluebit=0
+.param armedbit=1 spentbit=1 timebit=1
+.param VREF=.6 RHI=.026 RON=12 LEAK=0
+XU1 en pg fb 0 sw pack buck
+L1 sw end_l 470n
+C1 pack 0 10u
+C2 out 0 10u
+C3 out 0 10u
+C4 out fb 4.7n
+R1 out top 6490
+R2 top mid 1780
+R3 mid fb 1780
+R4 fb 0 2550
+XU2 top mid b 0 mid fb a v33 shunts
+C5 v33 0 100n
+XRN1 en en a b 0 0 0 0 pulls
+XU3 clk nc2 boot nc4 nc5 v33 0 reset bat_s cc1 cc2 red usb_s button a b en green blue gate chg force nc23 nc24 tx rx nc27 dio policy
+C6 v33 0 100n
+C7 v33 0 4.7u
+C8 reset 0 100n
+XRN2 boot reset button gate 0 v33 v33 0 pulls
+XSW1 button button 0 0 keydevice
+XD1 0 0 0 blue_a red_a green_a rgb
+XRN3 red green blue 0 0 blue_a green_a red_a leds
+R5 pack bat_s 10k
+R6 bat_s 0 10k
+XU4 nc_tm gate v33 0 puff
+C9 v33 0 100n
+XU5 sys pack nc_stat2 ce_n 0 ts ilim iset nc_stat1 usb 0 linear
+XJ1 0 usb nc_s2 cc1 nc_dm1 nc_dp1 nc_dm2 nc_dp2 nc_s1 cc2 usb 0 0 0 0 0 port
+XJ2 pack ts 0 harness
+C10 usb 0 4.7u
+C11 sys 0 10u
+C12 pack 0 4.7u
+R7 usb usb_s 10k
+R8 usb_s 0 10k
+R9 cc1 0 5100
+R10 cc2 0 5100
+R11 ilim 0 100k
+R12 iset 0 680
+XQ1 chg 0 ce_n sink
+XRN4 ce_n chg force nc_rn4 0 0 0 sys pulls
+XU6 v33 lx2 0 lx1 sys sys force sys 0 v33 0 boost
+L2 lx1 lx2 1.5u
+C13 sys 0 10u
+C14 sys 0 100n
+C15 v33 0 10u
+XU7 out out window pack 0 nc_ct lead lead 0 isolate
+XU8 clear v33 gate v33 armed nc_q1 0 nc_q2 spent v33 en v33 accept v33 edges
+XU9 0 v33 spent 0 window tc tr v33 pulse
+XU10 clear clear v33 cc1 trip cc2 trip bus_hw trip half gate 0 accept clear veto
+C16 pack 0 100n
+C17 v33 0 100n
+C18 v33 0 100n
+C19 v33 0 100n
+C20 waitcap 0 1u
+C21 tr tc 10u
+R13 v33 trip 100k
+R14 trip 0 2550
+R15 usb bus_hw 100k
+R16 bus_hw 0 100k
+R17 armed accept 10k
+R18 v33 clear 10k
+R19 clear waitcap 2550
+R20 v33 tr 470k
+R21 window 0 10k
+R22 v33 half 100k
+R23 half 0 100k
+Rdcr end_l out .020
+Rloop lead tip .020
+Rdummy tip 0 {ohms}
+* Reflect the power of the behavioral buck back into the pack branch.
+Binput pack 0 i={v(en)>1 ? max(0,v(out)*(v(tip)/ohms+(v(out)-v(top))/6490)) / (.9*max(2,v(pack))) : .5u}
+Vcell openbat 0 {vopen}
+Rcell openbat pack {rsrc}
+Vusb usb 0 {vbus_in}
+.subckt buck en pg fb g sw vin
+* Analog error integrator with arbitrary compensation and windup clamp.
+* This is a DC transfer model extended to exercise enable and shutdown,
+* not a prediction of real time response. Drive cannot exceed the input.
+Berr g ctrl I={v(en,g)>1 ? VREF-v(fb,g)-max(0,v(ctrl,g)-v(vin,g)) : -v(ctrl,g)}
+Cservo ctrl g 60u
+Rgain ctrl g 1meg
+Bavg src g V={v(en,g)>1 ? min(v(vin,g),max(v(ctrl,g),0)) : 0}
+Rhs src sw {RHI}
+Ierr fb g {LEAK}
+Rnc pg g 1e12
+.ends buck
+
+.subckt shunts x1 y1 c2 g x2 y2 c1 vcc
+B1 gate1 g V={v(c1,g)-v(vcc,g)/2}
+B2 gate2 g V={v(c2,g)-v(vcc,g)/2}
+S1 x1 y1 gate1 g channel
+S2 x2 y2 gate2 g channel
+.model channel sw(ron={RON} roff=1e12 vt=0 vh=0)
+.ends shunts
+
+.subckt pulls p1 p2 p3 p4 p5 p6 p7 p8
+Rp1 p1 p8 10k
+Rp2 p2 p7 10k
+Rp3 p3 p6 10k
+Rp4 p4 p5 10k
+.ends pulls
+
+* minimum-04: quasi-static normal-operation equivalents only. Parameters are supplied by the harness.
+* U3: requested outputs from control.py. The runner samples the physical input nodes on each tick.
+.subckt policy clk u2 boot unused4 u5 rail g rst batt c1 c2 red usb_s key a b en green blue gate chg force unused23 u24 tx rx u27 dio
+BselA a g v={da*v(rail,g)}
+BselB b g v={db*v(rail,g)}
+Ben en g v={runbit*v(rail,g)}
+Bcharge chg g v={permit*v(rail,g)}
+Bforce force g v={active*v(rail,g)}
+Bred red g v={redbit*v(rail,g)}
+Bgreen green g v={greenbit*v(rail,g)}
+Bblue blue g v={bluebit*v(rail,g)}
+* Include output-drive currents at the supply: RN1, RN4 and indicator resistors.
+Bcpu rail g i={v(rail,g)>1 ? 75u+active*4.125m+10u+(v(a,g)+v(b,g)+2*v(en,g)+v(chg,g)+v(force,g))/10k+redbit*1.4m+(greenbit+bluebit)*.5m : 0}
+.ends policy
+
+.subckt puff tm gate rail g
+* Sensor delay and pressure transfer in control.Puff. Not a transducer measurement.
+Bgate gate g v={puffbit*v(rail,g)}
+Bcost rail g i={v(rail,g)>1 ? 5u+v(gate,g)/10k : 0}
+.ends puff
+
+.subckt boost rail lx2 pg lx1 supply enable force analog g sense ep
+* Static regulated operating point. External L2 remains in the topology, no switch-cycle claim.
+Rweak lx2 g 1meg
+Bref vr g v={v(enable,g)>2 ? 3.3 : 0}
+Vlogic vr rail 0
+Btotal supply g i={v(supply,g)>2 ? i(Vlogic)*v(rail,g)/(max(2,v(supply,g))*(v(force,g)>1 ? .85 : .75))+(v(force,g)>1 ? .002 : 35u) : 0}
+.ends boost
+
+.subckt linear system cell stat2 inhibit g ts ilim iset stat1 bus ep
+* The BATFET supplies only SYS. The step-down stage is on the separate PACK branch.
+Brail vr g v={v(bus,g)>=4.6 ? 4.5 : (v(cell,g)>3 ? v(cell,g)-.115*i(Vsys) : 0)}
+Vsys vr system 0
+Bts g ts i={v(bus,g)>=4.6 ? 38u : 0}
+* 100k ILIM/VSET selection and 680-ohm ISET. CV is solved from the circuit's battery resistor.
+Bstrap ilim g v={v(bus,g)>=4.6 ? 1 : 0}
+Bprogram programmed g v={v(bus,g)>=4.6 ? 1 : 0}
+Vi programmed iset 0
+Bset ref g v={min(.995,max(0,300*i(Vi)))}
+Breg limit g v={max(0,(4.10-vopen)/rsrc+4.1/20000+.5u)}
+Bchg bus cell i={v(bus,g)>=4.6 && v(inhibit,g)<.4 && v(ts,g)>.115 && v(ts,g)<1 && v(limit,g)>=v(ref,g)*.1 ? min(v(limit,g),(vopen+rsrc*.2*v(ref,g)<3 ? .2 : 1)*v(ref,g)) : 0}
+Bbus bus g i={v(bus,g)>=4.6 ? .001+i(Vsys) : 0}
+Boff cell g i={v(bus,g)>=4.6 ? 0 : 5u+i(Vsys)}
+.ends linear
+
+.subckt rgb kb kr kg ab ar ag
+* Piecewise voltage drops for the indication budget, not photometry.
+Bb ab kb i={max(0,v(ab,kb)-2.8)/10}
+Br ar kr i={max(0,v(ar,kr)-1.9)/10}
+Bg ag kg i={max(0,v(ag,kg)-2.8)/10}
+.ends rgb
+.subckt sink gate g drain
+Sce drain g gate g fet
+.model fet sw(ron=.1 roff=1e11 vt=1.4 vh=0)
+.ends sink
+.subckt keydevice p1 p2 p3 p4
+Rkey p1 p3 {keybit>.5 ? .1 : 1e11}
+.ends keydevice
+.subckt leds p1 p2 p3 p4 p5 p6 p7 p8
+Rr p1 p8 1k
+Rg p2 p7 1k
+Rb p3 p6 1k
+Runused p4 p5 1k
+.ends leds
+.subckt port g v aux cc1 dm dp dm2 dp2 aux2 cc2 v2 g2 sh1 sh2 sh3 sh4
+* The source and Rp belong to the external cable, never to the parts count.
+* Model source advertisements separately so CC can precede and outlast VBUS.
+Vadvert source g {advert}
+Rcc1 source cc1 {rup1}
+Rcc2 source cc2 {rup2}
+.ends port
+.subckt harness cell ts g
+Rntc ts g 10k
+.ends harness
+
+* Static transfer at a sampled state. The history parameters come from cutoff.py, not U3.
+* U10: three wired drains hold clear low; the fourth removes accept at low pressure.
+.subckt veto d2 d1 rail n1 p1 n2 p2 n3 p3 n4 p4 g d4 d3
+.model compare sw(ron=40 roff=1e12 vt=0 vh=0)
+Sone d1 g n1 p1 compare
+Stwo d2 g n2 p2 compare
+Sthree d3 g n3 p3 compare
+Sfour d4 g n4 p4 compare
+Biq rail g i={v(rail,g)>1 ? 104u : 0}
+.ends veto
+.subckt edges clr1 d1 clk1 pre1 q1 qb1 g qb2 q2 pre2 clk2 d2 clr2 rail
+Bq1 q1 g v={v(clr1,g)>1.65 ? armedbit*v(rail,g) : 0}
+Bq2 q2 g v={v(clr2,g)>1.65 ? spentbit*v(rail,g) : 0}
+Bqb1 qb1 g v={v(rail,q1)}
+Bqb2 qb2 g v={v(rail,q2)}
+Bpower rail g i={v(rail,g)>1 ? 12u+v(q1,clr2)/10k : 0}
+.ends edges
+.subckt pulse na b clr g q tc tr rail
+Bpermit q g v={v(clr,g)>1.65 && v(na,g)<.5 && v(b,g)>2 ? timebit*v(rail,g) : 0}
+Bpower rail g i={v(q,g)/10k}
+Rdc tc g 1e12
+.ends pulse
+.subckt isolate i1 i2 on bias g ct o2 o1 pad
+.model outputsw sw(ron=.020 roff=1e12 vt=1.1 vh=0)
+Spass i1 o1 on g outputsw
+Bbias bias g i={v(on,g)>1.1 ? 50u : 2u}
+Bdis o1 g i={v(on,g)<.5 ? v(o1,g)/275 : 0}
+.ends isolate
+.op
+.end

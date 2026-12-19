@@ -1,0 +1,103 @@
+* minimum-04: quasi-static normal-operation equivalents only. Parameters are supplied by the harness.
+* U3: requested outputs from control.py. The runner samples the physical input nodes on each tick.
+.subckt policy clk u2 boot unused4 u5 rail g rst batt c1 c2 red usb_s key a b en green blue gate chg force unused23 u24 tx rx u27 dio
+BselA a g v={da*v(rail,g)}
+BselB b g v={db*v(rail,g)}
+Ben en g v={runbit*v(rail,g)}
+Bcharge chg g v={permit*v(rail,g)}
+Bforce force g v={active*v(rail,g)}
+Bred red g v={redbit*v(rail,g)}
+Bgreen green g v={greenbit*v(rail,g)}
+Bblue blue g v={bluebit*v(rail,g)}
+* Include output-drive currents at the supply: RN1, RN4 and indicator resistors.
+Bcpu rail g i={v(rail,g)>1 ? 75u+active*4.125m+10u+(v(a,g)+v(b,g)+2*v(en,g)+v(chg,g)+v(force,g))/10k+redbit*1.4m+(greenbit+bluebit)*.5m : 0}
+.ends policy
+
+.subckt puff tm gate rail g
+* Sensor delay and pressure transfer in control.Puff. Not a transducer measurement.
+Bgate gate g v={puffbit*v(rail,g)}
+Bcost rail g i={v(rail,g)>1 ? 5u+v(gate,g)/10k : 0}
+.ends puff
+
+.subckt boost rail lx2 pg lx1 supply enable force analog g sense ep
+* Static regulated operating point. External L2 remains in the topology, no switch-cycle claim.
+Rweak lx2 g 1meg
+Bref vr g v={v(enable,g)>2 ? 3.3 : 0}
+Vlogic vr rail 0
+Btotal supply g i={v(supply,g)>2 ? i(Vlogic)*v(rail,g)/(max(2,v(supply,g))*(v(force,g)>1 ? .85 : .75))+(v(force,g)>1 ? .002 : 35u) : 0}
+.ends boost
+
+.subckt linear system cell stat2 inhibit g ts ilim iset stat1 bus ep
+* The BATFET supplies only SYS. The step-down stage is on the separate PACK branch.
+Brail vr g v={v(bus,g)>=4.6 ? 4.5 : (v(cell,g)>3 ? v(cell,g)-.115*i(Vsys) : 0)}
+Vsys vr system 0
+Bts g ts i={v(bus,g)>=4.6 ? 38u : 0}
+* 100k ILIM/VSET selection and 680-ohm ISET. CV is solved from the circuit's battery resistor.
+Bstrap ilim g v={v(bus,g)>=4.6 ? 1 : 0}
+Bprogram programmed g v={v(bus,g)>=4.6 ? 1 : 0}
+Vi programmed iset 0
+Bset ref g v={min(.995,max(0,300*i(Vi)))}
+Breg limit g v={max(0,(4.10-vopen)/rsrc+4.1/20000+.5u)}
+Bchg bus cell i={v(bus,g)>=4.6 && v(inhibit,g)<.4 && v(ts,g)>.115 && v(ts,g)<1 && v(limit,g)>=v(ref,g)*.1 ? min(v(limit,g),(vopen+rsrc*.2*v(ref,g)<3 ? .2 : 1)*v(ref,g)) : 0}
+Bbus bus g i={v(bus,g)>=4.6 ? .001+i(Vsys) : 0}
+Boff cell g i={v(bus,g)>=4.6 ? 0 : 5u+i(Vsys)}
+.ends linear
+
+.subckt rgb kb kr kg ab ar ag
+* Piecewise voltage drops for the indication budget, not photometry.
+Bb ab kb i={max(0,v(ab,kb)-2.8)/10}
+Br ar kr i={max(0,v(ar,kr)-1.9)/10}
+Bg ag kg i={max(0,v(ag,kg)-2.8)/10}
+.ends rgb
+.subckt sink gate g drain
+Sce drain g gate g fet
+.model fet sw(ron=.1 roff=1e11 vt=1.4 vh=0)
+.ends sink
+.subckt keydevice p1 p2 p3 p4
+Rkey p1 p3 {keybit>.5 ? .1 : 1e11}
+.ends keydevice
+.subckt leds p1 p2 p3 p4 p5 p6 p7 p8
+Rr p1 p8 1k
+Rg p2 p7 1k
+Rb p3 p6 1k
+Runused p4 p5 1k
+.ends leds
+.subckt port g v aux cc1 dm dp dm2 dp2 aux2 cc2 v2 g2 sh1 sh2 sh3 sh4
+* The source and Rp belong to the external cable, never to the parts count.
+* Model source advertisements separately so CC can precede and outlast VBUS.
+Vadvert source g {advert}
+Rcc1 source cc1 {rup1}
+Rcc2 source cc2 {rup2}
+.ends port
+.subckt harness cell ts g
+Rntc ts g 10k
+.ends harness
+
+* Static transfer at a sampled state. The history parameters come from cutoff.py, not U3.
+* U10: three wired drains hold clear low; the fourth removes accept at low pressure.
+.subckt veto d2 d1 rail n1 p1 n2 p2 n3 p3 n4 p4 g d4 d3
+.model compare sw(ron=40 roff=1e12 vt=0 vh=0)
+Sone d1 g n1 p1 compare
+Stwo d2 g n2 p2 compare
+Sthree d3 g n3 p3 compare
+Sfour d4 g n4 p4 compare
+Biq rail g i={v(rail,g)>1 ? 104u : 0}
+.ends veto
+.subckt edges clr1 d1 clk1 pre1 q1 qb1 g qb2 q2 pre2 clk2 d2 clr2 rail
+Bq1 q1 g v={v(clr1,g)>1.65 ? armedbit*v(rail,g) : 0}
+Bq2 q2 g v={v(clr2,g)>1.65 ? spentbit*v(rail,g) : 0}
+Bqb1 qb1 g v={v(rail,q1)}
+Bqb2 qb2 g v={v(rail,q2)}
+Bpower rail g i={v(rail,g)>1 ? 12u+v(q1,clr2)/10k : 0}
+.ends edges
+.subckt pulse na b clr g q tc tr rail
+Bpermit q g v={v(clr,g)>1.65 && v(na,g)<.5 && v(b,g)>2 ? timebit*v(rail,g) : 0}
+Bpower rail g i={v(q,g)/10k}
+Rdc tc g 1e12
+.ends pulse
+.subckt isolate i1 i2 on bias g ct o2 o1 pad
+.model outputsw sw(ron=.020 roff=1e12 vt=1.1 vh=0)
+Spass i1 o1 on g outputsw
+Bbias bias g i={v(on,g)>1.1 ? 50u : 2u}
+Bdis o1 g i={v(on,g)<.5 ? v(o1,g)/275 : 0}
+.ends isolate
