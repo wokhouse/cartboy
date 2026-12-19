@@ -1,0 +1,20 @@
+# rearm-06 · disconnected electrical comparison
+
+**Hold.** [Review and traces](review.md) · [schematic PDF](Minimum.pdf) · [KiCad project](Minimum.kicad_pro) · [parts](parts.csv) · [workbook](non-passive-bom.xlsx) · [milestone](../../../MILESTONE.md). Do not transfer to [03c](../../../layout/stage-2a/route-03/README.md), order, assemble or power. Leave cell and heater disconnected.
+
+The [six matched tests](challenge.py) fail on 05b and pass here under the assumed pulse order and successful capture. One short pulse limits the first start. A non-retriggerable pulse controls the output and a separate pressure ramp can stop the regulator. The shunt detects a settled open beyond the voltage pickup. Contact loss during startup, unequal reset capture, a welded charger feed and a missed bias clamp still defeat the design. [All five release requirements](outcomes.json) remain open.
+
+## Freeze check
+
+1. **Scope.** One controller, no cover switch. [The host](host.csv) exercises three settings and grants neither preheat nor charge. A signal-free plug is indistinguishable from no plug. [12 roles](coverage.csv) on hold.
+2. **Simplicity.** [Nine photo sites](sites.csv) accounted for. The 17 added positions buy two timing networks, return sensing, startup allowance and physical bias transfer. The timer replacement costs less in the archived model. [44 positions](budget.csv) serve the stop circuit including the shared U17. The 19 semiconductor packages, 23 non-passives and 104 placements exceed the nested 15/20/65 review thresholds. Do not sum categories.
+3. **Completeness.** [445 numbered terminals](terminals.csv), 103 groups including intentional opens, nine bare contacts. Check all 12 changes and 54 additions against 05b. No released footprints. U9, U13, U14 and R32 have no assignment. The [checker](check.py) verifies net identity, part fields and electrical rules with skipped checks enabled.
+4. **Operating limits.** [Screen only](timing.json). Missing actual timer widths, load and pack limits, startup order, board temperatures and stress limits. No established safe current or energy.
+5. **Protection.** [704 stop inputs, 768 histories](vectors.csv) across two aperture phases. Each phase has 352 inputs, including 32 ambiguous repairs with two stable NOR outcomes each. Of the 208 still running on one start at injection per phase, 137 stopped at `00`, 23 at `10`, 48 at `01`. Not physical coverage. [383 load observations](load.csv) across 56 histories. [104 charge observations](charge.csv) and [182 offline caller observations](guard.csv). No persistent hardware protection credit.
+6. **Access.** [13 observation cases](fixture.csv) with [no measurements](blank-log.csv). No qualified access, pressure path, test-pin disposition, reset recovery or [harness polarity](../../../bom/stage-2a/minimum-04/harness.csv). Never ground P2 in place of the independent board return.
+7. **Sourcing.** [37 archived codes](pricing.csv), not reservations. U14 Standard only. Sensor process unresolved. R32 30 mΩ 2 W ±1% is [catalog evidence](../../../bom/stage-2a/r03/evidence/added.jsonl) for C304388, not a verified pulse rating. U9 uses [C133954](../../../bom/stage-2a/r05/evidence/added.jsonl). No hand fitting assumed.
+8. **Accounting.** At five boards [non-passives](non-passive-bom.csv) consume $10.5110 per board, all electronics $11.86340. Pooling loss and minimums gives $13.54364, down $0.22118 from [05b](../rearm-05/README.md); adding loss after minimums gives $13.68162. Excludes the PCB, assembly, setup, inspection, tax, shipping and [external parts](../../../bom/stage-2a/minimum-04/external.csv).
+
+## Replay
+
+From the repository root, run `bash schematic/stage-2a/rearm-06/verify.sh`. Requires KiCad 10, Python with assertions, libngspice and cached `uv` packages `openpyxl` and `xlsxwriter`. A successful wrapper verifies the [control failures](contract.md), trial evidence and explicit refusal. `python3 -B schematic/stage-2a/rearm-06/integration.py --require-release` must return 2, not 0. A missing input or failed import is not a release decision.
