@@ -8,6 +8,18 @@
 - the [four-layer verifier](../../../layout/stage-2a/route-03/verify.py) exports process-independent copper views and IPC connectivity privately into a temporary directory. it plots, refills, replots and compares the drilled copper. that is not a delivered manufacturing set. the local footprints omit paste apertures and exclude machine placement. no Gerber, stencil, drill, pick-and-place or order package is approved. regenerating those from the review board does not remove the hold.
 - the [mechanical study](../mechanics/route.md) specifies separated tray, socket and board regions. `P+.1/P-.1` in the matrix mean `P1.1/P2.1`. a load belongs to an external isolated fixture only. `TP01` is signal return. `TP02` is a high-impedance 3.3 V observation point, never a power feed. `TP03/04/05` reserve debug data, clock and reset; `TP06/07` reserve private TX and RX. no debug or game adapter may source an unpowered pin.
 
+## disconnected failure witnesses
+
+`python3 -B outcomes.py` compares the reproducible [model observations](observations.json) to the held [outcome matrix](../../../bom/stage-2a/requirements-01/matrix.csv). `--require-release` exits 2 on this held revision. this is an explicit engineering disposition, not an automated certification rule. an unexpected result or missing artifact is an error, not permission.
+
+- **USB:** no simultaneous heat and charge commands in the normal trace. with enable frozen high, each live indication separately drops the modeled tip to zero. a silent plug instead leaves 2.0734 V. pin detection cannot prove vacancy.
+- **TEMP:** the archived B3435 recovery calculation misses the cold boundary by 43.0 mV and the hot boundary by 30.1 mV. the negative margins include the resistance and bias corners but not beta spread or physical lag. [prior arithmetic](../../../bom/stage-2a/prepcb-03/reconcile.py) and [pack source](../../../bom/stage-2a/interfaces-01/README.md).
+- **LEVEL:** a healthy low request into the inert model gives 3.071 W. forcing only selector output A low gives 4.386 W. the controller has no independent accepted-vs-actual monitor.
+- **FAULT:** after deliberate simulated unlock at rest, a false rising `GATE` held high starts the output with zero physical-pressure stimulus. a distinct enable drop and return reasserts 2.0734 V inside the existing window. true expiry, in contrast, stays off. a pass means the defects were reproduced.
+- **CHARGE:** about 441 mA flows into the simulated cell with charge disabled and the enable input shorted low. the healthy control has a small net discharge. interruption is not independent.
+
+the stress cases are separate unless specifically identified as combined controls. they are behavioral endpoints, not data from a product. `fixture.csv` lists what still needs physical evidence. no trial number is a user operating recommendation.
+
 ## before any physical work
 
 1. correct the release blockers in [the review](review.md). repeat independent review on the exact revised export. qualify the assembly service, sensor variant and installation process, keyed harness and actual pack limits. obtain approved numerical thresholds for temperature, fault energy, allowable output, shutdown latency and leakage. **missing thresholds fail closed**. the simulated values are not limits.
