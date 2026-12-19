@@ -77,7 +77,10 @@ class Rig:
         self.sample = None
 
     def v(self, name):
-        return self.sp.vector(name)[0]
+        sample = self.sp.vector(name)[0]
+        if not math.isfinite(sample):
+            raise ValueError("non-finite operating point: " + name)
+        return sample
 
     def solve(
         self,
@@ -218,6 +221,8 @@ class Rig:
             "cc2": {"rp2": 56000},
             "bus": {"usb": 5},
         }
+        if stimulus is not None and port:
+            raise ValueError("port duplicated by explicit stimulus")
         t = stimulus or self.b.Stimulus(**ports[port])
         q = self.b.c.Outputs("freeze", "low", bits, want)
         v = self.v
@@ -260,7 +265,15 @@ class Rig:
                 raise ValueError("unexpected brief loss")
             if (expire or fault in ("blink", "en-low")) and not self.h.window:
                 raise ValueError("live window required")
-            hold = v("proof") * math.exp(-1 / 5)
+            # With an active window, suppressing only token does NOT
+            # interrupt the pole. Before the very first window, it does
+            # prevent launch. No fictitious collapse on an active output.
+            if fault == "token-low" and self.h.window:
+                if not self.h.q[1] or v("lead") < 1:
+                    raise ValueError("live lead required")
+                hold = v("proof")
+            else:
+                hold = v("proof") * math.exp(-1 / 5)
         self.sample = None if carry else hold
 
         def solve():

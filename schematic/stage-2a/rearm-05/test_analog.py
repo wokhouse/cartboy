@@ -115,6 +115,15 @@ class Paths(unittest.TestCase):
         with self.assertRaises(ValueError):
             r.event(1, 1, brief=True, carry=True)
 
+    def test_no_spurious_decay_or_mixed_stimuli(self):
+        r = self.r
+        before = r.start()
+        row = r.event(1, 1, fault="token-low", brief=True)
+        self.assertEqual(row["pair"], "11")
+        self.assertAlmostEqual(row["proof"], before["proof"], places=5)
+        with self.assertRaisesRegex(ValueError, "stimulus"):
+            r.event(1, 1, port="cc2", stimulus=r.b.Stimulus())
+
     def test_original_deadline(self):
         r = self.r
         r.start()
