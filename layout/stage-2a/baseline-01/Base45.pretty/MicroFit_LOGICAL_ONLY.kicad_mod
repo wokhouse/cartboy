@@ -1,0 +1,132 @@
+(footprint "MicroFit_LOGICAL_ONLY"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Minimum-02 | REVIEW ONLY | no stencil, no routing | MicroFit_LOGICAL_ONLY")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "960ffe7c-2887-4370-a9a7-2bf5d87596a5")
+		(effects
+			(font
+				(size 0.67 0.67)
+				(thickness 0.1005)
+			)
+		)
+	)
+	(property "Value" "MicroFit_LOGICAL_ONLY"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ea0f7de6-b28a-4460-bfe9-f6d647d8b720")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f86479b2-5554-4fc7-91de-ecc6fd9336cc")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1b181be2-c183-4c17-bc50-af34ace0e20b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd exclude_from_pos_files)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -9.1 -2.69)
+		(end 9.1 4.91)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "efed3fcb-22e9-471d-806f-0f42974c3bb4")
+	)
+	(fp_line
+		(start -1.55 -2.185)
+		(end 1.55 -2.185)
+		(stroke
+			(width 0.3)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "2bcf8a96-970c-4f2d-964b-d18414289fff")
+	)
+	(fp_rect
+		(start -6.325 -2.185)
+		(end 6.325 2.185)
+		(stroke
+			(width 0.08)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "5c8654b1-febf-4a32-854d-200f0a823415")
+	)
+	(pad "" smd rect
+		(at -6.885 -0.285)
+		(size 3.43 1.65)
+		(layers "F.Cu" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "9f57e598-7ae0-4df6-9d45-e67e0e3fb37a")
+	)
+	(pad "" smd rect
+		(at 6.885 -0.285)
+		(size 3.43 1.65)
+		(layers "F.Cu" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "7af349ef-54a3-4ae1-9b53-b1c39c7c5e06")
+	)
+	(pad "NEG" smd rect
+		(at 3 3.135)
+		(size 1.27 2.54)
+		(layers "F.Cu" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "c5ba347c-73d7-4952-9f18-05bfb3dda482")
+	)
+	(pad "NTC" smd rect
+		(at 0 3.135)
+		(size 1.27 2.54)
+		(layers "F.Cu" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "84ba9e86-3cf8-4e53-bc4c-93e7167a8f62")
+	)
+	(pad "POS" smd rect
+		(at -3 3.135)
+		(size 1.27 2.54)
+		(layers "F.Cu" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "ec478799-e91e-440d-b6d4-6393c0b0e19e")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/Shapes/MicroFit_LOGICAL_ONLY.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
