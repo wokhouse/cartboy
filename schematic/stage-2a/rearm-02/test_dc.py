@@ -16,6 +16,8 @@ class Electrical(unittest.TestCase):
             for event in ("first", "fresh"):
                 self.assertGreater(row[event]["tip_V"], 2)
             self.assertLess(row["drop"]["tip_V"], 0.001)
+            self.assertEqual(row["retry"]["time_available"], 1)
+            self.assertEqual(row["late-retry"]["time_available"], 0)
             self.assertGreater(row["retry"]["out_V"], 2)
             self.assertLess(row["expired"]["tip_V"], 0.001)
             self.assertLess(row["late-retry"]["tip_V"], 0.001)
