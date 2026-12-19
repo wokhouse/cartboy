@@ -33,6 +33,8 @@ def decode(xml):
     for ref, mpn in PARTS.items():
         if parts[ref] != mpn:
             raise ValueError((ref, parts[ref], mpn))
+    if "U11" in parts and parts["U11"] != "SN74HCS02DYYR":
+        raise ValueError("unmodelled gate package")
     pins = {}
     for n in tree.findall("./nets/net"):
         for p in n.findall("node"):
@@ -73,6 +75,14 @@ def export(directory):
         return decode(Path(temp) / "pins.xml")
 
 
+# SN74HCS02, top view: output, input A, input B. No sense of "stop"
+# is supplied to the solver. It follows the cross-connections in the XML.
+NOR = tuple(
+    tuple("U11." + str(i) for i in triplet)
+    for triplet in ((1, 2, 3), (4, 5, 6), (10, 8, 9), (13, 11, 12))
+)
+
+
 class Board:
     def __init__(self, pins):
         self.p = pins
@@ -81,6 +91,7 @@ class Board:
         self.timer_clear = False
         self.window = False
         self.triggers = 0
+        self.logic = {pins[y]: False for y, _, _ in NOR} if "U11.1" in pins else {}
         self.step(0, 0, port="usb")
 
     def step(self, gate, en, port="", expire=False):
@@ -111,6 +122,10 @@ class Board:
                 v[p[hi]], v[p[lo]] = bit, not bit
             for r in ("R18", "R17"):
                 v[p[r + ".2"]] = at(r + ".1") and p[r + ".2"] not in low
+            v.update(self.logic)
+            next_logic = (
+                {p[y]: not (at(a) or at(b)) for y, a, b in NOR} if self.logic else {}
+            )
             clocks = (at("U8.3"), at("U8.11"))
             result = []
             for i, (pre, clr, d) in enumerate(
@@ -130,9 +145,10 @@ class Board:
                 self.window = True
             self.timer_clear = now
             self.clock = clocks
-            if tuple(result) == self.q:
+            if tuple(result) == self.q and next_logic == self.logic:
                 v[p["U9.5"]] = self.window
                 self.v = v
                 return f"{int(at('U1.1'))}{int(at('U7.3'))}"
             self.q = tuple(result)
+            self.logic = next_logic
         raise RuntimeError("did not settle")
