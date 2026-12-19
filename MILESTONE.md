@@ -1,55 +1,52 @@
-# gameyboy-cart · stage 2a · rearm-04 schematic / route 03c board
+# gameyboy-cart · stage 2a · schematic 05b / last board 03c
 
-**hold. no layout transfer, purchase, assembly or power.** the [schematic](schematic/stage-2a/rearm-04/Minimum.pdf) now stops the simulated load with `U8.8` stuck low. a different fault can still start the load without a new request. keep the battery and heater disconnected. this page supersedes the pinned root `README.md`.
+**hold. the hardware milestone is not complete.** a false idle signal can restart the simulated load after timeout, before the voltage detector responds. no layout transfer, ordering, assembly or power. keep the battery and heater disconnected. this page supersedes the pinned root `README.md`.
 
-[decision and replay](schematic/stage-2a/rearm-04/README.md) · [independent load review and findings](schematic/stage-2a/rearm-04/review.md) · [editable project](schematic/stage-2a/rearm-04/Minimum.kicad_pro) · [parts](schematic/stage-2a/rearm-04/parts.csv) · [workbook](schematic/stage-2a/rearm-04/non-passive-bom.xlsx) · [release failures](schematic/stage-2a/rearm-04/outcomes.json)
+[05b schematic](schematic/stage-2a/rearm-05/Minimum.pdf) · [editable project](schematic/stage-2a/rearm-05/Minimum.kicad_pro) · [review](schematic/stage-2a/rearm-05/review.md) · [parts](schematic/stage-2a/rearm-05/parts.csv) · [workbook](schematic/stage-2a/rearm-05/non-passive-bom.xlsx) · [release failures](schematic/stage-2a/rearm-05/outcomes.json)
 
-## the circuit can stop but still restart
+## what changed
 
-`U3.17` now requests a draw instead of driving the regulator directly. `U11.13` controls the regulator. pressure and live port detection reach timer reset through `U16`, even if `U8.8` fails low. the two commands share sensors and logic power. the split does not establish independent protection against all faults.
+`U3.17` clocks two grants. pressure samples the raw request instead of its inversion. `U11` remembers the first timer window until joint rest. the [first 05 trial](schematic/stage-2a/rearm-05/review.md#independent-review-and-decision) still accepted a retry without fresh pressure. 05b replaces it in the `rearm-05` directory. the [04 control](schematic/stage-2a/rearm-04/README.md) remains intact.
 
-| low preset, simulated inert load | rearm-03 | rearm-04 |
+| low preset, inert model | [04](schematic/stage-2a/rearm-04/load.csv) | [05b](schematic/stage-2a/rearm-05/load.csv) |
 |---|---:|---:|
-| live port, `U8.8` low during draw | 2.0734 V | 0 V |
-| pressure release, `U8.8` low | 2.0734 V | 0 V |
-| timer triggers through that release | 2 | 1 |
-| CC2 with a bridge across the switch | 2.0733 V | 1 µV |
-| return from 1 ms loss of regulator power | 2.0734 V | 2.0734 V |
-| fresh draw after repair and rest | 2.0734 V | 2.0734 V |
+| request before pressure, return from false idle | 2.0734 V | 23 µV |
+| accepted draw, false idle, pressure cycle, repair | 2.0734 V | 23 µV |
+| frozen running latch, return from 3 ms pressure gap | 2.0734 V | 8 µV |
+| return from 1 ms regulator power loss | 2.0734 V | 2.0734 V |
+| return from a break beyond the voltage pickup | 2.0734 V | 2.0734 V |
+| fresh draw after rest | 2.0734 V | 2.0734 V |
 
-[03 control](schematic/stage-2a/rearm-03/load.csv) · [04 trials](schematic/stage-2a/rearm-04/load.csv). zero means zero at the recorded precision. the regulator still supplies 2.1327 V before the switch in the `U8.8` fault case.
-
-- `U11.1` falsely reports idle. when the signal recovers under pressure, the circuit creates a clock edge. the [simulation](schematic/stage-2a/rearm-04/review.md#the-timer-can-restart-after-the-stop) shows both an unintended first start and a restart.
-- an independent reviewer found a restart when `U8` holds all four active outputs. pressure returns before the circuit detects the voltage drop. the model restarts after 3 ms but not after 7 ms. neither time is a safety limit.
-- a brief false reset at `U9.3` can start a second timer window while pressure and request stay high. the reset driver is `U11.13` in [03](schematic/stage-2a/rearm-03/test_stop.py) and `U16.11` in [04](schematic/stage-2a/rearm-04/test_stop.py). if `U15` misses the first start, the regulator and switch commands go `11 → 10 → 11` before the voltage detector reacts. if `U15` records it, they stay at `10` after the stop. the model tests this order, not physical timing.
-- a [1 ms loss of regulator power or a break beyond the voltage pickup](schematic/stage-2a/rearm-04/load.csv) leaves both commands high. the simulated load returns to 2.0734 V within the **first** window. counting timer starts alone misses this failure.
-- with `U5.4` shorted low, a held grant leaves the [charge feed](schematic/stage-2a/rearm-04/charge.csv) off after a thermal trip. a new grant edge restores charge once the sensor looks valid. the host keeps the feed off.
-- an open sensor can look valid at startup. during the change of sensor supply, [04](schematic/stage-2a/rearm-04/timing.json) reproduces the [03 stress case](schematic/stage-2a/rearm-03/review.md#the-sensor-can-look-valid-for-part-of-a-fault) for a connected sensor. with 2 µA of assumed leakage, the voltage reaches the lower limit in 0.518 ms. this is not a guaranteed minimum.
+the second row hides a fault. **onset** of false idle can start a second timer window while the first is active. acting just after expiry, the same fault raises the simulated load from 12 µV to 2.0734 V. suppressing the first start and releasing it late is a separate failure. the [review](schematic/stage-2a/rearm-05/review.md#three-failures-that-a-single-onoff-reading-misses) distinguishes those from a return within one window.
 
 ## where the plan stands
 
-| phase | evidence | remaining decision |
+| phase | delivered | remaining decision |
 |---|---|---|
-| 1–4 · minimum functions | [reference and regulated presets](bom/stage-2a/minimum-01/DESIGN_SPEC.md), [automatic draw](schematic/stage-2a/rearm-04/host.csv), [separate charge model](schematic/stage-2a/rearm-04/charge.csv) | no operating limits for a real cartridge or battery |
-| 5 · protection | [port, output and charge interruption](schematic/stage-2a/rearm-04/review.md) | all five release requirements remain open |
-| 6 · controls | [locked validation profile](schematic/stage-2a/rearm-04/integration.py) and [keyboard simulator](study/stage-2a/features/README.md) | host blocks charge pending qualification. preheat and game link remain virtual. no firmware |
-| 7 · schematic | [395 terminals](schematic/stage-2a/rearm-04/terminals.csv) in 92 groups, no electrical rule findings | `U13/U14` footprints withheld. sensor test pin, reset options, harness polarity and service access remain open |
-| 8 · mechanics | [dry interface drawing](study/stage-2a/mechanics/interfaces.svg) and [03c access study](study/stage-2a/mechanics/route.md) | the old board cannot establish fit for 04. no installed pressure, contact or seal proof |
-| 9 · freeze | [89 trial placements, 36 codes](schematic/stage-2a/rearm-04/pricing.csv), [12 functions](schematic/stage-2a/rearm-04/coverage.csv), [nine comparison sites](schematic/stage-2a/rearm-04/sites.csv) | refused. prices use archived tiers. no live availability or assembly approval |
-| 10 · routing | [last board: route 03c](layout/stage-2a/route-03/README.md) | no new route. the board predates all four rearm studies |
-| 11 · prototype preparation | [13 observation cases](schematic/stage-2a/rearm-04/fixture.csv) and [empty measurement log](schematic/stage-2a/rearm-04/blank-log.csv) | no manufacturing package. no verified physical fixture |
-| 12 · validation | [disconnected regression](schematic/stage-2a/rearm-04/verify.sh) and independent load review | no powered validation or release. physical work needs separate approval |
+| 1 · load | [reference](references/cartridge/cartridge.md) and 1.4 Ω inert model | no real cartridge operating limits |
+| 2 · regulation | [low, middle, high](schematic/stage-2a/rearm-05/host.csv) at 2.0734, 2.4779, 2.8823 V in simulation | a wrong selector code still changes power without independent refusal |
+| 3 · draw | pressure, raw request, timeout, withdrawal and fresh draw [tests](schematic/stage-2a/rearm-05/test_stop.py) | false pressure still looks real |
+| 4 · charging | [82 raw states](schematic/stage-2a/rearm-05/charge.csv) and [182 separate policy observations](schematic/stage-2a/rearm-05/guard.csv) | raw grant can restart charge. no verified persistent storage, bias transfer or startup current bound |
+| 5 · protection | [328 fault inputs](schematic/stage-2a/rearm-05/vectors.csv), [filter comparison](schematic/stage-2a/rearm-05/timing.json), [charge bounds](schematic/stage-2a/rearm-05/preflight.json) | all five requirements open. no cover switch. a silent plug remains undetectable |
+| 6 · controls | [locked validation host](schematic/stage-2a/rearm-05/integration.py) and [keyboard simulator](study/stage-2a/features/README.md) | charging denied. game link and preheat remain virtual. no firmware |
+| 7 · schematic | [391 terminals](schematic/stage-2a/rearm-05/terminals.csv), 91 groups, zero electrical rule findings | `U13/U14` lands, sensor test pin, reset options and harness polarity not frozen |
+| 8 · mechanics | [dry interfaces](study/stage-2a/mechanics/interfaces.svg) and [03c access](study/stage-2a/mechanics/route.md) | no fit, seal, contact or pressure qualification for 05b |
+| 9 · freeze | [87 placements and 36 priced codes](schematic/stage-2a/rearm-05/pricing.csv), [12 roles](schematic/stage-2a/rearm-05/coverage.csv), [nine site comparisons](schematic/stage-2a/rearm-05/sites.csv) | refused. archived five-board model gives $13.76482 each, not a quote. 22 placements over review threshold |
+| 10 · routing | [last board: 03c](layout/stage-2a/route-03/README.md) | no new layout. that board predates these grant circuits |
+| 11 · prototype preparation | [13 observation cases](schematic/stage-2a/rearm-05/fixture.csv), [empty log](schematic/stage-2a/rearm-05/blank-log.csv) | no verified fixture or manufacturing package |
+| 12 · validation | [disconnected replay](schematic/stage-2a/rearm-05/verify.sh) and two independent load reviews | no powered validation or release. physical tests need separate approval |
 
-## what would change the decision
+## next decisions
 
-1. require a fresh raw request after idle and pressure. separate that observation from the gate that generates the clock. reject [false idle and latch recovery](schematic/stage-2a/rearm-04/review.md#why-a-longer-delay-or-a-wire-change-is-insufficient). test a false timer reset with and without a recorded first start. a valid fresh draw must still work.
-2. prove actual contact and current beyond the voltage pickup. bound energy, stop time and any retry. a silent plug remains a separate unresolved case. no cover switch.
-3. exclude a broken thermistor lead during startup. prevent another charge attempt after a fault. bound battery current through the first pulse and cutoff.
-4. resolve the pressure sensor test pin, factory process and actual pack wiring. dry interface checks and powered work require separate approval.
+1. replace the retriggerable deadline as the sole independent time limit. a failed history signal must not extend the deadline. reject a first pulse that arrives after the allowed start interval. neither limit has a qualified duration yet.
+2. distinguish a live lead from real contact and downstream current. measure the first pulse, stop time, stored energy and any return on both sides of the switch. the faster filter comparison can reject an ordinary delayed start. it cannot see a break past the pickup.
+3. change the sensor handoff or use an independent measurement. the [resistor screen](schematic/stage-2a/rearm-05/preflight.json) found no single value for both startup and sustained overlap. verify both charge stops, actual battery current and persistent inhibition. the [offline retry guard](schematic/stage-2a/rearm-05/guard.py) is not protection on this board.
+4. obtain the exact pressure sensor pin and process evidence, pack cavity assignments and a dry interface check. preserve the no-cover decision. a passive silent plug needs a separate physical observation or the older vacancy test remains open.
 
 ## replay from the project root
 
 ```sh
+bash schematic/stage-2a/rearm-05/verify.sh
 bash schematic/stage-2a/rearm-04/verify.sh
 bash schematic/stage-2a/rearm-03/verify.sh
 bash schematic/stage-2a/rearm-02/verify.sh
@@ -57,7 +54,7 @@ bash schematic/stage-2a/rearm-01/verify.sh
 bash study/stage-2a/verify.sh
 ```
 
-the five runs passed 56, 44, 24, 21 and 110 tests respectively. all five wrappers require a release refusal. `python3 -B schematic/stage-2a/rearm-04/integration.py --require-release` must return 2. this is a test of reproducibility, not a safety pass.
+the six runs passed 69, 56, 44, 24, 21 and 110 tests respectively. all 324 tests passing means the results reproduce, including failures. all six wrappers require a release refusal. `python3 -B schematic/stage-2a/rearm-05/integration.py --require-release` must exit 2. see [tooling and cost scope](schematic/stage-2a/rearm-05/README.md).
 
 the commands and figures below refer to **03c**.
 
