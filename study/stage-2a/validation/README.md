@@ -1,0 +1,20 @@
+# prototype preparation · no release
+
+**do not fabricate, populate, connect or power this revision.** this is a test design and a decision record, not a live procedure. the automated checks read files and simulate behavior only. the [fixture matrix](fixture.csv) names the comparisons still needed. [blank log](blank-log.csv) contains no measurement rows.
+
+## what can be checked now
+
+- compare the [native drawing](../../../layout/stage-2a/route-03/Minimum.pdf), [labeled review board](../../../layout/stage-2a/route-03/map.png), [parts](../../../bom/stage-2a/minimum-04/parts.csv), [terminal groups](../../../bom/stage-2a/minimum-04/terminals.csv) and [assembly evidence](../assessment/README.md). only the board-side connector has changed to JST. no matching finished pack is verified.
+- the [four-layer verifier](../../../layout/stage-2a/route-03/verify.py) exports process-independent copper views and IPC connectivity privately into a temporary directory. it plots, refills, replots and compares the drilled copper. that is not a delivered manufacturing set. the local footprints omit paste apertures and exclude machine placement. no Gerber, stencil, drill, pick-and-place or order package is approved. regenerating those from the review board does not remove the hold.
+- the [mechanical study](../mechanics/route.md) specifies separated tray, socket and board regions. `P+.1/P-.1` in the matrix mean `P1.1/P2.1`. a load belongs to an external isolated fixture only. `TP01` is signal return. `TP02` is a high-impedance 3.3 V observation point, never a power feed. `TP03/04/05` reserve debug data, clock and reset; `TP06/07` reserve private TX and RX. no debug or game adapter may source an unpowered pin.
+
+## before any physical work
+
+1. correct the release blockers in [the review](review.md). repeat independent review on the exact revised export. qualify the assembly service, sensor variant and installation process, keyed harness and actual pack limits. obtain approved numerical thresholds for temperature, fault energy, allowable output, shutdown latency and leakage. **missing thresholds fail closed**. the simulated values are not limits.
+2. define and review the instrumentation revision. use distinct source and load disconnects independent of the controller, separately limited and isolated source emulators, an inert load, protected nonloading sense points and synchronized recording. keep a real cell, cartridge, heater and peer absent. several matrix entries reference IC pins, **not** accessible test points. this board has no proven probing solution for those signals. add safe breakout access before considering a powered test.
+3. verify reference, burden, bandwidth, triggering, current sign and instrument fault behavior on the isolated fixture independently of the device. require a source/sink simulator for cell-current evidence. measure the charge branch and output separately: net pack current can hide simultaneous flows. distinguish a logic transition from measured zero current. integrate actual load voltage times current through residual decay. missing time intervals, clipping, lost probes, reference errors or unknown uncertainty invalidate a record.
+4. request separate approval for any dry physical inspection or powered simulator campaign. a future qualified plan starts with unpowered inspection and isolation, then limited cold-start and recovery with load disconnected, then the separately reviewed inert-load matrix. no destructive short, thermal stress, connection to a cell or use of a cartridge is authorized here. stop at the first uncontrolled state, overlap, excursion, unexplained reading or missing stop. isolate the fixture; do not retry on a timed reset.
+
+## disposition
+
+the visual fit, lock simulation, cost comparison and copper agreement are design evidence only. no application code on the controller, actual power measurement, assembled article, physical inspection, machine quote or approval exists in this package. manufacturing preparation stops at this decision. a subsequent release needs its own reviewed files and sign-off. passing one demonstration never promotes a held design.
