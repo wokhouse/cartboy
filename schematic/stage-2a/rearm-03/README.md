@@ -6,7 +6,8 @@
 
 ## what the model demonstrates
 
-- [output](load.csv): a live configuration pin or bus voltage cancels the switch even with `Q2` open. a sustained loss of regulator power also cancels it. a fresh draw still works. a 1 ms collapse or an open contact beyond the sensing point can resume the same draw.
+- [port stop](review.md#one-output-can-defeat-both-clamps): each live port signal stops the load with `Q2` open. none stops it if `U8.8` instead fails low during a draw with enable high. without a cable, the same fault can retrigger the timer on pressure release.
+- [output](load.csv): a sustained loss of regulator power cancels the switch. a fresh draw still works. a 1 ms collapse or an open contact beyond the sensing point can resume the same draw.
 - [charging](charge.csv): the controller can start from simulated usb power with the charger feed off and a depleted battery. the separate switch can stop charge with the normal enable shorted. an open temperature lead can still look valid during startup. a new clock edge can retry a failed grant.
 - [host](host.csv): the locked validation profile accepts all three presets after unlock. it refuses preheat. it does not grant charging while the temperature decision remains open. a separate test exercises charge admission and interruption. only the fixture model knows the load voltage.
 
@@ -37,6 +38,6 @@
 bash schematic/stage-2a/rearm-03/verify.sh
 ```
 
-use KiCad 10, python, libngspice and cached `uv` packages `openpyxl` and `xlsxwriter`. the wrapper checks hashes and exports a disposable schematic. it runs 38 tests and checks 379 terminals in 88 groups. the second electrical check enables the skipped classes. the workbook check also rejects exchanged summary labels. the wrapper succeeds only when the evidence matches and `integration.py --require-release` refuses release with exit 2.
+use KiCad 10, python, libngspice and cached `uv` packages `openpyxl` and `xlsxwriter`. the wrapper checks hashes and exports a disposable schematic. it runs 44 tests and checks 379 terminals in 88 groups. the second electrical check enables the skipped classes. the workbook check also rejects exchanged summary labels. the wrapper succeeds only when the evidence matches and `integration.py --require-release` refuses release with exit 2.
 
 [project status and earlier replays](../../../MILESTONE.md) · [maker sources](sources.csv) · [prior power controls](../rearm-02/power.csv)

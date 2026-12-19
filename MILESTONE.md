@@ -1,10 +1,12 @@
 # gameyboy-cart · stage 2a · rearm-03 schematic / route 03c board
 
-**hold. no layout transfer, purchase, assembly or power.** the [new schematic](schematic/stage-2a/rearm-03/Minimum.pdf) can stop a sustained loss. a brief interruption can still restart the load. a disconnected temperature sensor can look valid during startup. keep the cell and heater disconnected. this page supersedes the pinned root `README.md`.
+**hold. no layout transfer, purchase, assembly or power.** the [new schematic](schematic/stage-2a/rearm-03/Minimum.pdf) can miss a live port stop if `U8.8` fails low during a draw with enable high. a brief interruption can still restart the load. a disconnected temperature sensor can look valid during startup. keep the cell and heater disconnected. this page supersedes the pinned root `README.md`.
 
 [decision and replay](schematic/stage-2a/rearm-03/README.md) · [independent reviews](schematic/stage-2a/rearm-03/review.md) · [editable project](schematic/stage-2a/rearm-03/Minimum.kicad_pro) · [parts](schematic/stage-2a/rearm-03/parts.csv) · [workbook](schematic/stage-2a/rearm-03/non-passive-bom.xlsx) · [release failures](schematic/stage-2a/rearm-03/outcomes.json)
 
 ## what changed at the load
+
+the [shared output check](schematic/stage-2a/rearm-03/review.md#one-output-can-defeat-both-clamps) separates two faults. the backup stops the load with `Q2` open. with `U8.8` stuck low instead, each live port signal leaves 2.0734 V across the simulated load while enable stays high. in a separate trial, pressure release retriggers the timer without a second output edge. withdrawing enable still stops the load. the cutoff needs a path that does not depend on `U8.8`.
 
 | simulated event with pressure and enable held | rearm-02 | rearm-03 |
 |---|---:|---:|
@@ -47,7 +49,7 @@ bash schematic/stage-2a/rearm-01/verify.sh
 bash study/stage-2a/verify.sh
 ```
 
-the four checks run 38, 24, 21 and 110 tests respectively. they pass only if the evidence reproduces, including the expected refusals. the 03 release command is `python3 -B schematic/stage-2a/rearm-03/integration.py --require-release`. it must return 2. [02](schematic/stage-2a/rearm-02/README.md) and [01](schematic/stage-2a/rearm-01/README.md) remain separate controls.
+the four checks run 44, 24, 21 and 110 tests respectively. they pass only if the evidence reproduces, including the expected refusals. the 03 release command is `python3 -B schematic/stage-2a/rearm-03/integration.py --require-release`. it must return 2. [02](schematic/stage-2a/rearm-02/README.md) and [01](schematic/stage-2a/rearm-01/README.md) remain separate controls.
 
 the commands and figures below refer to **03c**.
 

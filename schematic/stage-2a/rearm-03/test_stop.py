@@ -30,6 +30,44 @@ class Stop(unittest.TestCase):
         self.assertEqual(b.step(1, 1, force_low="U11.13"), "10")
         self.assertEqual((b.step(1, 1), b.triggers), ("11", 2))
 
+    def test_captured_pulse_after_disable(self):
+        for cls, pins in ((Control, self.old), (Board, self.p)):
+            for expired in (False, True):
+                with self.subTest(model=cls, expired=expired):
+                    b = cls(pins)
+                    start(b)
+                    if expired:
+                        pair = b.step(1, 1, expire=True)
+                        self.assertEqual((pair, b.triggers), ("10", 1))
+                    for pin in (None, "U10.13", None):  # drop, pulse, recovery
+                        pair = b.step(1, 0, force_low=pin)
+                        self.assertEqual(b.v[pins["U10.13"]], pin is None)
+                        self.assertEqual((pair, b.triggers), ("00", 1))
+                    self.assertEqual((b.step(1, 1), b.triggers), ("10", 1))
+                    b.step(0, 0)
+                    b.step(1, 0)
+                    self.assertEqual((b.step(1, 1), b.triggers), ("11", 2))
+
+    def test_stuck_spent_without_pressure(self):
+        for b, expected in ((Control(self.old), ("11", 1)), (Board(self.p), ("10", 0))):
+            self.assertEqual((b.step(0, 1), b.triggers), ("10", 0))
+            pair = b.step(0, 1, force_low="U8.8")
+            self.assertEqual((pair, b.triggers), expected)
+
+    def test_stuck_spent_at_release(self):
+        for b, starts in ((Control(self.old), 1), (Board(self.p), 2)):
+            start(b)
+            stuck = {"force_low": "U8.8"}
+            self.assertEqual((b.step(1, 1, **stuck), b.triggers), ("11", 1))
+            if isinstance(b, Board):
+                # Hold the history capacitor high for one event after release.
+                pair = b.step(0, 1, hold_memory=True, **stuck)
+                self.assertEqual((pair, b.triggers), ("11", 1))
+                self.assertTrue(b.seen)
+            self.assertEqual((b.step(0, 1, **stuck), b.triggers), ("11", starts))
+            self.assertEqual(b.q, (True, False))
+            self.assertEqual((b.step(0, 0, **stuck), b.triggers), ("00", starts))
+
     def test_ports(self):
         for key in ("cc1", "cc2", "usb"):
             for opts in ({}, {"open_clamp": True}, {"open_backup": True}):

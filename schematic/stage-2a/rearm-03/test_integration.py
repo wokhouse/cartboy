@@ -24,6 +24,55 @@ class Integration(unittest.TestCase):
                 self.assertEqual(by[name, "fresh"]["starts"], 2)
                 self.assertGreater(by[key + "-bridge", "veto"]["tip"], 2)
 
+    def test_stuck_spent_defeats_active_veto(self):
+        by = {(r["trial"], r["step"]): r for r in self.files["load.csv"]}
+        for port in ("cc1", "cc2", "bus"):
+            name = port + "-spent-low"
+            good = by[port + "-intact", "veto"]
+            self.assertEqual((good["pair"], good["starts"]), ("10", 1))
+            self.assertLess(good["tip"], 0.001)
+            bad = by[name, "veto"]
+            for pin in ("clear", "accept", "armed", "spent_n"):
+                self.assertLess(bad[pin], 0.1)
+            self.assertGreater(good["spent_n"], 3)
+            for step in ("start", "stuck", "veto", "held"):
+                row = by[name, step]
+                self.assertEqual((row["pair"], row["starts"]), ("11", 1))
+                self.assertGreater(row["out"], 2)
+                self.assertGreater(row["tip"], 2)
+                self.assertGreater(row["proof"], row["cold"])
+            end = by[name, "expiry"]
+            self.assertEqual((end["pair"], end["starts"], end["trip"]), ("10", 1, 1))
+            self.assertLess(end["tip"], 0.001)
+            self.assertLess(end["proof"], end["cold"])
+        usb = self.files["outcomes.json"]["USB"]
+        self.assertGreater(usb["min_spent_low_veto_V"], 2)
+
+    def test_release_retriggers_with_stuck_spent(self):
+        by = {(r["trial"], r["step"]): r for r in self.files["load.csv"]}
+        for name, pair, count in (
+            ("release-intact", "10", 1),
+            ("release-spent-low", "11", 2),
+        ):
+            before = by[name, "start"]
+            self.assertEqual((before["pair"], before["starts"]), ("11", 1))
+            self.assertGreater(before["seen"], 3)
+            for step in ("release", "held"):
+                row = by[name, step]
+                self.assertLess(row["accept"], 0.1)
+                self.assertLess(row["seen"], 0.1)
+                self.assertGreater(row["armed"], 3)
+                self.assertEqual((row["pair"], row["starts"]), (pair, count))
+                if count == 2:
+                    self.assertGreater(row["tip"], 2)
+                else:
+                    self.assertLess(row["tip"], 0.001)
+            end = by[name, "expiry"]
+            self.assertEqual((end["pair"], end["starts"]), ("10", count))
+            self.assertLess(end["tip"], 0.001)
+        fault = self.files["outcomes.json"]["FAULT"]
+        self.assertEqual(fault["spent_low_release_starts"], 2)
+
     def test_loss(self):
         data = {(r["trial"], r["step"]): r for r in self.files["load.csv"]}
         for name in ("blink", "wire", "receiver", "vin", "switch-open"):

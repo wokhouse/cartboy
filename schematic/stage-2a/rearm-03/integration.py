@@ -93,6 +93,24 @@ def host(f):
     return events
 
 
+def spent_cases(f):
+    # The output fails during a valid draw. Keep EN high until forced expiry.
+    for port in ("cc1", "cc2", "bus", ""):
+        gate = int(bool(port))  # no port: pressure release alone
+        faults = ("spent-low",) if port else ("", "spent-low")
+        for fault in faults:
+            name = (port or "release") + "-" + (fault or "intact")
+            yield {"trial": name, "step": "start", **f.start()}
+            if fault:
+                point = f.event(1, 1, fault=fault)
+                yield {"trial": name, "step": "stuck", **point}
+            point = f.event(gate, 1, port=port, fault=fault)
+            yield {"trial": name, "step": "veto" if port else "release", **point}
+            for tag in ("held", "expiry"):
+                point = f.event(gate, 1, fault=fault, expire=tag == "expiry")
+                yield {"trial": name, "step": tag, **point}
+
+
 def loads(f):
     result = []
     for port in ("cc1", "cc2", "bus"):
@@ -115,6 +133,7 @@ def loads(f):
         result.append({"trial": fault, "step": "lost", **f.event(1, 1, fault=fault)})
         result.append({"trial": fault, "step": "back", **f.event(1, 1)})
         result.append({"trial": fault, "step": "fresh", **f.fresh()})
+    result.extend(spent_cases(f))
     return result
 
 
@@ -145,6 +164,10 @@ def evaluate():
             "max_clamp_open_veto_V": max(
                 cases[key + "-clamp", "veto"]["tip"] for key in ("cc1", "cc2", "bus")
             ),
+            "min_spent_low_veto_V": min(
+                cases[key + "-spent-low", "veto"]["tip"]
+                for key in ("cc1", "cc2", "bus")
+            ),
         },
         "CHARGE": {
             "ce_failed_before_grant_A": charging[3.6, "ce", "preflight"]["cell_A"],
@@ -160,6 +183,7 @@ def evaluate():
             "long_loss_restored_V": cases["vin", "back"]["tip"],
             "short_loss_restored_V": cases["blink", "back"]["tip"],
             "contact_return_V": cases["wire", "back"]["tip"],
+            "spent_low_release_starts": cases["release-spent-low", "release"]["starts"],
         },
         "LEVEL": {
             "requested_W": round(false**2 / resistance, 7),
@@ -173,6 +197,7 @@ def evaluate():
     assert (
         evidence["USB"]["silent_V"] > 2
         and evidence["USB"]["max_clamp_open_veto_V"] < 0.001
+        and evidence["USB"]["min_spent_low_veto_V"] > 2
     )
     assert (
         evidence["CHARGE"]["ce_failed_before_grant_A"] > 0
@@ -185,6 +210,7 @@ def evaluate():
     assert (
         cases["vin", "back"]["tip"] < 0.001
         and cases["blink", "back"]["tip"] > 2
+        and evidence["FAULT"]["spent_low_release_starts"] == 2
         and false > 2
     )
     assert wrong > false + 0.1

@@ -44,6 +44,24 @@ class Analog(unittest.TestCase):
                     self.assertLess(f.event(1, 1, fault=fail)["tip"], 0.001)
                     f.fresh(fail)
 
+    def test_enable_withdrawal_still_stops_stuck_spent(self):
+        from analog import Rig
+
+        f = Rig()
+        for port in ("cc1", "cc2", "bus", ""):
+            gate = int(bool(port))  # release pressure only with no port
+            f.start()
+            f.event(1, 1, fault="spent-low")
+            live = f.event(gate, 1, port=port, fault="spent-low")
+            self.assertEqual(live["pair"], "11")
+            self.assertGreater(live["tip"], 2)
+            off = f.event(gate, 0, port=port, fault="spent-low")
+            retry = f.event(gate, 1, fault="spent-low")
+            for row, expected in ((off, "00"), (retry, "10")):
+                self.assertEqual(row["pair"], expected)
+                self.assertEqual(row["starts"], live["starts"])
+                self.assertLess(row["tip"], 0.001)
+
     def test_unseen(self):
         from analog import Rig
 

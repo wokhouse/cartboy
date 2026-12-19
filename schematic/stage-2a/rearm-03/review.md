@@ -1,6 +1,6 @@
 # the load can restart after a short interruption
 
-**hold.** the [schematic](Minimum.pdf) stops a sustained loss at the board. it cannot distinguish an open contact beyond the board from an unloaded output. the charger can also accept a temperature signal that only passes through the permitted range. these are model results. no physical tests.
+**hold.** a shared latch output can defeat the live port stop when enable stays high. the [schematic](Minimum.pdf) stops a sustained loss at the board but misses a break beyond the contact. the charger can also accept a temperature signal that only passes through the permitted range. these are model results. no physical tests.
 
 ## what the output sees
 
@@ -18,6 +18,24 @@ see [02 power partitions](../rearm-02/power.csv) for the controls. the small off
 1. `U8.3` samples idle on a pressure edge. a later enable edge clocks `U8.11`. `U10.2/1/14` sink `clear` on `CC1`, `CC2` or bus voltage. `U8.5` falls. `Q2` or `U12.2` can then sink `U8.13`. that cancels `U9.3` through `U8.8` and `U11.13`. both paths share the first latch, supply and receiving net. a conducting bridge across `U7` still leaves 2.0733 V despite `10`.
 2. `R24/R25` sample the switched lead and `spent_n` at `U12.7`. a sustained low trips `U12.1` against `U12.6`. the stop must survive its own disappearance when `spent_n` rises. [the electrical replay](analog.py) solves the circuit again after that change. it tests a local loss of enable, loss of supply and an open switch separately.
 3. with `spent_n` low, `proof` tends to half the lead voltage. the nominal time constant is 5 ms. from a 3 V lead, a step to zero takes 5.787 ms to cross 471.4 mV. the [passive simulation](timing.json) leaves 1.228 V after 1 ms. the low preset starts at 2.103 V on the lead. its 1 ms sample is 0.861 V. neither case trips. the load resumes in the **same** timer window. an open contact leaves the board side at 2.133 V even when `tip` falls to zero.
+
+## one output can defeat both clamps
+
+the [02 review](../rearm-02/review.md) found a false start if `U8.8` goes low with enable high and no pressure. the [pin replay](test_stop.py) rules out that exact start on 03: `U9.2` stays low. the same fault **during** a valid draw has a different result.
+
+the [new trials](load.csv) start with a recorded draw and hold `U3.17` high to test the cutoff without software. only `U8.8` fails low. neither clamp has an open circuit. the table gives commands, cumulative timer triggers and voltage across the inert load before expiry.
+
+| separate stop demands | healthy | `U8.8` stuck low |
+|---|---|---|
+| `CC1`, `CC2` or bus voltage alone, pressure held | `10/1`, 23 µV | `11/1`, 2.0734 V |
+| pressure release alone, after `R31/C28` settles | `10/1`, 23 µV | `11/2`, 2.0734 V |
+
+- port detection clears both latches. the failed output keeps `U11.13 → U9.3` high despite low `U8.13`. `U9.2` goes low but cannot end the existing pulse. the timer does not restart.
+- pressure release lowers `U8.13` but leaves `U8.5 → U9.2` high. as `U15.13` clears the history, `U15.9 → U9.1` falls with `U9.2` and `U9.3` high. the model counts another trigger within the same high output, not a second rise at `U7.3`.
+
+an independent reviewer traced both paths on the same export and found the same failures. see [SCES586E](sources.csv) pp. 6, 12–13, table 7-1 and footnote 1. the model assumes valid trigger spacing and supplies expiry as an event. it does not predict the actual extension.
+
+a [separate control](test_analog.py) drops enable before expiry. commands fall to `00` and an enable retry without fresh pressure gives `10`. this does not prove controller response time. the next cutoff must work without a transition at `U8.8` or help from the controller.
 
 ## when the timer can start twice
 

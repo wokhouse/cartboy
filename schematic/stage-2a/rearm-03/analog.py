@@ -165,6 +165,9 @@ class Rig:
         extra = ""
         if fault == "clamp":
             deck = sub(deck, "XQ2 deny 0 accept sink", "Ropen accept 0 1e12")
+        elif fault == "spent-low":
+            # Only U8.8 fails. The internal latch still responds to U8.13.
+            deck = sub(deck, "Bqb2 qb2 g v={v(rail,q2)}", "Bqb2 qb2 g v=0")
         elif fault == "backup":
             deck = sub(deck, "XU12 clear accept", "XU12 clear isolated")
             extra = "Ropen isolated 0 1e12"
@@ -234,34 +237,32 @@ class Rig:
             "",
         )
 
-        def step(trip):
+        def step(trip, *, elapsed=False):
             self.h.step(
                 gate,
                 en,
                 actual,
-                expire=expire and not trip,
+                expire=elapsed,
+                force_low="U8.8" if fault == "spent-low" else None,
                 open_clamp=fault == "clamp",
                 open_backup=fault == "backup",
                 low_proof=trip,
             )
             solve()
 
-        step(False)
+        step(False, elapsed=expire)
         # R24,R25 meet at proof. Sample the loss BEFORE the feedback clears
         # spent, then recompute to prove the stop survives loss of the sink.
         observed = v("proof")
         trip = observed < v("cold")
         if trip:
             step(True)
-            assert v("proof") > v("cold")
-            self.h.step(
-                gate,
-                en,
-                actual,
-                open_clamp=fault == "clamp",
-                open_backup=fault == "backup",
-            )
-            solve()
+            if fault == "spent-low":
+                # R25 cannot lift proof after expiry. The sink stays active.
+                assert v("proof") < v("cold")
+            else:
+                assert v("proof") > v("cold")
+                step(False)
         for pin in (
             "U8.1",
             "U8.5",

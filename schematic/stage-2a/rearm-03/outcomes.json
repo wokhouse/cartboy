@@ -2,7 +2,8 @@
   "USB": {
     "decision": "HOLD",
     "silent_V": 2.882338,
-    "max_clamp_open_veto_V": 2.3e-05
+    "max_clamp_open_veto_V": 2.3e-05,
+    "min_spent_low_veto_V": 2.0734195
   },
   "CHARGE": {
     "decision": "HOLD",
@@ -20,7 +21,8 @@
     "false_pressure_V": 2.0734195,
     "long_loss_restored_V": 2.3e-05,
     "short_loss_restored_V": 2.0734195,
-    "contact_return_V": 2.0734195
+    "contact_return_V": 2.0734195,
+    "spent_low_release_starts": 2
   },
   "LEVEL": {
     "decision": "HOLD",
