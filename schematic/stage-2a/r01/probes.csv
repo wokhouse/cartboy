@@ -1,0 +1,113 @@
+bare_contact,net,sheet,function
+TP01,GND,12-controller,"fixture return, isolation required"
+TP02,V33,12-controller,"high impedance meter only, never supply"
+TP03,SWDIO,12-controller,isolated debug only
+TP04,SWCLK,12-controller,isolated debug only
+TP05,RESET_N,12-controller,external reset recovery
+TP06,TX,12-controller,reserved UART TX; no peer
+TP07,RX,12-controller,reserved UART RX; no peer
+TP08,GATE,13-interlocks,observation only
+TP09,VBUS,01-inlet,observation only
+TP10,CHG_IN,04-charge,observation only
+TP11,SYS,04-charge,observation only
+TP12,BAT,04-charge,observation only
+TP13,TS,04-charge,observation only
+TP14,CE_N,04-charge,observation only
+TP15,DRIVE_A,06-regulator,observation only
+TP16,DRIVE_B,06-regulator,observation only
+TP17,ALERT_N,09-watch,observation only
+TP18,TIME_OK,09-watch,observation only
+TP19,TRIP,09-watch,observation only
+TP20,SOCKET,06-regulator,differential socket high
+TP21,GND,06-regulator,differential socket return
+TP22,FREE_A,13-interlocks,observation only
+TP23,FREE_B,13-interlocks,observation only
+TP24,CHG_EN,04-charge,observation only
+TP25,PROT5,01-inlet,observation only
+TP26,LOG_IN,01-inlet,observation only
+TP27,REF25,01-inlet,observation only
+TP28,SOURCE_A,02-rails,observation only
+TP29,SOURCE_B,02-rails,observation only
+TP30,INLET_PG,02-rails,observation only
+TP31,BOND,03-thermal,observation only
+TP32,AIR,03-thermal,observation only
+TP33,PACK_P,04-charge,observation only
+TP34,CE_GATE,04-charge,observation only
+TP35,WP,05-session,observation only
+TP36,SESSION,05-session,observation only
+TP37,CHG_ARM,05-session,observation only
+TP38,SVKEY,05-session,"service key, local momentary only, no strap"
+TP39,SERVICING,05-session,observation only
+TP40,B_IN,06-regulator,observation only
+TP41,REG,06-regulator,observation only
+TP42,FB,06-regulator,observation only
+TP43,S_PLUS,06-regulator,observation only
+TP44,ADC_B,07-measure,observation only
+TP45,ADC_O,07-measure,observation only
+TP46,PROBE,07-measure,observation only
+TP47,PR_AMP,07-measure,observation only
+TP48,LIM,09-watch,observation only
+TP49,LONG_OK,09-watch,observation only
+TP50,WATCH,09-watch,observation only
+TP51,ARM_A,11-permission,observation only
+TP52,ARM_B,11-permission,observation only
+TP53,UNUSED_A,11-permission,observation only
+TP54,UNUSED_B,11-permission,observation only
+TP55,ISO_ON,11-permission,observation only
+TP56,HARD,11-permission,observation only
+TP57,HEALTH,11-permission,observation only
+TP58,CONTACT,11-permission,observation only
+TP59,CHECK_ARM,11-permission,observation only
+TP60,READY,11-permission,observation only
+TP61,LEVEL_OK,11-permission,observation only
+TP62,REARM,12-controller,observation only
+TP63,RAW0,12-controller,observation only
+TP64,RAW1,12-controller,observation only
+TP65,SCL,12-controller,observation only
+TP66,SDA,12-controller,observation only
+TP67,DRAW_REQ,12-controller,observation only
+TP68,PRE_REQ,12-controller,observation only
+TP69,CHG_REQ,12-controller,observation only
+TP70,PORT_FREE,12-controller,observation only
+TP71,DATA_IN,12-controller,observation only
+TP72,HEALTH_IN,12-controller,observation only
+TP73,BUTTON_N,12-controller,observation only
+TP74,CLEAR_A,13-interlocks,observation only
+TP75,CLEAR_B,13-interlocks,observation only
+TP76,FINAL_A,13-interlocks,observation only
+TP77,FINAL_B,13-interlocks,observation only
+TP78,VAC_A,13-interlocks,observation only
+TP79,VAC_B,13-interlocks,observation only
+TP80,NO_PUFF,13-interlocks,observation only
+TP81,TS_OK,13-interlocks,observation only
+TP82,CHG_TMP,13-interlocks,observation only
+TP83,LOAD_TMP,13-interlocks,observation only
+TP84,TIME_D,13-interlocks,observation only
+TP85,TIME_P,13-interlocks,observation only
+TP86,SOC_DIV,13-interlocks,observation only
+TP87,PR_IN,13-interlocks,observation only
+TP88,S0,13-interlocks,observation only
+TP89,S1,13-interlocks,observation only
+TP90,I0,13-interlocks,observation only
+TP91,I1,13-interlocks,observation only
+TP92,SAFE_NOW,13-interlocks,observation only
+TP93,COMMAND,13-interlocks,observation only
+TP94,TRIGGER,13-interlocks,observation only
+TP95,B_CHECK,13-interlocks,observation only
+TP96,CAN_PRE,14-backup,observation only
+TP97,CAN_DRAW,14-backup,observation only
+TP98,TS_ALT,14-backup,observation only
+TP99,BACK_B,14-backup,observation only
+TP100,DIRECT_OK,14-backup,observation only
+TP101,PASS_B,14-backup,observation only
+TP102,RAW_B,14-backup,observation only
+TP103,TRACK,15-retain,observation only
+TP104,WATCH_ALT,15-retain,observation only
+TP105,BOTH_TIME,15-retain,observation only
+TP106,D_ALT,15-retain,observation only
+TP107,P_ALT,15-retain,observation only
+TP108,ALT_OK,15-retain,observation only
+TP109,FEED_ARM,15-retain,observation only
+TP110,FEED_CLR,15-retain,observation only
+TP111,CHG_CLR,15-retain,observation only
+TP112,BOTH_REST,15-retain,observation only

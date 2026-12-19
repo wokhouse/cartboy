@@ -1,0 +1,35 @@
+2a R01 - cold start with no usable SYS, then grant, CC loss and removal
+* Assume front end accepts this source and completes its ramp in 10 ms.
+* Rpriority models the selected U25 path only; no pre-existing SYS voltage.
+.param BUSV=5.0
+Vsrc prot 0 PWL(0 0 1m 0 11m {BUSV} 60m {BUSV} 61m 0)
+Rpriority prot log_in 0.05
+C10 log_in 0 10u
+* Conditional ideal transfer with finite RC load; not a buck-boost model.
+Blog s 0 v=3.3*min(1,max(0,(v(log_in)-3.95)/0.1))
+Rlogic s v33 0.5
+C11 v33 0 10u
+C12 v33 0 10u
+Rload v33 0 180
+* Stimuli represent an accepted session at 20ms and lost grant at 40ms.
+Vgrant req 0 PWL(0 0 20m 0 20.01m 1 40m 1 40.01m 0)
+Bpermit on 0 v=v(req)*v(v33)
+.model swb sw(ron=0.1 roff=1e10 vt=1.4 vh=0.1)
+Sbreak prot chg_in on 0 swb
+C6 chg_in 0 4.7u
+R14 chg_in ce_n 10k
+Sce ce_n 0 on 0 swb
+Bdis chg_in 0 i=(v(on)<1.4 ? v(chg_in)/150 : 0)
+Rtime on ts_wait 100k
+Ctime ts_wait 0 100n
+* Ideal charger transconductance into a 3.7V sink. 0.4 A is stimulus, not a prediction.
+* Parallel counterfactuals compare CE grounded and feed welded. No detection pulses.
+Bnormal 0 ibat i=(v(ce_n)<0.4 ? 0.4*min(1,max(0,(v(chg_in)-3.9)/0.3)) : 0)
+Bground 0 ice i=0.4*min(1,max(0,(v(chg_in)-3.9)/0.3))
+Bweld 0 ifeed i=(v(on)>1.4 ? 0.4*min(1,max(0,(v(prot)-3.9)/0.3)) : 0)
+* 1 ohm transimpedance observers, V = I in SI units.
+Rm1 ibat 0 1
+Rm2 ice 0 1
+Rm3 ifeed 0 1
+.tran 10u 100m
+.end

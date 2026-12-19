@@ -1,0 +1,501 @@
+{
+  "bounds": {
+    "ov_rise_V": [
+      5.146581541818183,
+      5.343870146786787
+    ],
+    "uv_rise_V": [
+      4.332631760909091,
+      4.497620027357357
+    ],
+    "pg_rise_V": [
+      4.332631760909091,
+      4.497620027357357
+    ],
+    "priority_rise_V": [
+      3.6836671328671344,
+      4.337308108108108
+    ],
+    "cc1_lo_V": [
+      0.6776980191747265,
+      0.730763685552847
+    ],
+    "cc1_hi_V": [
+      2.1404787886698866,
+      2.2073521310335837
+    ],
+    "cc2_lo_V": [
+      0.6776980191747265,
+      0.730763685552847
+    ],
+    "cc2_hi_V": [
+      2.1404787886698866,
+      2.2073521310335837
+    ],
+    "TS_lo_V": [
+      0.22408737890036634,
+      0.2714579400133506
+    ],
+    "TS_hi_V": [
+      0.4827842540605982,
+      0.5334849666875462
+    ],
+    "contact_lo_V": [
+      0.4827842540605982,
+      0.5334849666875462
+    ],
+    "contact_hi_V": [
+      0.83168922433191,
+      0.8865358170424427
+    ],
+    "bat_min_V": [
+      3.3217797262737268,
+      3.4182717777777776
+    ],
+    "bat_max_V": [
+      3.9516866513486515,
+      4.06840274074074
+    ],
+    "high_min_V": [
+      3.6219697452547455,
+      3.7280998148148146
+    ],
+    "raw_min_V": [
+      4.4954734890109895,
+      4.6296486111111115
+    ],
+    "bus_min_V": [
+      4.4954734890109895,
+      4.6296486111111115
+    ],
+    "socket_0_lo_V": [
+      2.2869157526291133,
+      2.408066289561404
+    ],
+    "socket_0_hi_V": [
+      2.3853247992695006,
+      2.507679794196648
+    ],
+    "socket_1_lo_V": [
+      2.6709703573702614,
+      2.79673209838759
+    ],
+    "socket_1_hi_V": [
+      2.802541191154586,
+      2.929827415634933
+    ],
+    "socket_2_lo_V": [
+      3.0465287126342755,
+      3.176567403627668
+    ],
+    "socket_2_hi_V": [
+      3.193055055455727,
+      3.324700192312211
+    ],
+    "absolute_floor_fall_V": [
+      2.100689210789211,
+      2.139369269269269
+    ],
+    "absolute_cap_rise_V": [
+      3.3685509490509498,
+      3.4315510510510507
+    ],
+    "common_trip_s": [
+      0.9698231866385992,
+      1.547394894577641
+    ],
+    "preheat_trip_s": [
+      0.5085658173836557,
+      0.8114387861809581
+    ],
+    "settle_s": [
+      0.0025267012068743997,
+      0.00403146119984197
+    ],
+    "arm_after_full_cap_s": [
+      3.3215192155938644,
+      5.41543873073921
+    ],
+    "QOD_only_at_100us_V": 3.002243434565713,
+    "QOD_and_bleed_at_100us_V": 1.9091656119637213,
+    "ILIM_A": [
+      2.8312103960396042,
+      3.0712348484848477
+    ],
+    "cold_contact_V": [
+      0.6319856151285187,
+      0.7607193754104853
+    ],
+    "probe_short_A": 0.01011011011011011,
+    "probe_max_load_W": 0.00842424924924925,
+    "probe_one_resistor_short_W": 0.0168484984984985,
+    "reference_static_A": 0.001491162756365903,
+    "pouch_or_air_hot_C": [
+      36.574649089115496,
+      38.908206475534996
+    ],
+    "pouch_or_air_cold_C": [
+      17.213968270980615,
+      19.21214822271611
+    ],
+    "adc_fraction_ideal": 0.3333333333333333,
+    "adc_settle_1pct_s": 0.015350567286626973
+  },
+  "gates": {
+    "modeled_DFFs": 18,
+    "modeled_gates": 182,
+    "draw": "111",
+    "held_on_recovery": "000",
+    "preheat": "111",
+    "expiry": "000",
+    "service_held": 0,
+    "fresh_service": 1,
+    "charge": "11",
+    "charge_after_loss": "00",
+    "held_charge_restore": {
+      "B_READY": "00",
+      "CHG_ARM": "10",
+      "CHG_CLR": "10",
+      "FEED_ARM": "01",
+      "FEED_CLR": "01"
+    },
+    "idle_dual_command": [],
+    "idle_vectors": 800,
+    "stop_all_high_counts": {
+      "000": 1482,
+      "100": 82,
+      "010": 44,
+      "001": 24
+    },
+    "stop_dual_command": [],
+    "charge_all_high_counts": {
+      "00": 984,
+      "10": 16,
+      "01": 20
+    },
+    "charge_dual_command": []
+  },
+  "spice": {
+    "supply": {
+      "logic_before_charge_V": 3.2908587257617734,
+      "after_loss_V": -1.76367e-319,
+      "enabled_A": 0.39999999999999997,
+      "ce_stuck_off_A": 0.0,
+      "break_stuck_off_A": 0.0,
+      "cc_lost_A": 0.0,
+      "delay_peak_V": 2.8452784177687267,
+      "circular_control_V": 0.0,
+      "grant_at_4.75V_A": 0.39999999999999997,
+      "grant_at_5.05V_A": 0.39999999999999997
+    },
+    "output": {
+      "sweep": [
+        {
+          "code": "00",
+          "pack_V": 3.3,
+          "dummy_ohm": 1.3,
+          "forced_V": 2.382524152798397,
+          "result": "refuse"
+        },
+        {
+          "code": "00",
+          "pack_V": 3.6,
+          "dummy_ohm": 1.3,
+          "forced_V": 2.382524152798397,
+          "result": "in-window"
+        },
+        {
+          "code": "00",
+          "pack_V": 4.1,
+          "dummy_ohm": 1.3,
+          "forced_V": 2.382524152798397,
+          "result": "refuse"
+        },
+        {
+          "code": "00",
+          "pack_V": 3.3,
+          "dummy_ohm": 1.4,
+          "forced_V": 2.3874911941114303,
+          "result": "refuse"
+        },
+        {
+          "code": "00",
+          "pack_V": 3.6,
+          "dummy_ohm": 1.4,
+          "forced_V": 2.3874911941114303,
+          "result": "in-window"
+        },
+        {
+          "code": "00",
+          "pack_V": 4.1,
+          "dummy_ohm": 1.4,
+          "forced_V": 2.3874911941114303,
+          "result": "refuse"
+        },
+        {
+          "code": "00",
+          "pack_V": 3.3,
+          "dummy_ohm": 1.5,
+          "forced_V": 2.391812745975054,
+          "result": "refuse"
+        },
+        {
+          "code": "00",
+          "pack_V": 3.6,
+          "dummy_ohm": 1.5,
+          "forced_V": 2.391812745975054,
+          "result": "in-window"
+        },
+        {
+          "code": "00",
+          "pack_V": 4.1,
+          "dummy_ohm": 1.5,
+          "forced_V": 2.391812745975054,
+          "result": "refuse"
+        },
+        {
+          "code": "01",
+          "pack_V": 3.3,
+          "dummy_ohm": 1.3,
+          "forced_V": 2.7798751263216657,
+          "result": "refuse"
+        },
+        {
+          "code": "01",
+          "pack_V": 3.6,
+          "dummy_ohm": 1.3,
+          "forced_V": 2.7798751263216657,
+          "result": "in-window"
+        },
+        {
+          "code": "01",
+          "pack_V": 4.1,
+          "dummy_ohm": 1.3,
+          "forced_V": 2.7798751263216657,
+          "result": "refuse"
+        },
+        {
+          "code": "01",
+          "pack_V": 3.3,
+          "dummy_ohm": 1.4,
+          "forced_V": 2.785670557432529,
+          "result": "refuse"
+        },
+        {
+          "code": "01",
+          "pack_V": 3.6,
+          "dummy_ohm": 1.4,
+          "forced_V": 2.785670557432529,
+          "result": "in-window"
+        },
+        {
+          "code": "01",
+          "pack_V": 4.1,
+          "dummy_ohm": 1.4,
+          "forced_V": 2.785670557432529,
+          "result": "refuse"
+        },
+        {
+          "code": "01",
+          "pack_V": 3.3,
+          "dummy_ohm": 1.5,
+          "forced_V": 2.7907128460988098,
+          "result": "refuse"
+        },
+        {
+          "code": "01",
+          "pack_V": 3.6,
+          "dummy_ohm": 1.5,
+          "forced_V": 2.7907128460988098,
+          "result": "in-window"
+        },
+        {
+          "code": "01",
+          "pack_V": 4.1,
+          "dummy_ohm": 1.5,
+          "forced_V": 2.7907128460988098,
+          "result": "refuse"
+        },
+        {
+          "code": "10",
+          "pack_V": 3.3,
+          "dummy_ohm": 1.3,
+          "forced_V": 2.7798751263216657,
+          "result": "refuse"
+        },
+        {
+          "code": "10",
+          "pack_V": 3.6,
+          "dummy_ohm": 1.3,
+          "forced_V": 2.7798751263216657,
+          "result": "refuse"
+        },
+        {
+          "code": "10",
+          "pack_V": 4.1,
+          "dummy_ohm": 1.3,
+          "forced_V": 2.7798751263216657,
+          "result": "refuse"
+        },
+        {
+          "code": "10",
+          "pack_V": 3.3,
+          "dummy_ohm": 1.4,
+          "forced_V": 2.785670557432529,
+          "result": "refuse"
+        },
+        {
+          "code": "10",
+          "pack_V": 3.6,
+          "dummy_ohm": 1.4,
+          "forced_V": 2.785670557432529,
+          "result": "refuse"
+        },
+        {
+          "code": "10",
+          "pack_V": 4.1,
+          "dummy_ohm": 1.4,
+          "forced_V": 2.785670557432529,
+          "result": "refuse"
+        },
+        {
+          "code": "10",
+          "pack_V": 3.3,
+          "dummy_ohm": 1.5,
+          "forced_V": 2.7907128460988098,
+          "result": "refuse"
+        },
+        {
+          "code": "10",
+          "pack_V": 3.6,
+          "dummy_ohm": 1.5,
+          "forced_V": 2.7907128460988098,
+          "result": "refuse"
+        },
+        {
+          "code": "10",
+          "pack_V": 4.1,
+          "dummy_ohm": 1.5,
+          "forced_V": 2.7907128460988098,
+          "result": "refuse"
+        },
+        {
+          "code": "11",
+          "pack_V": 3.3,
+          "dummy_ohm": 1.3,
+          "forced_V": 2.9606473529823782,
+          "result": "refuse"
+        },
+        {
+          "code": "11",
+          "pack_V": 3.6,
+          "dummy_ohm": 1.3,
+          "forced_V": 3.1772260998449333,
+          "result": "refuse"
+        },
+        {
+          "code": "11",
+          "pack_V": 4.1,
+          "dummy_ohm": 1.3,
+          "forced_V": 3.1772260998449333,
+          "result": "refuse"
+        },
+        {
+          "code": "11",
+          "pack_V": 3.3,
+          "dummy_ohm": 1.4,
+          "forced_V": 2.982554032583798,
+          "result": "refuse"
+        },
+        {
+          "code": "11",
+          "pack_V": 3.6,
+          "dummy_ohm": 1.4,
+          "forced_V": 3.1838499207536275,
+          "result": "refuse"
+        },
+        {
+          "code": "11",
+          "pack_V": 4.1,
+          "dummy_ohm": 1.4,
+          "forced_V": 3.1838499207536275,
+          "result": "refuse"
+        },
+        {
+          "code": "11",
+          "pack_V": 3.3,
+          "dummy_ohm": 1.5,
+          "forced_V": 3.001803745807344,
+          "result": "refuse"
+        },
+        {
+          "code": "11",
+          "pack_V": 3.6,
+          "dummy_ohm": 1.5,
+          "forced_V": 3.189612946222566,
+          "result": "refuse"
+        },
+        {
+          "code": "11",
+          "pack_V": 4.1,
+          "dummy_ohm": 1.5,
+          "forced_V": 3.189612946222566,
+          "result": "refuse"
+        }
+      ],
+      "high_control_3V9": {
+        "1.3": 3.1772260998449333,
+        "1.4": 3.1838499207536275,
+        "1.5": 3.189612946222566
+      },
+      "normal_stop": {
+        "before_V": 2.3874911941114303,
+        "event_V": 2.3874911941114303,
+        "peak_shunt_A": 1.7053729606332446,
+        "late_V": 1.4288022727903582e-11,
+        "J_after_event": 0.0012602442358297964,
+        "J_after_command": 3.8791192381742395e-05
+      },
+      "A_weld": {
+        "before_V": 2.3874911941114303,
+        "event_V": 2.3874911941114303,
+        "peak_shunt_A": 1.7053729606332446,
+        "late_V": 1.384167854172705e-11,
+        "J_after_event": 0.0012618400226721105,
+        "J_after_command": 4.038697922405659e-05
+      },
+      "B_weld": {
+        "before_V": 2.3874911941114303,
+        "event_V": 2.3874911941114303,
+        "peak_shunt_A": 1.7053729606332446,
+        "late_V": 1.6870863581694092e-11,
+        "J_after_event": 0.0012689881638325898,
+        "J_after_command": 4.75351203845359e-05
+      },
+      "short": {
+        "before_V": 2.3874911941114303,
+        "event_V": 0.11748212174029339,
+        "peak_shunt_A": 34.16156488703952,
+        "late_V": 4.299564043235715e-19,
+        "J_after_event": 0.0001743384430460967,
+        "J_after_command": 5.090746959041339e-07
+      },
+      "wrong_level": {
+        "before_V": 2.3874911941114303,
+        "event_V": 3.1838499541457845,
+        "peak_shunt_A": 2.274188347959649,
+        "late_V": 1.905385873958293e-11,
+        "J_after_event": 0.002228003280779051,
+        "J_after_command": 6.898501243821284e-05
+      },
+      "both_failed": {
+        "before_V": 2.3874911941114303,
+        "event_V": 2.3874911941114303,
+        "peak_shunt_A": 1.7053729606332446,
+        "late_V": 2.3874911941114303,
+        "J_after_event": 0.013435983477928596,
+        "J_after_command": 0.012214530434480543
+      }
+    }
+  }
+}

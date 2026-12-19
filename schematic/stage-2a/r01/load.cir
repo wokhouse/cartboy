@@ -1,0 +1,35 @@
+2a - inert load only. Averaged transfer surrogate; no switching, foldback or thermal qualification.
+.param CMD=2.4 VP=3.6 RL=1.4 RA=0.016 RF=0.028 TSTOP=5m
+.param AFAIL=0 BFAIL=0 SHORT=0 WRONG=0
+* Force a stop externally. Do not infer detector response from this stimulus.
+Va ctl_a 0 PWL(0 0 1m 0 1.001m 1 {TSTOP} 1 {TSTOP+1u} {AFAIL})
+Vb ctl_b 0 PWL(0 0 1m 0 1.001m 1 {TSTOP} 1 {TSTOP+1u} {BFAIL})
+Vpack bat 0 {VP}
+Ra_wire bat feed 0.040
+.model feedSwitch sw(ron={RA} roff=1e10 vt=0.5)
+Sfeed feed bin ctl_a 0 feedSwitch
+C18 bin 0 4.7u
+* U17 discharge plus separate bleed. Output side isolates after an assumed delay.
+Bbleed bin 0 i=(v(ctl_a)<0.5 ? v(bin)*(1/225+1/47) : 0)
+* Simplified current limited transconductance. Startup and clear times are stimuli.
+Bref target 0 v=(time>4.7m && {WRONG}>0 ? 3.195 : {CMD})*min(1,max(0,(time-1.25m)/1m))
+Breg amps 0 v=(v(ctl_b)>0.5 ? min(4,max(0,min((v(target)-v(reg))*1000,(v(bin)-v(reg))/0.055))) : 0)
+Bdriver 0 reg i=v(amps)
+* Unity current transfer (dropout screen, not a power/efficiency model).
+Binput bin 0 i=v(amps)
+C19 reg 0 10u
+C20 reg 0 10u
+Bdump reg 0 i=(min(v(ctl_a),v(ctl_b))<0.5 ? v(reg)/47 : 0)
+Rquiet reg 0 20k
+Bpair cmd_pair 0 v=min(v(ctl_a),v(ctl_b))
+Rdelay cmd_pair lag 1k
+Cdelay lag 0 22n
+.model isolated sw(ron={RF} roff=1e10 vt=0.5)
+Sload reg s_plus lag 0 isolated
+R49 s_plus socket 0.01
+Rdummy socket 0 {RL}
+Vfault fault 0 PWL(0 0 4.7m 0 4.701m {SHORT})
+.model shortsw sw(ron=0.03 roff=1e10 vt=0.5)
+Sfault socket 0 fault 0 shortsw
+.tran 2u 8m 0 2u
+.end

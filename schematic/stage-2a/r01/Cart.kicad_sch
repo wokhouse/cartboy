@@ -1,0 +1,1129 @@
+(kicad_sch
+	(version 20260101)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "cc74defe-17a5-47d5-82ee-8339b5f6cd32")
+	(paper "A3")
+	(title_block
+		(title "2a   /   Schematic index")
+		(rev "2a.01")
+		(company "gameyboy-cart   /   HOLD")
+	)
+	(lib_symbols)
+	(text
+		"gameyboy-cart     /     2a"
+		(at 22 21 0)
+		(effects
+			(font
+				(size 4.4 4.4)
+				bold
+			)
+			(justify left)
+		)
+		(uuid 421c8b72-3920-4957-961c-fda8f5d16152)
+	)
+	(text
+		"ONE BOARD     /     DISCONNECTED VALIDATION     /     SCHEMATIC STUDY"
+		(at 23 32 0)
+		(effects
+			(font
+				(size 1.75 1.75)
+				bold
+			)
+			(justify left)
+		)
+		(uuid eb9a7571-ece3-4c0b-86e3-c0dc445903c4)
+	)
+	(text
+		"R01    +    REVIEW ONLY"
+		(at 316 21 0)
+		(effects
+			(font
+				(size 2.4 2.4)
+				bold
+			)
+			(justify left)
+		)
+		(uuid 22683fa5-da7c-4aa7-9fa1-5d368dc2db79)
+	)
+	(text
+		"No cell, heater, order or layout."
+		(at 316 30 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+			)
+			(justify left)
+		)
+		(uuid b75fc702-69aa-456e-9896-13c8f8e3648c)
+	)
+	(text
+		"01    /    Select a sheet.   Boxed labels span sheets.   Plain labels connect within a sheet."
+		(at 23 41 0)
+		(effects
+			(font
+				(size 1.46 1.46)
+			)
+			(justify left)
+		)
+		(uuid 83e8ff8c-35ac-46de-a21e-02122153d67d)
+	)
+	(text
+		"POWER      VBUS > front end > housekeeping or charge break > charger.     SYS > logic only.     BAT > feed > regulator > isolator > shunt > inert load."
+		(at 23 244 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				bold
+			)
+			(justify left)
+		)
+		(uuid fb14819f-edd7-4a0c-9181-8f0a3173c3a5)
+	)
+	(text
+		"CONTROL    One MCU owns intent. Two grants clear separately. Dirty journal before grant. No serial service clear."
+		(at 23 254 0)
+		(effects
+			(font
+				(size 1.42 1.42)
+			)
+			(justify left)
+		)
+		(uuid 45c97c54-870d-4813-b25e-4b954ffa3d4e)
+	)
+	(text
+		"LIMITS       Trial thresholds and component values. See README.md for test evidence, open limits and required changes."
+		(at 23 262 0)
+		(effects
+			(font
+				(size 1.42 1.42)
+			)
+			(justify left)
+		)
+		(uuid 7ee91016-1059-4d2f-95c3-5e971bd38367)
+	)
+	(text
+		"HOLD         Unresolved fault, thermal, contact and recovery evidence. No powered tests."
+		(at 23 274 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				bold
+			)
+			(justify left)
+		)
+		(uuid 49d0d1ad-2dee-47a7-9ef0-07f6684d8598)
+	)
+	(sheet
+		(at 23 53)
+		(size 112 24)
+		(stroke
+			(width 0.25)
+			(type default)
+		)
+		(fill
+			(color 227 240 247 0.36)
+		)
+		(uuid 866412ad-bc5c-4b3a-bf9b-9f6064d3a9c3)
+		(property
+			"Sheetname"
+			"02    Protected inlet"
+			(at 25 57.5 0)
+			(effects
+				(font
+					(size 1.85 1.85)
+					bold
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Sheetfile"
+			"01-inlet.kicad_sch"
+			(at 25 73 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+				hide
+			)
+		)
+		(instances
+			(project
+				"Cart"
+				(path
+					"/cc74defe-17a5-47d5-82ee-8339b5f6cd32"
+					(page "2")
+				)
+			)
+		)
+	)
+	(text
+		"Controlled 5 V only. Source permission is separate from port vacancy."
+		(at 25 64 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+			)
+			(justify left)
+		)
+		(uuid 204ecf0f-8f57-4414-b5af-ca5330a69dbd)
+	)
+	(text
+		"VBUS  >  F2  >  USB_F  >  PROT5"
+		(at 25 70 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+			)
+			(justify left)
+		)
+		(uuid 1440a5f9-e0f3-444f-92ce-f8441811245a)
+	)
+	(sheet
+		(at 153 53)
+		(size 112 24)
+		(stroke
+			(width 0.25)
+			(type default)
+		)
+		(fill
+			(color 227 240 247 0.36)
+		)
+		(uuid a7c4348a-bc73-4fe2-b9da-b7604b8f02fa)
+		(property
+			"Sheetname"
+			"03    Rails and USB grant"
+			(at 155 57.5 0)
+			(effects
+				(font
+					(size 1.85 1.85)
+					bold
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Sheetfile"
+			"02-rails.kicad_sch"
+			(at 155 73 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+				hide
+			)
+		)
+		(instances
+			(project
+				"Cart"
+				(path
+					"/cc74defe-17a5-47d5-82ee-8339b5f6cd32"
+					(page "3")
+				)
+			)
+		)
+	)
+	(text
+		"Start the supervisor before enabling charge. Check both connector orientations."
+		(at 155 64 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+			)
+			(justify left)
+		)
+		(uuid d910f4ad-0f71-4b05-a92f-116df5f982a7)
+	)
+	(text
+		"LOG_IN  >  V33    /    CC1 + CC2  >  SOURCE_A and SOURCE_B"
+		(at 155 70 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+			)
+			(justify left)
+		)
+		(uuid 49840b1f-c2c6-4ae6-a7dd-cc47f8cefd24)
+	)
+	(sheet
+		(at 283 53)
+		(size 112 24)
+		(stroke
+			(width 0.25)
+			(type default)
+		)
+		(fill
+			(color 227 240 247 0.36)
+		)
+		(uuid 07d49851-64de-4c99-918b-6d71b8e32f7f)
+		(property
+			"Sheetname"
+			"04    Thermal coverage"
+			(at 285 57.5 0)
+			(effects
+				(font
+					(size 1.85 1.85)
+					bold
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Sheetfile"
+			"03-thermal.kicad_sch"
+			(at 285 73 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+				hide
+			)
+		)
+		(instances
+			(project
+				"Cart"
+				(path
+					"/cc74defe-17a5-47d5-82ee-8339b5f6cd32"
+					(page "4")
+				)
+			)
+		)
+	)
+	(text
+		"Individual site alarms. Pack TS supplements the independent bonded and ambient sensors."
+		(at 285 64 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+			)
+			(justify left)
+		)
+		(uuid f71e5b18-f85e-463a-bbc2-32e41d72f9a8)
+	)
+	(text
+		"PORT_OK + CELL_OK + AMB_OK  /  CHG_TMP  /  LOAD_TMP"
+		(at 285 70 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+			)
+			(justify left)
+		)
+		(uuid ab184973-e744-4fbb-b7a8-e63cb2425996)
+	)
+	(sheet
+		(at 23 88)
+		(size 112 24)
+		(stroke
+			(width 0.25)
+			(type default)
+		)
+		(fill
+			(color 227 240 247 0.36)
+		)
+		(uuid 8c1d84b6-18c8-4cb2-9853-a96a7577ed91)
+		(property
+			"Sheetname"
+			"05    Charge and protected pack"
+			(at 25 92.5 0)
+			(effects
+				(font
+					(size 1.85 1.85)
+					bold
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Sheetfile"
+			"04-charge.kicad_sch"
+			(at 25 108 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+				hide
+			)
+		)
+		(instances
+			(project
+				"Cart"
+				(path
+					"/cc74defe-17a5-47d5-82ee-8339b5f6cd32"
+					(page "5")
+				)
+			)
+		)
+	)
+	(text
+		"Two series decisions. Check net current at the cell with either decision defeated."
+		(at 25 99 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+			)
+			(justify left)
+		)
+		(uuid 9acc7daa-a0e1-4295-be70-a04a7bad9458)
+	)
+	(text
+		"PROT5  >  U5  >  U4  >  BAT  /  SYS"
+		(at 25 105 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+			)
+			(justify left)
+		)
+		(uuid 522f62f1-a395-41ff-a7c0-8210b22eac0f)
+	)
+	(sheet
+		(at 153 88)
+		(size 112 24)
+		(stroke
+			(width 0.25)
+			(type default)
+		)
+		(fill
+			(color 227 240 247 0.36)
+		)
+		(uuid 175efd92-77e4-4115-8716-e69806baa92a)
+		(property
+			"Sheetname"
+			"06    Charge memory and session"
+			(at 155 92.5 0)
+			(effects
+				(font
+					(size 1.85 1.85)
+					bold
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Sheetfile"
+			"05-session.kicad_sch"
+			(at 155 108 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+				hide
+			)
+		)
+		(instances
+			(project
+				"Cart"
+				(path
+					"/cc74defe-17a5-47d5-82ee-8339b5f6cd32"
+					(page "6")
+				)
+			)
+		)
+	)
+	(text
+		"Write and read back the dirty marker before raising SESSION."
+		(at 155 99 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+			)
+			(justify left)
+		)
+		(uuid 6c4e6df9-26aa-45f9-bf63-2811d7c40685)
+	)
+	(text
+		"SESSION  /  CHG_ARM  /  CHG_EN  /  WP"
+		(at 155 105 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+			)
+			(justify left)
+		)
+		(uuid 15df4ea4-4935-4948-8873-0138626613b6)
+	)
+	(sheet
+		(at 283 88)
+		(size 112 24)
+		(stroke
+			(width 0.25)
+			(type default)
+		)
+		(fill
+			(color 227 240 247 0.36)
+		)
+		(uuid d7641d2e-c383-4320-ba09-be466b8c6048)
+		(property
+			"Sheetname"
+			"07    Regulated branch"
+			(at 285 92.5 0)
+			(effects
+				(font
+					(size 1.85 1.85)
+					bold
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Sheetfile"
+			"06-regulator.kicad_sch"
+			(at 285 108 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+				hide
+			)
+		)
+		(instances
+			(project
+				"Cart"
+				(path
+					"/cc74defe-17a5-47d5-82ee-8339b5f6cd32"
+					(page "7")
+				)
+			)
+		)
+	)
+	(text
+		"The feed and converter have separate commands. Two opposed FETs disconnect stored charge."
+		(at 285 99 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+			)
+			(justify left)
+		)
+		(uuid edd0f288-a646-41fb-b320-eb06780e248b)
+	)
+	(text
+		"BAT  >  U17  >  U11  >  REG  >  Q2 + Q3  >  R49  >  SOCKET"
+		(at 285 105 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+			)
+			(justify left)
+		)
+		(uuid dee0e640-227b-41dc-ad56-d99e24b11382)
+	)
+	(sheet
+		(at 23 123)
+		(size 112 24)
+		(stroke
+			(width 0.25)
+			(type default)
+		)
+		(fill
+			(color 227 240 247 0.36)
+		)
+		(uuid 06f7538e-f182-4b9d-b453-096f02ef5163)
+		(property
+			"Sheetname"
+			"08    Measurement and cold contact"
+			(at 25 127.5 0)
+			(effects
+				(font
+					(size 1.85 1.85)
+					bold
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Sheetfile"
+			"07-measure.kicad_sch"
+			(at 25 143 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+				hide
+			)
+		)
+		(instances
+			(project
+				"Cart"
+				(path
+					"/cc74defe-17a5-47d5-82ee-8339b5f6cd32"
+					(page "8")
+				)
+			)
+		)
+	)
+	(text
+		"Measure the divided signals through the isolated paths. Interrogate the load only at rest."
+		(at 25 134 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+			)
+			(justify left)
+		)
+		(uuid c4a85655-cc0e-4e78-bb37-81992ec3d79d)
+	)
+	(text
+		"ADC_B + ADC_O    /    PROBE  >  SOCKET  >  CONTACT"
+		(at 25 140 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+			)
+			(justify left)
+		)
+		(uuid a7aa91e8-c77b-4da0-8c55-74b0eb274aa6)
+	)
+	(sheet
+		(at 153 123)
+		(size 112 24)
+		(stroke
+			(width 0.25)
+			(type default)
+		)
+		(fill
+			(color 227 240 247 0.36)
+		)
+		(uuid bd36fdb7-cd3e-4ef6-90ea-e1ca9e24c664)
+		(property
+			"Sheetname"
+			"09    Accepted intent and actual level"
+			(at 155 127.5 0)
+			(effects
+				(font
+					(size 1.85 1.85)
+					bold
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Sheetfile"
+			"08-intent.kicad_sch"
+			(at 155 143 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+				hide
+			)
+		)
+		(instances
+			(project
+				"Cart"
+				(path
+					"/cc74defe-17a5-47d5-82ee-8339b5f6cd32"
+					(page "9")
+				)
+			)
+		)
+	)
+	(text
+		"Capture only at rest. Compare socket voltage with stored intent, not a power-good flag."
+		(at 155 134 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+			)
+			(justify left)
+		)
+		(uuid a37f4e6d-9fdc-4a85-bcee-669029d50920)
+	)
+	(text
+		"RAW0 + RAW1  >  I0 + I1    /    S0 + S1  >  U12    /    LEVEL_OK"
+		(at 155 140 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+			)
+			(justify left)
+		)
+		(uuid 94ddb262-1d57-4d75-830a-0f88cf103a57)
+	)
+	(sheet
+		(at 283 123)
+		(size 112 24)
+		(stroke
+			(width 0.25)
+			(type default)
+		)
+		(fill
+			(color 227 240 247 0.36)
+		)
+		(uuid 8119a610-57e2-4302-8bd5-86142dfed2d9)
+		(property
+			"Sheetname"
+			"10    Current and time limits"
+			(at 285 127.5 0)
+			(effects
+				(font
+					(size 1.85 1.85)
+					bold
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Sheetfile"
+			"09-watch.kicad_sch"
+			(at 285 143 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+				hide
+			)
+		)
+		(instances
+			(project
+				"Cart"
+				(path
+					"/cc74defe-17a5-47d5-82ee-8339b5f6cd32"
+					(page "10")
+				)
+			)
+		)
+	)
+	(text
+		"Actual switch commands start the clock. Independent analog deadlines precede the slow backstop."
+		(at 285 134 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+			)
+			(justify left)
+		)
+		(uuid 85c5bc8b-0efa-4579-86df-a80ca1bc137c)
+	)
+	(text
+		"DRIVE_A or DRIVE_B  >  WATCH  /  LOAD_TMP  /  ALERT_N"
+		(at 285 140 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+			)
+			(justify left)
+		)
+		(uuid a9a5971a-984b-4124-a884-0512aae313ff)
+	)
+	(sheet
+		(at 23 158)
+		(size 112 24)
+		(stroke
+			(width 0.25)
+			(type default)
+		)
+		(fill
+			(color 227 240 247 0.36)
+		)
+		(uuid a786e575-a03c-4353-848e-2d5995f561c7)
+		(property
+			"Sheetname"
+			"11    Qualification and faults"
+			(at 25 162.5 0)
+			(effects
+				(font
+					(size 1.85 1.85)
+					bold
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Sheetfile"
+			"10-qualify.kicad_sch"
+			(at 25 178 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+				hide
+			)
+		)
+		(instances
+			(project
+				"Cart"
+				(path
+					"/cc74defe-17a5-47d5-82ee-8339b5f6cd32"
+					(page "11")
+				)
+			)
+		)
+	)
+	(text
+		"Combinational stop terms reach the command latches and the service latch."
+		(at 25 169 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+			)
+			(justify left)
+		)
+		(uuid d93cbcd4-997e-4720-a40b-bf947ad4854c)
+	)
+	(text
+		"HEALTH    /    SAFE_NOW    /    PORT_FREE    /    LOAD_IDLE"
+		(at 25 175 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+			)
+			(justify left)
+		)
+		(uuid e137a0e6-0042-4e26-a501-731d6a7fcd78)
+	)
+	(sheet
+		(at 153 158)
+		(size 112 24)
+		(stroke
+			(width 0.25)
+			(type default)
+		)
+		(fill
+			(color 227 240 247 0.36)
+		)
+		(uuid 06aeee8d-d222-4d16-9f1e-bf4ee073bf76)
+		(property
+			"Sheetname"
+			"12    Separate stop paths"
+			(at 155 162.5 0)
+			(effects
+				(font
+					(size 1.85 1.85)
+					bold
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Sheetfile"
+			"11-permission.kicad_sch"
+			(at 155 178 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+				hide
+			)
+		)
+		(instances
+			(project
+				"Cart"
+				(path
+					"/cc74defe-17a5-47d5-82ee-8339b5f6cd32"
+					(page "12")
+				)
+			)
+		)
+	)
+	(text
+		"Arm only at rest. Each path stores its own permission and spends it on release."
+		(at 155 169 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+			)
+			(justify left)
+		)
+		(uuid 792ad3f6-b5fe-4487-b56c-e98c8b199511)
+	)
+	(text
+		"U22  >  DRIVE_A    /    U23  >  DRIVE_B    /    drive pair  >  ISO_ON"
+		(at 155 175 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+			)
+			(justify left)
+		)
+		(uuid 19baf31c-9c20-4de8-a15c-69615da2c3fb)
+	)
+	(sheet
+		(at 283 158)
+		(size 112 24)
+		(stroke
+			(width 0.25)
+			(type default)
+		)
+		(fill
+			(color 227 240 247 0.36)
+		)
+		(uuid 0cf6e703-e78d-4e82-a7c1-f67fa31a3ab3)
+		(property
+			"Sheetname"
+			"13    Policy and access"
+			(at 285 162.5 0)
+			(effects
+				(font
+					(size 1.85 1.85)
+					bold
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Sheetfile"
+			"12-controller.kicad_sch"
+			(at 285 178 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+				hide
+			)
+		)
+		(instances
+			(project
+				"Cart"
+				(path
+					"/cc74defe-17a5-47d5-82ee-8339b5f6cd32"
+					(page "13")
+				)
+			)
+		)
+	)
+	(text
+		"One CH32X035G8R6, QSOP28. UART and recovery terminate at bare contacts."
+		(at 285 169 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+			)
+			(justify left)
+		)
+		(uuid 0ca8d6d4-83ac-4c2a-a4e8-b880b1510216)
+	)
+	(text
+		"U1    /    RESET_N    /    TP01 through TP07    /    raw policy commands"
+		(at 285 175 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+			)
+			(justify left)
+		)
+		(uuid eb414ee9-3996-409c-8f77-0aa032214eca)
+	)
+	(sheet
+		(at 23 193)
+		(size 112 24)
+		(stroke
+			(width 0.25)
+			(type default)
+		)
+		(fill
+			(color 227 240 247 0.36)
+		)
+		(uuid b785dbb6-52b5-432e-b4e0-f1e13edfc7bf)
+		(property
+			"Sheetname"
+			"14    Physical interlocks"
+			(at 25 197.5 0)
+			(effects
+				(font
+					(size 1.85 1.85)
+					bold
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Sheetfile"
+			"13-interlocks.kicad_sch"
+			(at 25 213 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+				hide
+			)
+		)
+		(instances
+			(project
+				"Cart"
+				(path
+					"/cc74defe-17a5-47d5-82ee-8339b5f6cd32"
+					(page "14")
+				)
+			)
+		)
+	)
+	(text
+		"Require independent cover travel before insertion. Keep the pressure path dry."
+		(at 25 204 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+			)
+			(justify left)
+		)
+		(uuid 8cee4600-e2b9-43ed-a548-89bbc8c01d27)
+	)
+	(text
+		"SW2 + SW3  >  both grants     /     U3  >  physical mode and MCU"
+		(at 25 210 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+			)
+			(justify left)
+		)
+		(uuid 5fc7c49e-5ceb-4501-aecc-426e5119570c)
+	)
+	(sheet
+		(at 153 193)
+		(size 112 24)
+		(stroke
+			(width 0.25)
+			(type default)
+		)
+		(fill
+			(color 227 240 247 0.36)
+		)
+		(uuid 2225f3e7-9f1a-48d7-9d92-942493ac9919)
+		(property
+			"Sheetname"
+			"15    Stored mode and vetoes"
+			(at 155 197.5 0)
+			(effects
+				(font
+					(size 1.85 1.85)
+					bold
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Sheetfile"
+			"14-backup.kicad_sch"
+			(at 155 213 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+				hide
+			)
+		)
+		(instances
+			(project
+				"Cart"
+				(path
+					"/cc74defe-17a5-47d5-82ee-8339b5f6cd32"
+					(page "15")
+				)
+			)
+		)
+	)
+	(text
+		"A falling request spends permission. A simultaneous mode change must also interrupt it."
+		(at 155 204 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+			)
+			(justify left)
+		)
+		(uuid f4dfc5f0-37a5-459c-ba53-144c69018498)
+	)
+	(text
+		"NO_PRE_YET + NO_DRAW_YET   /   BACK_B   /   PASS_B"
+		(at 155 210 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+			)
+			(justify left)
+		)
+		(uuid 51c0175d-4728-41c3-ad36-fbce8cb10985)
+	)
+	(sheet
+		(at 283 193)
+		(size 112 24)
+		(stroke
+			(width 0.25)
+			(type default)
+		)
+		(fill
+			(color 227 240 247 0.36)
+		)
+		(uuid 46db8505-cecf-4706-99ef-2dc2382a97a7)
+		(property
+			"Sheetname"
+			"16    Contact and backup timing"
+			(at 285 197.5 0)
+			(effects
+				(font
+					(size 1.85 1.85)
+					bold
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Sheetfile"
+			"15-retain.kicad_sch"
+			(at 285 213 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left)
+				hide
+			)
+		)
+		(instances
+			(project
+				"Cart"
+				(path
+					"/cc74defe-17a5-47d5-82ee-8339b5f6cd32"
+					(page "16")
+				)
+			)
+		)
+	)
+	(text
+		"A change after arm cancels readiness. A second clock observes both actuator pins."
+		(at 285 204 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+			)
+			(justify left)
+		)
+		(uuid a309a380-da79-4206-8ca7-93c978b81971)
+	)
+	(text
+		"TRACK  /  WATCH_ALT  /  FEED_ARM"
+		(at 285 210 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+			)
+			(justify left)
+		)
+		(uuid d3d8f3e7-72de-4ba8-96ef-136071c8dc7c)
+	)
+	(sheet_instances
+		(path
+			"/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
