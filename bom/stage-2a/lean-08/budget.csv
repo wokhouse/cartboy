@@ -1,0 +1,4 @@
+rev,chips,nonpassives,placements,np_each,each,chip_band,np_band,placement_band,np_cost_band,cost_band,levels,controls,draw,charge,logic,stop
+03c,11,15,65,10.09266,11.55628,explain,target,explain,review,explain,13,10,2,14,5,21
+07,22,26,109,12.1286,14.01994,review,review,review,review,review,13,10,2,33,7,44
+lean-08,15,19,65,9.93276,11.40582,explain,explain,explain,review,explain,13,9,2,16,7,18
