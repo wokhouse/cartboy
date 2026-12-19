@@ -1,4 +1,10 @@
-# gameyboy-cart · stage 2a · schematic 07 / last board 03c
+# gameyboy-cart · stage 2a · lean 08 proposal / schematic 07 / last board 03c
+
+**Start with [lean 08](bom/stage-2a/lean-08/DESIGN_SPEC.md) for new design work.** The standalone proposal uses 65 placements, down from 109. Target 50. Above 65, revisit the architecture before adding more. [Parts](bom/stage-2a/lean-08/parts.csv) · [budget](bom/stage-2a/lean-08/budget.csv) · [behavior](bom/stage-2a/lean-08/ux.csv) · [risks](bom/stage-2a/lean-08/risks.csv) · [replay](bom/stage-2a/lean-08/evidence.md).
+
+The model accepts three levels, stops on port activity and requires a new unlock. Separate hot detectors stop the earlier open-output case. The first decision is now cold charging with a failed enable or detector: the host stops the feed, but the delay and actual cell current before it acts are unknown. Resolve that case before capture. Run `bash bom/stage-2a/lean-08/verify.sh`. No change to the schematic or route.
+
+## 07 schematic record · historical for design decisions
 
 **Freeze refused.** One open output at `U12.13` defeats both external charge stops. In the 3.6 V model, a hot demand still leaves 440.99 mA flowing into the cell. This page supersedes the pinned root `README.md`. Keep the battery and heater disconnected. No layout transfer, ordering, assembly or powered tests.
 

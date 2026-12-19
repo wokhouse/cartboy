@@ -76,3 +76,20 @@ class Budget(unittest.TestCase):
                 b.report([{**parts[0], field: value}] + parts[1:])
         changed = parts + [dict(parts[1], ref="L99")]
         self.assertEqual(b.report(changed)[0]["placement_band"], "review")
+
+    def test_full_scope_and_connections(self):
+        import budget as b
+
+        ids = b.index(b.read(b.HERE / "parts.csv"))
+        for name, role, field in [
+            ("risks", "role", "refs"),
+            ("sites", "site", "related"),
+        ]:
+            here = b.read(b.HERE / (name + ".csv"))
+            prior = b.read(b.OLD / ("coverage.csv" if name == "risks" else "sites.csv"))
+            self.assertEqual([x[role] for x in here], [x[role] for x in prior])
+            for row in here:
+                self.assertTrue(row[field] and set(row[field].split()) <= ids.keys())
+        self.assertTrue(
+            (b.HERE / "verify.sh").is_file(), "need an input-checked replay entry point"
+        )

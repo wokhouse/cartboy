@@ -27,3 +27,7 @@ e20e03243242aa4cac38c2f3da2347aec58e6d21877881c81dbfd86fcbfb88f5  schematic/stag
 abc2f200d593a1a04a1913278b671169b74f480f17bc5c4b0f5d307e4c30552d  bom/stage-2a/r02/evidence/catalog.jsonl
 f3eb66787815dbe3f5a802b34aad74e88c3e69be2e6f1afb1808a5e99daa3a45  bom/stage-2a/r03/evidence/added.jsonl
 36bf02da11cbd609011678c5d4bd370308776d60df9c2528317b5221addf1b0e  bom/stage-2a/r05/evidence/added.jsonl
+b9f60696243e2a758044d507148a72c54148c48ec609a653f9b25198e51b5bf2  bom/stage-2a/minimum-04/area.csv
+7d2f6832a7ef487ebfd6a8828b2c094336274d88ab2305ce765ab309d4312ad2  bom/stage-2a/minimum-04/harness.csv
+7537c4c59bd5ffc46118f356980395158692e91d053a7e62c456c14fc7983cb0  bom/stage-2a/requirements-01/README.md
+345b26fc74402d4ae644de2fc72390381f0b071dfed05ae8e15f43f0239cb6d1  layout/stage-2a/route-03/SHA256SUMS
