@@ -1,0 +1,33 @@
+{
+  "USB": {
+    "decision": "HOLD",
+    "silent_V": 2.0734197,
+    "largest_live_stop_V": 0.0
+  },
+  "TEMP": {
+    "decision": "HOLD",
+    "cold_mV": -43.0155898,
+    "hot_mV": -30.1415545
+  },
+  "LEVEL": {
+    "decision": "HOLD",
+    "commanded_W": 3.0707637,
+    "wrong_W": 4.3856326
+  },
+  "FAULT": {
+    "decision": "HOLD",
+    "rest_V": 0.0,
+    "false_edge_V": 2.0734197,
+    "isolated_EN_low_V": 0.0,
+    "missed_branch_V": 2.0734197,
+    "old_restart_V": 2.0734197,
+    "restart_V": 0.0,
+    "fresh_V": 2.0734197,
+    "raw_retry_V": 2.1326605
+  },
+  "CHARGE": {
+    "decision": "HOLD",
+    "ce_normal_A": 0.0001825,
+    "ce_grounded_A": -0.4409918
+  }
+}

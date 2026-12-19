@@ -1,0 +1,85 @@
+{
+  "01_feedback": {
+    "states": 74,
+    "transitions": 372,
+    "overlap": 160,
+    "starts": 2,
+    "fresh": 1,
+    "expired": 2,
+    "retry": 3,
+    "violations": [
+      {
+        "path": [
+          "gate",
+          "enable",
+          "enable"
+        ],
+        "pair": "01",
+        "wanted": "00",
+        "extra_starts": 0
+      },
+      {
+        "path": [
+          "gate",
+          "enable",
+          "gate",
+          "enable",
+          "gate",
+          "enable",
+          "enable"
+        ],
+        "pair": "01",
+        "wanted": "00",
+        "extra_starts": 0
+      }
+    ]
+  },
+  "02": {
+    "states": 73,
+    "transitions": 367,
+    "overlap": 160,
+    "starts": 2,
+    "fresh": 1,
+    "expired": 2,
+    "retry": 2,
+    "violations": []
+  },
+  "02_feedback": {
+    "states": 73,
+    "transitions": 367,
+    "overlap": 160,
+    "starts": 2,
+    "fresh": 1,
+    "expired": 2,
+    "retry": 2,
+    "violations": []
+  },
+  "02_no_drain": {
+    "states": 75,
+    "transitions": 377,
+    "overlap": 160,
+    "starts": 2,
+    "fresh": 1,
+    "expired": 2,
+    "retry": 3,
+    "violations": []
+  },
+  "controls": {
+    "logic_only": "10",
+    "comparator_only": "10",
+    "both_blind": "11",
+    "pickup_sees_drop": "10",
+    "lost_nor_memory": "10",
+    "timer_reset": "11",
+    "clamp_open_port": "11",
+    "accept_glitch_after_drop": "10",
+    "accept_glitch_active": "11"
+  },
+  "corners": {
+    "cases": 128,
+    "min_loss_margin_mV": 621.113,
+    "min_quiet_margin_mV": 284.8451,
+    "minimum_full_en_V": 2.384751,
+    "open_drive_en_V": 0.086177
+  }
+}

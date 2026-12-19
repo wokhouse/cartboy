@@ -110,14 +110,15 @@ class Board:
     ):
         """Return U1.1 then U7.3. Expire represents an elapsed timeout.
 
-        force_low drives one output low for this entire settled event. Repeat
+        force_low holds a pin net low for this entire settled event. Repeat
         it on every step for a stuck output. Neither fault sets the commands.
         """
         p = self.p
         if port not in ("", "cc1", "cc2", "usb"):
             raise ValueError(port)
         if force_low is not None and (
-            force_low not in ("U10.13", "U11.10") or force_low not in p
+            force_low not in ("U10.13", "U11.10", "U11.13", "U8.8", "U8.13")
+            or force_low not in p
         ):
             raise ValueError(f"unsupported output: {force_low}")
         if expire:
@@ -133,9 +134,9 @@ class Board:
         if "Q2.1" in p:
             # The fourth comparator senses the midpoint, NOT a release.
             # Each time a latch moves, evaluate the two drains again below.
-            if force_low == "U10.13":
-                low.add(p["U10.13"])
-        elif not v[p["U10.11"]] or force_low == "U10.13":
+            if force_low in ("U10.13", "U8.13"):
+                low.add(p[force_low])
+        elif not v[p["U10.11"]] or force_low in ("U10.13", "U8.13"):
             low.add(p["U10.13"])
 
         def at(pin):
@@ -146,6 +147,8 @@ class Board:
                 self.q, ("U8.5", "U8.9"), ("U8.6", "U8.8"), strict=True
             ):
                 v[p[hi]], v[p[lo]] = bit, not bit
+            if force_low == "U8.8":
+                v[p[force_low]] = False
             sinks = low.copy()
             if "Q2.1" in p:
                 # Isolated TC164 sections 1:8, 2:7, 3:6, 4:5. Ratio in
@@ -165,8 +168,8 @@ class Board:
             next_logic = (
                 {p[y]: not (at(a) or at(b)) for y, a, b in NOR} if self.logic else {}
             )
-            if force_low == "U11.10":
-                # Drive every receiver of blocked, including the feedback input.
+            if force_low in ("U11.10", "U11.13"):
+                # Drive every receiver, including feedback where present.
                 next_logic[p[force_low]] = False
             clocks = (at("U8.3"), at("U8.11"))
             result = []
