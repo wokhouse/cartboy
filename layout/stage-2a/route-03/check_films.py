@@ -92,7 +92,7 @@ def index(folder):
         == len(doc.findall(".//SlotCavity")) + len(doc.findall(".//Hole"))
     )
     assert collections.Counter(h[2] for h in holes) == {
-        "VIA": 156,
+        "VIA": 166,
         "PLATED": 4,
         "NONPLATED": 3,
     }
@@ -100,7 +100,7 @@ def index(folder):
         "J2.PAD0",
         "J2.PAD1",
     }
-    assert sum(map(len, lines.values())) == 783
+    assert sum(map(len, lines.values())) == 813
     return terminals, holes, lines
 
 

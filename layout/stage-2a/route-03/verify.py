@@ -89,7 +89,7 @@ def native(board, source):
             )
         else:
             assert t.GetLayer() in (p.F_Cu, p.B_Cu)
-    assert kinds == {"PCB_VIA": 156, "PCB_TRACK": 783}
+    assert kinds == {"PCB_VIA": 166, "PCB_TRACK": 813}
     new, old = indexed(board), indexed(source)
     assert set(old) <= set(new)
     assert len(new) == len(board.GetFootprints()) == 74 and len(old) == 53
@@ -133,7 +133,7 @@ def native(board, source):
         assert f.GetAttributes() == g.GetAttributes() and land_signature(
             f
         ) == land_signature(g), k
-        if k not in {"P1", "P2"}:
+        if k not in {"P1", "P2", "C9"}:
             assert (
                 point(f.GetPosition()) == point(g.GetPosition())
                 and f.GetOrientationDegrees() == g.GetOrientationDegrees()
@@ -174,8 +174,13 @@ def native(board, source):
                 -dx if i < total // 2 else dx,
                 (min(i, total - 1 - i) - (total // 2 - 1) / 2) * 500000,
             )
+    assert (
+        point(new["C9"].GetPosition()) == (159950000, 97835000)
+        and new["C9"].GetOrientationDegrees() == 90
+    )
+    assert point(j.GetPosition()) == (135250000, 89150000)
     print(
-        "65 parts + 9 contacts; 46 x 40 mm; 783 segments, 156 vias, 2 ground planes; no paste or placement output"
+        "65 parts + 9 contacts; 46 x 40 mm; 813 segments, 166 vias, 2 ground planes; no paste or placement output"
     )
 
 
@@ -346,6 +351,11 @@ def main():
         assert (root / "original/measurements.json").read_bytes() == (
             HERE / "measurements.json"
         ).read_bytes()
+        subprocess.run(
+            [*uv, str(HERE / "via_faults.py"), str(root / "original")],
+            cwd=root,
+            check=True,
+        )
         subprocess.run(
             [*uv, str(HERE / "controls.py"), str(root / "original"), str(MODEL)],
             cwd=root,
