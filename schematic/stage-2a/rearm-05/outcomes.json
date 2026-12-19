@@ -1,0 +1,42 @@
+{
+  "USB": {
+    "decision": "HOLD",
+    "silent_V": 2.882338,
+    "max_clamp_open_veto_V": 2.3e-05,
+    "max_spent_low_veto_V": 0.0
+  },
+  "CHARGE": {
+    "decision": "HOLD",
+    "ce_failed_before_grant_A": 0.0005475,
+    "ce_failed_after_grant_A": -0.4409918,
+    "fresh_clock_after_trip_A": -0.4409918
+  },
+  "TEMP": {
+    "decision": "HOLD",
+    "cold_preflight_mV": -39.240390420972105,
+    "hot_both_mV": -111.37009977751316
+  },
+  "FAULT": {
+    "decision": "HOLD",
+    "false_pressure_V": 2.0734195,
+    "bank_before_switch_uJ": 45.4824,
+    "timer_starts_during_false_rest": 2,
+    "post_expiry_V": 2.0734194,
+    "first_late_V": 2.0734195,
+    "clear_recovery_V": 1.2e-05,
+    "long_loss_restored_V": 2.3e-05,
+    "short_loss_restored_V": 2.0734195,
+    "contact_return_V": 2.0734195,
+    "spent_low_release_starts": 1,
+    "spent_low_release_V": 0.0,
+    "frozen_3ms_return_V": 8e-06,
+    "frozen_7ms_return_V": 3.6e-06,
+    "idle_recovery_V": 2.3e-05,
+    "false_idle_start_V": 2.3e-05
+  },
+  "LEVEL": {
+    "decision": "HOLD",
+    "requested_W": 3.0707632,
+    "wrong_W": 4.3856317
+  }
+}
