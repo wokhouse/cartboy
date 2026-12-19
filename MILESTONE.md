@@ -1,10 +1,18 @@
-# gameyboy-cart · stage 2a · lean 08 proposal / schematic 07 / last board 03c
+# gameyboy-cart · stage 2a · lean 08E routed checkpoint
 
-**Start with [lean 08](bom/stage-2a/lean-08/DESIGN_SPEC.md) for new design work.** The standalone proposal uses 65 placements, down from 109. Target 50. Above 65, revisit the architecture before adding more. [Parts](bom/stage-2a/lean-08/parts.csv) · [budget](bom/stage-2a/lean-08/budget.csv) · [behavior](bom/stage-2a/lean-08/ux.csv) · [risks](bom/stage-2a/lean-08/risks.csv) · [replay](bom/stage-2a/lean-08/evidence.md).
+Start with [08E](layout/stage-2a/lean-08/README.md) for layout work. Open the [project](layout/stage-2a/lean-08/Minimum.kicad_pro) with its local rules and libraries. [Component side](layout/stage-2a/lean-08/face.png) · [floor plan](layout/stage-2a/lean-08/floorplan.png) · [copper](layout/stage-2a/lean-08/layers.png) · [schematic](layout/stage-2a/lean-08/Minimum.pdf) · [sites](layout/stage-2a/lean-08/locator.csv).
+
+The 50 × 44 mm board has 65 top placements and two inner ground planes. It targets Economic assembly. The circuit uses `TPS22917DBVR` at `U14`, not the original ball package. The [lean 08 model](bom/stage-2a/lean-08/DESIGN_SPEC.md) remains a separate control. Do not transfer its switch or safety results to this route.
+
+Run `bash layout/stage-2a/lean-08/verify.sh`. No build or power approval. The next electrical decision is independent cold shutdown after charging starts. Keep the battery and heater disconnected. This page supersedes the pinned root README.
+
+## lean 08 model · pre-layout reference
+
+[Lean 08](bom/stage-2a/lean-08/DESIGN_SPEC.md) is the pre-layout proposal. The standalone proposal uses 65 placements, down from 109. Target 50. Above 65, revisit the architecture before adding more. [Parts](bom/stage-2a/lean-08/parts.csv) · [budget](bom/stage-2a/lean-08/budget.csv) · [behavior](bom/stage-2a/lean-08/ux.csv) · [risks](bom/stage-2a/lean-08/risks.csv) · [replay](bom/stage-2a/lean-08/evidence.md).
 
 The [standalone model](bom/stage-2a/lean-08/ux.csv) accepts three levels, stops on port activity and requires a new unlock. It refuses an unavailable high setting without changing the accepted level. The controller cancels socket permission before it withdraws the regulator request. This prevents the [restart after a lost feedback pulse](bom/stage-2a/lean-08/evidence.md#review-findings) without another component.
 
-**Next decision before capture:** can the existing feed switch also stop cold charging without controller action? Both hot stops work in the nominal model. At 5 °C, the controller refuses to start charging. Once charging starts at room temperature, either a grounded enable or an open cold detector can defeat the cold stop. Test a separate cold decision against the same startup and recovery cases before adding a part. Run `bash bom/stage-2a/lean-08/verify.sh`. No change to the schematic or route.
+**Unresolved in the model:** can the existing feed switch also stop cold charging without controller action? Both hot stops work in the nominal model. At 5 °C, the controller refuses to start charging. Once charging starts at room temperature, either a grounded enable or an open cold detector can defeat the cold stop. Test a separate cold decision against the same startup and recovery cases before adding a part. Run `bash bom/stage-2a/lean-08/verify.sh`. This command tests only the original proposal.
 
 ## 07 schematic record · historical for design decisions
 
@@ -64,7 +72,7 @@ The eight wrappers exercise 101, 88, 69, 56, 44, 24, 21 and 110 tests respective
 
 The commands and figures below refer to **03c**, not 07.
 
-## last routed board · 03c
+## earlier routed board · 03c
 
 [open the KiCad project](layout/stage-2a/route-03/Minimum.kicad_pro) · [schematic PDF](layout/stage-2a/route-03/Minimum.pdf) · [part index](layout/stage-2a/route-03/parts.png) · [electrical design](bom/stage-2a/minimum-04/DESIGN_SPEC.md) · [review and decision](study/stage-2a/validation/review.md)
 

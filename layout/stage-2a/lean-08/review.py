@@ -124,6 +124,20 @@ def geometry(mech, pins):
     return bodies, yards, envelope, lands
 
 
+def locator(mech):
+    for ref, item in mech.items():
+        part = parts.get(ref, {})
+        yield [
+            ref,
+            part.get("block", "bare"),
+            part.get("mpn", ""),
+            part.get("code", ""),
+            item["footprint"],
+            *(str(v) for v in item["at"]),
+            part.get("purpose", bare.get(ref)),
+        ]
+
+
 def inspect(root):
     mech = json.loads((root / "geometry.json").read_text())
     sch = check(root / "nets.xml")
@@ -135,6 +149,8 @@ def inspect(root):
     shorts, opens, by = group(cu, holes, pins)
     assert not shorts and not opens and by, (shorts, opens)
     assert all(len(sh.get_parts(by[l]["/0"])) == 1 for l in ("In1", "In2"))
+    with Path(__file__).with_name("locator.csv").open(newline="") as f:
+        assert list(csv.reader(f, strict=True))[1:] == list(locator(mech))
     bodies, yards, envelope, lands = geometry(mech, pins)
     paste_areas = paste(root, mech)
     assert paste_areas.distance(drills) > 0
