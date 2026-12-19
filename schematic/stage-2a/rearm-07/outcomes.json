@@ -1,0 +1,60 @@
+{
+  "USB": {
+    "decision": "HOLD",
+    "silent_V": 2.8235148,
+    "max_clamp_open_veto_V": 2.3e-05,
+    "max_spent_low_veto_V": 0.0
+  },
+  "CHARGE": {
+    "decision": "HOLD",
+    "hot_sink_open_A": -0.4409918,
+    "request_cycle_A": -0.4409918,
+    "feed_high_reenable_A": -0.4409918,
+    "missed_spend_with_ce_short_A": -0.4409918,
+    "weld_hot_A": 0.0001825,
+    "weld_withdraw_A": 0.0001825,
+    "ce_failed_before_grant_A": 0.0005475,
+    "ce_failed_after_grant_A": -0.4409918,
+    "fresh_clock_after_trip_A": 0.0005475
+  },
+  "TEMP": {
+    "decision": "HOLD",
+    "one_clamp_open_A": 0.0001875,
+    "both_clamps_open_A": -0.4409918,
+    "hot_preflight_mV": 47.0150498850386,
+    "cold_clamped_mV": 61.26757181878845,
+    "hot_clamped_mV": 28.97523692939419,
+    "cold_preflight_mV": 25.370049279113292,
+    "hot_both_mV": -135.72387701062144
+  },
+  "FAULT": {
+    "decision": "HOLD",
+    "primary_stuck_at_pressure_limit_V": 1e-07,
+    "restored_during_blank_V": 2.0311043,
+    "missed_contact_V": 2.0311048,
+    "returned_inside_launch_V": 2.0311041,
+    "overload_before_stop_A": 3.1830743,
+    "false_pressure_V": 2.0311048,
+    "starts_before_false_rest": 1,
+    "extra_starts_on_false_rest": 0,
+    "bank_before_switch_uJ": 45.4824,
+    "timer_starts_during_false_rest": 1,
+    "post_expiry_V": 1.2e-05,
+    "first_late_V": 1.88e-05,
+    "clear_recovery_V": 1.2e-05,
+    "long_loss_restored_V": 2.3e-05,
+    "short_loss_restored_V": 2.3e-05,
+    "contact_return_V": 2.3e-05,
+    "spent_low_release_starts": 1,
+    "spent_low_release_V": 0.0,
+    "frozen_3ms_return_V": 8e-06,
+    "frozen_7ms_return_V": 3.6e-06,
+    "idle_recovery_V": 2.3e-05,
+    "false_idle_start_V": 2.3e-05
+  },
+  "LEVEL": {
+    "decision": "HOLD",
+    "requested_W": 2.9467048,
+    "wrong_W": 4.2084531
+  }
+}
