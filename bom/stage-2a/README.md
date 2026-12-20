@@ -1,5 +1,7 @@
 # board 2a · prototype review
 
+**[10 · 58-part electrical review](lean-10/DESIGN_SPEC.md)** · [editable schematic](../../schematic/stage-2a/lean-10/Minimum.kicad_sch) · [PDF](../../schematic/stage-2a/lean-10/Minimum.pdf) · [changes](lean-10/delta.csv) · [counts and costs](lean-10/budget.csv). `C8` is absent in this trial. The two cable signals stay separate inside `RN11`. `C2` takes the place of two output capacitors. This is not a layout. Keep 08E as the routed reference. No build or power approval.
+
 [09 · MCU-first comparison](lean-09/DESIGN_SPEC.md) · [61-site candidate](lean-09/parts.csv) · [firmware policy, no drivers](lean-09/policy.c) · [restart comparison](lean-09/gaps.csv) · [costs](lean-09/budget.csv). Electrical study only. No new PCB or release. Do not load this policy on the 08E hardware.
 
 [08E · routed checkpoint](../../layout/stage-2a/lean-08/README.md) · [floor plan](../../layout/stage-2a/lean-08/floorplan.png) · [schematic](../../layout/stage-2a/lean-08/Minimum.pdf) · [site index](../../layout/stage-2a/lean-08/locator.csv). For layout work use the 65-site Economic variant with `TPS22917DBVR` at `U14`. Review only. No build or power approval.

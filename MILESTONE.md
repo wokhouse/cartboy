@@ -1,4 +1,6 @@
-# gameyboy-cart · stage 2a · lean 08E routed checkpoint
+# gameyboy-cart · stage 2a · lean 10 schematic / 08E routed checkpoint
+
+**[10 · electrical review](bom/stage-2a/lean-10/DESIGN_SPEC.md)** is the current schematic. [KiCad](schematic/stage-2a/lean-10/Minimum.kicad_pro) · [PDF](schematic/stage-2a/lean-10/Minimum.pdf) · [58 parts](bom/stage-2a/lean-10/parts.csv) · [changes](bom/stage-2a/lean-10/delta.csv). It implements the 09 selector, omits `C8` and combines the cable resistors and output capacitors. Keep the reset pull-up and probe, restart interlock, timeout and both power switches. Verify with `bash bom/stage-2a/lean-10/verify.sh`. Hold before routing: resolve unpowered cable inputs, reset immunity, regulator stability, fault energy and independent cold shutdown. No build or power approval.
 
 **[09 · MCU-first comparison](bom/stage-2a/lean-09/DESIGN_SPEC.md)** is a separate electrical study. Review the 61-site `select` option, not the 60-site lost-request regression or the 59-site tracking-supply alternative. The [C policy](bom/stage-2a/lean-09/policy.c) ran on host only. It is not for the 08E pins. Verify with `bash bom/stage-2a/lean-09/verify.sh`. Resolve feedback stability, nuisance refusals and independent cold shutdown before a new route.
 

@@ -1,0 +1,194 @@
+{
+  "passives": {
+    "adverse_uF": 9.2565,
+    "cc_valid_orientations": 2,
+    "default_false_grants": 0,
+    "default_range": [
+      0.292859,
+      0.576405,
+      336,
+      746,
+      250
+    ],
+    "effective_scenario_uF": 15.147,
+    "high_grants": 252,
+    "high_range": [
+      1.45398,
+      1.940371,
+      1762,
+      2456,
+      264
+    ],
+    "illustrative_retention_uF": 15.963,
+    "matrix_upper_stored_uJ": 119.1793,
+    "max_stored_uJ": 109.2477,
+    "medium_grants": 248,
+    "medium_range": [
+      0.798864,
+      1.095766,
+      958,
+      1397,
+      258
+    ],
+    "open_parallel_default_grants": 2,
+    "previous_max_stored_uJ": 99.3161,
+    "rail_high_V": 3.004785,
+    "reset_previous_external_tau_us": 1000,
+    "reset_probe_retained": true,
+    "ti_matrix_uF": [
+      14.3,
+      26.4
+    ],
+    "typical_bias_drop_percent": 5.15,
+    "unpowered_abs_max_V": 0.3,
+    "unpowered_ideal_cc_V": 1.683
+  },
+  "policy": {
+    "after_sample_charge_mA": -0.5455,
+    "cold_fault_charge_mA": 440.9938,
+    "corners": [
+      {
+        "classified": 192,
+        "correct": 161,
+        "eq5_nF": 4.7059,
+        "false_match": 0,
+        "mask": 0,
+        "max_V": 2.118057,
+        "min_V": 2.004653,
+        "nuisance": 31,
+        "rail_high": 2.2164762,
+        "rail_low": 2.1130582,
+        "typ_V": 2.061615,
+        "wrong_trials": 384
+      },
+      {
+        "classified": 192,
+        "correct": 180,
+        "eq5_nF": 5.9047,
+        "false_match": 0,
+        "mask": 1,
+        "max_V": 2.49471,
+        "min_V": 2.384287,
+        "nuisance": 12,
+        "rail_high": 2.6106306,
+        "rail_low": 2.5132224,
+        "typ_V": 2.441232,
+        "wrong_trials": 384
+      },
+      {
+        "classified": 192,
+        "correct": 180,
+        "eq5_nF": 5.9047,
+        "false_match": 0,
+        "mask": 2,
+        "max_V": 2.49471,
+        "min_V": 2.384287,
+        "nuisance": 12,
+        "rail_high": 2.6106306,
+        "rail_low": 2.5132224,
+        "typ_V": 2.441232,
+        "wrong_trials": 384
+      },
+      {
+        "classified": 192,
+        "correct": 180,
+        "eq5_nF": 7.1035,
+        "false_match": 0,
+        "mask": 3,
+        "max_V": 2.871362,
+        "min_V": 2.763922,
+        "nuisance": 12,
+        "rail_high": 3.004785,
+        "rail_low": 2.9133865,
+        "typ_V": 2.820848,
+        "wrong_trials": 384
+      }
+    ],
+    "counterexample": [
+      "11",
+      "11",
+      "11"
+    ],
+    "false_matches": 0,
+    "faults_held_off": 6,
+    "fresh_after_unlock": "11",
+    "held_after_boot": "00",
+    "nuisance": 67,
+    "reset_after_draw": "00",
+    "reset_orders": [
+      [
+        1,
+        "00",
+        "00",
+        "00",
+        "11"
+      ],
+      [
+        2,
+        "10",
+        "00",
+        "00",
+        "11"
+      ],
+      [
+        0,
+        "00",
+        "00",
+        "00",
+        "11"
+      ]
+    ],
+    "restart_after_gap": [
+      "10",
+      "10",
+      "10"
+    ],
+    "signed_into_cell_mA": {
+      "CE-ground": {
+        "active": 440.9938,
+        "cold": 440.9938,
+        "restore": -0.5455,
+        "sample": -0.5455
+      },
+      "U12.14": {
+        "active": 440.9938,
+        "cold": 440.9938,
+        "restore": -0.1855,
+        "sample": -0.1855
+      },
+      "none": {
+        "active": 440.9938,
+        "cold": -0.1805,
+        "restore": -0.1855,
+        "sample": -0.1855
+      }
+    },
+    "trip_recovered": {
+      "bus": [
+        "10",
+        "10"
+      ],
+      "cc1": [
+        "10",
+        "10"
+      ],
+      "cc2": [
+        "10",
+        "10"
+      ],
+      "overcurrent": [
+        "10",
+        "10"
+      ],
+      "release": [
+        "10",
+        "10"
+      ],
+      "timeout": [
+        "10",
+        "10"
+      ]
+    }
+  },
+  "scope": "electrical review; no board test or release"
+}

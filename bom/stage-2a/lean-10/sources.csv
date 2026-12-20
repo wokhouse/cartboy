@@ -1,0 +1,8 @@
+id,subject,pages_pdf,url,sha256
+1,WCH CH32X035 V2.3 • RST; absolute pin limits; pin 8,13 23 26 28,https://file.wch.cn/download/file?id=443,a3f2a0f66cfc75368ed5d71b44cfba0d18170efe1a3295bc90a8b647a4913aba
+2,WCH CH32X035 application manual V2.0 • USER table 20-4,228 233,https://file.wch.cn/download/file?id=445,16613cebdfcff40c108ecfe54a27975c1f0f8a84bd4b0d8f2770ac85e0ff5fce
+3,TI TPS62827A SLVSEF9I • table 8-3 and §8.2.2.5,12 13 14,https://www.ti.com/lit/ds/symlink/tps62827a.pdf,8a309f2a40486a380242d3f178eb4bda3ef4dca3deca647fa82f763d14866f63
+4,"Yageo YC/TC V9 • YC164 order, Fig. 11, dimensions, ratings",2 6 7 8,https://datasheet.octopart.com/TC164-FR-0710KL-Yageo-datasheet-182189746.pdf,7c4f223f6abae82a53ff40afd593f3fc89729fc828a05722c5eb664d919487fd
+5,"Samsung CL32B226KAJNNNE reference • ratings, bias, heating use limitation",1 14 31 36,https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL32B226KAJNNNE_Spec.pdf,c7f3dd67557d6601083fbed418ee7de6e34ed537f8bb75be13af761a41fc5311
+6,Samsung CL32B226KAJNNNE typical curve 3 • 120 Hz at 0.5 Vrms,1,https://cdn-pdf.rptronics.com/cl32b226kajnnne.pdf,08aa0b742d4b4299a4377d53a4e88cf9d9312f336c74dde36bbbf7a78b77fb5e
+7,"USB Type-C R2.4 • dead battery, tables 4-27/28 and offsets",235 243 244 250 252,https://community.infineon.com/gfawx74859/attachments/gfawx74859/twezpd/2085/1/USB%20Type-C%20Spec%20R2.4%20-%20October%202024.pdf,f5407e6120db1e28137e7fee60f3125f4284e2252b1240d271ce6e40c0ba3121

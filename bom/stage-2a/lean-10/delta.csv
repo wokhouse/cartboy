@@ -1,0 +1,67 @@
+Reference,Qty,Part,Face,Fit,Function,Disposition,Condition,08E,09,10,pins10
+C1,1,CL21A106KAYNNNE,front proposed,trial,input reservoir,keep,unchanged electrical role; qualification open,C15850,C15850,C15850,pack 0
+C10,1,CL21A475KAQNNNE,front proposed,trial,local bypass after U14,keep,unchanged electrical role; qualification open,C1779,C1779,C1779,vinchg 0
+C11,1,CL21A106KAYNNNE,front proposed,trial,U5 system reservoir,keep,unchanged electrical role; qualification open,C15850,C15850,C15850,sys 0
+C12,1,CL21A475KAQNNNE,front proposed,trial,local BAT bypass,keep,unchanged electrical role; qualification open,C1779,C1779,C1779,pack 0
+C13,1,CL21A106KAYNNNE,front proposed,trial,U13 output and U6 input storage,keep,unchanged electrical role; qualification open,C15850,C15850,C15850,aux 0
+C14,1,CL05B104KO5NNNC,front proposed,trial,U6 analog supply bypass,keep,unchanged electrical role; qualification open,C1525,C1525,C1525,aux 0
+C15,1,CL21A106KAYNNNE,front proposed,trial,local logic output filter,keep,unchanged electrical role; qualification open,C15850,C15850,C15850,v33 0
+C16,1,CL05B104KO5NNNC,front proposed,trial,U7 bias bypass,keep,unchanged electrical role; qualification open,C1525,C1525,C1525,pack 0
+C17,1,CL05B104KO5NNNC,front proposed,trial,U8 bypass,keep,unchanged electrical role; qualification open,C1525,C1525,C1525,v33 0
+C19,1,CL05B104KO5NNNC,front proposed,trial,U10 bypass,keep,unchanged electrical role; qualification open,C1525,C1525,C1525,v33 0
+C2,1,CL32B226KAJNNNE,front proposed,trial,"single output bank before U7; bias, stability and fault energy hold",change,"22 µF 1210; check bias, transient and application suitability",C15850,C15850,C309062,out 0
+C22,1,CL05B104KO5NNNC,front proposed,trial,U11 bypass,keep,unchanged electrical role; qualification open,C1525,C1525,C1525,v33 0
+C24,1,CL05B104KO5NNNC,front proposed,trial,U12 bypass,keep,unchanged electrical role; qualification open,C1525,C1525,C1525,v33 0
+C25,1,CL21A475KAQNNNE,front proposed,trial,inlet bypass before U13 and U14,keep,unchanged electrical role; qualification open,C1779,C1779,C1779,usb 0
+C3,0,CL21A106KAYNNNE,front proposed,absent,output filter 2 of 2,remove,"absorbed into C2, not a straight deletion",C15850,C15850,-,-
+C32,1,CL21A106KAYNNNE,front proposed,trial,pressure deadline storage; qualify bias and reset,keep,unchanged electrical role; qualification open,C15850,C15850,C15850,age 0
+C4,1,GRM1885C1H472JA01D,front proposed,trial,feed-forward across complete upper leg,keep,unchanged electrical role; qualification open,C85980,C85980,C85980,out fb
+C5,0,CL05B104KO5NNNC,front proposed,absent,U2 local bypass,remove,no U2 to bypass,C1525,-,-,-
+C6,1,CL05B104KO5NNNC,front proposed,trial,U3 local bypass,keep,unchanged electrical role; qualification open,C1525,C1525,C1525,v33 0
+C7,1,CL21A475KAQNNNE,front proposed,trial,U3 local reservoir,keep,unchanged electrical role; qualification open,C1779,C1779,C1779,v33 0
+C8,0,CL05B104KO5NNNC,front proposed,absent,reset filter,remove,reset-filter deviation; keep RN2 and TP05,C1525,C1525,-,-
+C9,1,CL05B104KO5NNNC,front proposed,trial,U4 local bypass,keep,unchanged electrical role; qualification open,C1525,C1525,C1525,v33 0
+D1,1,19-337/R6GHBHC-A01/2T,front proposed,trial,momentary level indication,keep,unchanged electrical role; qualification open,C264519,C264519,C264519,0 0 0 blue_a red_a green_a
+J1,1,TYPE-C-31-M-12,front proposed,trial,power-only inlet; 12 tails plus 4 shield lands,keep,unchanged electrical role; qualification open,C165948,C165948,C165948,0 usb nc_s2 cc1 nc_dm1 nc_dp1 nc_dm2 nc_dp2 nc_s1 cc2 usb 0 0 0 0 0
+J2,1,BM03B-AUHKS-GA-TB(LF)(SN),front proposed,trial,positive / NTC / negative; drawing from board side,keep,unchanged electrical role; qualification open,C594377,C594377,C594377,pack ts 0
+L1,1,TFM201610ALC-R47MTAA,front proposed,trial,output inductor; Rdcr belongs to L1,keep,unchanged electrical role; qualification open,C2045043,C2045043,C2045043,sw out
+L2,1,FXL0630-1R5-M,front proposed,trial,logic converter inductor,keep,unchanged electrical role; qualification open,C167217,C167217,C167217,lx1 lx2
+Q1,1,AO3400A,front proposed,trial,CE sink; temperature window can override charge request,keep,unchanged electrical role; qualification open,C20917,C20917,C20917,ce_gate 0 ce_n
+Q2,1,AO3400A,front proposed,trial,reset timer storage through limited path while A is cleared,keep,unchanged electrical role; qualification open,C20917,C20917,C20917,deny 0 bleed
+R1,1,RT0603BRD076K65L,front proposed,trial,"fixed upper leg, parallel C4",change,fixed upper feedback arm in 09,C861534,C861536,C861536,out fb
+R10,0,0603WAF5101T5E,front proposed,absent,second orientation sink termination,remove,RN11.4:5,C23186,C23186,-,-
+R11,1,0603WAF1003T5E,front proposed,trial,4.10 V and 1050 mA nominal input class,keep,unchanged electrical role; qualification open,C25803,C25803,C25803,ilim 0
+R12,1,0603WAF6800T5E,front proposed,trial,nominal current programming,keep,unchanged electrical role; qualification open,C23228,C23228,C23228,iset 0
+R13,1,0603WAF1303T5E,front proposed,trial,feed cutoff upper resistor; separate from CE ladder,keep,unchanged electrical role; qualification open,C22795,C22795,C22795,v33 hot_b
+R14,1,RT0603BRD072K55L,front proposed,trial,"CC, bus threshold and overcurrent reference bottom",keep,unchanged electrical role; qualification open,C326728,C326728,C326728,trip 0
+R2,0,RT0603BRD071K78L,front proposed,absent,first step; bypass with A,remove,step now in RN1,C861207,-,-,-
+R3,0,RT0603BRD071K78L,front proposed,absent,second step; bypass with B,remove,step now in RN1,C861207,-,-,-
+R32,1,LR2512-22R030F4,front proposed,trial,socket return current; Kelvin routing required; never bypass,keep,unchanged electrical role; qualification open,C304388,C304388,C304388,rsock 0
+R38,1,0603WAF4703T5E,front proposed,trial,elapsed time from first pressure; not clocked by firmware,keep,unchanged electrical role; qualification open,C23178,C23178,C23178,armed age
+R4,1,RT0603BRD072K55L,front proposed,trial,fixed lower leg,keep,unchanged electrical role; qualification open,C326728,C326728,C326728,fb 0
+R9,0,0603WAF5101T5E,front proposed,absent,first orientation sink termination,remove,RN11.1:8,C23186,C23186,-,-
+RN1,1,TC164-FR-0710KL,front proposed,trial,off pulls on both actuators; two selectable FB legs to PB8/PB7,change,retains both off pulls; two arms select feedback,C874126,C874126,C874126,want window a b fb fb 0 0
+RN10,1,TC164-FR-0710KL,front proposed,trial,output sense; isolated arm 3:6 limits latch readback; hot reference,change,limits permission readback current,C874126,C874126,C874126,lead lead_s spent_n hot_b 0 sense_n 0 lead_s
+RN11,1,YC164-FR-075K1L,front proposed,trial,isolated sink resistors 1:8 and 4:5; park both inner pairs at ground,add,independent outer arms; both center arms parked,-,-,C711414,cc1 0 0 cc2 0 0 0 0
+RN2,1,TC164-FR-0710KL,front proposed,trial,"boot and GATE pull down, reset and button pull up",keep,unchanged electrical role; qualification open,C874126,C874126,C874126,boot reset button gate 0 v33 v33 0
+RN3,1,4D03WGF1001T5E,front proposed,trial,three LED channels; fourth limits charge veto sink current,keep,unchanged electrical role; qualification open,C425239,C425239,C425239,red green blue chg ce_gate blue_a green_a red_a
+RN4,1,TC164-FR-0710KL,front proposed,trial,CE pull-up; CE driver and feed default off; shunt ADC series arm,keep,unchanged electrical role; qualification open,C874126,C874126,C874126,ce_n ce_gate feed rsock sh_s 0 0 sys
+RN5,1,TC164-FR-0710KL,front proposed,trial,paired pack and VBUS telemetry; wider tolerance requires new guards,keep,unchanged electrical role; qualification open,C874126,C874126,C874126,pack bat_s usb usb_s 0 usb_s 0 bat_s
+RN6,1,TC164-FR-0710KL,front proposed,trial,CE window only; no feed threshold tap,keep,unchanged electrical role; qualification open,C874126,C874126,C874126,high4 high3 cold hot 0 hot cold high3
+RN7,1,TC164-FR-0710KL,front proposed,trial,deadline reference and isolation for veto drains,keep,unchanged electrical role; qualification open,C874126,C874126,C874126,v33 two third permit clear 0 third two
+RN8,1,TC164-FR-0710KL,front proposed,trial,kill by default; feed drive; timer discharge; hardware bus return,keep,unchanged electrical role; qualification open,C874126,C874126,C874126,kill feed_req age bus_hw 0 bleed feed v33
+RN9,1,4D03WGF1003T5E,front proposed,trial,trip and CE ladder tops; preflight only; separate hardware bus tap,keep,unchanged electrical role; qualification open,C173315,C173315,C173315,v33 v33 prime usb bus_hw ts high4 trip
+SW1,1,TS-1187A-B-A-B,front proposed,trial,idle-only level selection; A/B and C/D,keep,unchanged electrical role; qualification open,C318884,C318884,C318884,button button 0 0
+U1,1,TPS62827ADMQR,front proposed,trial,normal enable at PA7; regulate the upstream rail; PG unused,keep,unchanged electrical role; qualification open,C3189972,C3189972,C3189972,want pg fb 0 sw pack
+U10,1,LM339LVDYYR,front proposed,trial,"CC1, CC2, return overcurrent clear; independent hot sink on feed",keep,unchanged electrical role; qualification open,C19269772,C19269772,C19269772,clear clear v33 cc1 trip cc2 trip rsock trip hot_b ts 0 feed clear
+U11,1,SN74HCS02DYYR,front proposed,trial,withdrawal plus kill clear A; live pressure plus A qualify B,keep,unchanged electrical role; qualification open,C42406136,C42406136,C42406136,lost want spent_n permit kill lost 0 gate gate ngate ngate deny accept v33
+U12,1,LM339LVDYYR,front proposed,trial,time and VBUS clear; cold and hot override CE independently of feed,keep,unchanged electrical role; qualification open,C19269772,C19269772,C19269772,clear clear v33 age two bus_hw trip ts cold hot ts 0 ce_gate ce_gate
+U13,1,TPS2116DRLR,front proposed,trial,power the controller before admitting charger; ST unused,keep,unchanged electrical role; qualification open,C3235557,C3235557,C3235557,0 aux usb 0 0 sys aux nc_st
+U14,1,TPS22917DBVR,front proposed,trial,"charger feed with discharge; Economic trial, not qualified",keep,unchanged electrical role; qualification open,C2681320,C2681320,C2681320,usb 0 feed nc_slew vinchg vinchg
+U2,0,SN74LVC2G66DCTR,front proposed,absent,select feedback ratio; no load current,remove,selector moved to U3 and RN1 in 09,C2651913,-,-,-
+U3,1,CH32X035G8R6,front proposed,trial,PC16 reads inverted B; PB8/7 float or low only; PB12 high cancels,change,PC16 reads permission; PB7 and PB8 float or sink,C49118551,C49118551,C49118551,clk sense_n boot feed_req button v33 0 reset bat_s cc1 cc2 red usb_s ts sh_s lead_s want green blue gate chg b a prime tx rx kill dio
+U4,1,YLLCGQ-01-2718-DA1,front proposed,trial,dry differential pressure to logic; provisional TM open,keep,unchanged electrical role; qualification open,C49230424,C49230424,C49230424,nc_tm gate v33 0
+U5,1,BQ25185DLHR,front proposed,trial,"charger behind U14, TS still reads the pack",keep,unchanged electrical role; qualification open,C19725033,C19725033,C19725033,sys pack nc_stat2 ce_n 0 ts ilim iset nc_stat1 vinchg 0
+U6,1,TPS63031DSKR,front proposed,trial,PS/SYNC high for fixed forced mode; include idle draw,keep,unchanged electrical role; qualification open,C15516,C15516,C15516,v33 lx2 0 lx1 aux aux aux aux 0 v33 0
+U7,1,TPS22965DSGR,front proposed,trial,independent series output switch after the output bank,keep,unchanged electrical role; qualification open,C122837,C122837,C122837,out out window pack 0 nc_ct lead lead 0
+U8,1,SN74HCS74DYYR,front proposed,trial,pressure then fresh request; two different clocks; trips erase first grant,keep,unchanged electrical role; qualification open,C5212335,C5212335,C5212335,clear v33 gate v33 armed deny 0 spent_n window v33 want v33 accept v33
