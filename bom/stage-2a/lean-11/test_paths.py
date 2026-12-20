@@ -60,3 +60,39 @@ class TestPaths(unittest.TestCase):
         self.assertLess(q["adc_max_V"], 3.267)
         with self.assertRaises((AssertionError, ValueError)):
             screen.inputs(N, {**M, "RN13": M["RN1"]})
+
+    def test_charge_cold(self):
+        self.assertNotEqual(pin("U12", 14), pin("Q1", 1), "no retained rejection")
+        import thermal
+
+        for fault in (
+            "none",
+            "CE-ground",
+            "U12.14",
+            "U15.2",
+            "feed-weld",
+            "U12.13",
+            "U10.13",
+        ):
+            for load in (22897, 18410, 4700, 4850, 1e9, 0.01):
+                with self.subTest(fault=fault, ntc=load):
+                    cold, run = thermal.trace(N, M, fault, load)
+                    self.assertLessEqual(max(x["into_mA"] for x in cold), 0)
+                    self.assertLessEqual(run[0]["into_mA"], 0)
+                    self.assertGreater(run[2]["into_mA"], 400)
+                    for j in (3, 4, 5):
+                        self.assertLessEqual(run[j]["into_mA"], 0)
+                    self.assertGreater(run[-1]["into_mA"], 400)
+        with self.assertRaises(ValueError):
+            thermal.trace(N, M, "U15.3", 22897)
+        bad = {**N, "U15": N["U15"][:]}
+        bad["U15"][1] = "ce_ok"
+        with self.assertRaises((ValueError, AssertionError)):
+            thermal.trace(bad, M, "CE-ground", 22897)
+
+    def test_ntc_windows(self):
+        self.assertIn("U15", N)
+        import thermal
+
+        for margin in thermal.corners(N, M).values():
+            self.assertGreater(margin, 0)

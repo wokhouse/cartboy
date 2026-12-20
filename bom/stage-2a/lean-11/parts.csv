@@ -7,16 +7,16 @@ levels,C4,1,C85980,GRM1885C1H472JA01D,Murata Electronics,0603,4.7 nF C0G ±5%,ou
 levels,R1,1,C861536,RT0603BRD076K65L,YAGEO,0603,6.65 kΩ ±0.1%,out fb,"fixed upper leg, parallel C4",candidate
 levels,R4,1,C326728,RT0603BRD072K55L,YAGEO,0603,2.55 kΩ ±0.1%,fb 0,fixed lower leg,candidate
 levels,RN1,1,C874126,TC164-FR-0710KL,YAGEO,0603x4,4 × 10 kΩ ±1% isolated,want window a b fb fb 0 0,off pulls on both actuators; two selectable FB legs to PB8/PB7,candidate
-controls,U3,1,C49118551,CH32X035G8R6,WCH(Jiangsu Qin Heng),QSOP28,QSOP28 internal oscillator,clk sense_n boot feed_req button v33 0 reset pack_adc cc1_adc cc2_adc red bus_adc ts sh_s lead_s want green blue gate chg b a prime tx rx kill dio,"isolated pack, CC and bus; raw NTC and socket feedback; PB12 high cancels",candidate
+controls,U3,1,C49118551,CH32X035G8R6,WCH(Jiangsu Qin Heng),QSOP28,QSOP28 internal oscillator,clk sense_n boot feed_clk button v33 0 reset pack_adc cc1_adc cc2_adc red bus_adc ts sh_s lead_s want green blue gate ce_clk b a chg_arm tx rx kill dio,"PA12 feed clock, PB6 CE clock, PB9 arm; PB12 high cancels load; read NTC at PB0",candidate
 controls,C6,1,C1525,CL05B104KO5NNNC,Samsung Electro-Mechanics,0402,100 nF X7R ±10%,v33 0,U3 local bypass,candidate
 controls,C7,1,C1779,CL21A475KAQNNNE,Samsung Electro-Mechanics,0805,4.7 µF X5R ±10%,v33 0,U3 local reservoir,candidate
 controls,RN2,1,C874126,TC164-FR-0710KL,YAGEO,0603x4,4 × 10 kΩ ±1% isolated,boot reset button gate 0 v33 v33 0,"boot and GATE pull down, reset and button pull up",candidate
 controls,SW1,1,C318884,TS-1187A-B-A-B,XKB Connection,"SMD-4P,5.1x5.1mm",temporary momentary,button button 0 0,idle-only level selection; A/B and C/D,candidate
 controls,D1,1,C264519,19-337/R6GHBHC-A01/2T,Everlight Elec,"SMD-6P,1.6x1.6mm",RGB isolated dies,0 0 0 blue_a red_a green_a,momentary level indication,candidate
-controls,RN3,1,C425239,4D03WGF1001T5E,UNI-ROYAL(Uniroyal Elec),0603x4,4 × 1 kΩ ±1% isolated,red green blue chg ce_gate blue_a green_a red_a,three LED channels; fourth limits charge veto sink current,candidate
+controls,RN3,1,C425239,4D03WGF1001T5E,UNI-ROYAL(Uniroyal Elec),0603x4,4 × 1 kΩ ±1% isolated,red green blue ce_q ce_gate blue_a green_a red_a,indicator resistors and series gate drive from retained CE grant,candidate
 draw,U4,1,C49230424,YLLCGQ-01-2718-DA1,YTL,"SMD-4P,2.7x1.8mm",digital 2.4–4.2 V,nc_tm gate v33 0,dry differential pressure to logic; provisional TM open,candidate
 draw,C9,1,C1525,CL05B104KO5NNNC,Samsung Electro-Mechanics,0402,100 nF X7R ±10%,v33 0,U4 local bypass,candidate
-charge,U5,1,C19725033,BQ25185DLHR,Texas Instruments,WSON-10-EP(2.2x2),linear 1S 4.1 V setting,sys pack nc_stat2 ce_n 0 ts ilim iset nc_stat1 vinchg 0,"charger behind U14, TS still reads the pack",candidate
+charge,U5,1,C19725033,BQ25185DLHR,Texas Instruments,WSON-10-EP(2.2x2),linear 1S 4.1 V setting,sys pack nc_stat2 ce_n 0 ts_mr ilim iset nc_stat1 vinchg 0,TS/MR uses attenuated pouch voltage; enforce both limits outside charger,candidate
 charge,J1,1,C165948,TYPE-C-31-M-12,Korean Hroparts Elec,SMD,5 V source only,0 usb nc_s2 cc1 nc_dm1 nc_dp1 nc_dm2 nc_dp2 nc_s1 cc2 usb 0 0 0 0 0,power-only inlet; 12 tails plus 4 shield lands,candidate
 charge,J2,1,C594377,BM03B-AUHKS-GA-TB(LF)(SN),JST,"SMD,P=1.5mm",AUH 3 circuits; power 5 A with 22 AWG; signal 1 A,pack ts 0,positive / NTC / negative; drawing from board side,candidate
 charge,C10,1,C1779,CL21A475KAQNNNE,Samsung Electro-Mechanics,0805,4.7 µF X5R ±10%,vinchg 0,local bypass after U14,candidate
@@ -40,26 +40,34 @@ stop,U7,1,C122837,TPS22965DSGR,Texas Instruments,UDFN-8-EP(2x2),WSON 6 A; QOD va
 stop,C16,1,C1525,CL05B104KO5NNNC,Samsung Electro-Mechanics,0402,100 nF X7R ±10%,pack 0,U7 bias bypass,candidate
 stop,U8,1,C5212335,SN74HCS74DYYR,Texas Instruments,SOT-23-14-THIN,dual rising-edge Schmitt DFF,clear v33 gate v33 armed deny 0 spent_n window v33 want v33 accept v33,pressure then fresh request; two different clocks; trips erase first grant,candidate
 stop,C17,1,C1525,CL05B104KO5NNNC,Samsung Electro-Mechanics,0402,100 nF X7R ±10%,v33 0,U8 bypass,candidate
-stop,U10,1,C19269772,LM339LVDYYR,Texas Instruments,SOT-23-14,quad open drain comparator,clear clear v33 cc1 trip cc2 trip rsock trip hot_b ts 0 feed clear,"CC1, CC2, return overcurrent clear; independent hot sink on feed",candidate
+stop,U10,1,C19269772,LM339LVDYYR,Texas Instruments,SOT-23-14,quad open drain comparator,clear clear v33 cc1 trip cc2 trip rsock trip hot_b ts 0 feed_ok clear,raw CC and overcurrent clear; independent hot veto on feed latch,candidate
 stop,C19,1,C1525,CL05B104KO5NNNC,Samsung Electro-Mechanics,0402,100 nF X7R ±10%,v33 0,U10 bypass,candidate
-stop,U12,1,C19269772,LM339LVDYYR,Texas Instruments,SOT-23-14,quad open drain comparator,clear clear v33 age two bus_hw trip ts cold hot ts 0 ce_gate ce_gate,time and VBUS clear; cold and hot override CE independently of feed,candidate
+stop,U12,1,C19269772,LM339LVDYYR,Texas Instruments,SOT-23-14,quad open drain comparator,clear clear v33 age two bus_hw trip ts cold hot ts 0 ce_ok ce_ok,timer and VBUS clear; hot and cold reset CE latch,candidate
 stop,C24,1,C1525,CL05B104KO5NNNC,Samsung Electro-Mechanics,0402,100 nF X7R ±10%,v33 0,U12 bypass,candidate
-charge,R13,1,C22795,0603WAF1303T5E,UNI-ROYAL(Uniroyal Elec),0603,130 kΩ ±1%,v33 hot_b,feed cutoff upper resistor; separate from CE ladder,candidate
+charge,R13,1,C22995,0603WAF3321T5E,UNI-ROYAL(Uniroyal Elec),0603,3.32 kΩ ±1%,cold_b hot_b,temperature window span,candidate
 stop,R14,1,C326728,RT0603BRD072K55L,YAGEO,0603,2.55 kΩ ±0.1%,trip 0,"CC, bus threshold and overcurrent reference bottom",candidate
 stop,R32,1,C304388,LR2512-22R030F4,RALEC,2512,30 mΩ ±1% 2 W,rsock 0,socket return current; Kelvin routing required; never bypass,candidate
 stop,R38,1,C23178,0603WAF4703T5E,UNI-ROYAL(Uniroyal Elec),0603,470 kΩ ±1%,armed age,elapsed time from first pressure; not clocked by firmware,candidate
 stop,C32,1,C15850,CL21A106KAYNNNE,Samsung Electro-Mechanics,0805,10 µF 25 V X5R ±10%,age 0,pressure deadline storage; qualify bias and reset,candidate
-charge,RN6,1,C874126,TC164-FR-0710KL,YAGEO,0603x4,4 × 10 kΩ ±1% isolated,high4 high3 cold hot 0 hot cold high3,CE window only; no feed threshold tap,candidate
+charge,RN6,1,C874126,TC164-FR-0710KL,YAGEO,0603x4,4 × 10 kΩ ±1% isolated,v33 high_a hot chg_arm ce_ok 0 cold high_a,CE threshold ladder and local clear bias,candidate
 stop,U11,1,C42406136,SN74HCS02DYYR,Texas Instruments,SOT-23-THIN-14,quad Schmitt NOR,lost want spent_n permit kill lost 0 gate gate ngate ngate deny accept v33,withdrawal plus kill clear A; live pressure plus A qualify B,candidate
 stop,C22,1,C1525,CL05B104KO5NNNC,Samsung Electro-Mechanics,0402,100 nF X7R ±10%,v33 0,U11 bypass,candidate
 stop,RN7,1,C874126,TC164-FR-0710KL,YAGEO,0603x4,4 × 10 kΩ ±1% isolated,v33 two third permit clear 0 third two,deadline reference and isolation for veto drains,candidate
-stop,RN8,1,C874126,TC164-FR-0710KL,YAGEO,0603x4,4 × 10 kΩ ±1% isolated,kill feed_req age bus_hw 0 bleed feed v33,kill by default; feed drive; timer discharge; hardware bus return,candidate
-charge,RN9,1,C173315,4D03WGF1003T5E,UNI-ROYAL(Uniroyal Elec),0603x4,4 × 100 kΩ ±1% isolated,v33 v33 prime usb bus_hw ts high4 trip,trip and CE ladder tops; preflight only; separate hardware bus tap,candidate
+stop,RN8,1,C874126,TC164-FR-0710KL,YAGEO,0603x4,4 × 10 kΩ ±1% isolated,kill feed_q age bus_hw 0 bleed feed v33,"kill default high; captured feed drive, timer discharge, hardware VBUS return",candidate
+charge,RN9,1,C173315,4D03WGF1003T5E,UNI-ROYAL(Uniroyal Elec),0603x4,4 × 100 kΩ ±1% isolated,v33 ce_clk feed_clk usb bus_hw 0 0 trip,trip reference and bus sense; default both charge clocks low,candidate
 stop,Q2,1,C20917,AO3400A,Alpha & Omega Semicon,SOT-23,N-channel,deny 0 bleed,reset timer storage through limited path while A is cleared,candidate
-stop,RN10,1,C874126,TC164-FR-0710KL,YAGEO,0603x4,4 × 10 kΩ ±1% isolated,lead lead_s spent_n hot_b 0 sense_n 0 lead_s,output sense; isolated arm 3:6 limits latch readback; hot reference,candidate
+stop,RN10,1,C874126,TC164-FR-0710KL,YAGEO,0603x4,4 × 10 kΩ ±1% isolated,lead lead_s spent_n chg_arm 0 sense_n 0 lead_s,socket ADC; latch readback; charge arm off bias,candidate
 controls,U17,1,C2866750,TMUX1511PWR,Texas Instruments,TSSOP-14,4 x SPST; powered-off protection to 3.6 V,supply_ok cc1 cc1_adc supply_ok cc2 cc2_adc 0 pack_adc bat_s supply_ok bus_adc usb_s supply_ok v33,isolate cable and divider inputs while control rail is off,candidate
 controls,U18,1,C43698,TPS3808G33DBVR,Texas Instruments,SOT-23-6,3.07 V falling; open-drain reset,supply_ok 0 v33 nc_delay v33 v33,release measurement paths after 3.3 V startup; open CT,candidate
 controls,R16,1,C25804,0603WAF1002T5E,UNI-ROYAL(Uniroyal Elec),0603,10 kΩ ±1%,v33 supply_ok,supervisor output bias,candidate
 controls,RN13,1,C173315,4D03WGF1003T5E,UNI-ROYAL(Uniroyal Elec),0603x4,4 × 100 kΩ ±1% isolated,cc1_adc cc2_adc pack_adc bus_adc 0 0 0 0,bleed disconnected ADC inputs; account for loading on all four,candidate
 controls,C35,1,C1525,CL05B104KO5NNNC,Samsung Electro-Mechanics,0402,100 nF X7R ±10%,v33 0,U17 local bypass,candidate
 controls,C36,1,C1525,CL05B104KO5NNNC,Samsung Electro-Mechanics,0402,100 nF X7R ±10%,v33 0,U18 local bypass,candidate
+charge,U15,1,C19269772,LM339LVDYYR,Texas Instruments,SOT-23-14,quad open drain comparator,ce_ok feed_ok v33 ts cold_b hot feed_q two v33 third usb_s 0 feed_ok nc_spare,"independent cold feed veto; loss of bus clears feed, CE requires feed Q; spare tied",candidate
+charge,U16,1,C5212335,SN74HCS74DYYR,Texas Instruments,SOT-23-14-THIN,dual rising-edge Schmitt DFF,feed_ok v33 feed_clk v33 feed_q nc_fbar 0 nc_cbar ce_q v33 ce_clk v33 ce_ok v33,two asynchronously cleared charge grants; independent clocks; firmware must withdraw arm at rest,candidate
+charge,C33,1,C1525,CL05B104KO5NNNC,Samsung Electro-Mechanics,0402,100 nF X7R ±10%,v33 0,U15 local bypass,candidate
+charge,C34,1,C1525,CL05B104KO5NNNC,Samsung Electro-Mechanics,0402,100 nF X7R ±10%,v33 0,U16 local bypass,candidate
+charge,RN12,1,C874126,TC164-FR-0710KL,YAGEO,0603x4,4 × 10 kΩ ±1% isolated,v33 high_b hot_b chg_arm feed_ok 0 cold_b high_b,independent feed threshold ladder and clear bias,candidate
+charge,RN14,1,C874126,TC164-FR-0710KL,YAGEO,0603x4,4 × 10 kΩ ±1% isolated,v33 ts 0 0 0 0 ts_mr ts,continuous pouch bias and attenuator; two unused pairs,candidate
+charge,R15,1,C22995,0603WAF3321T5E,UNI-ROYAL(Uniroyal Elec),0603,3.32 kΩ ±1%,cold hot,temperature window span,candidate
+charge,R17,1,C326728,RT0603BRD072K55L,YAGEO,0603,2.55 kΩ ±0.1%,ts_mr 0,charger TS attenuator; external window is mandatory,candidate
