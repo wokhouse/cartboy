@@ -1,0 +1,6109 @@
+(kicad_symbol_lib
+	(version 20231120)
+	(generator "cart2a")
+	(symbol
+		"Array_4D03"
+		(pin_names
+			(offset 0.85)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property
+			"Reference"
+			"RN"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"Array_4D03"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol
+			"Array_4D03_0_1"
+			(rectangle
+				(start -16.51 5.08)
+				(end 16.51 -17.78)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -16.51 -1.905)
+					(xy 16.51 -1.905)
+				)
+				(stroke
+					(width 0.24)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol
+			"Array_4D03_1_1"
+			(pin
+				passive
+				line
+				(at -20.32 -5.08 0)
+				(length 3.81)
+				(name
+					"1A"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"1"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at -20.32 -8.89 0)
+				(length 3.81)
+				(name
+					"2A"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"2"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at -20.32 -12.7 0)
+				(length 3.81)
+				(name
+					"3A"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"3"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at -20.32 -16.51 0)
+				(length 3.81)
+				(name
+					"4A"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"4"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -5.08 180)
+				(length 3.81)
+				(name
+					"1B"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"8"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -8.89 180)
+				(length 3.81)
+				(name
+					"2B"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"7"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -12.7 180)
+				(length 3.81)
+				(name
+					"3B"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"6"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -16.51 180)
+				(length 3.81)
+				(name
+					"4B"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"5"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		"Array_TC164"
+		(pin_names
+			(offset 0.85)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property
+			"Reference"
+			"RN"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"Array_TC164"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol
+			"Array_TC164_0_1"
+			(rectangle
+				(start -16.51 5.08)
+				(end 16.51 -17.78)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -16.51 -1.905)
+					(xy 16.51 -1.905)
+				)
+				(stroke
+					(width 0.24)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol
+			"Array_TC164_1_1"
+			(pin
+				passive
+				line
+				(at -20.32 -5.08 0)
+				(length 3.81)
+				(name
+					"1A"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"1"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at -20.32 -8.89 0)
+				(length 3.81)
+				(name
+					"2A"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"2"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at -20.32 -12.7 0)
+				(length 3.81)
+				(name
+					"3A"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"3"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at -20.32 -16.51 0)
+				(length 3.81)
+				(name
+					"4A"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"4"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -5.08 180)
+				(length 3.81)
+				(name
+					"1B"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"8"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -8.89 180)
+				(length 3.81)
+				(name
+					"2B"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"7"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -12.7 180)
+				(length 3.81)
+				(name
+					"3B"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"6"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -16.51 180)
+				(length 3.81)
+				(name
+					"4B"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"5"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		"C"
+		(pin_numbers hide)
+		(pin_names
+			(offset 0)
+			hide
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property
+			"Reference"
+			"C"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"C"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol
+			"C_0_1"
+			(polyline
+				(pts
+					(xy -0.635 1.27)
+					(xy -0.635 -1.27)
+				)
+				(stroke
+					(width 0.24)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.635 1.27)
+					(xy 0.635 -1.27)
+				)
+				(stroke
+					(width 0.24)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol
+			"C_1_1"
+			(pin
+				passive
+				line
+				(at -5.08 0.0 0)
+				(length 4.445)
+				(name
+					"~"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"1"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 5.08 0.0 180)
+				(length 4.445)
+				(name
+					"~"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"2"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		"DCT0008A"
+		(pin_names
+			(offset 0.85)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property
+			"Reference"
+			"U"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"DCT0008A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol
+			"DCT0008A_0_1"
+			(rectangle
+				(start -16.51 5.08)
+				(end 16.51 -17.78)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -16.51 -1.905)
+					(xy 16.51 -1.905)
+				)
+				(stroke
+					(width 0.24)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol
+			"DCT0008A_1_1"
+			(pin
+				passive
+				line
+				(at -20.32 -5.08 0)
+				(length 3.81)
+				(name
+					"1A"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"1"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -8.89 0)
+				(length 3.81)
+				(name
+					"1C"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"7"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at -20.32 -12.7 0)
+				(length 3.81)
+				(name
+					"2A"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"5"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -16.51 0)
+				(length 3.81)
+				(name
+					"2C"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"3"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -5.08 180)
+				(length 3.81)
+				(name
+					"1B"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"2"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_in
+				line
+				(at 20.32 -8.89 180)
+				(length 3.81)
+				(name
+					"VCC"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"8"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -12.7 180)
+				(length 3.81)
+				(name
+					"2B"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"6"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_in
+				line
+				(at 20.32 -16.51 180)
+				(length 3.81)
+				(name
+					"GND"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"4"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		"DLH0010A"
+		(pin_names
+			(offset 0.85)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property
+			"Reference"
+			"U"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"DLH0010A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol
+			"DLH0010A_0_1"
+			(rectangle
+				(start -16.51 5.08)
+				(end 16.51 -25.4)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -16.51 -1.905)
+					(xy 16.51 -1.905)
+				)
+				(stroke
+					(width 0.24)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol
+			"DLH0010A_1_1"
+			(pin
+				power_in
+				line
+				(at -20.32 -5.08 0)
+				(length 3.81)
+				(name
+					"IN"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"10"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -8.89 0)
+				(length 3.81)
+				(name
+					"CE_N"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"4"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at -20.32 -12.7 0)
+				(length 3.81)
+				(name
+					"TS_MR"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"6"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at -20.32 -16.51 0)
+				(length 3.81)
+				(name
+					"ILIM_SET"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"7"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at -20.32 -20.32 0)
+				(length 3.81)
+				(name
+					"ISET"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"8"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_out
+				line
+				(at 20.32 -5.08 180)
+				(length 3.81)
+				(name
+					"SYS"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"1"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -8.89 180)
+				(length 3.81)
+				(name
+					"BAT"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"2"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				open_collector
+				line
+				(at 20.32 -12.7 180)
+				(length 3.81)
+				(name
+					"STAT2"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"3"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				open_collector
+				line
+				(at 20.32 -16.51 180)
+				(length 3.81)
+				(name
+					"STAT1"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"9"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_in
+				line
+				(at 20.32 -20.32 180)
+				(length 3.81)
+				(name
+					"GND"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"5"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_in
+				line
+				(at 20.32 -24.13 180)
+				(length 3.81)
+				(name
+					"EP"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"11"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		"DMQ0006A"
+		(pin_names
+			(offset 0.85)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property
+			"Reference"
+			"U"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"DMQ0006A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol
+			"DMQ0006A_0_1"
+			(rectangle
+				(start -16.51 5.08)
+				(end 16.51 -13.97)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -16.51 -1.905)
+					(xy 16.51 -1.905)
+				)
+				(stroke
+					(width 0.24)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol
+			"DMQ0006A_1_1"
+			(pin
+				power_in
+				line
+				(at -20.32 -5.08 0)
+				(length 3.81)
+				(name
+					"VIN"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"6"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -8.89 0)
+				(length 3.81)
+				(name
+					"EN"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"1"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -12.7 0)
+				(length 3.81)
+				(name
+					"FB"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"3"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_out
+				line
+				(at 20.32 -5.08 180)
+				(length 3.81)
+				(name
+					"SW"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"5"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				open_collector
+				line
+				(at 20.32 -8.89 180)
+				(length 3.81)
+				(name
+					"PG"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"2"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_in
+				line
+				(at 20.32 -12.7 180)
+				(length 3.81)
+				(name
+					"GND"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"4"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		"DSG0008A"
+		(pin_names
+			(offset 0.85)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property
+			"Reference"
+			"U"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"DSG0008A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol
+			"DSG0008A_0_1"
+			(rectangle
+				(start -16.51 5.08)
+				(end 16.51 -21.59)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -16.51 -1.905)
+					(xy 16.51 -1.905)
+				)
+				(stroke
+					(width 0.24)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol
+			"DSG0008A_1_1"
+			(pin
+				passive
+				line
+				(at -20.32 -5.08 0)
+				(length 3.81)
+				(name
+					"VIN"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"1"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at -20.32 -8.89 0)
+				(length 3.81)
+				(name
+					"VIN"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"2"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -12.7 0)
+				(length 3.81)
+				(name
+					"ON"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"3"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_in
+				line
+				(at -20.32 -16.51 0)
+				(length 3.81)
+				(name
+					"VBIAS"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"4"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_in
+				line
+				(at -20.32 -20.32 0)
+				(length 3.81)
+				(name
+					"GND"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"5"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_out
+				line
+				(at 20.32 -5.08 180)
+				(length 3.81)
+				(name
+					"VOUT"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"8"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -8.89 180)
+				(length 3.81)
+				(name
+					"VOUT"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"7"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				output
+				line
+				(at 20.32 -12.7 180)
+				(length 3.81)
+				(name
+					"CT"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"6"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_in
+				line
+				(at 20.32 -16.51 180)
+				(length 3.81)
+				(name
+					"EP"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"9"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		"DSK0010A"
+		(pin_names
+			(offset 0.85)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property
+			"Reference"
+			"U"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"DSK0010A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol
+			"DSK0010A_0_1"
+			(rectangle
+				(start -16.51 5.08)
+				(end 16.51 -25.4)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -16.51 -1.905)
+					(xy 16.51 -1.905)
+				)
+				(stroke
+					(width 0.24)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol
+			"DSK0010A_1_1"
+			(pin
+				power_in
+				line
+				(at -20.32 -5.08 0)
+				(length 3.81)
+				(name
+					"VIN"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"5"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_in
+				line
+				(at -20.32 -8.89 0)
+				(length 3.81)
+				(name
+					"VINA"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"8"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -12.7 0)
+				(length 3.81)
+				(name
+					"EN"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"6"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -16.51 0)
+				(length 3.81)
+				(name
+					"PS_SYNC"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"7"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at -20.32 -20.32 0)
+				(length 3.81)
+				(name
+					"L1"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"4"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at -20.32 -24.13 0)
+				(length 3.81)
+				(name
+					"L2"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"2"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_out
+				line
+				(at 20.32 -5.08 180)
+				(length 3.81)
+				(name
+					"VOUT"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"1"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at 20.32 -8.89 180)
+				(length 3.81)
+				(name
+					"FB"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"10"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_in
+				line
+				(at 20.32 -12.7 180)
+				(length 3.81)
+				(name
+					"GND"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"9"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_in
+				line
+				(at 20.32 -16.51 180)
+				(length 3.81)
+				(name
+					"PGND"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"3"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_in
+				line
+				(at 20.32 -20.32 180)
+				(length 3.81)
+				(name
+					"EP"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"11"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		"Everlight_19-337"
+		(pin_names
+			(offset 0.85)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property
+			"Reference"
+			"D"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"Everlight_19-337"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol
+			"Everlight_19-337_0_1"
+			(rectangle
+				(start -16.51 5.08)
+				(end 16.51 -13.97)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -16.51 -1.905)
+					(xy 16.51 -1.905)
+				)
+				(stroke
+					(width 0.24)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol
+			"Everlight_19-337_1_1"
+			(pin
+				passive
+				line
+				(at -20.32 -5.08 0)
+				(length 3.81)
+				(name
+					"K_B"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"1"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at -20.32 -8.89 0)
+				(length 3.81)
+				(name
+					"K_R"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"2"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at -20.32 -12.7 0)
+				(length 3.81)
+				(name
+					"K_G"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"3"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -5.08 180)
+				(length 3.81)
+				(name
+					"A_B"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"4"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -8.89 180)
+				(length 3.81)
+				(name
+					"A_R"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"5"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -12.7 180)
+				(length 3.81)
+				(name
+					"A_G"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"6"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		"FeedDBV"
+		(pin_names
+			(offset 0.85)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property
+			"Reference"
+			"U"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"FeedDBV"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol
+			"FeedDBV_0_1"
+			(rectangle
+				(start -16.51 5.08)
+				(end 16.51 -13.97)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -16.51 -1.905)
+					(xy 16.51 -1.905)
+				)
+				(stroke
+					(width 0.24)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol
+			"FeedDBV_1_1"
+			(pin
+				power_in
+				line
+				(at -20.32 -5.08 0)
+				(length 3.81)
+				(name
+					"VIN"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"1"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -8.89 0)
+				(length 3.81)
+				(name
+					"ON"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"3"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_in
+				line
+				(at -20.32 -12.7 0)
+				(length 3.81)
+				(name
+					"GND"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"2"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_out
+				line
+				(at 20.32 -5.08 180)
+				(length 3.81)
+				(name
+					"VOUT"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"6"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -8.89 180)
+				(length 3.81)
+				(name
+					"QOD"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"5"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				output
+				line
+				(at 20.32 -12.7 180)
+				(length 3.81)
+				(name
+					"CT"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"4"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		"Gate74"
+		(pin_names
+			(offset 0.85)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property
+			"Reference"
+			"U"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"Gate74"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol
+			"Gate74_0_1"
+			(rectangle
+				(start -16.51 5.08)
+				(end 16.51 -29.21)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -16.51 -1.905)
+					(xy 16.51 -1.905)
+				)
+				(stroke
+					(width 0.24)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol
+			"Gate74_1_1"
+			(pin
+				input
+				line
+				(at -20.32 -5.08 0)
+				(length 3.81)
+				(name
+					"1CLR_N"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"1"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -8.89 0)
+				(length 3.81)
+				(name
+					"1D"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"2"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -12.7 0)
+				(length 3.81)
+				(name
+					"1CLK"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"3"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -16.51 0)
+				(length 3.81)
+				(name
+					"1PRE_N"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"4"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				output
+				line
+				(at -20.32 -20.32 0)
+				(length 3.81)
+				(name
+					"1Q"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"5"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				output
+				line
+				(at -20.32 -24.13 0)
+				(length 3.81)
+				(name
+					"1Q_N"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"6"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_in
+				line
+				(at -20.32 -27.94 0)
+				(length 3.81)
+				(name
+					"GND"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"7"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at 20.32 -5.08 180)
+				(length 3.81)
+				(name
+					"2CLR_N"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"13"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at 20.32 -8.89 180)
+				(length 3.81)
+				(name
+					"2D"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"12"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at 20.32 -12.7 180)
+				(length 3.81)
+				(name
+					"2CLK"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"11"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at 20.32 -16.51 180)
+				(length 3.81)
+				(name
+					"2PRE_N"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"10"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				output
+				line
+				(at 20.32 -20.32 180)
+				(length 3.81)
+				(name
+					"2Q"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"9"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				output
+				line
+				(at 20.32 -24.13 180)
+				(length 3.81)
+				(name
+					"2Q_N"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"8"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_in
+				line
+				(at 20.32 -27.94 180)
+				(length 3.81)
+				(name
+					"VCC"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"14"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		"HRO_31M12"
+		(pin_names
+			(offset 0.85)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property
+			"Reference"
+			"J"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"HRO_31M12"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol
+			"HRO_31M12_0_1"
+			(rectangle
+				(start -16.51 5.08)
+				(end 16.51 -33.02)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -16.51 -1.905)
+					(xy 16.51 -1.905)
+				)
+				(stroke
+					(width 0.24)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol
+			"HRO_31M12_1_1"
+			(pin
+				passive
+				line
+				(at -20.32 -5.08 0)
+				(length 3.81)
+				(name
+					"GND"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"1"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_out
+				line
+				(at -20.32 -8.89 0)
+				(length 3.81)
+				(name
+					"VBUS"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"2"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at -20.32 -12.7 0)
+				(length 3.81)
+				(name
+					"SBU2"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"3"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at -20.32 -16.51 0)
+				(length 3.81)
+				(name
+					"CC1"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"4"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at -20.32 -20.32 0)
+				(length 3.81)
+				(name
+					"DM2"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"5"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at -20.32 -24.13 0)
+				(length 3.81)
+				(name
+					"DP1"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"6"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at -20.32 -27.94 0)
+				(length 3.81)
+				(name
+					"DM1"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"7"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at -20.32 -31.75 0)
+				(length 3.81)
+				(name
+					"DP2"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"8"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -5.08 180)
+				(length 3.81)
+				(name
+					"SBU1"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"9"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -8.89 180)
+				(length 3.81)
+				(name
+					"CC2"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"10"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -12.7 180)
+				(length 3.81)
+				(name
+					"VBUS"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"11"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -16.51 180)
+				(length 3.81)
+				(name
+					"GND"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"12"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -20.32 180)
+				(length 3.81)
+				(name
+					"SH1"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"13"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -24.13 180)
+				(length 3.81)
+				(name
+					"SH2"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"14"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -27.94 180)
+				(length 3.81)
+				(name
+					"SH3"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"15"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -31.75 180)
+				(length 3.81)
+				(name
+					"SH4"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"16"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		"IsoPW"
+		(pin_names
+			(offset 0.85)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property
+			"Reference"
+			"U"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"IsoPW"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol
+			"IsoPW_0_1"
+			(rectangle
+				(start -16.51 5.08)
+				(end 16.51 -29.21)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -16.51 -1.905)
+					(xy 16.51 -1.905)
+				)
+				(stroke
+					(width 0.24)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol
+			"IsoPW_1_1"
+			(pin
+				input
+				line
+				(at -20.32 -5.08 0)
+				(length 3.81)
+				(name
+					"SEL1"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"1"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at -20.32 -8.89 0)
+				(length 3.81)
+				(name
+					"S1"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"2"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at -20.32 -12.7 0)
+				(length 3.81)
+				(name
+					"D1"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"3"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -16.51 0)
+				(length 3.81)
+				(name
+					"SEL2"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"4"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at -20.32 -20.32 0)
+				(length 3.81)
+				(name
+					"S2"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"5"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at -20.32 -24.13 0)
+				(length 3.81)
+				(name
+					"D2"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"6"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_in
+				line
+				(at -20.32 -27.94 0)
+				(length 3.81)
+				(name
+					"GND"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"7"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at 20.32 -5.08 180)
+				(length 3.81)
+				(name
+					"SEL4"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"13"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -8.89 180)
+				(length 3.81)
+				(name
+					"S4"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"12"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -12.7 180)
+				(length 3.81)
+				(name
+					"D4"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"11"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at 20.32 -16.51 180)
+				(length 3.81)
+				(name
+					"SEL3"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"10"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -20.32 180)
+				(length 3.81)
+				(name
+					"S3"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"9"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -24.13 180)
+				(length 3.81)
+				(name
+					"D3"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"8"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_in
+				line
+				(at 20.32 -27.94 180)
+				(length 3.81)
+				(name
+					"VDD"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"14"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		"JST_AUH_03"
+		(pin_names
+			(offset 0.85)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property
+			"Reference"
+			"J"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"JST_AUH_03"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol
+			"JST_AUH_03_0_1"
+			(rectangle
+				(start -16.51 5.08)
+				(end 16.51 -10.16)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -16.51 -1.905)
+					(xy 16.51 -1.905)
+				)
+				(stroke
+					(width 0.24)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol
+			"JST_AUH_03_1_1"
+			(pin
+				power_out
+				line
+				(at -20.32 -5.08 0)
+				(length 3.81)
+				(name
+					"POS"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"1"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at -20.32 -8.89 0)
+				(length 3.81)
+				(name
+					"NTC"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"2"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_out
+				line
+				(at 20.32 -5.08 180)
+				(length 3.81)
+				(name
+					"NEG"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"3"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		"L"
+		(pin_numbers hide)
+		(pin_names
+			(offset 0)
+			hide
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property
+			"Reference"
+			"L"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"L"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol
+			"L_0_1"
+			(polyline
+				(pts
+					(xy -2.54 0)
+					(xy -2.2 0.85)
+					(xy -1.65 0.85)
+					(xy -1.27 0)
+					(xy -0.9 0.85)
+					(xy -0.35 0.85)
+					(xy 0 0)
+					(xy 0.35 0.85)
+					(xy 0.9 0.85)
+					(xy 1.27 0)
+					(xy 1.65 0.85)
+					(xy 2.2 0.85)
+					(xy 2.54 0)
+				)
+				(stroke
+					(width 0.24)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol
+			"L_1_1"
+			(pin
+				passive
+				line
+				(at -5.08 0.0 0)
+				(length 2.54)
+				(name
+					"~"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"1"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 5.08 0.0 180)
+				(length 2.54)
+				(name
+					"~"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"2"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		"MuxDRL"
+		(pin_names
+			(offset 0.85)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property
+			"Reference"
+			"U"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"MuxDRL"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol
+			"MuxDRL_0_1"
+			(rectangle
+				(start -16.51 5.08)
+				(end 16.51 -17.78)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -16.51 -1.905)
+					(xy 16.51 -1.905)
+				)
+				(stroke
+					(width 0.24)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol
+			"MuxDRL_1_1"
+			(pin
+				power_in
+				line
+				(at -20.32 -5.08 0)
+				(length 3.81)
+				(name
+					"VIN1"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"3"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_in
+				line
+				(at -20.32 -8.89 0)
+				(length 3.81)
+				(name
+					"VIN2"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"6"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -12.7 0)
+				(length 3.81)
+				(name
+					"PR1"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"4"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -16.51 0)
+				(length 3.81)
+				(name
+					"MODE"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"5"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_out
+				line
+				(at 20.32 -5.08 180)
+				(length 3.81)
+				(name
+					"VOUT"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"2"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -8.89 180)
+				(length 3.81)
+				(name
+					"VOUT"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"7"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				open_collector
+				line
+				(at 20.32 -12.7 180)
+				(length 3.81)
+				(name
+					"ST"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"8"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_in
+				line
+				(at 20.32 -16.51 180)
+				(length 3.81)
+				(name
+					"GND"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"1"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		"P"
+		(pin_numbers hide)
+		(pin_names
+			(offset 0)
+			hide
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property
+			"Reference"
+			"P"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"P"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol
+			"P_0_1"
+			(circle
+				(center 0 0)
+				(radius 0.86)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol
+			"P_1_1"
+			(pin
+				passive
+				line
+				(at -5.08 0.0 0)
+				(length 4.22)
+				(name
+					"PAD"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"1"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		"QSOP28_G8R6"
+		(pin_names
+			(offset 0.85)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property
+			"Reference"
+			"U"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"QSOP28_G8R6"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol
+			"QSOP28_G8R6_0_1"
+			(rectangle
+				(start -16.51 5.08)
+				(end 16.51 -55.88)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -16.51 -1.905)
+					(xy 16.51 -1.905)
+				)
+				(stroke
+					(width 0.24)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol
+			"QSOP28_G8R6_1_1"
+			(pin
+				bidirectional
+				line
+				(at -20.32 -5.08 0)
+				(length 3.81)
+				(name
+					"PC19_DCK"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"1"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -8.89 0)
+				(length 3.81)
+				(name
+					"PC16_PC11"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"2"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -12.7 0)
+				(length 3.81)
+				(name
+					"PC17_PC10"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"3"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				output
+				line
+				(at -20.32 -16.51 0)
+				(length 3.81)
+				(name
+					"PA12_PC14"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"4"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -20.32 0)
+				(length 3.81)
+				(name
+					"PA13_PC15"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"5"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_in
+				line
+				(at -20.32 -24.13 0)
+				(length 3.81)
+				(name
+					"VDD"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"6"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_in
+				line
+				(at -20.32 -27.94 0)
+				(length 3.81)
+				(name
+					"GND"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"7"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -31.75 0)
+				(length 3.81)
+				(name
+					"PC3_NRST"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"8"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -35.56 0)
+				(length 3.81)
+				(name
+					"PA0_A0"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"9"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -39.37 0)
+				(length 3.81)
+				(name
+					"PA1_A1"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"10"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -43.18 0)
+				(length 3.81)
+				(name
+					"PA2"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"11"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				output
+				line
+				(at -20.32 -46.99 0)
+				(length 3.81)
+				(name
+					"PA3"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"12"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -50.8 0)
+				(length 3.81)
+				(name
+					"PA6"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"13"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -54.61 0)
+				(length 3.81)
+				(name
+					"PB0"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"14"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at 20.32 -5.08 180)
+				(length 3.81)
+				(name
+					"PA4"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"15"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at 20.32 -8.89 180)
+				(length 3.81)
+				(name
+					"PA5"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"16"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				output
+				line
+				(at 20.32 -12.7 180)
+				(length 3.81)
+				(name
+					"PA7"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"17"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				output
+				line
+				(at 20.32 -16.51 180)
+				(length 3.81)
+				(name
+					"PB3"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"18"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				output
+				line
+				(at 20.32 -20.32 180)
+				(length 3.81)
+				(name
+					"PB4"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"19"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at 20.32 -24.13 180)
+				(length 3.81)
+				(name
+					"PB1_PB5"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"20"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				output
+				line
+				(at 20.32 -27.94 180)
+				(length 3.81)
+				(name
+					"PB6"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"21"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				output
+				line
+				(at 20.32 -31.75 180)
+				(length 3.81)
+				(name
+					"PB7"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"22"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				output
+				line
+				(at 20.32 -35.56 180)
+				(length 3.81)
+				(name
+					"PB8"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"23"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				output
+				line
+				(at 20.32 -39.37 180)
+				(length 3.81)
+				(name
+					"PB9"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"24"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				output
+				line
+				(at 20.32 -43.18 180)
+				(length 3.81)
+				(name
+					"PB10"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"25"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at 20.32 -46.99 180)
+				(length 3.81)
+				(name
+					"PB11"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"26"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				output
+				line
+				(at 20.32 -50.8 180)
+				(length 3.81)
+				(name
+					"PB12"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"27"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				bidirectional
+				line
+				(at 20.32 -54.61 180)
+				(length 3.81)
+				(name
+					"PC18_DIO"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"28"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		"Quad339"
+		(pin_names
+			(offset 0.85)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property
+			"Reference"
+			"U"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"Quad339"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol
+			"Quad339_0_1"
+			(rectangle
+				(start -16.51 5.08)
+				(end 16.51 -33.02)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -16.51 -1.905)
+					(xy 16.51 -1.905)
+				)
+				(stroke
+					(width 0.24)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol
+			"Quad339_1_1"
+			(pin
+				input
+				line
+				(at -20.32 -5.08 0)
+				(length 3.81)
+				(name
+					"IN1-"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"4"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -8.89 0)
+				(length 3.81)
+				(name
+					"IN1+"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"5"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -12.7 0)
+				(length 3.81)
+				(name
+					"IN2-"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"6"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -16.51 0)
+				(length 3.81)
+				(name
+					"IN2+"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"7"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -20.32 0)
+				(length 3.81)
+				(name
+					"IN3-"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"8"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -24.13 0)
+				(length 3.81)
+				(name
+					"IN3+"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"9"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -27.94 0)
+				(length 3.81)
+				(name
+					"IN4-"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"10"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -31.75 0)
+				(length 3.81)
+				(name
+					"IN4+"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"11"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				open_collector
+				line
+				(at 20.32 -5.08 180)
+				(length 3.81)
+				(name
+					"OUT1"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"2"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				open_collector
+				line
+				(at 20.32 -8.89 180)
+				(length 3.81)
+				(name
+					"OUT2"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"1"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				open_collector
+				line
+				(at 20.32 -12.7 180)
+				(length 3.81)
+				(name
+					"OUT3"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"14"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				open_collector
+				line
+				(at 20.32 -16.51 180)
+				(length 3.81)
+				(name
+					"OUT4"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"13"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_in
+				line
+				(at 20.32 -20.32 180)
+				(length 3.81)
+				(name
+					"VCC"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"3"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_in
+				line
+				(at 20.32 -24.13 180)
+				(length 3.81)
+				(name
+					"GND"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"12"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		"R"
+		(pin_numbers hide)
+		(pin_names
+			(offset 0)
+			hide
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property
+			"Reference"
+			"R"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"R"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol
+			"R_0_1"
+			(rectangle
+				(start -2.54 1.016)
+				(end 2.54 -1.016)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol
+			"R_1_1"
+			(pin
+				passive
+				line
+				(at -5.08 0.0 0)
+				(length 2.54)
+				(name
+					"~"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"1"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 5.08 0.0 180)
+				(length 2.54)
+				(name
+					"~"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"2"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		"SOT23_AO"
+		(pin_names
+			(offset 0.85)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property
+			"Reference"
+			"Q"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"SOT23_AO"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol
+			"SOT23_AO_0_1"
+			(rectangle
+				(start -16.51 5.08)
+				(end 16.51 -10.16)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -16.51 -1.905)
+					(xy 16.51 -1.905)
+				)
+				(stroke
+					(width 0.24)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol
+			"SOT23_AO_1_1"
+			(pin
+				input
+				line
+				(at -20.32 -5.08 0)
+				(length 3.81)
+				(name
+					"G"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"1"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				open_collector
+				line
+				(at 20.32 -5.08 180)
+				(length 3.81)
+				(name
+					"D"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"3"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -8.89 180)
+				(length 3.81)
+				(name
+					"S"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"2"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		"Stop02"
+		(pin_names
+			(offset 0.85)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property
+			"Reference"
+			"U"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"Stop02"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol
+			"Stop02_0_1"
+			(rectangle
+				(start -16.51 5.08)
+				(end 16.51 -33.02)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -16.51 -1.905)
+					(xy 16.51 -1.905)
+				)
+				(stroke
+					(width 0.24)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol
+			"Stop02_1_1"
+			(pin
+				input
+				line
+				(at -20.32 -5.08 0)
+				(length 3.81)
+				(name
+					"1A"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"2"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -8.89 0)
+				(length 3.81)
+				(name
+					"1B"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"3"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -12.7 0)
+				(length 3.81)
+				(name
+					"2A"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"5"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -16.51 0)
+				(length 3.81)
+				(name
+					"2B"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"6"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -20.32 0)
+				(length 3.81)
+				(name
+					"3A"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"8"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -24.13 0)
+				(length 3.81)
+				(name
+					"3B"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"9"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -27.94 0)
+				(length 3.81)
+				(name
+					"4A"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"11"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -31.75 0)
+				(length 3.81)
+				(name
+					"4B"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"12"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				output
+				line
+				(at 20.32 -5.08 180)
+				(length 3.81)
+				(name
+					"1Y"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"1"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				output
+				line
+				(at 20.32 -8.89 180)
+				(length 3.81)
+				(name
+					"2Y"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"4"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				output
+				line
+				(at 20.32 -12.7 180)
+				(length 3.81)
+				(name
+					"3Y"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"10"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				output
+				line
+				(at 20.32 -16.51 180)
+				(length 3.81)
+				(name
+					"4Y"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"13"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_in
+				line
+				(at 20.32 -20.32 180)
+				(length 3.81)
+				(name
+					"VCC"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"14"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_in
+				line
+				(at 20.32 -24.13 180)
+				(length 3.81)
+				(name
+					"GND"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"7"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		"SupplyDBV"
+		(pin_names
+			(offset 0.85)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property
+			"Reference"
+			"U"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"SupplyDBV"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol
+			"SupplyDBV_0_1"
+			(rectangle
+				(start -16.51 5.08)
+				(end 16.51 -13.97)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -16.51 -1.905)
+					(xy 16.51 -1.905)
+				)
+				(stroke
+					(width 0.24)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol
+			"SupplyDBV_1_1"
+			(pin
+				open_collector
+				line
+				(at -20.32 -5.08 0)
+				(length 3.81)
+				(name
+					"RST_N"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"1"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at -20.32 -8.89 0)
+				(length 3.81)
+				(name
+					"MR_N"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"3"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_in
+				line
+				(at -20.32 -12.7 0)
+				(length 3.81)
+				(name
+					"GND"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"2"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_in
+				line
+				(at 20.32 -5.08 180)
+				(length 3.81)
+				(name
+					"VDD"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"6"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				input
+				line
+				(at 20.32 -8.89 180)
+				(length 3.81)
+				(name
+					"SENSE"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"5"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -12.7 180)
+				(length 3.81)
+				(name
+					"CT"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"4"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		"TP"
+		(pin_numbers hide)
+		(pin_names
+			(offset 0)
+			hide
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property
+			"Reference"
+			"TP"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"TP"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol
+			"TP_0_1"
+			(circle
+				(center 0 0)
+				(radius 0.86)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol
+			"TP_1_1"
+			(pin
+				passive
+				line
+				(at -5.08 0.0 0)
+				(length 4.22)
+				(name
+					"PAD"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"1"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		"XKB_TS1187A"
+		(pin_names
+			(offset 0.85)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property
+			"Reference"
+			"SW"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"XKB_TS1187A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol
+			"XKB_TS1187A_0_1"
+			(rectangle
+				(start -16.51 5.08)
+				(end 16.51 -10.16)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -16.51 -1.905)
+					(xy 16.51 -1.905)
+				)
+				(stroke
+					(width 0.24)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol
+			"XKB_TS1187A_1_1"
+			(pin
+				passive
+				line
+				(at -20.32 -5.08 0)
+				(length 3.81)
+				(name
+					"A"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"A"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at -20.32 -8.89 0)
+				(length 3.81)
+				(name
+					"C"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"C"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -5.08 180)
+				(length 3.81)
+				(name
+					"B"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"B"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				passive
+				line
+				(at 20.32 -8.89 180)
+				(length 3.81)
+				(name
+					"D"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"D"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		"YTL_2718_trial"
+		(pin_names
+			(offset 0.85)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property
+			"Reference"
+			"U"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"Value"
+			"YTL_2718_trial"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol
+			"YTL_2718_trial_0_1"
+			(rectangle
+				(start -16.51 5.08)
+				(end 16.51 -10.16)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -16.51 -1.905)
+					(xy 16.51 -1.905)
+				)
+				(stroke
+					(width 0.24)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol
+			"YTL_2718_trial_1_1"
+			(pin
+				power_in
+				line
+				(at -20.32 -5.08 0)
+				(length 3.81)
+				(name
+					"VDD"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"3"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				no_connect
+				line
+				(at -20.32 -8.89 0)
+				(length 3.81)
+				(name
+					"TM"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"1"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				output
+				line
+				(at 20.32 -5.08 180)
+				(length 3.81)
+				(name
+					"GATE"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"2"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+			(pin
+				power_in
+				line
+				(at 20.32 -8.89 180)
+				(length 3.81)
+				(name
+					"GND"
+					(effects
+						(font
+							(size 1.08 1.08)
+						)
+					)
+				)
+				(number
+					"4"
+					(effects
+						(font
+							(size 0.94 0.94)
+						)
+					)
+				)
+			)
+		)
+	)
+)
