@@ -1,8 +1,8 @@
 # gameyboy-cart · 2b · Pocket
 
-[Handheld schematic](schematic/stage-2b/pocket-01/Pocket.pdf) · [KiCad project](schematic/stage-2b/pocket-01/Pocket.kicad_pro) · [External parts and checks](schematic/stage-2b/pocket-01/README.md) · [Parts](schematic/stage-2b/pocket-01/parts.csv) · [Cable pinout](schematic/stage-2b/pocket-01/display.csv)
+[Pocket layout](layout/stage-2b/pocket-01/README.md) · [KiCad project](layout/stage-2b/pocket-01/Pocket.kicad_pro) · [PCB](layout/stage-2b/pocket-01/Pocket.kicad_pcb) · [Display preview](layout/stage-2b/pocket-01/preview.png) · [Front](layout/stage-2b/pocket-01/face.png) · [Back](layout/stage-2b/pocket-01/back.png) · [Schematic](layout/stage-2b/pocket-01/Pocket.pdf) · [External parts and checks](schematic/stage-2b/pocket-01/README.md) · [Parts](layout/stage-2b/pocket-01/parts.csv) · [Cable pinout](layout/stage-2b/pocket-01/display.csv)
 
-Pocket is a separate schematic for the game board. It uses `RP2354A`, a 1.54-inch color display with microSD, eight keys and mono audio. The serial pads stay open. No layout, firmware or build release. Run `bash schematic/stage-2b/pocket-01/verify.sh` from the project root.
+Pocket is a separate 96 × 136 mm game board with 54 front parts and four copper layers. It uses `RP2354A`, a 1.54-inch external color display with microSD, eight keys and mono audio. The serial pads stay open. Review only. No firmware, build or power release. Run `bash layout/stage-2b/pocket-01/verify.sh` from the project root.
 
 ## 2a · vape 14
 

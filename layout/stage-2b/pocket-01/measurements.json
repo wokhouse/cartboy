@@ -1,0 +1,68 @@
+{
+  "size_mm": [
+    96,
+    136
+  ],
+  "front_sites": 54,
+  "functional_nets": 43,
+  "numbered_lands": 264,
+  "schematic_terminals": 237,
+  "key_combinations": 256,
+  "vias": 135,
+  "segments": 549,
+  "paste_to_bore_mm": 0.29,
+  "edge_to_copper_mm": 0.5002,
+  "front_apertures": 274,
+  "copper_mm2": {
+    "F": 389.1147,
+    "In1": 12662.8884,
+    "In2": 12640.5518,
+    "B": 79.1011
+  },
+  "tracks_mm": {
+    "/03    Display and audio/BUS_MOSI": {
+      "length": 10.3962,
+      "vias": 2
+    },
+    "/03    Display and audio/BUS_SCK": {
+      "length": 10.3326,
+      "vias": 0
+    },
+    "/03    Display and audio/SPK_N": {
+      "length": 9.5892,
+      "vias": 0
+    },
+    "/03    Display and audio/SPK_P": {
+      "length": 9.2785,
+      "vias": 0
+    },
+    "/XIN": {
+      "length": 10.4685,
+      "vias": 0
+    },
+    "/XOUT": {
+      "length": 4.6112,
+      "vias": 0
+    },
+    "/XTAL_RET": {
+      "length": 3.8348,
+      "vias": 0
+    },
+    "CARD_MISO": {
+      "length": 16.2282,
+      "vias": 0
+    },
+    "CORE_LX": {
+      "length": 6.0899,
+      "vias": 0
+    },
+    "SPI_MOSI": {
+      "length": 2.3956,
+      "vias": 0
+    },
+    "SPI_SCK": {
+      "length": 4.2956,
+      "vias": 0
+    }
+  }
+}
