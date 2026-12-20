@@ -36,7 +36,7 @@ class Link(unittest.TestCase):
             self.d.tick(self.rest)
 
     def send(self, op, x=None):
-        return self.d.tick(x or self.rest, packet(*self.d.challenge, op))
+        return self.d.tick(x or self.rest, packet(*self.d.challenge, op), menu=True)
 
     def armed(self):
         self.idle()
@@ -67,11 +67,11 @@ class Link(unittest.TestCase):
         self.d.tick(replace(self.draw, game=False))
         r = self.d.tick(replace(self.draw, game=False))
         self.assertEqual((r.request, r.level), ("draw", 2))
-        self.assertFalse(self.d.tick(self.draw, late).accepted)
+        self.assertFalse(self.d.tick(self.draw, late, menu=True).accepted)
         self.assertFalse(self.d.tick(self.rest).request)
         self.assertFalse(self.d.tick(replace(self.draw, control=False)).request)
         self.assertTrue(self.d.tick(self.draw).locked)
-        self.assertFalse(self.d.tick(self.draw, late).accepted)
+        self.assertFalse(self.d.tick(self.draw, late, menu=True).accepted)
 
     def test_menu_only(self):
         for unknown in ("fire", "draw", "power", "service", "fault_clear", "puff"):
@@ -128,7 +128,9 @@ class Link(unittest.TestCase):
                     "service": replace(self.rest, service=True),
                 }[cause]
                 if cause in ("loss", "corrupt"):
-                    r = self.d.tick(x, b"bad" if cause == "corrupt" else None)
+                    r = self.d.tick(
+                        x, b"bad" if cause == "corrupt" else None, menu=True
+                    )
                 else:
                     r = self.send("poll", x)
                 self.assertFalse(r.request)
@@ -151,20 +153,20 @@ class Link(unittest.TestCase):
     def test_replay_and_future(self):
         session, slot = self.d.challenge
         future = packet(session, slot + 1, "unlock")
-        self.assertFalse(self.d.tick(self.rest, future).accepted)
-        self.assertFalse(self.d.tick(self.rest, future).accepted)
+        self.assertFalse(self.d.tick(self.rest, future, menu=True).accepted)
+        self.assertFalse(self.d.tick(self.rest, future, menu=True).accepted)
         frame = packet(*self.d.challenge, "unlock")
-        self.assertTrue(self.d.tick(self.rest, frame).accepted)
-        self.assertFalse(self.d.tick(self.rest, frame).accepted)
-        self.assertFalse(self.d.tick(self.rest, frame[:-1]).accepted)
+        self.assertTrue(self.d.tick(self.rest, frame, menu=True).accepted)
+        self.assertFalse(self.d.tick(self.rest, frame, menu=True).accepted)
+        self.assertFalse(self.d.tick(self.rest, frame[:-1], menu=True).accepted)
         stale = packet(*self.d.challenge, "preheat")
         self.d.tick(replace(self.rest, game=False))
-        self.assertFalse(self.d.tick(self.rest, stale).accepted)
+        self.assertFalse(self.d.tick(self.rest, stale, menu=True).accepted)
         msg = packet(*self.d.challenge, "preheat")
         for i in range(len(msg)):
             raw = bytearray(packet(*self.d.challenge, "preheat"))
             raw[i] ^= 1
-            self.assertFalse(self.d.tick(self.rest, bytes(raw)).accepted)
+            self.assertFalse(self.d.tick(self.rest, bytes(raw), menu=True).accepted)
         self.idle()
         self.assertTrue(self.send("preheat").accepted)
 
@@ -265,9 +267,9 @@ class Link(unittest.TestCase):
         self.armed()
         self.d.tick(self.draw)
         busy = packet(*self.d.challenge, "high")
-        self.assertFalse(self.d.tick(self.draw, busy).accepted)
+        self.assertFalse(self.d.tick(self.draw, busy, menu=True).accepted)
         self.idle()
-        self.assertFalse(self.d.tick(self.rest, busy).accepted)
+        self.assertFalse(self.d.tick(self.rest, busy, menu=True).accepted)
         self.assertEqual(self.d.level, 0)
         self.assertTrue(self.send("high").accepted)
 
@@ -295,7 +297,7 @@ class Link(unittest.TestCase):
         self.armed()
         token = self.d.challenge
         request = packet(*token, "poll")
-        reply = self.d.tick(self.draw, request)
+        reply = self.d.tick(self.draw, request, menu=True)
         self.assertTrue(hasattr(reply, "wire"))
         data = reply.wire()
         self.assertEqual(sample_report(data, token), reply)
@@ -335,5 +337,101 @@ class Link(unittest.TestCase):
         old = packet(*self.d.challenge, "unlock")
         self.d = Controller(43)
         self.idle()
-        self.assertFalse(self.d.tick(self.rest, old).accepted)
+        self.assertFalse(self.d.tick(self.rest, old, menu=True).accepted)
         self.assertTrue(self.d.locked)
+
+    def test_untrusted_raw_commands_are_not_menu_actions(self):
+        raw = packet(*self.d.challenge, "unlock")
+        self.assertFalse(self.d.tick(self.rest, raw).accepted)
+        self.assertTrue(self.d.locked)
+
+    def test_rejected_next_epoch_cannot_become_valid(self):
+        self.armed()
+        stale = packet(self.d.epoch + 1, 0, "preheat")
+        self.assertFalse(self.d.tick(self.rest, stale, menu=True).accepted)
+        self.assertNotEqual(self.d.challenge, (43, 0))
+        self.assertFalse(self.d.tick(self.rest, stale, menu=True).accepted)
+        self.assertFalse(self.send("poll").request)
+
+    def test_malformed_input_cannot_consume_another_boot_id(self):
+        self.d = Controller(7)
+        self.d.tick(self.rest, b"!")
+        self.assertEqual(self.d.epoch, 7)
+        self.idle()
+        self.assertFalse(
+            self.d.tick(self.rest, packet(8, self.d.slot, "unlock"), menu=True).accepted
+        )
+
+    def test_last_boot_id_and_slot(self):
+        self.d = Controller((1 << 64) - 1)
+        self.d.tick(replace(self.rest, game=False))
+        self.assertEqual(len(self.d.tick(self.rest).wire()), 24)
+        self.d.slot = (1 << 32) - 1
+        for _ in range(3):
+            r = self.send("unlock")
+            self.assertEqual(len(r.wire()), 24)
+            self.assertTrue(r.locked)
+            self.assertFalse(r.accepted)
+
+    def test_local_recovery_requires_isolation(self):
+        import hashlib
+
+        s = Service()
+        s.enter("controller", usb=True, quiescent=True, isolated=True)
+        s.leave("unplug")
+        self.assertTrue(hasattr(s, "recover"))
+        blob = Path(__file__).read_bytes()
+        digest = hashlib.sha256(blob).digest()
+        for local, off in [(False, True), (True, False)]:
+            self.assertFalse(
+                s.recover(
+                    "controller", blob, len(blob), digest, local=local, isolated=off
+                )
+            )
+        self.assertFalse(
+            s.recover("game", blob, len(blob), digest, local=True, isolated=True)
+        )
+        self.assertFalse(
+            s.recover(
+                "controller", blob[:-1], len(blob), digest, local=True, isolated=True
+            )
+        )
+        self.assertTrue(
+            s.recover("controller", blob, len(blob), digest, local=True, isolated=True)
+        )
+        self.assertEqual(s.state, "locked")
+        self.assertTrue(s.locked)
+
+    def test_future_frame_and_rollover(self):
+        self.armed()
+        future = packet(42, self.d.slot + 500, "preheat")
+        r = self.d.tick(self.rest, future, menu=True)
+        self.assertFalse(r.accepted)
+        for _ in range(502):
+            self.assertFalse(self.d.tick(self.rest, future, menu=True).request)
+        self.assertTrue(self.send("preheat").accepted)
+        self.assertTrue(self.send("poll").request)
+        self.d.slot = 0xFFFFFFFF
+        self.assertFalse(self.send("poll").request)
+        self.assertTrue(self.d.locked)
+        for bad in (-1, True, 1 << 64):
+            with self.assertRaises(ValueError):
+                Controller(bad)
+
+    def test_card_repair(self):
+        s = Service()
+        s.enter("files", usb=True, quiescent=True)
+        s.leave("lost")
+        self.assertFalse(s.media_check(clean=False))
+        self.assertEqual(s.card, "check")
+        self.assertTrue(s.media_check(clean=True))
+        self.assertEqual(s.card, "local")
+    def test_nonmenu_bytes_cannot_exhaust_slots_or_cancel_a_draw(self):
+        self.armed()
+        self.d.tick(self.draw)
+        original = self.d.slot
+        bogus = packet(self.d.epoch, 0xffffffff, "lock")
+        r = self.d.tick(self.draw, bogus)
+        self.assertFalse(r.accepted)
+        self.assertEqual(r.request, "draw")
+        self.assertEqual(self.d.slot, original + 1)

@@ -147,13 +147,17 @@
       3.928241584158416,
       4.154670707070707
     ],
-    "charge_headroom_mA": 33.09103952002084,
+    "charge_headroom_mA": 14.613582018173133,
+    "charge_setting_mA": [
+      326.00821057715524,
+      406.5040650406504
+    ],
     "default_active_margin_mA": 71.01958777620641,
     "direct_uF": 4.8,
     "external_dividers_mA": 0.09805928261712946,
     "high_source_margin_mA": 1000.9019407173829,
-    "play_fast_charge_net_floor_mA": -275.958123599401,
-    "quiet_fast_charge_net_floor_mA": 201.4663597074353,
+    "play_fast_charge_net_floor_mA": -294.0696908536874,
+    "quiet_fast_charge_net_floor_mA": 183.3547924531489,
     "release_V": [
       3.838963366336634,
       4.113535353535354
@@ -161,6 +165,7 @@
     "resident_mA": 27.88235294117647,
     "suspend_active_margin_mA": -26.4804122237936,
     "suspend_controller_budget_mA": 1.4019407173828706,
+    "termination_example_mA": -13.414634146341463,
     "typical_termination_mA": 36.58536585365854
   }
 }

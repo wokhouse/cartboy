@@ -35,15 +35,15 @@ def packet(epoch, slot, verb):
     return body + CRC.pack(zlib.crc32(body))
 
 
-def decode(raw, expected):
+def decode(raw):
     if not isinstance(raw, bytes) or len(raw) != BODY.size + CRC.size:
         return None
     magic, epoch, slot, code = BODY.unpack_from(raw)
-    if magic != b"P1" or (epoch, slot) != expected or code >= len(OPS):
+    if magic != b"P1" or code >= len(OPS):
         return None
     if CRC.unpack_from(raw, BODY.size)[0] != zlib.crc32(raw[: BODY.size]):
         return None
-    return OPS[code]
+    return epoch, slot, OPS[code]
 
 
 @dataclass(frozen=True)
@@ -145,6 +145,9 @@ class Controller:
     """Scans model boundaries, not actual elapsed time. No GPIO writes or power feedback."""
 
     def __init__(self, epoch):
+        # The environment must supply a fresh boot ID, not a constant in device firmware.
+        if type(epoch) is not int or not 0 <= epoch < 2**64:
+            raise ValueError("boot ID")
         self.epoch = epoch
         self.slot = 0
         self.locked = True
@@ -165,7 +168,7 @@ class Controller:
         self.ready = False
         self.age = self.quiet = 0
 
-    def tick(self, x, frame=None):
+    def tick(self, x, frame=None, *, menu=False):
         token = self.challenge
         valid = (
             all(
@@ -193,20 +196,21 @@ class Controller:
         )
         edge = valid and x.pressure and not self.previous
         self.previous = x.pressure or not valid
-        op = decode(frame, token) if x.game and self.game else None
-        rotate = (
-            not valid
-            or self.game != x.game
-            or x.service
-            or self.slot == 0xFFFFFFFF
-            or (frame is not None and op is None)
-        )
-        if rotate:
-            self.epoch += 1
-            self.slot = 0
+        # The trusted game-side driver supplies the origin. It is not a flag in a frame.
+        # Never admit traffic from a game. Neither a checksum nor this model authenticates a peer.
+        cmd = decode(frame) if menu is True else None
+        op = None
+        if cmd and cmd[:2] == token and menu is True and x.game and self.game:
+            op = cmd[2]
+        # All scans consume their slot. Also burn the interval through an early frame,
+        # so the same bytes cannot execute later. Never allocate another boot's epoch.
+        limit = 0xFFFFFFFF
+        latest = max(self.slot, cmd[1]) if cmd and cmd[0] == self.epoch else self.slot
+        exhausted = latest == limit
+        self.slot = min(limit, latest + 1)
+        if exhausted:
+            valid = False
             op = None
-        else:
-            self.slot += 1
         self.game = x.game
 
         def result(reason, ok=False, request=None, charge=False):
@@ -310,14 +314,21 @@ class Service:
     state: str = "locked"
     card: str = "local"
     locked: bool = True
+    target: str | None = None
 
     def enter(self, mode, *, usb, quiescent, isolated=False):
-        if self.state != "locked" or not (usb and quiescent) or self.card != "local":
+        if (
+            self.state != "locked"
+            or usb is not True
+            or quiescent is not True
+            or self.card != "local"
+        ):
             return False
         if mode == "files":
             self.card = "host"
-        elif mode not in ("game", "controller") or not isolated:
+        elif mode not in ("game", "controller") or isolated is not True:
             return False
+        self.target = mode if mode != "files" else None
         self.state = mode
         return True
 
@@ -338,3 +349,24 @@ class Service:
             and hashlib.sha256(image).digest() == digest
         )
         self.state = "locked" if ok else "recovery"
+        if ok:
+            self.target = None
+
+    def recover(self, target, image, size, digest, *, local, isolated):
+        """Separate debug repair. No UART opcode reaches this path."""
+        if (
+            self.state != "recovery"
+            or target != self.target
+            or local is not True
+            or isolated is not True
+        ):
+            return False
+        self.state = target
+        self.verify(target, image, size, digest)
+        return self.state == "locked"
+
+    def media_check(self, *, clean):
+        if self.state != "locked" or self.card != "check" or clean is not True:
+            return False
+        self.card = "local"
+        return True

@@ -115,7 +115,10 @@ def predict():
     # CE high does not disconnect SYS. Allow 1 mA chip bias outside the limit too.
     branch = 5 / (91 * 0.99 + 10 * 0.99) + 5 / (100 * 0.99 + 5.1 * 0.99)
     resident = 0.03 * 1000 * 3.3 / (0.85 * 4.5) + 2  # additional 2 mA for DC loads
-    charger_floor, charger_ceiling = ng["set_current_mA"]
+    # Do not multiply two current accuracies. Keep the wider of the two screens.
+    narrow = ng["set_current_mA"]
+    charger_floor = min(narrow[0], 300000 * 0.9 / (820 * 1.01))
+    charger_ceiling = max(narrow[1], 300000 * 1.1 / (820 * 0.99))
     charge_min = min(charger_floor, 450 - resident - 1)
 
     def net_charge(mA):
@@ -128,6 +131,8 @@ def predict():
         "direct_uF": 4.7 + 0.1,
         "external_dividers_mA": branch,
         "resident_mA": resident,
+        "charge_setting_mA": [charger_floor, charger_ceiling],
+        "termination_example_mA": 1000 * 0.1 * 300 / 820 - 50,
         "charge_headroom_mA": 450 - resident - 1 - charger_ceiling,
         "high_source_margin_mA": 1500 - 498 - 1 - branch,
         "default_active_margin_mA": 100 - resident - 1 - branch,

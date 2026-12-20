@@ -35,3 +35,9 @@ class Cases(unittest.TestCase):
     def test_data_during_suspend(self):
         self.assertLess(predict()["usb"]["suspend_controller_budget_mA"], 2.5)
         self.assertFalse(predict()["release"])
+
+    def test_wider_charge_limit(self):
+        usb = predict()["usb"]
+        self.assertLess(usb["charge_headroom_mA"], 16)
+        self.assertGreater(usb["charge_headroom_mA"], 0)
+        self.assertLess(usb["termination_example_mA"], 0)
