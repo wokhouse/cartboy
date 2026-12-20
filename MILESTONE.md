@@ -1,4 +1,14 @@
-# gameyboy-cart · stage 2a · lean 10 schematic / 08E routed checkpoint
+# gameyboy-cart · 2a · layout 11c / schematic 11b
+
+Use [11c](layout/stage-2a/lean-11/README.md) for this board. [KiCad](layout/stage-2a/lean-11/Minimum.kicad_pro) · [board](layout/stage-2a/lean-11/Minimum.kicad_pcb) · [schematic](layout/stage-2a/lean-11/Minimum.pdf) · [front](layout/stage-2a/lean-11/face.png) · [copper](layout/stage-2a/lean-11/layers.png) · [electrical evidence](bom/stage-2a/lean-11/DESIGN_SPEC.md) · [86 parts](bom/stage-2a/lean-11/parts.csv) · [factory questions](layout/stage-2a/lean-11/factory-questions.md).
+
+- Phase 1: the electrical review snapshot has 449 numbered terminals. Both original cold faults stop charging in the model without a controller sample. Physical validation of interruption time, energy, partial supplies and stability remains open. Do not use firmware for a previous revision.
+- Phase 2: all 86 nets route on the 50 × 44 mm board. The drill, copper, placement and price checks pass. Only the USB shell misses the body setback. The site, stencil and factory decisions in the handoff still block release. No order, powered test or supplier contact. Keep the cell and heater disconnected.
+- Replay: `bash layout/stage-2a/lean-11/verify.sh`. Use the whole checkout. The flat films are for review only.
+
+## Archive · the entries below and the pinned root README describe earlier revisions
+
+### Lean 10 schematic / 08E routed checkpoint
 
 **[10 · electrical review](bom/stage-2a/lean-10/DESIGN_SPEC.md)** is the current schematic. [KiCad](schematic/stage-2a/lean-10/Minimum.kicad_pro) · [PDF](schematic/stage-2a/lean-10/Minimum.pdf) · [58 parts](bom/stage-2a/lean-10/parts.csv) · [changes](bom/stage-2a/lean-10/delta.csv). It implements the 09 selector, omits `C8` and combines the cable resistors and output capacitors. Keep the reset pull-up and probe, restart interlock, timeout and both power switches. Verify with `bash bom/stage-2a/lean-10/verify.sh`. Hold before routing: resolve unpowered cable inputs, reset immunity, regulator stability, fault energy and independent cold shutdown. No build or power approval.
 

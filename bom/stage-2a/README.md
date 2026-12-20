@@ -1,5 +1,9 @@
 # board 2a · prototype review
 
+Current: [layout 11c](../../layout/stage-2a/lean-11/README.md) and [schematic 11b](lean-11/DESIGN_SPEC.md). [Inventory](lean-11/parts.csv) · [numbered terminals](lean-11/terminals.csv) · [results](lean-11/results.json) · [catalog checks](lean-11/prices.csv). Use `bash layout/stage-2a/lean-11/verify.sh`. Review only. No order or power approval.
+
+## Historical handoffs · do not use for 11c
+
 **[10 · 58-part electrical review](lean-10/DESIGN_SPEC.md)** · [editable schematic](../../schematic/stage-2a/lean-10/Minimum.kicad_sch) · [PDF](../../schematic/stage-2a/lean-10/Minimum.pdf) · [changes](lean-10/delta.csv) · [counts and costs](lean-10/budget.csv). `C8` is absent in this trial. The two cable signals stay separate inside `RN11`. `C2` takes the place of two output capacitors. This is not a layout. Keep 08E as the routed reference. No build or power approval.
 
 [09 · MCU-first comparison](lean-09/DESIGN_SPEC.md) · [61-site candidate](lean-09/parts.csv) · [firmware policy, no drivers](lean-09/policy.c) · [restart comparison](lean-09/gaps.csv) · [costs](lean-09/budget.csv). Electrical study only. No new PCB or release. Do not load this policy on the 08E hardware.
