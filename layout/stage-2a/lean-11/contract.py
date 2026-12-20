@@ -10,12 +10,12 @@ HERE = Path(__file__).resolve().parent
 SOURCE = HERE.parents[2] / "bom/stage-2a/lean-11/parts.csv"
 assert (
     hashlib.sha256(SOURCE.read_bytes()).hexdigest()
-    == "f108fb6483ab574619618b2bbf07b782ed4e7a5559f4768da3c5e867e6ff17ce"
+    == "53060da320c4d170dff30a17c8c31f95e26c0a809d7c38d73972dda6c8837746"
 )
 with SOURCE.open(newline="") as f:
     rows = list(csv.DictReader(f, strict=True))
 parts = {r["ref"]: r for r in rows}
-assert len(parts) == len(rows) == 84 and all(r["qty"] == "1" for r in rows)
+assert len(parts) == len(rows) == 86 and all(r["qty"] == "1" for r in rows)
 bare = dict(
     zip(
         ["P1", "P2"] + [f"TP0{i}" for i in range(1, 8)],
@@ -28,7 +28,7 @@ for ref, part in parts.items():
     for i, net in enumerate(part["pins_by_number"].split()):
         expected[ref, "ABCD"[i] if ref == "SW1" else str(i + 1)] = net
 counts = collections.Counter(expected.values())
-assert (len(expected), len(counts)) == (445, 101)
+assert (len(expected), len(counts)) == (449, 102)
 assert {n for n, k in counts.items() if k == 1} == {
     "pg",
     "nc_cbar", "nc_fbar", "nc_delay",
@@ -62,7 +62,7 @@ def compare(pins):
 def check(xml):
     t = ET.parse(xml)
     c = t.findall("./components/comp")
-    assert len(c) == 93 and {x.get("ref") for x in c} == parts.keys() | bare.keys()
+    assert len(c) == 95 and {x.get("ref") for x in c} == parts.keys() | bare.keys()
     for x in c:
         ref = x.get("ref")
         if ref in parts:
@@ -84,7 +84,7 @@ def check(xml):
         (("P2", "1"), "/0"),
         (("U14", "1"), "/vinchg"),
         (("U14", "3"), "/0"),
-        (("U17","3"),"/cc1"), (("U15","2"),"/ce_ok"), (("U7","7"),"/pack"), (("R22","1"),"/lead"),
+        (("U15","9"),"/window"), (("U3","14"),"/ts"), (("U17","3"),"/cc1"), (("U15","2"),"/ce_ok"), (("U7","7"),"/pack"), (("R22","1"),"/lead"),
         (("U12","14"),"/feed_ok"), (("TP05","1"),"/0"),
         (("U3", "27"), "/want"),
     ]:
@@ -98,4 +98,4 @@ def check(xml):
 
 if __name__ == "__main__":
     assert Path(sys.argv[1]).exists(), "missing native 11 netlist"
-    print(len(check(sys.argv[1])), "numbered terminals; 10 negative controls")
+    print(len(check(sys.argv[1])), "numbered terminals; 12 negative controls")

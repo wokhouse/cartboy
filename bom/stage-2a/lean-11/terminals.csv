@@ -118,6 +118,10 @@ R21,1,/want,~_1,passive
 R21,2,/buck_en,~_2,passive
 R22,1,/out,~_1,passive
 R22,2,/lead,~_2,passive
+R23,1,/spent_n,~_1,passive
+R23,2,/off_sum,~_2,passive
+R24,1,/trip,~_1,passive
+R24,2,/off_sum,~_2,passive
 R3,1,/mid,~_1,passive
 R3,2,/fb,~_2,passive
 R32,1,/rsock,~_1,passive
@@ -323,8 +327,8 @@ U15,4,/ts,IN1-_4,input
 U15,5,/cold_b,IN1+_5,input
 U15,6,/ramp,IN2-_6,input
 U15,7,/floor_v,IN2+_7,input
-U15,8,/third,IN3-_8,input
-U15,9,/window,IN3+_9,input
+U15,8,/off_sum,IN3-_8,input
+U15,9,/third,IN3+_9,input
 U16,1,/feed_ok,1CLR_N_1,input
 U16,10,/v33,2PRE_N_10,input
 U16,11,/ce_clk,2CLK_11,input
@@ -372,7 +376,7 @@ U3,10,/cc1_adc,PA1_A1_10,input
 U3,11,/cc2_adc,PA2_11,input
 U3,12,/red,PA3_12,output
 U3,13,/bus_adc,PA6_13,input
-U3,14,/ts,PB0_14,input
+U3,14,/ts_mr,PB0_14,input
 U3,15,/sh_s,PA4_15,input
 U3,16,/lead_s,PA5_16,input
 U3,17,/want,PA7_17,output

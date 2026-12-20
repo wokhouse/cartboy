@@ -189,3 +189,25 @@ class TestPaths(unittest.TestCase):
         for cap in [13, 24]:
             z = power.bank(0.0594, 1, cap, 3.10)
             self.assertGreater(z["min_V"], -0.30)
+
+    def test_reference_open_and_pin_fault(self):
+        self.assertNotEqual(
+            pin("U15", 9), pin("U7", 3), "one output defeats both stops"
+        )
+        import power
+
+        q = power.screen(N, M)
+        self.assertGreater(q["R14_open_inhibit_V"], 0.1)
+        self.assertGreater(q["Q_high_inhibit_V"], 0.1)
+        self.assertGreater(q["normal_run_margin_V"], 0.1)
+        self.assertGreater(q["cc_margin_V"], 0.1)
+
+    def test_sensor_bridge(self):
+        self.assertNotEqual(pin("U3", 14), "ts", "shunt input can load the only NTC")
+        import thermal
+
+        for rt in (18410, 22897, 30000, 1000000):
+            denied, run = thermal.trace(N, M, "sense-bridge", rt)
+            self.assertGreater(run[2]["into_mA"], 400)
+            self.assertLessEqual(max(x["into_mA"] for x in run[3:6]), 0)
+            self.assertLessEqual(max(x["into_mA"] for x in denied), 0)

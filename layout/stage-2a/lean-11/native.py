@@ -103,7 +103,7 @@ def read():
             )
         assert bool(rec["paste"]) == (ref in parts), ref
     compare(pins)
-    assert len(geometry) == 93 and set(geometry) == parts.keys() | bare.keys()
+    assert len(geometry) == 95 and set(geometry) == parts.keys() | bare.keys()
     assert geometry["J1"]["at"] == [11.6, 40.85] and geometry["J1"]["rotation"] == 0
     for ref, dx, dy, sizes in [
         ("U14", 1.30, 0.95, [1.1, 0.6]),

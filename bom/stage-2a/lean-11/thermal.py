@@ -16,7 +16,16 @@ finally:
 if Path(old.__file__).resolve().parent != OLD:
     raise ImportError(old.__file__)
 
-FAULTS = ("none", "CE-ground", "U12.14", "U15.2", "feed-weld", "U12.13", "U10.13")
+FAULTS = (
+    "none",
+    "CE-ground",
+    "U12.14",
+    "U15.2",
+    "feed-weld",
+    "sense-bridge",
+    "U12.13",
+    "U10.13",
+)
 SINKS = {"U10.13": 10, "U12.13": 10, "U12.14": 8, "U15.2": 4, "U15.13": 10}
 
 
@@ -75,7 +84,7 @@ def corners(n, m):
             (0.99, 1.01),
         ):
             s = 1e4 * b + 2550 * c
-            vt = (v / (1e4 * a) + i * 2550 * c / s + leak) / (
+            vt = (v / (1e4 * a) + (i + leak) * 2550 * c / s) / (
                 1 / (1e4 * a) + 1 / (rt * t) + 1 / s
             )
             total = 20000 * x + 3320 * y + 10000 * z
@@ -153,7 +162,16 @@ def trace(n, m, fault, rt):
     if fault not in FAULTS:
         raise ValueError(fault)
     contract(n, m)
+    assert (
+        n["U3"][13] == "ts_mr"
+        and n["U3"][14] == "sh_s"
+        and n["RN4"][3:5] == ["rsock", "sh_s"]
+    )
     lines = list(deck(n))
+    if fault == "sense-bridge":
+        lines.extend(
+            ["Rbridge ts_mr sh_s 0.01", "Rtap sh_s rsock 10000", "Rlow rsock 0 .03"]
+        )
     for k, neg in SINKS.items():
         ref, idx = k.split(".")
         if fault == k:

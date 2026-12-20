@@ -26,7 +26,7 @@ def screen(n, m):
     )
     assert (
         n["U15"]
-        == "clear feed_ok v33 ts cold_b ramp floor_v third window third usb_s 0 feed_ok buck_en".split()
+        == "clear feed_ok v33 ts cold_b ramp floor_v off_sum third third usb_s 0 feed_ok buck_en".split()
     )
     assert n["U12"][:7] == "clear clear v33 age two bus_hw trip".split()
     assert (
@@ -59,12 +59,51 @@ def screen(n, m):
     trips = []
     width = []
     blank = []
+    assert n["R23"] == ["spent_n", "off_sum"] and n["R24"] == ["trip", "off_sum"]
+    assert m["R23"] == m["R24"] == "0603WAF2703T5E"
+    # 1/3 reference is the mid node of RN7's three-section ladder; taps at
+    # comparator inputs only. Sweep the loading of both R14 and a failed-open R14.
+    refs = {
+        "R14_open_inhibit_V": [],
+        "Q_high_inhibit_V": [],
+        "normal_run_margin_V": [],
+        "cc_margin_V": [],
+    }
+    for v, a, b, x, y, c, io, dr in product(
+        (3.267, 3.333),
+        (0.99, 1.01),
+        (0.999, 1.001),
+        (0.99, 1.01),
+        (0.99, 1.01),
+        (-0.01, 0.01),
+        (-0.1e-6, 0.1e-6),
+        (0, 0.1),
+    ):
+        ref = v * (1 + c) / (3 - c)
+        hi = 1e5 * a
+        lo = 2550 * b
+        ra = 270000 * x
+        rb = 270000 * y
+
+        def taps(q, connected):
+            trip = (v / hi + q / (ra + rb) + io * ra / (ra + rb)) / (
+                1 / hi + 1 / (ra + rb) + (1 / lo if connected else 0)
+            )
+            sense = (trip * ra + q * rb + io * ra * rb) / (ra + rb)
+            return trip, sense
+
+        refs["R14_open_inhibit_V"].append(taps(dr, False)[1] - ref - 0.003)
+        idle, inhibit = taps(v - dr, True)
+        refs["Q_high_inhibit_V"].append(inhibit - ref - 0.003)
+        refs["cc_margin_V"].append(0.25 - idle - 0.003)
+        for q in (dr, v - dr):
+            threshold, stop = taps(q, True)
+            if q == dr:
+                refs["normal_run_margin_V"].append(ref - stop - 0.003)
+                trips.extend(
+                    [(threshold - 0.003) / 0.0303, (threshold + 0.003) / 0.0297]
+                )
     for v, j in product((3.267, 3.333), (-1, 1)):
-        upper = 100000 * (1 - 0.01 * j)
-        lower = 2550 * (1 + 0.001 * j)
-        trips.append(
-            (v * lower / (upper + lower) + j * 0.003) / (0.03 * (1 - 0.01 * j))
-        )
         r = 100000 * (1 + 0.01 * j)
         c = 26.4e-6 if j == 1 else 15e-6
         drive = v - 0.1 - r * 5.1e-6 if j == 1 else v + r * 0.1e-6
@@ -113,6 +152,7 @@ def screen(n, m):
         "restarts": 0,
         "positive": 0,
     }
+    result.update({key: min(vals) for key, vals in refs.items()})
     # Each stimulus enters a different real comparator input or the release chain.
     for event in ["gate", "cc1", "cc2", "bus_hw", "rsock", "age", "floor_v"]:
         a = b = g = w = False
@@ -151,7 +191,11 @@ def screen(n, m):
                 b = True
             w, g = want, gate
             # U7, U1 commands respectively, after comparator and grant settle.
-            return b, want and b
+            complement = 0 if b else 3.3
+            trip_level = (3.3 / 100000 + complement / 540000) / (
+                1 / 100000 + 1 / 540000 + 1 / 2550
+            )
+            return b, want and (complement + trip_level) / 2 < 1.1
 
         assert edge(False, False) == edge(True, False) == (False, False)
         assert edge(True, True) == (True, True)
