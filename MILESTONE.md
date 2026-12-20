@@ -1,4 +1,10 @@
-# gameyboy-cart · 2a · feature 13
+# gameyboy-cart · 2b · Pocket
+
+[Handheld schematic](schematic/stage-2b/pocket-01/Pocket.pdf) · [KiCad project](schematic/stage-2b/pocket-01/Pocket.kicad_pro) · [External parts and checks](schematic/stage-2b/pocket-01/README.md) · [Parts](schematic/stage-2b/pocket-01/parts.csv) · [Cable pinout](schematic/stage-2b/pocket-01/display.csv)
+
+Pocket is a separate schematic for the game board. It uses `RP2354A`, a 1.54-inch color display with microSD, eight keys and mono audio. The serial pads stay open. No layout, firmware or build release. Run `bash schematic/stage-2b/pocket-01/verify.sh` from the project root.
+
+## 2a · feature 13
 
 [Feature 13](layout/stage-2a/feature-13/README.md) · [Project](layout/stage-2a/feature-13/Minimum.kicad_pro) · [PDF](layout/stage-2a/feature-13/Minimum.pdf) · [Board](layout/stage-2a/feature-13/Minimum.kicad_pcb) · [Front](layout/stage-2a/feature-13/face.png) · [Parts](bom/stage-2a/feature-13/parts.csv) · [Limits](bom/stage-2a/feature-13/DESIGN_SPEC.md) · [Host policy](firmware/stage-2a/feature-13/controller.c)
 
