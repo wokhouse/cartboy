@@ -1,0 +1,88 @@
+ref,decision,prior_mpn,core_mpn,prior_fit,core_fit,note
+C1,keep,CL21A106KAYNNNE,CL21A106KAYNNNE,1,1,buck input reservoir downstream of U7
+C10,rewire,CL21A475KAQNNNE,CL21A475KAQNNNE,1,1,Local charger inlet bypass and only fitted receptacle capacitor.
+C11,keep,CL21A106KAYNNNE,CL21A106KAYNNNE,1,1,U5 system reservoir
+C12,keep,CL21A475KAQNNNE,CL21A475KAQNNNE,1,1,local BAT bypass
+C13,rewire,CL21A106KAYNNNE,CL21A106KAYNNNE,1,1,Local logic converter input reservoir.
+C14,rewire,CL05B104KO5NNNC,CL05B104KO5NNNC,1,1,Logic analog supply bypass.
+C15,keep,CL21A106KAYNNNE,CL21A106KAYNNNE,1,1,local logic output filter
+C16,keep,CL21A106KAYNNNE,CL21A106KAYNNNE,1,1,U7 source and bias bypass
+C17,keep,CL05B104KO5NNNC,CL05B104KO5NNNC,1,1,U8 bypass
+C19,keep,CL05B104KO5NNNC,CL05B104KO5NNNC,1,1,U10 bypass
+C2,change part,CL21A106KAYNNNE,CL32B226KAJNNNE,1,1,"Single output bank. Check effective capacitance, startup and stored energy."
+C22,omit,CL05B104KO5NNNC,,1,0,U8 samples pressure on the controller clock. A new edge can reuse held pressure.
+C24,keep,CL05B104KO5NNNC,CL05B104KO5NNNC,1,1,U12 bypass
+C25,omit,CL21A475KAQNNNE,,1,0,U5 now supplies SYS with CE_N high. No separate input switch.
+C3,omit,CL21A106KAYNNNE,,1,0,Single 22 uF at C2. Check derating and startup.
+C32,keep,CL32B226KAJNNNE,CL32B226KAJNNNE,1,1,Deadline capacitor. Check effective value and leakage.
+C33,omit,CL05B104KO5NNNC,,1,0,Q3 clamps EN. No missing-output detector or independent trip-reference observer.
+C34,omit,CL05B104KO5NNNC,,1,0,U5 biases the thermistor. One charge grant at U8 replaces separate feed and CE grants.
+C35,keep,CL05B104KO5NNNC,CL05B104KO5NNNC,1,1,U17 local bypass
+C36,keep,CL05B104KO5NNNC,CL05B104KO5NNNC,1,1,U18 local bypass
+C37,omit,CL21A475KAQNNNE,,1,0,Q3 clamps EN. No missing-output detector or independent trip-reference observer.
+C4,keep,GRM1885C1H472JA01D,GRM1885C1H472JA01D,1,1,feed-forward across complete upper leg
+C5,omit,CL05B104KO5NNNC,,1,0,RN9 and two logic outputs set the feedback currents.
+C6,keep,CL05B104KO5NNNC,CL05B104KO5NNNC,1,1,U3 local bypass
+C7,keep,CL21A475KAQNNNE,CL21A475KAQNNNE,1,1,U3 local reservoir
+C8,keep,CL05B104KO5NNNC,CL05B104KO5NNNC,1,1,reset filter
+C9,keep,CL05B104KO5NNNC,CL05B104KO5NNNC,1,1,U4 local bypass
+D1,keep,19-337/R6GHBHC-A01/2T,19-337/R6GHBHC-A01/2T,1,1,momentary level indication
+J1,keep,TYPE-C-31-M-12,TYPE-C-31-M-12,1,1,power-only Type C; 2020 land pattern; four shell joints require process approval
+J2,keep,BM03B-AUHKS-GA-TB(LF)(SN),BM03B-AUHKS-GA-TB(LF)(SN),1,1,positive / NTC / negative; drawing from board side
+L1,keep,TFM201610ALC-R47MTAA,TFM201610ALC-R47MTAA,1,1,output inductor; Rdcr belongs to L1
+L2,keep,FXL0630-1R5-M,FXL0630-1R5-M,1,1,logic converter inductor
+Q1,keep,AO3400A,AO3400A,1,1,CE sink; temperature window can override charge request
+Q2,rewire,AO3400A,AO3400A,1,1,Drain timing capacitor through RN8 after loss of grant.
+Q3,add,,AO3400A,0,1,Clamp EN after loss of grant even if request remains asserted.
+R1,change part,RT0603BRD076K81L,RT0603BRD0710K2L,1,1,Upper feedback leg. Both injection pins drive explicit levels during a draw.
+R11,change part,0603WAF1003T5E,0603WAF1303T5E,1,1,Table 6-1: ILIM500 and 4.1 V termination setting.
+R12,change part,0603WAF6800T5E,0603WAF8200T5E,1,1,Fast charge setting. Check DPM headroom under concurrent controller load.
+R13,omit,0603WAF3321T5E,,1,0,U5 biases the thermistor. One charge grant at U8 replaces separate feed and CE grants.
+R14,keep,RT0603BRD072K55L,RT0603BRD072K55L,1,1,"Return for shunt, CC and VBUS reference. Pick up at R32."
+R15,keep,0603WAF3321T5E,0603WAF3321T5E,1,1,Pouch voltage acceptance band width.
+R16,omit,0603WAF1002T5E,,1,0,RN8 supplies EN resistance and the supervisor pull. RN9 supplies timer resistance.
+R17,rewire,RT0603BRD072K55L,RT0603BRD072K55L,1,1,Pouch voltage lower threshold.
+R18,keep,0603WAF1001T5E,0603WAF1001T5E,1,1,bound output decay without relying on U1
+R19,omit,0603WAF1002T5E,,1,0,Q3 clamps EN. No missing-output detector or independent trip-reference observer.
+R2,omit,RT0603BRD071K78L,,1,0,RN9 and two logic outputs set the feedback currents.
+R20,omit,0603WAF1003T5E,,1,0,Q3 clamps EN. No missing-output detector or independent trip-reference observer.
+R21,omit,0603WAF1002T5E,,1,0,RN8 supplies EN resistance and the supervisor pull. RN9 supplies timer resistance.
+R22,keep,LR2512-22R030F4,LR2512-22R030F4,1,1,series pulse damping before socket; check surge separately
+R23,omit,0603WAF2703T5E,,1,0,Q3 clamps EN. No missing-output detector or independent trip-reference observer.
+R24,omit,0603WAF2703T5E,,1,0,Q3 clamps EN. No missing-output detector or independent trip-reference observer.
+R3,omit,RT0603BRD071K78L,,1,0,RN9 and two logic outputs set the feedback currents.
+R32,keep,LR2512-22R030F4,LR2512-22R030F4,1,1,socket return current; Kelvin routing required; never bypass
+R38,omit,0603WAF1003T5E,,1,0,RN8 supplies EN resistance and the supervisor pull. RN9 supplies timer resistance.
+R4,change part,RT0603BRD072K55L,RT0603BRD072K67L,1,1,Common feedback return.
+RN1,rewire,TC164-FR-0710KL,TC164-FR-0710KL,1,1,"Default low for request, input switch and both clocks."
+RN10,keep,TC164-FR-0710KL,TC164-FR-0710KL,1,1,"Socket voltage divider, window complement readback and charge arm default low."
+RN11,keep,YC164-FR-075K1L,YC164-FR-075K1L,1,1,isolated sink resistors 1:8 and 4:5; park both inner pairs at ground
+RN12,omit,TC164-FR-0710KL,,1,0,U5 biases the thermistor. One charge grant at U8 replaces separate feed and CE grants.
+RN13,keep,4D03WGF1003T5E,4D03WGF1003T5E,1,1,bleed disconnected ADC inputs; account for loading on all four
+RN14,omit,TC164-FR-0710KL,,1,0,U5 biases the thermistor. One charge grant at U8 replaces separate feed and CE grants.
+RN2,keep,TC164-FR-0710KL,TC164-FR-0710KL,1,1,"boot and GATE pull down, reset and button pull up"
+RN3,keep,4D03WGF1001T5E,4D03WGF1001T5E,1,1,Three indicator limits and series charge gate resistor.
+RN4,rewire,TC164-FR-0710KL,TC164-FR-0710KL,1,1,"SYS pull on CE_N, gate and heat arm default low, series shunt observation."
+RN5,keep,TC164-FR-0710KL,TC164-FR-0710KL,1,1,Scale pack and VBUS. U12 reads before isolation.
+RN6,rewire,TC164-FR-0710KL,TC164-FR-0710KL,1,1,Three series elements above cold reference. Fourth limits charge clear current.
+RN7,keep,TC164-FR-0710KL,TC164-FR-0710KL,1,1,deadline reference and isolation for veto drains
+RN8,rewire,TC164-FR-0710KL,TC164-FR-0710KL,1,1,"EN drive and low bias, timer discharge path and supervisor pull-up."
+RN9,rewire,4D03WGF1003T5E,4D03WGF1003T5E,1,1,"Two feedback injections, shunt threshold top and deadline resistor."
+SW1,keep,TS-1187A-B-A-B,TS-1187A-B-A-B,1,1,idle-only level selection; A/B and C/D
+U1,keep,TPS62826DMQR,TPS62826DMQR,1,1,Regulated output. U7 feeds VIN. Q3 can hold EN low.
+U10,rewire,LM339LVDYYR,LM339LVDYYR,1,1,"Either CC, excess shunt drop or pressure release clears draw."
+U11,omit,SN74HCS02DYYR,,1,0,U8 samples pressure on the controller clock. A new edge can reuse held pressure.
+U12,rewire,LM339LVDYYR,LM339LVDYYR,1,1,Timer or VBUS clears draw. Either pouch limit clears charge grant.
+U13,omit,TPS2116DRLR,,1,0,U5 now supplies SYS with CE_N high. No separate input switch.
+U14,omit,TPS22917DBVR,,1,0,U5 now supplies SYS with CE_N high. No separate input switch.
+U15,omit,LM339LVDYYR,,1,0,Q3 clamps EN. No missing-output detector or independent trip-reference observer.
+U16,omit,SN74HCS74DYYR,,1,0,U5 biases the thermistor. One charge grant at U8 replaces separate feed and CE grants.
+U17,keep,TMUX1511PWR,TMUX1511PWR,1,1,isolate cable and divider inputs while control rail is off
+U18,keep,TPS3808G33DBVR,TPS3808G33DBVR,1,1,release measurement paths after 3.3 V startup; open CT
+U2,omit,SN74LVC2G66DCTR,,1,0,RN9 and two logic outputs set the feedback currents.
+U3,rewire,CH32X035G8R6,CH32X035G8R6,1,1,One policy owner. Separate heat and charge clocks. No game controller or preheat.
+U4,keep,YLLCGQ-01-2718-DA1,YLLCGQ-01-2718-DA1,1,1,dry differential pressure to logic; provisional TM open
+U5,rewire,BQ25185DLHR,BQ25185DLHR,1,1,SYS supplies U6 before charge grant. Pouch thermistor on TS/MR.
+U6,rewire,TPS63031DSKR,TPS63031DSKR,1,1,3.3 V from charger system rail. Forced switching. Check idle draw.
+U7,keep,TPS22965DSGR,TPS22965DSGR,1,1,"cut the pack before U1, so the output bank does not discharge through U7"
+U8,rewire,SN74HCS74DYYR,SN74HCS74DYYR,1,1,Separate retained charge and draw grants. Asynchronous stops. No persistent record.

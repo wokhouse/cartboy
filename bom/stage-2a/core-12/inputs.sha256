@@ -1,0 +1,10 @@
+8ab0c352cac72d6956582da4484ac21275de8685d4472f718cf4983f6a2e3313  bom/stage-2a/minimum-01/simulate.py
+9d3128077b8ce29d34156d69ebacb45c5d450cf57f0343b47348ff0e21a7e432  bom/stage-2a/minimum-01/study.py
+d036d94d1c22ce7e8d9931928f09d029a4b3efea635ffded8b1b04e22fa3037f  bom/stage-2a/minimum-01/power.cir
+53060da320c4d170dff30a17c8c31f95e26c0a809d7c38d73972dda6c8837746  bom/stage-2a/lean-11/parts.csv
+f8f90c83d35405818c0a66dbc3da93653042a13537b573ee3a77bcfa31eb5bc0  bom/stage-2a/lean-11/prices.csv
+4d263572b81e2f488d4191c955fbcc28638142b0d047f2b18df6f841324ecaca  bom/stage-2a/lean-11/terminals.csv
+a536e35fcf6ee514c586b795451fac0778bd1bfcc0ac0ad6cae95bbd0ffb2c3b  bom/stage-2a/lean-11/catalog.jsonl
+297a526b76a107dd6a71f93792aee23ddfe58fe70c5a175c4a3a9cb7905cb6a8  bom/stage-2a/lean-11/sources.csv
+9cb7ed93fc587d364365f5eae67a709370ad134b6a92ae43e63c3a448106e1c9  layout/stage-2a/lean-11/Minimum.kicad_pcb
+ae18831abf5d6710d2f2d94bc08ff4014aa5bb9ceaa02df1506537ddb2d5bc0a  layout/stage-2a/lean-11/Minimum.kicad_sch
