@@ -1,4 +1,4 @@
-"""Compare flat 11b review films, drill spans, sensor and USB treatments. Not an order gate."""
+"""Compare flat 11c review films, drill spans, sensor and USB treatments. Not an order gate."""
 
 import csv
 import json
@@ -125,7 +125,7 @@ def review(folder):
     ratio = sum(q.area for q in sectors) / (math.pi * (0.725**2 - 0.475**2))
     assert 0.77 < ratio < 0.79
     print(
-        f"11b: {len(saved)} flat review films; {len(holes)} tools/locations; sensor paste {100 * ratio:.2f}% of ring; {len(pos)} front sites and {len(bycode)} purchase lines"
+        f"11c: {len(saved)} flat review films; {len(holes)} tools/locations; sensor paste {100 * ratio:.2f}% of ring; {len(pos)} front sites and {len(bycode)} purchase lines"
     )
 
 

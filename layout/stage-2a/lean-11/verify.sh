@@ -7,7 +7,7 @@ cd "$here"
 sha256sum --strict --quiet -c SHA256SUMS
 (cd ../../../bom/stage-2a/lean-11 && bash verify.sh)
 uv run --no-project --offline --with shapely==2.2.0 python -B -m unittest -v test_films
-scratch=$(mktemp -d "${TMPDIR:-$HOME/.cache}/11b-check.XXXXXXXX")
+scratch=$(mktemp -d "${TMPDIR:-$HOME/.cache}/11c-check.XXXXXXXX")
 trap 'rm -rf -- "$scratch"' EXIT
 for spin in saved refill; do
   mkdir "$scratch/$spin"
@@ -57,4 +57,4 @@ done
 uv run --no-project --offline --with shapely==2.2.0 python -B review.py "$scratch/saved" "$scratch/refill" > "$scratch/measured.json"
 cmp measurements.json "$scratch/measured.json"
 sha256sum --strict --quiet -c SHA256SUMS
-printf '%s\n' '11b: 86 top / 0 rear; 443 front paste flashes / 0 rear. Four drilled plots reproduce after refill. Review only.'
+printf '%s\n' '11c: 86 top / 0 rear; 443 front paste flashes / 0 rear. Four drilled plots reproduce after refill. Review only.'

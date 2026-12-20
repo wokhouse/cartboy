@@ -134,7 +134,27 @@ def locator(mech):
             item["footprint"],
             *(str(v) for v in item["at"]),
             part.get("purpose", bare.get(ref)),
+            str(item["rotation"]),
+            "front" if ref in parts else "bare",
+            "REVIEW ONLY",
         ]
+
+
+def edge_clearance(mech):
+    # Nominal bodies versus profile centerline, including all four rounded corners.
+    profile = box(1.6, 1.6, 48.4, 42.4).buffer(1.6, quad_segs=128)
+    assert {k for k, v in mech.items() if "body" in v} == set(parts)
+    distances = {}
+    for key in parts:
+        body = box(*mech[key]["body"])
+        if profile.covers(body):
+            dist = body.distance(profile.boundary)
+        else:
+            dist = -max(Point(x, y).distance(profile) for x, y in body.exterior.coords)
+        distances[key] = round(dist, 6)
+    exceptions = {k: v for k, v in distances.items() if v < 2.5}
+    assert exceptions == {"J1": -0.5}, exceptions
+    return distances
 
 
 def inspect(root):
@@ -170,9 +190,9 @@ def inspect(root):
             for g in sh.get_parts(by["F"]["/" + n])
         ), n
     # Non-saving fault controls on the actual drilled top. Deliberate wire cut, then a bypass.
-    bad = {**cu, "F": cu["F"].difference(box(38.35, 2.2, 38.60, 4.1))}
+    bad = {**cu, "F": cu["F"].difference(box(38.92, 2.30, 39.07, 4.58))}
     assert group(bad, holes, pins)[:2] == ([], ["/rsock"])
-    bad = {**cu, "F": cu["F"].union(box(41.1, 3.1, 45.3, 3.3))}
+    bad = {**cu, "F": cu["F"].union(box(41.1, 4.20, 45.3, 4.40))}
     assert group(bad, holes, pins)[:2] == ([["/0", "/rsock"]], [])
     front, dots = ink(root, "F")
     rear, _ = ink(root, "B")
@@ -309,6 +329,7 @@ def inspect(root):
         "negative_controls": ["P2 trace open", "R32 bypass"],
     }
     stats.update(screen(root, mech, envelope, by))
+    stats["body_setback_mm"] = edge_clearance(mech)
     # Keep the 0.25 mm screen. Report failures by hole (not a waiver).
     gaps = [(pt, k, paste_areas.distance(g)) for pt, g, k, _ in holes]
     stats["paste_screen_misses"] = [
