@@ -1,0 +1,233 @@
+{
+  "budget": {
+    "codes": 26,
+    "each_usd": "7.78658",
+    "extended": 21,
+    "fitted": 36,
+    "fitted_only_each_usd": "7.1397",
+    "five_usd": "38.9329",
+    "non_passives": 11,
+    "np_each_usd": "6.57802",
+    "semiconductors": 7
+  },
+  "ngspice": {
+    "bus_off_bound_assumed_V": 0.2818158041066427,
+    "dc": [
+      {
+        "ab": "11",
+        "current_A": 1.77373,
+        "fb_V": 0.5999977,
+        "load_ohm": 1.3,
+        "out_V": 2.3413231,
+        "terminal_V": 2.3058485
+      },
+      {
+        "ab": "10",
+        "current_A": 2.028728,
+        "fb_V": 0.5999973,
+        "load_ohm": 1.3,
+        "out_V": 2.6779214,
+        "terminal_V": 2.6373468
+      },
+      {
+        "ab": "00",
+        "current_A": 2.283727,
+        "fb_V": 0.599997,
+        "load_ohm": 1.3,
+        "out_V": 3.0145197,
+        "terminal_V": 2.9688451
+      },
+      {
+        "ab": "01",
+        "current_A": 2.028728,
+        "fb_V": 0.5999973,
+        "load_ohm": 1.3,
+        "out_V": 2.6779214,
+        "terminal_V": 2.6373468
+      },
+      {
+        "ab": "11",
+        "current_A": 1.648819,
+        "fb_V": 0.5999977,
+        "load_ohm": 1.4,
+        "out_V": 2.3413231,
+        "terminal_V": 2.3083467
+      },
+      {
+        "ab": "10",
+        "current_A": 1.88586,
+        "fb_V": 0.5999973,
+        "load_ohm": 1.4,
+        "out_V": 2.6779214,
+        "terminal_V": 2.6402042
+      },
+      {
+        "ab": "00",
+        "current_A": 2.122901,
+        "fb_V": 0.599997,
+        "load_ohm": 1.4,
+        "out_V": 3.0145197,
+        "terminal_V": 2.9720617
+      },
+      {
+        "ab": "01",
+        "current_A": 1.88586,
+        "fb_V": 0.5999973,
+        "load_ohm": 1.4,
+        "out_V": 2.6779214,
+        "terminal_V": 2.6402042
+      },
+      {
+        "ab": "11",
+        "current_A": 1.540344,
+        "fb_V": 0.5999977,
+        "load_ohm": 1.5,
+        "out_V": 2.3413231,
+        "terminal_V": 2.3105162
+      },
+      {
+        "ab": "10",
+        "current_A": 1.76179,
+        "fb_V": 0.5999973,
+        "load_ohm": 1.5,
+        "out_V": 2.6779214,
+        "terminal_V": 2.6426856
+      },
+      {
+        "ab": "00",
+        "current_A": 1.983237,
+        "fb_V": 0.599997,
+        "load_ohm": 1.5,
+        "out_V": 3.0145197,
+        "terminal_V": 2.974855
+      },
+      {
+        "ab": "01",
+        "current_A": 1.76179,
+        "fb_V": 0.5999973,
+        "load_ohm": 1.5,
+        "out_V": 2.6779214,
+        "terminal_V": 2.6426856
+      }
+    ],
+    "paths": {
+      "before_sample": {
+        "buck_en": 0.0,
+        "bus_adc": 0.2426261,
+        "cc1_adc": 1e-07,
+        "cc2_adc": 0.0,
+        "ce_n": 4.4999955,
+        "pack_adc": 0.0,
+        "ts": 0.38,
+        "ts_adc": 0.0
+      },
+      "cc1": {
+        "adc_counts": {
+          "bus_adc": 301,
+          "cc1_adc": 1084,
+          "cc2_adc": 0,
+          "pack_adc": 1159,
+          "ts_adc": 429
+        },
+        "buck_en": 0.0,
+        "bus_adc": 0.2426261,
+        "cc1_adc": 0.8734372,
+        "cc2_adc": 0.0,
+        "ce_n": 4.05e-05,
+        "pack_adc": 0.9339735,
+        "ts": 0.3454552,
+        "ts_adc": 0.3454483
+      },
+      "cc2": {
+        "adc_counts": {
+          "bus_adc": 301,
+          "cc1_adc": 0,
+          "cc2_adc": 1987,
+          "pack_adc": 1159,
+          "ts_adc": 429
+        },
+        "buck_en": 0.0,
+        "bus_adc": 0.2426261,
+        "cc1_adc": 0.0,
+        "cc2_adc": 1.6013016,
+        "ce_n": 4.05e-05,
+        "pack_adc": 0.9339735,
+        "ts": 0.3454552,
+        "ts_adc": 0.3454483
+      },
+      "default": {
+        "adc_counts": {
+          "bus_adc": 301,
+          "cc1_adc": 482,
+          "cc2_adc": 0,
+          "pack_adc": 1159,
+          "ts_adc": 429
+        },
+        "buck_en": 0.0,
+        "bus_adc": 0.2426261,
+        "cc1_adc": 0.3881943,
+        "cc2_adc": 0.0,
+        "ce_n": 4.4999955,
+        "pack_adc": 0.9339735,
+        "ts": 0.3454552,
+        "ts_adc": 0.3454483
+      },
+      "draw": {
+        "adc_counts": {
+          "bus_adc": 0,
+          "cc1_adc": 0,
+          "cc2_adc": 0,
+          "pack_adc": 1159,
+          "ts_adc": 0
+        },
+        "buck_en": 3.2673264,
+        "bus_adc": 0.0,
+        "cc1_adc": 0.0,
+        "cc2_adc": 0.0,
+        "ce_n": 3.6999963,
+        "pack_adc": 0.9339735,
+        "ts": 0.0,
+        "ts_adc": 0.0
+      },
+      "insert": {
+        "adc_counts": {
+          "bus_adc": 301,
+          "cc1_adc": 1084,
+          "cc2_adc": 0,
+          "pack_adc": 1159,
+          "ts_adc": 429
+        },
+        "buck_en": 0.000297,
+        "bus_adc": 0.2426261,
+        "cc1_adc": 0.8734372,
+        "cc2_adc": 0.0,
+        "ce_n": 4.4999955,
+        "pack_adc": 0.9339735,
+        "ts": 0.3454552,
+        "ts_adc": 0.3454483
+      },
+      "rest": {
+        "adc_counts": {
+          "bus_adc": 0,
+          "cc1_adc": 0,
+          "cc2_adc": 0,
+          "pack_adc": 1159,
+          "ts_adc": 0
+        },
+        "buck_en": 0.0,
+        "bus_adc": 0.0,
+        "cc1_adc": 0.0,
+        "cc2_adc": 0.0,
+        "ce_n": 3.6999963,
+        "pack_adc": 0.9339735,
+        "ts": 0.0,
+        "ts_adc": 0.0
+      }
+    },
+    "set_current_mA": [
+      344.11977783144164,
+      388.0266075388027
+    ]
+  },
+  "release": false
+}

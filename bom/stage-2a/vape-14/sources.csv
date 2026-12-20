@@ -1,0 +1,16 @@
+part,pdf_pages,url,sha256
+TPS62826DMQR,"4–6, 9–10, 12–14, 33–34",https://www.ti.com/lit/ds/symlink/tps62827a.pdf,8a309f2a40486a380242d3f178eb4bda3ef4dca3deca647fa82f763d14866f63
+BQ25185DLHR,"4–8, 10–19, 30–31",https://www.ti.com/lit/ds/symlink/bq25185.pdf,c73ed7d63e6532bb05e26df30edd37c6ac2de310c1222a84a77625e15e133684
+TMUX1511PWR,"3–6, 21–26, 42–44",https://www.ti.com/lit/ds/symlink/tmux1511.pdf,04291b41a68347fedbbb0776aa44f500eaca65f2ca3af0e022ee60d41c7b1e9f
+TYPE-C-31-M-12,1,https://datasheet.lcsc.com/datasheet/pdf/9e56b777c022540fcce7c7f67825f55e.pdf?productCode=C165948,6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e
+YLLCGQ-01-2718-DA1,3–5,https://datasheet.lcsc.com/datasheet/pdf/745269f49c5725cb4dfd7ab62a151d89.pdf?productCode=C49230424,64718db1498bf35029d89022fd54204643dee4ea2fd53a8c3562aa994ca6f1de
+TFM201610ALC-R47MTAA,1,https://www1.futureelectronics.com/doc/TDK/TFM201610ALC-R47MTAA.pdf,d533c4baf95ee7a413a53b3b92ffb284f88f00e63b489a98e1c6da535a71c878
+CH32X035G8R6,"13, 22–23, 26–28, 33",https://file.wch.cn/download/file?id=443,a3f2a0f66cfc75368ed5d71b44cfba0d18170efe1a3295bc90a8b647a4913aba
+TPS63031DSKR,"3–5, 9, 11–12, 17",https://www.ti.com/lit/ds/symlink/tps63031.pdf,7332b6b39605281419571ff4564e6bda5217dbaa2458b77b130bb81956d20a54
+BM03B-AUHKS-GA-TB(LF)(SN),pp1–3: wire limits; board side drawing; pin 1; per-pole current; mate & crimps,https://www.jst.com/wp-content/uploads/2025/06/eAUH.pdf,b9cc3a1956ab5ba101bcd46460a363595a2ddf318d118e1b4e08e08817f581fe
+TS-1187A-B-A-B,"A0 sheet 1 upper A/B, lower C/D",https://gitli.stratum0.org/s0-kicad/s0-kicad-lib/-/raw/da85134e2831ad83a419099b59b2a57c1871042f/datasheets/Switches/XKB-Connectivity-TS-1187A-B-A-B.pdf,64b75233cadaceb75ab3f3e33b532af8d04de98821c910ea13eb76c5fd1eed34
+19-337/R6GHBHC-A01/2T,"DSE-0002657 rev4 p9 cathodes 1,2,3",https://en.everlight.com/wp-content/plugins/ItemRelationship/product_files/pdf/19-337-R6GHBHC-A01-2T.pdf,20990b41beab81cbc0da25070fe15e00f4e491f6b905b12110f1e118559cee8e
+yageo · YC/TC v9 (array family),"YC/TC v9, p6 Fig 11 pin pairs checked visually; p8 tolerance",https://datasheet.octopart.com/TC164-FR-0710KL-Yageo-datasheet-182189746.pdf,7c4f223f6abae82a53ff40afd593f3fc89729fc828a05722c5eb664d919487fd
+Uniroyal 4D03 (array family),JLC-01-015 p4 fig 3.1 isolated pairs,https://datasheet.lcsc.com/datasheet/pdf/27ea7f29d169b3fd0e42802e546ced43.pdf?productCode=C173315,6fc9dd06b3e4137a162b71b4057364f43615fd111871d3998918100a604aa0bc
+AO6800,1–2,https://www.aosmd.com/sites/default/files/res/datasheets/AO6800.pdf,3aee61d24655b16584ecbbf312ae3c4714003166c190bfc2c77715da2e467afc
+AO6800 PO-00002 I,1,https://www.aosmd.com/sites/default/files/res/packaging_information/TSOP6.pdf,a1b295a16a130158fc30129dfd13e11e15f0bfb4b203ba30c7d44e6e922f45fc

@@ -1,0 +1,4 @@
+(version 1)
+(rule "DLH0010A adjacent lands: 0.40 pitch less 0.25 land"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U5') && B.memberOfFootprint('U5')")
+  (constraint clearance (min 0.15mm)))

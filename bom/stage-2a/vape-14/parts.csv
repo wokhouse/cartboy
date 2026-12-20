@@ -1,0 +1,37 @@
+block,ref,qty,code,mpn,maker,package,rating,pins_by_number,purpose,status
+charge,J1,1,C165948,TYPE-C-31-M-12,Korean Hroparts Elec,SMD,5 V source only,0 usb nc_s2 cc1 nc_dm2 nc_dp1 nc_dm1 nc_dp2 nc_s1 cc2 usb 0 0 0 0 0,Power-only USB-C inlet. CC pins remain separate.,candidate
+charge,RN11,1,C711414,YC164-FR-075K1L,YAGEO,0603x4,4 × 5.1 kΩ ±1% isolated,cc1 bus_adc pack_adc cc2 0 0 0 0,"Two CC terminations, bus lower leg and switched pack sense load.",candidate
+charge,C10,1,C1779,CL21A475KAQNNNE,Samsung Electro-Mechanics,0805,4.7 µF X5R ±10%,usb 0,Local charger inlet bypass and only fitted receptacle capacitor.,candidate
+charge,U5,1,C19725033,BQ25185DLHR,Texas Instruments,WSON-10-EP(2.2x2),linear 1S 4.1 V setting,sys pack stat2 ce_n 0 ts ilim iset stat1 usb 0,Power logic before enabling charge. Read the pouch NTC and report status.,candidate
+charge,R11,1,C22795,0603WAF1303T5E,UNI-ROYAL(Uniroyal Elec),0603,130 kΩ ±1%,ilim 0,Table 6-1: ILIM500 and 4.1 V termination setting.,candidate
+charge,R12,1,C23253,0603WAF8200T5E,UNI-ROYAL(Uniroyal Elec),0603,820 Ω ±1%,iset 0,Fast charge setting. Check DPM headroom under concurrent controller load.,candidate
+charge,C11,1,C15850,CL21A106KAYNNNE,Samsung Electro-Mechanics,0805,10 µF X5R ±10%,sys 0,U5 system reservoir,candidate
+charge,C12,1,C1779,CL21A475KAQNNNE,Samsung Electro-Mechanics,0805,4.7 µF X5R ±10%,pack 0,local BAT bypass,candidate
+charge,Q1,1,C112133,AO6800,Alpha & Omega Semicon,TSOP-6,"Two N-channel switches, 30 V, 2.5 V gate rating for Rds(on)",ce_gate 0 usb buck_en 0 ce_n,G1 sinks active-low charge enable. USB voltage on G2 clamps the common pulse path.,candidate
+charge,J2,1,C594377,BM03B-AUHKS-GA-TB(LF)(SN),JST,"SMD,P=1.5mm",AUH 3 circuits; power 5 A with 22 AWG; signal 1 A,pack ts 0,"Pack positive, thermistor and return. Harness external.",candidate
+charge,RN4,1,C874126,TC164-FR-0710KL,YAGEO,0603x4,4 × 10 kΩ ±1% isolated,ce_n ce_gate pack bat_s 0 bat_s 0 sys,Default CE high and gate low. Divide pack voltage before U17.,candidate
+logic,U6,1,C15516,TPS63031DSKR,Texas Instruments,SON-10-EP(2.5x2.5),fixed 3.3 V buck-boost,v33 lx2 0 lx1 sys sys sys sys 0 v33 0,Fixed 3.3 V from SYS. PS/SYNC high.,candidate
+logic,C13,1,C15850,CL21A106KAYNNNE,Samsung Electro-Mechanics,0805,10 µF X5R ±10%,sys 0,Local logic converter input reservoir.,candidate
+logic,C14,1,C1525,CL05B104KO5NNNC,Samsung Electro-Mechanics,0402,100 nF X7R ±10%,sys 0,Logic analog supply bypass.,candidate
+logic,C15,1,C15850,CL21A106KAYNNNE,Samsung Electro-Mechanics,0805,10 µF X5R ±10%,v33 0,local logic output filter,candidate
+logic,L2,1,C167217,FXL0630-1R5-M,cjiang (Changjiang Microelectronics Tech),"SMD,7x6.6mm",1.5 µH ±20%,lx1 lx2,logic converter inductor,candidate
+controls,U3,1,C49118551,CH32X035G8R6,WCH(Jiangsu Qin Heng),QSOP28,QSOP28 internal oscillator,clk nc_c16 boot nc_a12 button v33 0 reset pack_adc cc1_adc cc2_adc red bus_adc stat1 ts_adc pg stat2 green blue gate ce_gate b a pulse tx rx sample dio,Read button and PG with internal pull-ups. Time both modes on PB9. Read status and decide charge permission.,candidate
+controls,C6,1,C1525,CL05B104KO5NNNC,Samsung Electro-Mechanics,0402,100 nF X7R ±10%,v33 0,U3 local bypass,candidate
+controls,C7,1,C1779,CL21A475KAQNNNE,Samsung Electro-Mechanics,0805,4.7 µF X5R ±10%,v33 0,3.3 V local bulk shared with U3. Bypass at U17.,candidate
+controls,C8,1,C1525,CL05B104KO5NNNC,Samsung Electro-Mechanics,0402,100 nF X7R ±10%,reset 0,reset filter,candidate
+controls,RN2,1,C874126,TC164-FR-0710KL,YAGEO,0603x4,4 × 10 kΩ ±1% isolated,boot stat1 sample stat2 v33 0 v33 0,Boot and sample enable default low. Both charger status lines have 10 kΩ pull-ups.,candidate
+controls,SW1,1,C318884,TS-1187A-B-A-B,XKB Connection,"SMD-4P,5.1x5.1mm",temporary momentary,button button 0 0,"Lock, level, deliberate preheat and cancel. No continuous fire.",candidate
+controls,RN3,1,C425239,4D03WGF1001T5E,UNI-ROYAL(Uniroyal Elec),0603x4,4 × 1 kΩ ±1% isolated,red green blue pulse buck_en blue_a green_a red_a,RGB currents and pulse isolation from the USB clamp.,candidate
+controls,D1,1,C264519,19-337/R6GHBHC-A01/2T,Everlight Elec,"SMD-6P,1.6x1.6mm",RGB isolated dies,0 0 0 blue_a red_a green_a,"Lock, level and charge state.",candidate
+controls,U17,1,C2866750,TMUX1511PWR,Texas Instruments,TSSOP-14,4 x SPST; powered-off protection to 3.6 V,sample cc1 cc1_adc sample cc2 cc2_adc 0 pack_adc bat_s sample ts_adc ts sample v33,"Connect CC, pack and thermistor to the ADC only after logic startup.",candidate
+controls,RN13,1,C173315,4D03WGF1003T5E,UNI-ROYAL(Uniroyal Elec),0603x4,4 × 100 kΩ ±1% isolated,cc1_adc cc2_adc ts_adc usb bus_adc 0 0 0,Drain both CC inputs and thermistor readback while isolated. Bus upper leg.,candidate
+draw,U4,1,C49230424,YLLCGQ-01-2718-DA1,YTL,"SMD-4P,2.7x1.8mm",digital 2.4–4.2 V,nc_tm gate v33 0,"Digital pressure input. Test pin open per pin table, pending confirmation.",candidate
+draw,C9,1,C1525,CL05B104KO5NNNC,Samsung Electro-Mechanics,0402,100 nF X7R ±10%,v33 0,U4 local bypass,candidate
+levels,U1,1,C2073319,TPS62826DMQR,Texas Instruments,VSON-6(1.5x1.5),3 A adjustable auto PFM/PWM,buck_en pg fb 0 sw pack,Step down the protected pack. PG reports the regulation window.,candidate
+levels,L1,1,C2045043,TFM201610ALC-R47MTAA,TDK,0806,470 nH ±20% 25 mΩ max,sw out,Convert switching pulses to filtered output current.,candidate
+levels,C1,1,C15850,CL21A106KAYNNNE,Samsung Electro-Mechanics,0805,10 µF 25 V X5R ±10%,pack 0,High-frequency input reservoir at U1.,candidate
+levels,C2,1,C309062,CL32B226KAJNNNE,Samsung Electro-Mechanics,1210,22 µF 25 V X7R ±10%,out 0,Local output bank. The two lead lands are after L1.,candidate
+levels,R1,1,C515735,RT0603BRD0710K2L,YAGEO,0603,10.2 kΩ ±0.1%,out fb,Upper feedback leg. Select a and b before the pulse.,candidate
+levels,R4,1,C861303,RT0603BRD072K67L,YAGEO,0603,2.67 kΩ ±0.1%,fb 0,Common feedback return.,candidate
+levels,C4,1,C85980,GRM1885C1H472JA01D,Murata Electronics,0603,4.7 nF C0G ±5%,out fb,Feed-forward across R1.,candidate
+levels,RN9,1,C173315,4D03WGF1003T5E,UNI-ROYAL(Uniroyal Elec),0603x4,4 × 100 kΩ ±1% isolated,a b buck_en gate 0 0 fb fb,Two independent preset legs. Default EN and pressure low.,candidate

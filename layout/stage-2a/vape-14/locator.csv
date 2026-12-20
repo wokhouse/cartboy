@@ -1,0 +1,46 @@
+site,function,part,catalog,land_pattern,x_from_left_mm,y_from_top_mm,purpose_or_bare_signal,kicad_deg,fit,scope
+C1,levels,CL21A106KAYNNNE,C15850,C_0805,18.4,3.7,High-frequency input reservoir at U1.,180.0,front,REVIEW ONLY
+C10,charge,CL21A475KAQNNNE,C1779,C_0805,11.75,30.68,Local charger inlet bypass and only fitted receptacle capacitor.,0.0,front,REVIEW ONLY
+C11,charge,CL21A106KAYNNNE,C15850,C_0805,12.43,24.03,U5 system reservoir,0.0,front,REVIEW ONLY
+C12,charge,CL21A475KAQNNNE,C1779,C_0805,7.9,24.03,local BAT bypass,180.0,front,REVIEW ONLY
+C13,logic,CL21A106KAYNNNE,C15850,C_0805,12.14,18.4,Local logic converter input reservoir.,0.0,front,REVIEW ONLY
+C14,logic,CL05B104KO5NNNC,C1525,C_0402,15.14,15.3,Logic analog supply bypass.,90.0,front,REVIEW ONLY
+C15,logic,CL21A106KAYNNNE,C15850,C_0805,12.14,11.8,local logic output filter,0.0,front,REVIEW ONLY
+C2,levels,CL32B226KAJNNNE,C309062,C_1210,25.195,8.995,Local output bank. The two lead lands are after L1.,-90.0,front,REVIEW ONLY
+C4,levels,GRM1885C1H472JA01D,C85980,C_0603,20.6,9.3,Feed-forward across R1.,180.0,front,REVIEW ONLY
+C6,controls,CL05B104KO5NNNC,C1525,C_0402,25.05,29.15,U3 local bypass,0.0,front,REVIEW ONLY
+C7,controls,CL21A475KAQNNNE,C1779,C_0805,24.36,33.25,3.3 V local bulk shared with U3. Bypass at U17.,180.0,front,REVIEW ONLY
+C8,controls,CL05B104KO5NNNC,C1525,C_0402,27.6,29.15,reset filter,0.0,front,REVIEW ONLY
+C9,draw,CL05B104KO5NNNC,C1525,C_0402,29.88,11.75,U4 local bypass,90.0,front,REVIEW ONLY
+D1,controls,19-337/R6GHBHC-A01/2T,C264519,Everlight_19-337,29.55,14.26,"Lock, level and charge state.",0.0,front,REVIEW ONLY
+J1,charge,TYPE-C-31-M-12,C165948,HRO_31M12,11.6,40.85,Power-only USB-C inlet. CC pins remain separate.,0.0,front,REVIEW ONLY
+J2,charge,BM03B-AUHKS-GA-TB(LF)(SN),C594377,JST_AUH_03,4.94,6.0,"Pack positive, thermistor and return. Harness external.",0.0,front,REVIEW ONLY
+L1,levels,TFM201610ALC-R47MTAA,C2045043,TFM201610ALC,21.73,6.4,Convert switching pulses to filtered output current.,0.0,front,REVIEW ONLY
+L2,logic,FXL0630-1R5-M,C167217,FXL0630,6.19,15.1,logic converter inductor,0.0,front,REVIEW ONLY
+P1,bare,,,Lead,28.65,3.15,out,0.0,bare,REVIEW ONLY
+P2,bare,,,Lead,32.65,3.15,0,0.0,bare,REVIEW ONLY
+Q1,charge,AO6800,C112133,AO_TSOP6,4.96,27.58,G1 sinks active-low charge enable. USB voltage on G2 clamps the common pulse path.,0.0,front,REVIEW ONLY
+R1,levels,RT0603BRD0710K2L,C515735,R_0603,20.6,11.3,Upper feedback leg. Select a and b before the pulse.,180.0,front,REVIEW ONLY
+R11,charge,0603WAF1303T5E,C22795,R_0603,5.45,30.55,Table 6-1: ILIM500 and 4.1 V termination setting.,180.0,front,REVIEW ONLY
+R12,charge,0603WAF8200T5E,C23253,R_0603,3.04,31.7,Fast charge setting. Check DPM headroom under concurrent controller load.,90.0,front,REVIEW ONLY
+R4,levels,RT0603BRD072K67L,C861303,R_0603,16.8,9.3,Common feedback return.,0.0,front,REVIEW ONLY
+RN11,charge,YC164-FR-075K1L,C711414,Array_YC164,6.55,33.77,"Two CC terminations, bus lower leg and switched pack sense load.",90.0,front,REVIEW ONLY
+RN13,controls,4D03WGF1003T5E,C173315,Array_4D03,29.98,32.3,Drain both CC inputs and thermistor readback while isolated. Bus upper leg.,0.0,front,REVIEW ONLY
+RN2,controls,TC164-FR-0710KL,C874126,Array_TC164,20.8,31.05,Boot and sample enable default low. Both charger status lines have 10 kΩ pull-ups.,0.0,front,REVIEW ONLY
+RN3,controls,4D03WGF1001T5E,C425239,Array_4D03,25.3,14.8,RGB currents and pulse isolation from the USB clamp.,0.0,front,REVIEW ONLY
+RN4,charge,TC164-FR-0710KL,C874126,Array_TC164,4.23,23.14,Default CE high and gate low. Divide pack voltage before U17.,180.0,front,REVIEW ONLY
+RN9,levels,4D03WGF1003T5E,C173315,Array_4D03,20.45,14.68,Two independent preset legs. Default EN and pressure low.,0.0,front,REVIEW ONLY
+SW1,controls,TS-1187A-B-A-B,C318884,XKB_TS1187A,29.95,38.67,"Lock, level, deliberate preheat and cancel. No continuous fire.",0.0,front,REVIEW ONLY
+TP01,bare,,,Probe,18.36,17.55,0,0.0,bare,REVIEW ONLY
+TP02,bare,,,Probe,18.36,19.55,v33,0.0,bare,REVIEW ONLY
+TP03,bare,,,Probe,18.36,21.55,dio,0.0,bare,REVIEW ONLY
+TP04,bare,,,Probe,18.36,23.55,clk,0.0,bare,REVIEW ONLY
+TP05,bare,,,Probe,18.36,25.55,reset,0.0,bare,REVIEW ONLY
+TP06,bare,,,Probe,18.36,27.55,tx,0.0,bare,REVIEW ONLY
+TP07,bare,,,Probe,18.36,29.55,rx,0.0,bare,REVIEW ONLY
+U1,levels,TPS62826DMQR,C2073319,DMQ0006A,18.4,6.4,Step down the protected pack. PG reports the regulation window.,0.0,front,REVIEW ONLY
+U17,controls,TMUX1511PWR,C2866750,PW0014A,21.82,37.28,"Connect CC, pack and thermistor to the ADC only after logic startup.",0.0,front,REVIEW ONLY
+U3,controls,CH32X035G8R6,C49118551,QSOP28_G8R6,25.75,24.5,Read button and PG with internal pull-ups. Time both modes on PB9. Read status and decide charge permission.,90.0,front,REVIEW ONLY
+U4,draw,YLLCGQ-01-2718-DA1,C49230424,YTL_2718_trial,32.1,10.3,"Digital pressure input. Test pin open per pin table, pending confirmation.",0.0,front,REVIEW ONLY
+U5,charge,BQ25185DLHR,C19725033,DLH0010A,10.0,27.1,Power logic before enabling charge. Read the pouch NTC and report status.,-90.0,front,REVIEW ONLY
+U6,logic,TPS63031DSKR,C15516,DSK0010A,12.29,15.1,Fixed 3.3 V from SYS. PS/SYNC high.,0.0,front,REVIEW ONLY

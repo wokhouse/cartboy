@@ -4,7 +4,13 @@
 
 Pocket is a separate schematic for the game board. It uses `RP2354A`, a 1.54-inch color display with microSD, eight keys and mono audio. The serial pads stay open. No layout, firmware or build release. Run `bash schematic/stage-2b/pocket-01/verify.sh` from the project root.
 
-## 2a · feature 13
+## 2a · vape 14
+
+[36-part board](layout/stage-2a/vape-14/README.md) · [KiCad project](layout/stage-2a/vape-14/Minimum.kicad_pro) · [pcb](layout/stage-2a/vape-14/Minimum.kicad_pcb) · [schematic](layout/stage-2a/vape-14/Minimum.pdf) · [front](layout/stage-2a/vape-14/face.png) · [parts](bom/stage-2a/vape-14/parts.csv) · [limits](bom/stage-2a/vape-14/DESIGN_SPEC.md) · [host controller](firmware/stage-2a/vape-14/controller.c)
+
+Use vape 14 for the standalone functional pcb. It routes automatic draw, three levels, the preheat control path, button, indicator and USB-C charging on 36 × 44 mm. The host tests do not qualify a physical board. No independent timeout, order or power approval. Keep the cell and heater disconnected. Run `bash layout/stage-2a/vape-14/verify.sh` from the project root.
+
+## Previous comparison · feature 13
 
 [Feature 13](layout/stage-2a/feature-13/README.md) · [Project](layout/stage-2a/feature-13/Minimum.kicad_pro) · [PDF](layout/stage-2a/feature-13/Minimum.pdf) · [Board](layout/stage-2a/feature-13/Minimum.kicad_pcb) · [Front](layout/stage-2a/feature-13/face.png) · [Parts](bom/stage-2a/feature-13/parts.csv) · [Limits](bom/stage-2a/feature-13/DESIGN_SPEC.md) · [Host policy](firmware/stage-2a/feature-13/controller.c)
 

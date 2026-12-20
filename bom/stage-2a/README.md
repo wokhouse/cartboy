@@ -1,6 +1,10 @@
 # board 2a · prototype review
 
-Current: [feature 13](feature-13/DESIGN_SPEC.md) · [80 parts](feature-13/parts.csv) · [pins](feature-13/terminals.csv) · [results](feature-13/results.json) · [prices](feature-13/prices.csv) · [routed board](../../layout/stage-2a/feature-13/README.md). Review only. No order or powered tests.
+Current: [vape 14](vape-14/DESIGN_SPEC.md) · [36 parts](vape-14/parts.csv) · [pins](vape-14/terminals.csv) · [results](vape-14/results.json) · [prices](vape-14/prices.csv) · [routed board](../../layout/stage-2a/vape-14/README.md). Review only. No order or powered tests.
+
+## Previous comparison · feature 13
+
+Reference: [feature 13](feature-13/DESIGN_SPEC.md) · [80 parts](feature-13/parts.csv) · [pins](feature-13/terminals.csv) · [results](feature-13/results.json) · [prices](feature-13/prices.csv) · [routed board](../../layout/stage-2a/feature-13/README.md). Review only. No order or powered tests.
 
 ## Previous comparison · core 12
 
