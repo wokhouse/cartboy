@@ -1,0 +1,12 @@
+41b6e636872a82b87b0afc1dcd0465d466b575304f886550d462976cd79d3a98  bom/stage-2a/lean-08/model.py
+868da40412400834da068e952f15fb488e6811fb80ab7700817ce33f78f16993  bom/stage-2a/lean-08/budget.py
+268e8899f926768bb746f407005bc219bb8babb18be28d13849f1d18569ed5b6  bom/stage-2a/lean-08/parts.csv
+8ab0c352cac72d6956582da4484ac21275de8685d4472f718cf4983f6a2e3313  bom/stage-2a/minimum-01/simulate.py
+9d3128077b8ce29d34156d69ebacb45c5d450cf57f0343b47348ff0e21a7e432  bom/stage-2a/minimum-01/study.py
+d036d94d1c22ce7e8d9931928f09d029a4b3efea635ffded8b1b04e22fa3037f  bom/stage-2a/minimum-01/power.cir
+5096c3d43ac2758513ae4f98b9c817e860359f55fa2e4613763c5d8cec7cc85f  bom/stage-2a/minimum-04/blocks.cir
+578974d3c59ca1f5dbf9dcafa43cf8cacb836d60d6937ca1de38f55b22bf57d8  bom/stage-2a/minimum-04/control.py
+64aa84d244da4e08fd6db934182b71d92e725e7c524f5333b1de4cdf9de80c89  study/stage-2a/features/product.py
+783c1d780b5ff7604c5604c9084dbdc69e7213fdb91489f6de90d58a596b0a32  study/stage-2a/features/cartlink.py
+d2b8a2d6aa0dae34119ad82df590be901782515fae555a56835d3929d3525f87  bom/stage-2a/core-12/parts.csv
+53060da320c4d170dff30a17c8c31f95e26c0a809d7c38d73972dda6c8837746  bom/stage-2a/lean-11/parts.csv

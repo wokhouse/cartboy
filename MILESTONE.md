@@ -1,4 +1,10 @@
-# gameyboy-cart · 2a · core 12
+# gameyboy-cart · 2a · feature 13
+
+[Feature 13](layout/stage-2a/feature-13/README.md) · [Project](layout/stage-2a/feature-13/Minimum.kicad_pro) · [PDF](layout/stage-2a/feature-13/Minimum.pdf) · [Board](layout/stage-2a/feature-13/Minimum.kicad_pcb) · [Front](layout/stage-2a/feature-13/face.png) · [Parts](bom/stage-2a/feature-13/parts.csv) · [Limits](bom/stage-2a/feature-13/DESIGN_SPEC.md) · [Host policy](firmware/stage-2a/feature-13/controller.c)
+
+The standalone review board routes 85 nets with 80 parts. The 36-site subtotal omits startup, measurement isolation, preheat and protection. A shared latch fault can defeat both stop commands. No order or power approval. Keep the cell and heater disconnected. Run `bash layout/stage-2a/feature-13/verify.sh` from the project root.
+
+## Previous comparison · core 12
 
 Use [core 12](layout/stage-2a/core-12/README.md) for the standalone functional review. [KiCad](layout/stage-2a/core-12/Minimum.kicad_pro) · [schematic](layout/stage-2a/core-12/Minimum.pdf) · [board](layout/stage-2a/core-12/Minimum.kicad_pcb) · [front](layout/stage-2a/core-12/face.png) · [placement](layout/stage-2a/core-12/floorplan.png) · [copper](layout/stage-2a/core-12/layers.png) · [parts](bom/stage-2a/core-12/parts.csv) · [electrical limits](bom/stage-2a/core-12/DESIGN_SPEC.md) · [unsent questions](layout/stage-2a/core-12/factory-questions.md).
 

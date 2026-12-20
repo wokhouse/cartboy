@@ -1,6 +1,10 @@
 # board 2a · prototype review
 
-Current: [core 12](core-12/DESIGN_SPEC.md) · [62 parts](core-12/parts.csv) · [changes from 11b](core-12/delta.csv) · [pins](core-12/terminals.csv) · [results](core-12/results.json) · [prices](core-12/prices.csv) · [routed board](../../layout/stage-2a/core-12/README.md). Run `bash layout/stage-2a/core-12/verify.sh` from the project root. Review only. No order or powered tests.
+Current: [feature 13](feature-13/DESIGN_SPEC.md) · [80 parts](feature-13/parts.csv) · [pins](feature-13/terminals.csv) · [results](feature-13/results.json) · [prices](feature-13/prices.csv) · [routed board](../../layout/stage-2a/feature-13/README.md). Review only. No order or powered tests.
+
+## Previous comparison · core 12
+
+Reference: [core 12](core-12/DESIGN_SPEC.md) · [62 parts](core-12/parts.csv) · [changes from 11b](core-12/delta.csv) · [pins](core-12/terminals.csv) · [results](core-12/results.json) · [prices](core-12/prices.csv) · [routed board](../../layout/stage-2a/core-12/README.md). Run `bash layout/stage-2a/core-12/verify.sh` from the project root. Review only. No order or powered tests.
 
 ## Previous comparison · not the core 12 pin map
 
