@@ -1,0 +1,141 @@
+baseline,old,new,action,reason
+game,U1,U1,connect,Processor and 2 MB stacked flash
+game,Y1,Y1,carry,
+game,TP1,TP1,carry,
+game,TP2,TP2,carry,
+game,TP3,TP3,carry,
+game,TP4,TP4,carry,
+game,TP5,TP5,carry,
+game,TP6,TP6,carry,
+game,TP7,TP7,connect,Monitor only: game UART1 TX
+game,TP8,TP8,connect,Monitor only: game UART1 RX
+game,SW1,SW1,connect,Game enable only. R5 pulls down when off.
+game,U2,U2,connect,"3.211 V nominal, forced PWM"
+game,L2,L2,carry,
+game,L1,L1,carry,
+game,J2,J2,replace,ER-TFT1.54-3. Bottom contact trial. Verify tail orientation and engagement.
+game,U3,U3,carry,
+game,J3,J3,carry,
+game,R1,R1,carry,
+game,R2,R2,carry,
+game,R3,R3,carry,
+game,R4,R4,carry,
+game,R5,R5,carry,
+game,R6,R6,connect,GP18 shared clock and write strobe
+game,R7,R7,connect,GP19 shared MOSI and LCD D0
+game,R8,R8,carry,
+game,C1,C1,carry,
+game,C2,C2,carry,
+game,C3,C3,carry,
+game,C4,C4,carry,
+game,C5,C5,carry,
+game,C6,C6,carry,
+game,C7,C7,carry,
+game,C8,C8,carry,
+game,C9,C9,carry,
+game,C10,C10,carry,
+game,C11,C11,carry,
+game,C12,C12,carry,
+game,C13,C13,carry,
+game,C14,C14,carry,
+game,C15,C15,carry,
+game,C16,C16,carry,
+game,C17,C17,carry,
+game,C18,C18,connect,U2 VIN reservoir
+game,C19,C19,connect,U2 VIN reservoir
+game,C20,C20,connect,U2.1 control bypass
+game,C21,C21,carry,
+game,C22,C22,carry,
+game,C23,C23,carry,
+game,C24,C24,carry,
+game,C25,C25,carry,
+game,C26,C26,carry,
+game,RN1,RN1,carry,
+game,SW2,SW2,carry,
+game,SW3,SW3,carry,
+game,SW4,SW4,carry,
+game,SW5,SW5,carry,
+game,RN2,RN2,carry,
+game,SW6,SW6,carry,
+game,SW7,SW7,carry,
+game,SW8,SW8,carry,
+game,SW9,SW9,carry,
+game,J4,J4,connect,Single USB-C port. Data to U1. VBUS to U105 and Q101. CC to RN111 and U117.
+game,D1,D1,carry,
+game,U4,U4,carry,
+game,U5,U5,carry,
+game,J5,J5,carry,
+game,RN3,RN3,carry,
+game,Q1,Q1,connect,GP29 backlight switch. R21 holds off at reset.
+game,SW10,SW10,carry,
+game,SW11,SW11,carry,
+game,R9,R9,carry,
+game,R10,R10,carry,
+game,R13,R13,carry,
+game,R14,R14,carry,
+game,R15,R15,carry,
+game,R16,R16,connect,GP1 logic pull-up
+game,R17,R17,carry,
+game,R18,R18,carry,
+game,R19,R19,carry,
+game,R20,R20,carry,
+game,R21,R21,carry,
+game,R22,R22,replace,10 ohm 1 percent. Limit the backlight on the game rail.
+game,R23,R23,carry,
+game,C27,C27,carry,
+game,C28,C28,carry,
+game,C29,C29,carry,
+game,C30,C30,carry,
+game,C31,C31,carry,
+game,C32,C32,carry,
+control,RN11,RN111,connect,
+control,C10,C110,carry,Local charger input capacitor in addition to C27 at the data clamp.
+control,U5,U105,connect,Control supply path and charger only. No game load on SYS.
+control,R11,R111,carry,
+control,R12,R112,carry,
+control,C11,C111,carry,U105 system reservoir
+control,C12,C112,carry,
+control,Q1,Q101,connect,
+control,J2,J102,connect,
+control,RN4,RN104,carry,Default CE high and gate low. Divide pack voltage before U117.
+control,U6,U106,carry,
+control,C13,C113,carry,
+control,C14,C114,carry,
+control,C15,C115,carry,
+control,L2,L102,carry,
+control,U3,U103,connect,System-menu requests on USART1. Read PG with internal pull-up. Never use PA13 as a key.
+control,C6,C106,carry,U103 bypass
+control,C7,C107,carry,U117 bypass
+control,C8,C108,carry,
+control,RN2,RN102,carry,
+control,RN3,RN103,carry,RGB series elements and controller current limiting into the USB clamp.
+control,D1,D101,carry,Status indicator. Keep an optical path to the top light pipe.
+control,U17,U117,carry,
+control,RN13,RN113,carry,
+control,U4,U104,carry,Pressure input. TM open per pin table pending confirmation.
+control,C9,C109,carry,U104 bypass
+control,U1,U101,carry,Regulate the load from PACK. PG is not current feedback.
+control,L1,L101,carry,
+control,C1,C101,carry,Local U101 input reservoir
+control,C2,C102,carry,Load reservoir after L101.
+control,R1,R101,carry,
+control,R4,R104,carry,
+control,C4,C104,carry,Feed-forward across R101.
+control,RN9,RN109,carry,
+control,P1,P101,carry,
+control,P2,P102,carry,
+control,TP01,TP101,carry,
+control,TP02,TP102,carry,
+control,TP03,TP103,carry,
+control,TP04,TP104,carry,
+control,TP05,TP105,carry,
+control,TP06,TP106,carry,
+control,TP07,TP107,carry,
+link,-,U7,add,Full duplex across switched and resident supplies. Not a safety channel.
+link,-,C33,add,U7 SYS_3V3 bypass
+link,-,C34,add,U7 CTRL_3V3 bypass
+game,J1,-,remove,One protected pack at J102. No second battery header.
+game,R11,-,remove,Use RN111.1 to 8 for CC1.
+game,R12,-,remove,Use RN111.4 to 5 for CC2.
+control,J1,-,remove,One data and charge port at J4. Keep the four data tails connected.
+control,SW1,-,remove,Game keys and the system menu replace the prototype key. U103.5 stays open.
