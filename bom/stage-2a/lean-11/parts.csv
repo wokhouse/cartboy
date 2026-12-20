@@ -76,3 +76,4 @@ levels,C5,1,C1525,CL05B104KO5NNNC,Samsung Electro-Mechanics,0402,100 nF X7R ±10
 levels,R2,1,C861207,RT0603BRD071K78L,YAGEO,0603,1.78 kΩ ±0.1%,top mid,first step; bypass with A,candidate
 levels,R3,1,C861207,RT0603BRD071K78L,YAGEO,0603,1.78 kΩ ±0.1%,mid fb,second step; bypass with B,candidate
 levels,C3,1,C15850,CL21A106KAYNNNE,Samsung Electro-Mechanics,0805,10 µF 25 V X5R ±10%,out 0,output filter 2 of 2,candidate
+controls,C8,1,C1525,CL05B104KO5NNNC,Samsung Electro-Mechanics,0402,100 nF X7R ±10%,reset 0,reset filter,candidate

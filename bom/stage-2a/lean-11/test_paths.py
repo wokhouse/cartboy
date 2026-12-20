@@ -112,3 +112,13 @@ class TestPaths(unittest.TestCase):
             self.assertLess(row["peak_A"], 3.7)
             self.assertGreater(row["socket_min_V"], 2.0)
         self.assertTrue(z[3]["max_V"] < z[2]["min_V"] and z[2]["max_V"] < z[0]["min_V"])
+
+    def test_reset(self):
+        self.assertTrue("C8" in N, "missing filter")
+        self.assertEqual(M["C8"], "CL05B104KO5NNNC")
+        self.assertEqual(N["C8"], ["reset", "0"])
+        self.assertEqual(pin("U3", 8), "reset")
+        self.assertIn(("reset", "v33"), pairs("RN2"))
+        self.assertIn(("want", "0"), pairs("RN1"))
+        self.assertIn(("window", "0"), pairs("RN1"))
+        self.assertIn(("kill", "v33"), pairs("RN8"))
