@@ -1,0 +1,166 @@
+{
+  "pack": {
+    "combined_peak_A": 3.285213246662463,
+    "game_mA": {
+      "audio": 200,
+      "backlight": 45,
+      "card": 200,
+      "display": 25,
+      "misc": 20,
+      "processor": 100
+    },
+    "headroom_to_5A_A": 1.714786753337537,
+    "inert_max_W": 6.8843400309219,
+    "ohms_at_3V4": 0.060878848641921536,
+    "ohms_at_3V7": 0.15219712160480406,
+    "peak_efficiency_floor": 0.5583695997725276,
+    "play_A": 0.7158088235294117,
+    "quiet_mA": {
+      "audio": 15,
+      "backlight": 15,
+      "card": 5,
+      "display": 25,
+      "misc": 10,
+      "processor": 65
+    },
+    "sweep": [
+      {
+        "V": 3.2,
+        "current_A": 3.722975012884124,
+        "efficiency": 0.75
+      },
+      {
+        "V": 3.2,
+        "current_A": 3.2852132466624626,
+        "efficiency": 0.85
+      },
+      {
+        "V": 3.2,
+        "current_A": 2.9396118522769403,
+        "efficiency": 0.95
+      },
+      {
+        "V": 3.7,
+        "current_A": 3.2201405516835666,
+        "efficiency": 0.75
+      },
+      {
+        "V": 3.7,
+        "current_A": 2.841535780897265,
+        "efficiency": 0.85
+      },
+      {
+        "V": 3.7,
+        "current_A": 2.5426372776449213,
+        "efficiency": 0.95
+      },
+      {
+        "V": 4.1,
+        "current_A": 2.9061756198119997,
+        "efficiency": 0.75
+      },
+      {
+        "V": 4.1,
+        "current_A": 2.5645078998341178,
+        "efficiency": 0.85
+      },
+      {
+        "V": 4.1,
+        "current_A": 2.294770226167368,
+        "efficiency": 0.95
+      }
+    ]
+  },
+  "rail": {
+    "led_R_W": 0.0204525,
+    "led_margin_at_45_mA_mV": 45.5000000000001,
+    "line_load_high_V": 3.281191190078968,
+    "line_load_low_V": 3.1419009890109892,
+    "nominal_V": 3.2111111111111112,
+    "over_3V2_mV": 48.70414859303729,
+    "panel_margin_mV": 18.808809921031955,
+    "pwm_max_V": 3.2487041485930375,
+    "pwm_min_V": 3.173637362637363,
+    "strict_gain_span": -0.018039618699682514,
+    "usb_margin_mV": 6.900989010989456
+  },
+  "release": false,
+  "schedule": [
+    {
+      "audio_bytes": 6400,
+      "audio_frames": 800,
+      "bits": 1,
+      "card_bytes": 1024,
+      "fits": false,
+      "fps": 60,
+      "lines": 288,
+      "panel_ms": 122.88733333333333,
+      "slack_ms": -106.92577777777778
+    },
+    {
+      "audio_bytes": 6400,
+      "audio_frames": 800,
+      "bits": 8,
+      "card_bytes": 1024,
+      "fits": true,
+      "fps": 60,
+      "lines": 288,
+      "panel_ms": 15.360916666666666,
+      "slack_ms": 0.6006388888888867
+    },
+    {
+      "audio_bytes": 6400,
+      "audio_frames": 800,
+      "bits": 8,
+      "card_bytes": 0,
+      "fits": false,
+      "fps": 60,
+      "lines": 320,
+      "panel_ms": 17.067583333333335,
+      "slack_ms": -0.6509166666666677
+    },
+    {
+      "audio_bytes": 12800,
+      "audio_frames": 1600,
+      "bits": 8,
+      "card_bytes": 4096,
+      "fits": true,
+      "fps": 30,
+      "lines": 320,
+      "panel_ms": 17.067583333333335,
+      "slack_ms": 14.195305555555555
+    },
+    {
+      "audio_bytes": 6400,
+      "audio_frames": 800,
+      "bits": 8,
+      "card_bytes": 8192,
+      "fits": false,
+      "fps": 60,
+      "lines": 288,
+      "panel_ms": 15.360916666666666,
+      "slack_ms": -2.58513888888889
+    }
+  ],
+  "usb": {
+    "attach_V": [
+      3.928241584158416,
+      4.154670707070707
+    ],
+    "charge_headroom_mA": 33.09103952002084,
+    "default_active_margin_mA": 71.01958777620641,
+    "direct_uF": 4.8,
+    "external_dividers_mA": 0.09805928261712946,
+    "high_source_margin_mA": 1000.9019407173829,
+    "play_fast_charge_net_floor_mA": -275.958123599401,
+    "quiet_fast_charge_net_floor_mA": 201.4663597074353,
+    "release_V": [
+      3.838963366336634,
+      4.113535353535354
+    ],
+    "resident_mA": 27.88235294117647,
+    "suspend_active_margin_mA": -26.4804122237936,
+    "suspend_controller_budget_mA": 1.4019407173828706,
+    "typical_termination_mA": 36.58536585365854
+  }
+}
