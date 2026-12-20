@@ -1,0 +1,4409 @@
+(kicad_sch
+	(version 20260101)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "41232e29-754c-418c-88f3-66b86e864d72")
+	(paper "A3")
+	(title_block
+		(title "Pocket  /  Controls and communication")
+		(rev "2c.01")
+		(company "gameyboy-cart    /    REVIEW ONLY    /    NOT FOR BUILD")
+	)
+	(lib_symbols
+		(symbol
+			"Pocket:C"
+			(pin_numbers hide)
+			(pin_names
+				(offset 0)
+				hide
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property
+				"Reference"
+				"C"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Value"
+				"C"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol
+				"C_0_1"
+				(polyline
+					(pts
+						(xy -0.635 1.27)
+						(xy -0.635 -1.27)
+					)
+					(stroke
+						(width 0.24)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 1.27)
+						(xy 0.635 -1.27)
+					)
+					(stroke
+						(width 0.24)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol
+				"C_1_1"
+				(pin
+					passive
+					line
+					(at -5.08 0.0 0)
+					(length 4.445)
+					(name
+						"~"
+						(effects
+							(font
+								(size 1.08 1.08)
+							)
+						)
+					)
+					(number
+						"1"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin
+					passive
+					line
+					(at 5.08 0.0 180)
+					(length 4.445)
+					(name
+						"~"
+						(effects
+							(font
+								(size 1.08 1.08)
+							)
+						)
+					)
+					(number
+						"2"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol
+			"Pocket:Key"
+			(pin_numbers hide)
+			(pin_names
+				(offset 0)
+				hide
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property
+				"Reference"
+				"SW"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Value"
+				"Key"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol
+				"Key_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0.0)
+						(xy 2.54 2.032)
+					)
+					(stroke
+						(width 0.22)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.8575 0.1905)
+						(xy -2.286 0.1905)
+						(xy -2.286 -0.1905)
+						(xy -2.8575 -0.1905)
+						(xy -2.8575 0.1905)
+					)
+					(stroke
+						(width 0.22)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 0.1905)
+						(xy 2.8575 0.1905)
+						(xy 2.8575 -0.1905)
+						(xy 2.286 -0.1905)
+						(xy 2.286 0.1905)
+					)
+					(stroke
+						(width 0.22)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol
+				"Key_1_1"
+				(pin
+					passive
+					line
+					(at -6.35 0.0 0)
+					(length 3.81)
+					(name
+						"~"
+						(effects
+							(font
+								(size 1.08 1.08)
+							)
+						)
+					)
+					(number
+						"1"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin
+					passive
+					line
+					(at 6.35 0.0 180)
+					(length 3.81)
+					(name
+						"~"
+						(effects
+							(font
+								(size 1.08 1.08)
+							)
+						)
+					)
+					(number
+						"2"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol
+			"Pocket:PullBank"
+			(pin_names
+				(offset 0.85)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property
+				"Reference"
+				"RN"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Value"
+				"PullBank"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol
+				"PullBank_0_1"
+				(rectangle
+					(start -10.16 6.35)
+					(end 10.16 -57.15)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -10.16 -2.54)
+						(xy 10.16 -2.54)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -10.16 -7.62)
+						(xy -3.81 -7.62)
+						(xy -3.81 -6.35)
+						(xy 3.81 -6.35)
+						(xy 3.81 -8.89)
+						(xy -3.81 -8.89)
+						(xy -3.81 -7.62)
+					)
+					(stroke
+						(width 0.22)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 -7.62)
+						(xy 10.16 -7.62)
+					)
+					(stroke
+						(width 0.22)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -10.16 -22.86)
+						(xy -3.81 -22.86)
+						(xy -3.81 -21.59)
+						(xy 3.81 -21.59)
+						(xy 3.81 -24.13)
+						(xy -3.81 -24.13)
+						(xy -3.81 -22.86)
+					)
+					(stroke
+						(width 0.22)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 -22.86)
+						(xy 10.16 -22.86)
+					)
+					(stroke
+						(width 0.22)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -10.16 -38.1)
+						(xy -3.81 -38.1)
+						(xy -3.81 -36.83)
+						(xy 3.81 -36.83)
+						(xy 3.81 -39.37)
+						(xy -3.81 -39.37)
+						(xy -3.81 -38.1)
+					)
+					(stroke
+						(width 0.22)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 -38.1)
+						(xy 10.16 -38.1)
+					)
+					(stroke
+						(width 0.22)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -10.16 -53.34)
+						(xy -3.81 -53.34)
+						(xy -3.81 -52.07)
+						(xy 3.81 -52.07)
+						(xy 3.81 -54.61)
+						(xy -3.81 -54.61)
+						(xy -3.81 -53.34)
+					)
+					(stroke
+						(width 0.22)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 -53.34)
+						(xy 10.16 -53.34)
+					)
+					(stroke
+						(width 0.22)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol
+				"PullBank_1_1"
+				(pin
+					passive
+					line
+					(at -13.97 -7.62 0)
+					(length 3.81)
+					(name
+						"~"
+						(effects
+							(font
+								(size 1.08 1.08)
+							)
+						)
+					)
+					(number
+						"1"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin
+					passive
+					line
+					(at 13.97 -7.62 180)
+					(length 3.81)
+					(name
+						"~"
+						(effects
+							(font
+								(size 1.08 1.08)
+							)
+						)
+					)
+					(number
+						"8"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin
+					passive
+					line
+					(at -13.97 -22.86 0)
+					(length 3.81)
+					(name
+						"~"
+						(effects
+							(font
+								(size 1.08 1.08)
+							)
+						)
+					)
+					(number
+						"2"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin
+					passive
+					line
+					(at 13.97 -22.86 180)
+					(length 3.81)
+					(name
+						"~"
+						(effects
+							(font
+								(size 1.08 1.08)
+							)
+						)
+					)
+					(number
+						"7"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin
+					passive
+					line
+					(at -13.97 -38.1 0)
+					(length 3.81)
+					(name
+						"~"
+						(effects
+							(font
+								(size 1.08 1.08)
+							)
+						)
+					)
+					(number
+						"3"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin
+					passive
+					line
+					(at 13.97 -38.1 180)
+					(length 3.81)
+					(name
+						"~"
+						(effects
+							(font
+								(size 1.08 1.08)
+							)
+						)
+					)
+					(number
+						"6"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin
+					passive
+					line
+					(at -13.97 -53.34 0)
+					(length 3.81)
+					(name
+						"~"
+						(effects
+							(font
+								(size 1.08 1.08)
+							)
+						)
+					)
+					(number
+						"4"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin
+					passive
+					line
+					(at 13.97 -53.34 180)
+					(length 3.81)
+					(name
+						"~"
+						(effects
+							(font
+								(size 1.08 1.08)
+							)
+						)
+					)
+					(number
+						"5"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol
+			"Pocket:Serial_Link"
+			(pin_names
+				(offset 0.85)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property
+				"Reference"
+				"U"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Value"
+				"Serial_Link"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol
+				"Serial_Link_0_1"
+				(rectangle
+					(start -15.24 6.35)
+					(end 15.24 -26.67)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -15.24 -2.54)
+						(xy 15.24 -2.54)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol
+				"Serial_Link_1_1"
+				(pin
+					power_in
+					line
+					(at -19.05 -7.62 0)
+					(length 3.81)
+					(name
+						"VCCA"
+						(effects
+							(font
+								(size 1.08 1.08)
+							)
+						)
+					)
+					(number
+						"3"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin
+					input
+					line
+					(at -19.05 -12.7 0)
+					(length 3.81)
+					(name
+						"A1"
+						(effects
+							(font
+								(size 1.08 1.08)
+							)
+						)
+					)
+					(number
+						"5"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin
+					output
+					line
+					(at -19.05 -17.78 0)
+					(length 3.81)
+					(name
+						"A2Y"
+						(effects
+							(font
+								(size 1.08 1.08)
+							)
+						)
+					)
+					(number
+						"4"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin
+					input
+					line
+					(at -19.05 -22.86 0)
+					(length 3.81)
+					(name
+						"OE"
+						(effects
+							(font
+								(size 1.08 1.08)
+							)
+						)
+					)
+					(number
+						"6"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at 19.05 -7.62 180)
+					(length 3.81)
+					(name
+						"VCCB"
+						(effects
+							(font
+								(size 1.08 1.08)
+							)
+						)
+					)
+					(number
+						"7"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin
+					output
+					line
+					(at 19.05 -12.7 180)
+					(length 3.81)
+					(name
+						"B1Y"
+						(effects
+							(font
+								(size 1.08 1.08)
+							)
+						)
+					)
+					(number
+						"8"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin
+					input
+					line
+					(at 19.05 -17.78 180)
+					(length 3.81)
+					(name
+						"B2"
+						(effects
+							(font
+								(size 1.08 1.08)
+							)
+						)
+					)
+					(number
+						"1"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+				(pin
+					power_in
+					line
+					(at 19.05 -22.86 180)
+					(length 3.81)
+					(name
+						"GND"
+						(effects
+							(font
+								(size 1.08 1.08)
+							)
+						)
+					)
+					(number
+						"2"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol
+			"Pocket:TP"
+			(pin_numbers hide)
+			(pin_names
+				(offset 0)
+				hide
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property
+				"Reference"
+				"TP"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property
+				"Value"
+				"TP"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol
+				"TP_0_1"
+				(circle
+					(center 0 0)
+					(radius 0.86)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol
+				"TP_1_1"
+				(pin
+					passive
+					line
+					(at -5.08 0.0 0)
+					(length 4.22)
+					(name
+						"PAD"
+						(effects
+							(font
+								(size 1.08 1.08)
+							)
+						)
+					)
+					(number
+						"1"
+						(effects
+							(font
+								(size 0.94 0.94)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+	(text
+		"POCKET     /     Controls and communication"
+		(at 20.32 20.32 0)
+		(effects
+			(font
+				(size 3.6 3.6)
+				bold
+				(color 22 57 78 1)
+			)
+			(justify left)
+		)
+		(uuid "ad40f8f4-6162-47da-ac19-8586f85cb29d")
+	)
+	(text
+		"Eight normally open switches     /     one GPIO per key     /     press to ground"
+		(at 20.32 29.21 0)
+		(effects
+			(font
+				(size 1.63 1.63)
+			)
+			(justify left)
+		)
+		(uuid "418af6fe-2cc4-4a3b-b76c-cf3c941ca99a")
+	)
+	(text
+		"02C     /     04   OF   08"
+		(at 397.51 20.32 0)
+		(effects
+			(font
+				(size 1.95 1.95)
+				bold
+				(color 172 66 33 1)
+			)
+			(justify right)
+		)
+		(uuid "0fe53438-0ea0-4c17-858d-97bcc9d9522e")
+	)
+	(text
+		"GAMEYBOY     •     ELECTRICAL REVIEW"
+		(at 397.51 29.21 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+				bold
+			)
+			(justify right)
+		)
+		(uuid "ac764786-34d4-43e9-8d1b-526d54380089")
+	)
+	(polyline
+		(pts
+			(xy 20.32 35.56)
+			(xy 397.51 35.56)
+		)
+		(stroke
+			(width 0.42)
+			(type default)
+			(color 93 130 133 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "71321ecd-d440-4656-b16d-6c6cd8b1b734")
+	)
+	(text
+		"01"
+		(at 20.32 46.99 0)
+		(effects
+			(font
+				(size 1.64 1.64)
+				bold
+				(color 165 74 41 1)
+			)
+			(justify left)
+		)
+		(uuid "2128ce2f-c90c-4ebf-848a-679d2a82e42b")
+	)
+	(text
+		"Directional pad"
+		(at 33.02 46.99 0)
+		(effects
+			(font
+				(size 1.96 1.96)
+				bold
+			)
+			(justify left)
+		)
+		(uuid "57a61f0f-f53f-431d-ab1c-480d2328a7e8")
+	)
+	(polyline
+		(pts
+			(xy 20.32 52.07)
+			(xy 203.2 52.07)
+		)
+		(stroke
+			(width 0.24)
+			(type default)
+			(color 93 130 133 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ad59e67b-7319-4e8c-a531-9ac38aef456c")
+	)
+	(symbol
+		(lib_id "Pocket:PullBank")
+		(at 68.58 69.85 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "33f7a5f6-5530-41b3-9e1e-212b3fdfd467")
+		(property
+			"Reference"
+			"RN1"
+			(at 68.58 66.2305 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					bold
+				)
+			)
+		)
+		(property
+			"Value"
+			"4 x 10k"
+			(at 68.58 69.4055 0)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			"Pocket:TC164"
+			(at 68.58 69.4055 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 68.58 69.4055 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Description"
+			"Four isolated pulls, opposite pairs"
+			(at 68.58 69.4055 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project
+				"Pocket"
+				(path
+					"/3dc1993c-a3b2-4a86-b467-13cb5ca1e8b7/c6084b9c-8eb7-4cb6-a686-e6e8e3a4239d"
+					(reference "RN1")
+					(unit 1)
+				)
+			)
+		)
+		(property
+			"MPN"
+			"TC164-FR-0710KL"
+			(at 68.58 69.4055 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Purpose"
+			"Four isolated pulls, opposite pairs"
+			(at 68.58 69.4055 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"CandidateCode"
+			"C874126"
+			(at 68.58 69.4055 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Release"
+			"2c.01 | REVIEW ONLY"
+			(at 68.58 69.4055 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin
+			"1"
+			(uuid "38a4330d-144d-42fa-9280-5ad7b53e84c6")
+		)
+		(pin
+			"8"
+			(uuid "8a027cba-7736-4eed-9420-7648c0d7647e")
+		)
+		(pin
+			"2"
+			(uuid "6cb9e20e-c64f-4e88-b557-45421ed40734")
+		)
+		(pin
+			"7"
+			(uuid "82566434-ce6a-483e-9a7f-b0d1578aa86f")
+		)
+		(pin
+			"3"
+			(uuid "1ac307be-a460-4e2b-ab4b-3526317362cf")
+		)
+		(pin
+			"6"
+			(uuid "a0cd8090-f17e-4eca-9896-d5b91c0cc85d")
+		)
+		(pin
+			"4"
+			(uuid "e6a2df09-1712-4f4d-bff2-e5478693b14a")
+		)
+		(pin
+			"5"
+			(uuid "a41cbd54-cd7b-414e-b9e7-6e64283e3fab")
+		)
+	)
+	(wire
+		(pts
+			(xy 54.61 77.47)
+			(xy 46.99 77.47)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "f582c4f4-a622-4d15-b209-cb20d56ae259")
+	)
+	(wire
+		(pts
+			(xy 54.61 92.71)
+			(xy 46.99 92.71)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "60ad51b8-585b-403f-be14-59c6f67ce8e3")
+	)
+	(wire
+		(pts
+			(xy 54.61 107.95)
+			(xy 46.99 107.95)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "5ef21ed6-5280-45fb-a40b-a508f096b1f7")
+	)
+	(wire
+		(pts
+			(xy 54.61 123.19)
+			(xy 46.99 123.19)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "15244d67-6169-4587-9909-b8f6555bb6f0")
+	)
+	(wire
+		(pts
+			(xy 46.99 77.47)
+			(xy 46.99 92.71)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "a237b53b-ca5b-48fb-b819-c670ac45a2b3")
+	)
+	(wire
+		(pts
+			(xy 46.99 92.71)
+			(xy 46.99 107.95)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "06ddf643-c318-4ad1-b809-05710214824b")
+	)
+	(wire
+		(pts
+			(xy 46.99 107.95)
+			(xy 46.99 123.19)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "d7112d13-9a64-4156-8a24-2e94bd0fc5f9")
+	)
+	(junction
+		(at 46.99 77.47)
+		(diameter 0.82)
+		(color 18 112 62 1)
+		(uuid "15183519-6ff1-41a2-86bf-3f4000e688d2")
+	)
+	(junction
+		(at 46.99 92.71)
+		(diameter 0.82)
+		(color 18 112 62 1)
+		(uuid "6f863375-d491-4214-a32c-e74bfa40b96b")
+	)
+	(junction
+		(at 46.99 107.95)
+		(diameter 0.82)
+		(color 18 112 62 1)
+		(uuid "c742fca1-13f9-47a7-ac15-a76b0d2165a0")
+	)
+	(wire
+		(pts
+			(xy 46.99 77.47)
+			(xy 40.64 77.47)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "ee4b72f8-ddd7-4794-aa61-28d121df7bfc")
+	)
+	(global_label
+		"SYS_3V3"
+		(shape bidirectional)
+		(at 40.64 77.47 180)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify right)
+		)
+		(uuid "e1fd26ae-1620-4d7c-8c23-a6bfce1c46aa")
+	)
+	(symbol
+		(lib_id "Pocket:Key")
+		(at 156.21 77.47 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f8a7120e-58df-4c96-9ce8-ce6e2556c5f9")
+		(property
+			"Reference"
+			"SW2"
+			(at 156.21 73.533 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					bold
+				)
+			)
+		)
+		(property
+			"Value"
+			"UP"
+			(at 156.21 80.772 0)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			"Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
+			(at 156.21 80.772 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 156.21 80.772 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Description"
+			"Normally open to ground"
+			(at 156.21 80.772 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project
+				"Pocket"
+				(path
+					"/3dc1993c-a3b2-4a86-b467-13cb5ca1e8b7/c6084b9c-8eb7-4cb6-a686-e6e8e3a4239d"
+					(reference "SW2")
+					(unit 1)
+				)
+			)
+		)
+		(property
+			"MPN"
+			"TS-1187A-B-A-B"
+			(at 156.21 80.772 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Purpose"
+			"Normally open to ground"
+			(at 156.21 80.772 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"CandidateCode"
+			"C318884"
+			(at 156.21 80.772 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Release"
+			"2c.01 | REVIEW ONLY"
+			(at 156.21 80.772 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin
+			"1"
+			(uuid "95e870c0-3554-4f67-a83b-acbde8bb0c97")
+		)
+		(pin
+			"2"
+			(uuid "612b38f4-d957-4bed-8740-15b70db1bf87")
+		)
+	)
+	(wire
+		(pts
+			(xy 82.55 77.47)
+			(xy 99.06 77.47)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "4cc12741-006a-46e5-bb45-7e68d78956e8")
+	)
+	(wire
+		(pts
+			(xy 99.06 77.47)
+			(xy 149.86 77.47)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "4560f333-28c8-4b15-b004-0c75488bf14e")
+	)
+	(junction
+		(at 99.06 77.47)
+		(diameter 0.82)
+		(color 18 112 62 1)
+		(uuid "f78ca29a-3606-435b-93c9-21636ca59c80")
+	)
+	(wire
+		(pts
+			(xy 99.06 77.47)
+			(xy 99.06 73.66)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "8ede6744-a8a8-4d5e-b8ba-fc269d1a7e90")
+	)
+	(global_label
+		"KEY_UP"
+		(shape bidirectional)
+		(at 99.06 73.66 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify left)
+		)
+		(uuid "fe1e3d8a-56e2-48af-aec0-c094280e06f5")
+	)
+	(wire
+		(pts
+			(xy 162.56 77.47)
+			(xy 175.26 77.47)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "a41fc947-bd68-4c65-9c93-114b04d66fbe")
+	)
+	(global_label
+		"GND"
+		(shape bidirectional)
+		(at 175.26 77.47 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify left)
+		)
+		(uuid "c438bf7e-152d-449a-82b7-15c27f273b30")
+	)
+	(symbol
+		(lib_id "Pocket:Key")
+		(at 156.21 92.71 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f98c68c0-b401-4498-8edf-ae9c42f90298")
+		(property
+			"Reference"
+			"SW3"
+			(at 156.21 88.773 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					bold
+				)
+			)
+		)
+		(property
+			"Value"
+			"DOWN"
+			(at 156.21 96.012 0)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			"Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
+			(at 156.21 96.012 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 156.21 96.012 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Description"
+			"Normally open to ground"
+			(at 156.21 96.012 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project
+				"Pocket"
+				(path
+					"/3dc1993c-a3b2-4a86-b467-13cb5ca1e8b7/c6084b9c-8eb7-4cb6-a686-e6e8e3a4239d"
+					(reference "SW3")
+					(unit 1)
+				)
+			)
+		)
+		(property
+			"MPN"
+			"TS-1187A-B-A-B"
+			(at 156.21 96.012 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Purpose"
+			"Normally open to ground"
+			(at 156.21 96.012 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"CandidateCode"
+			"C318884"
+			(at 156.21 96.012 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Release"
+			"2c.01 | REVIEW ONLY"
+			(at 156.21 96.012 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin
+			"1"
+			(uuid "4d01a527-7a7d-4894-9666-c620211d1731")
+		)
+		(pin
+			"2"
+			(uuid "1e67f501-6bb4-4584-9da4-5fa224d5f3f1")
+		)
+	)
+	(wire
+		(pts
+			(xy 82.55 92.71)
+			(xy 99.06 92.71)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "66465611-12f2-4305-aaf6-68d196946919")
+	)
+	(wire
+		(pts
+			(xy 99.06 92.71)
+			(xy 149.86 92.71)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "47b7355e-2ac9-4922-9633-03c2bf99cd99")
+	)
+	(junction
+		(at 99.06 92.71)
+		(diameter 0.82)
+		(color 18 112 62 1)
+		(uuid "9e3a45a4-1e4f-4b37-8184-8cb0c07094b5")
+	)
+	(wire
+		(pts
+			(xy 99.06 92.71)
+			(xy 99.06 88.9)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "53afa082-51d3-45af-8617-b765180a6016")
+	)
+	(global_label
+		"KEY_DOWN"
+		(shape bidirectional)
+		(at 99.06 88.9 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify left)
+		)
+		(uuid "0a1b767b-7fb8-4f65-b513-d579fd6c226c")
+	)
+	(wire
+		(pts
+			(xy 162.56 92.71)
+			(xy 175.26 92.71)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "b8bb277f-54b8-4749-9007-d9ebf9e2a1d1")
+	)
+	(global_label
+		"GND"
+		(shape bidirectional)
+		(at 175.26 92.71 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify left)
+		)
+		(uuid "a6195c08-09d6-4d01-8342-32d36a2256e4")
+	)
+	(symbol
+		(lib_id "Pocket:Key")
+		(at 156.21 107.95 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a2708960-615b-4bf2-8ba3-2b75daaca35f")
+		(property
+			"Reference"
+			"SW4"
+			(at 156.21 104.013 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					bold
+				)
+			)
+		)
+		(property
+			"Value"
+			"LEFT"
+			(at 156.21 111.252 0)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			"Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
+			(at 156.21 111.252 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 156.21 111.252 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Description"
+			"Normally open to ground"
+			(at 156.21 111.252 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project
+				"Pocket"
+				(path
+					"/3dc1993c-a3b2-4a86-b467-13cb5ca1e8b7/c6084b9c-8eb7-4cb6-a686-e6e8e3a4239d"
+					(reference "SW4")
+					(unit 1)
+				)
+			)
+		)
+		(property
+			"MPN"
+			"TS-1187A-B-A-B"
+			(at 156.21 111.252 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Purpose"
+			"Normally open to ground"
+			(at 156.21 111.252 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"CandidateCode"
+			"C318884"
+			(at 156.21 111.252 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Release"
+			"2c.01 | REVIEW ONLY"
+			(at 156.21 111.252 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin
+			"1"
+			(uuid "355cbee1-d142-4fce-829d-d3226436e874")
+		)
+		(pin
+			"2"
+			(uuid "ed9105ec-f18c-4298-8e59-9acccb6816e7")
+		)
+	)
+	(wire
+		(pts
+			(xy 82.55 107.95)
+			(xy 99.06 107.95)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "e5b01faf-baff-47ce-bbb1-2be39e6c0fae")
+	)
+	(wire
+		(pts
+			(xy 99.06 107.95)
+			(xy 149.86 107.95)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "032b21e2-3f8e-4228-87e5-6aa06eb19218")
+	)
+	(junction
+		(at 99.06 107.95)
+		(diameter 0.82)
+		(color 18 112 62 1)
+		(uuid "e962eacc-28fa-4542-8ffb-a9463791b608")
+	)
+	(wire
+		(pts
+			(xy 99.06 107.95)
+			(xy 99.06 104.14)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "61748039-65e2-44ff-92d4-93c081fce2b6")
+	)
+	(global_label
+		"KEY_LEFT"
+		(shape bidirectional)
+		(at 99.06 104.14 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify left)
+		)
+		(uuid "0ebc358f-e62f-4014-a3f4-e4b7b0d8ef56")
+	)
+	(wire
+		(pts
+			(xy 162.56 107.95)
+			(xy 175.26 107.95)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "b3e108f2-7cc8-43c1-ba06-a3b0c8b8a433")
+	)
+	(global_label
+		"GND"
+		(shape bidirectional)
+		(at 175.26 107.95 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify left)
+		)
+		(uuid "fcd31cfe-3e68-4d5d-ba06-92e6c6d9e8fe")
+	)
+	(symbol
+		(lib_id "Pocket:Key")
+		(at 156.21 123.19 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8c34e50c-5ab2-41c1-b08d-7c2e5a4826d6")
+		(property
+			"Reference"
+			"SW5"
+			(at 156.21 119.253 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					bold
+				)
+			)
+		)
+		(property
+			"Value"
+			"RIGHT"
+			(at 156.21 126.492 0)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			"Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
+			(at 156.21 126.492 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 156.21 126.492 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Description"
+			"Normally open to ground"
+			(at 156.21 126.492 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project
+				"Pocket"
+				(path
+					"/3dc1993c-a3b2-4a86-b467-13cb5ca1e8b7/c6084b9c-8eb7-4cb6-a686-e6e8e3a4239d"
+					(reference "SW5")
+					(unit 1)
+				)
+			)
+		)
+		(property
+			"MPN"
+			"TS-1187A-B-A-B"
+			(at 156.21 126.492 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Purpose"
+			"Normally open to ground"
+			(at 156.21 126.492 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"CandidateCode"
+			"C318884"
+			(at 156.21 126.492 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Release"
+			"2c.01 | REVIEW ONLY"
+			(at 156.21 126.492 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin
+			"1"
+			(uuid "a17be950-c5cd-4331-81d5-2f9f3bf79019")
+		)
+		(pin
+			"2"
+			(uuid "05715bf9-8ad0-4cf3-9f14-e5fef12ed86e")
+		)
+	)
+	(wire
+		(pts
+			(xy 82.55 123.19)
+			(xy 99.06 123.19)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "faa45e9c-3653-4d33-839c-0f3e49af7b32")
+	)
+	(wire
+		(pts
+			(xy 99.06 123.19)
+			(xy 149.86 123.19)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "10a1f90d-426a-4870-bd64-bbd13ea2edd2")
+	)
+	(junction
+		(at 99.06 123.19)
+		(diameter 0.82)
+		(color 18 112 62 1)
+		(uuid "250d8cce-5974-4327-9b16-eb702cbb8cbe")
+	)
+	(wire
+		(pts
+			(xy 99.06 123.19)
+			(xy 99.06 119.38)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "6074b68b-5f17-440b-a7d6-796a7194647c")
+	)
+	(global_label
+		"KEY_RIGHT"
+		(shape bidirectional)
+		(at 99.06 119.38 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify left)
+		)
+		(uuid "1817f77a-ed25-4fdf-8178-6da5dced27e0")
+	)
+	(wire
+		(pts
+			(xy 162.56 123.19)
+			(xy 175.26 123.19)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "e09c1e24-3a3b-41a3-932a-72b142c5edc1")
+	)
+	(global_label
+		"GND"
+		(shape bidirectional)
+		(at 175.26 123.19 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify left)
+		)
+		(uuid "b02e3a49-4861-4df5-87a1-d52b60cd3938")
+	)
+	(text
+		"GP2    UP       GP3    DOWN       GP4    LEFT       GP5    RIGHT"
+		(at 20.32 140.97 0)
+		(effects
+			(font
+				(size 1.48 1.48)
+				bold
+			)
+			(justify left)
+		)
+		(uuid "d1326006-9118-4538-932f-57b1b64dfaaa")
+	)
+	(text
+		"02"
+		(at 214.63 46.99 0)
+		(effects
+			(font
+				(size 1.64 1.64)
+				bold
+				(color 165 74 41 1)
+			)
+			(justify left)
+		)
+		(uuid "f6fe3e18-1abb-49d0-b0de-172b9fa84d02")
+	)
+	(text
+		"Action and menu keys"
+		(at 227.33 46.99 0)
+		(effects
+			(font
+				(size 1.96 1.96)
+				bold
+			)
+			(justify left)
+		)
+		(uuid "5fe54c44-d427-4211-abd2-9ae79882d417")
+	)
+	(polyline
+		(pts
+			(xy 214.63 52.07)
+			(xy 397.51 52.07)
+		)
+		(stroke
+			(width 0.24)
+			(type default)
+			(color 93 130 133 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "6c5911da-e71a-44d5-8f50-10ca8b6cfc73")
+	)
+	(symbol
+		(lib_id "Pocket:PullBank")
+		(at 262.89 69.85 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f908de05-e56d-409d-aed0-b4178a1d4070")
+		(property
+			"Reference"
+			"RN2"
+			(at 262.89 66.2305 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					bold
+				)
+			)
+		)
+		(property
+			"Value"
+			"4 x 10k"
+			(at 262.89 69.4055 0)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			"Pocket:TC164"
+			(at 262.89 69.4055 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 262.89 69.4055 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Description"
+			"Four isolated pulls, opposite pairs"
+			(at 262.89 69.4055 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project
+				"Pocket"
+				(path
+					"/3dc1993c-a3b2-4a86-b467-13cb5ca1e8b7/c6084b9c-8eb7-4cb6-a686-e6e8e3a4239d"
+					(reference "RN2")
+					(unit 1)
+				)
+			)
+		)
+		(property
+			"MPN"
+			"TC164-FR-0710KL"
+			(at 262.89 69.4055 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Purpose"
+			"Four isolated pulls, opposite pairs"
+			(at 262.89 69.4055 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"CandidateCode"
+			"C874126"
+			(at 262.89 69.4055 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Release"
+			"2c.01 | REVIEW ONLY"
+			(at 262.89 69.4055 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin
+			"1"
+			(uuid "00e0a261-4a3b-4a35-af78-a03c7dab9503")
+		)
+		(pin
+			"8"
+			(uuid "07ead768-3348-4760-997e-4d3511b10823")
+		)
+		(pin
+			"2"
+			(uuid "853d0ecc-b775-4f28-8502-dfa966e6d6cf")
+		)
+		(pin
+			"7"
+			(uuid "f6553e4a-862a-4b2b-83ae-6c5b6c0be69f")
+		)
+		(pin
+			"3"
+			(uuid "45d6b9be-fa27-441d-bf64-721da6e82b97")
+		)
+		(pin
+			"6"
+			(uuid "e390f4a7-ec2f-450d-9061-2eaf71cf0751")
+		)
+		(pin
+			"4"
+			(uuid "ade9166d-da96-4c85-876d-387500fbcb02")
+		)
+		(pin
+			"5"
+			(uuid "698ba73b-c3b7-400d-aa04-bb15ee733a5f")
+		)
+	)
+	(wire
+		(pts
+			(xy 248.92 77.47)
+			(xy 241.3 77.47)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "c069ec39-36a3-45b0-a084-be85267fdad2")
+	)
+	(wire
+		(pts
+			(xy 248.92 92.71)
+			(xy 241.3 92.71)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "e46c4987-1305-4243-a245-dfe0e1f4ad0b")
+	)
+	(wire
+		(pts
+			(xy 248.92 107.95)
+			(xy 241.3 107.95)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "cea19a54-d159-4259-8bc0-584cf7b4253f")
+	)
+	(wire
+		(pts
+			(xy 248.92 123.19)
+			(xy 241.3 123.19)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "72f0e0d0-8b8a-47cd-96d5-f7cc44f624d5")
+	)
+	(wire
+		(pts
+			(xy 241.3 77.47)
+			(xy 241.3 92.71)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "81490920-c443-43c4-9689-e78baff7d548")
+	)
+	(wire
+		(pts
+			(xy 241.3 92.71)
+			(xy 241.3 107.95)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "01a8ab80-1004-4aa5-9512-eae96ba8ebc2")
+	)
+	(wire
+		(pts
+			(xy 241.3 107.95)
+			(xy 241.3 123.19)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "49f84a52-6119-48f4-9451-8649d23bba14")
+	)
+	(junction
+		(at 241.3 77.47)
+		(diameter 0.82)
+		(color 18 112 62 1)
+		(uuid "c1b3e04c-b092-43aa-b681-ce933c7b49d6")
+	)
+	(junction
+		(at 241.3 92.71)
+		(diameter 0.82)
+		(color 18 112 62 1)
+		(uuid "a5267435-8eee-4d1c-b85e-8467c50c0c47")
+	)
+	(junction
+		(at 241.3 107.95)
+		(diameter 0.82)
+		(color 18 112 62 1)
+		(uuid "4e20d465-23a0-4cea-8774-0f7a922dd225")
+	)
+	(wire
+		(pts
+			(xy 241.3 77.47)
+			(xy 234.95 77.47)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "28f061f9-0c48-4e91-b171-f0a4caab280f")
+	)
+	(global_label
+		"SYS_3V3"
+		(shape bidirectional)
+		(at 234.95 77.47 180)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify right)
+		)
+		(uuid "03d7bc29-f28d-4d61-a9c5-cabfe7406b93")
+	)
+	(symbol
+		(lib_id "Pocket:Key")
+		(at 350.52 77.47 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e9456fcb-d55d-4a8e-955b-2fbfe94fc265")
+		(property
+			"Reference"
+			"SW6"
+			(at 350.52 73.533 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					bold
+				)
+			)
+		)
+		(property
+			"Value"
+			"A"
+			(at 350.52 80.772 0)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			"Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
+			(at 350.52 80.772 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 350.52 80.772 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Description"
+			"Normally open to ground"
+			(at 350.52 80.772 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project
+				"Pocket"
+				(path
+					"/3dc1993c-a3b2-4a86-b467-13cb5ca1e8b7/c6084b9c-8eb7-4cb6-a686-e6e8e3a4239d"
+					(reference "SW6")
+					(unit 1)
+				)
+			)
+		)
+		(property
+			"MPN"
+			"TS-1187A-B-A-B"
+			(at 350.52 80.772 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Purpose"
+			"Normally open to ground"
+			(at 350.52 80.772 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"CandidateCode"
+			"C318884"
+			(at 350.52 80.772 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Release"
+			"2c.01 | REVIEW ONLY"
+			(at 350.52 80.772 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin
+			"1"
+			(uuid "caf28263-9f52-4adf-9b8f-11b2b4978c6c")
+		)
+		(pin
+			"2"
+			(uuid "198dbf67-35e6-445e-927c-c8b8bb290024")
+		)
+	)
+	(wire
+		(pts
+			(xy 276.86 77.47)
+			(xy 293.37 77.47)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "8a33f700-9230-4eec-8ab3-327317466f37")
+	)
+	(wire
+		(pts
+			(xy 293.37 77.47)
+			(xy 344.17 77.47)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "a78d0633-b5d4-477a-91a2-c389be1ab177")
+	)
+	(junction
+		(at 293.37 77.47)
+		(diameter 0.82)
+		(color 18 112 62 1)
+		(uuid "93e0bf3d-7f6d-4434-91ce-5e37fdb5215f")
+	)
+	(wire
+		(pts
+			(xy 293.37 77.47)
+			(xy 293.37 73.66)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "6fe04c4e-4c4b-4783-8182-1aed6fe321b7")
+	)
+	(global_label
+		"KEY_A"
+		(shape bidirectional)
+		(at 293.37 73.66 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify left)
+		)
+		(uuid "d1605674-00f4-4889-a0d1-aaacc0727a06")
+	)
+	(wire
+		(pts
+			(xy 356.87 77.47)
+			(xy 369.57 77.47)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "75beae9e-d2cd-40d6-b756-3e0a8863a4ab")
+	)
+	(global_label
+		"GND"
+		(shape bidirectional)
+		(at 369.57 77.47 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify left)
+		)
+		(uuid "9d82ab06-c7cf-498f-912c-945690e67d59")
+	)
+	(symbol
+		(lib_id "Pocket:Key")
+		(at 350.52 92.71 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "05670598-9b36-43aa-8486-a0049ec53a17")
+		(property
+			"Reference"
+			"SW7"
+			(at 350.52 88.773 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					bold
+				)
+			)
+		)
+		(property
+			"Value"
+			"B"
+			(at 350.52 96.012 0)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			"Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
+			(at 350.52 96.012 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 350.52 96.012 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Description"
+			"Normally open to ground"
+			(at 350.52 96.012 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project
+				"Pocket"
+				(path
+					"/3dc1993c-a3b2-4a86-b467-13cb5ca1e8b7/c6084b9c-8eb7-4cb6-a686-e6e8e3a4239d"
+					(reference "SW7")
+					(unit 1)
+				)
+			)
+		)
+		(property
+			"MPN"
+			"TS-1187A-B-A-B"
+			(at 350.52 96.012 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Purpose"
+			"Normally open to ground"
+			(at 350.52 96.012 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"CandidateCode"
+			"C318884"
+			(at 350.52 96.012 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Release"
+			"2c.01 | REVIEW ONLY"
+			(at 350.52 96.012 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin
+			"1"
+			(uuid "a285eaca-846e-4dd1-b7a2-2d2992b95f14")
+		)
+		(pin
+			"2"
+			(uuid "160ab0d2-804a-4d9c-a67d-729bdacf11f7")
+		)
+	)
+	(wire
+		(pts
+			(xy 276.86 92.71)
+			(xy 293.37 92.71)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "0ba4a191-82f0-470f-bfab-86b182ed9bc3")
+	)
+	(wire
+		(pts
+			(xy 293.37 92.71)
+			(xy 344.17 92.71)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "e9e853a3-ee55-49de-8634-f4ac1ef177cf")
+	)
+	(junction
+		(at 293.37 92.71)
+		(diameter 0.82)
+		(color 18 112 62 1)
+		(uuid "18aa3a17-c1c6-4806-93a0-cb571fbd7f12")
+	)
+	(wire
+		(pts
+			(xy 293.37 92.71)
+			(xy 293.37 88.9)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "462bc5ed-a4e7-4474-9a10-04eb762e9616")
+	)
+	(global_label
+		"KEY_B"
+		(shape bidirectional)
+		(at 293.37 88.9 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify left)
+		)
+		(uuid "1e851ca1-f846-4af5-ba4c-a61ecea6aed1")
+	)
+	(wire
+		(pts
+			(xy 356.87 92.71)
+			(xy 369.57 92.71)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "669a8d30-b03f-4163-aabe-94e0d77cdbc6")
+	)
+	(global_label
+		"GND"
+		(shape bidirectional)
+		(at 369.57 92.71 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify left)
+		)
+		(uuid "29a01308-e7a0-4408-9d53-62adb097a5e8")
+	)
+	(symbol
+		(lib_id "Pocket:Key")
+		(at 350.52 107.95 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4f55c5b4-7666-41fb-9783-1311fca7c499")
+		(property
+			"Reference"
+			"SW8"
+			(at 350.52 104.013 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					bold
+				)
+			)
+		)
+		(property
+			"Value"
+			"SELECT"
+			(at 350.52 111.252 0)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			"Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
+			(at 350.52 111.252 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 350.52 111.252 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Description"
+			"Normally open to ground"
+			(at 350.52 111.252 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project
+				"Pocket"
+				(path
+					"/3dc1993c-a3b2-4a86-b467-13cb5ca1e8b7/c6084b9c-8eb7-4cb6-a686-e6e8e3a4239d"
+					(reference "SW8")
+					(unit 1)
+				)
+			)
+		)
+		(property
+			"MPN"
+			"TS-1187A-B-A-B"
+			(at 350.52 111.252 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Purpose"
+			"Normally open to ground"
+			(at 350.52 111.252 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"CandidateCode"
+			"C318884"
+			(at 350.52 111.252 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Release"
+			"2c.01 | REVIEW ONLY"
+			(at 350.52 111.252 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin
+			"1"
+			(uuid "45138e8b-efc8-40b5-a754-300597fcebfa")
+		)
+		(pin
+			"2"
+			(uuid "d5fe500a-4a18-4c68-8ac4-efbc5c2ae984")
+		)
+	)
+	(wire
+		(pts
+			(xy 276.86 107.95)
+			(xy 293.37 107.95)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "938b37f9-bba0-4d67-a77d-514f18d0868a")
+	)
+	(wire
+		(pts
+			(xy 293.37 107.95)
+			(xy 344.17 107.95)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "9ca46ff2-47e1-4f8c-a066-5925f485e28d")
+	)
+	(junction
+		(at 293.37 107.95)
+		(diameter 0.82)
+		(color 18 112 62 1)
+		(uuid "f0247a59-778a-4216-b17a-3b80a9ce88f5")
+	)
+	(wire
+		(pts
+			(xy 293.37 107.95)
+			(xy 293.37 104.14)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "ddab514c-55cb-47d3-a902-7e9d8040343b")
+	)
+	(global_label
+		"KEY_SELECT"
+		(shape bidirectional)
+		(at 293.37 104.14 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify left)
+		)
+		(uuid "e8e50178-9bc5-4f87-a302-1b0c0525bcc4")
+	)
+	(wire
+		(pts
+			(xy 356.87 107.95)
+			(xy 369.57 107.95)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "c2ba325a-95fc-41f7-bcbc-cd41642e5b58")
+	)
+	(global_label
+		"GND"
+		(shape bidirectional)
+		(at 369.57 107.95 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify left)
+		)
+		(uuid "492d1c05-657a-4cef-a90f-6d51d9805eab")
+	)
+	(symbol
+		(lib_id "Pocket:Key")
+		(at 350.52 123.19 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0afb8ccc-82be-4dd1-97b9-7f12fa2a7e80")
+		(property
+			"Reference"
+			"SW9"
+			(at 350.52 119.253 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					bold
+				)
+			)
+		)
+		(property
+			"Value"
+			"START"
+			(at 350.52 126.492 0)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			"Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
+			(at 350.52 126.492 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 350.52 126.492 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Description"
+			"Normally open to ground"
+			(at 350.52 126.492 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project
+				"Pocket"
+				(path
+					"/3dc1993c-a3b2-4a86-b467-13cb5ca1e8b7/c6084b9c-8eb7-4cb6-a686-e6e8e3a4239d"
+					(reference "SW9")
+					(unit 1)
+				)
+			)
+		)
+		(property
+			"MPN"
+			"TS-1187A-B-A-B"
+			(at 350.52 126.492 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Purpose"
+			"Normally open to ground"
+			(at 350.52 126.492 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"CandidateCode"
+			"C318884"
+			(at 350.52 126.492 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Release"
+			"2c.01 | REVIEW ONLY"
+			(at 350.52 126.492 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin
+			"1"
+			(uuid "1cd924d5-cefe-4ec2-aeb2-b05f4e432947")
+		)
+		(pin
+			"2"
+			(uuid "740e1f21-3f48-4e87-92b6-03d4d5f85d83")
+		)
+	)
+	(wire
+		(pts
+			(xy 276.86 123.19)
+			(xy 293.37 123.19)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "a02555c8-0529-491e-8894-ca5bb07a3cce")
+	)
+	(wire
+		(pts
+			(xy 293.37 123.19)
+			(xy 344.17 123.19)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "83255bfa-7382-42c6-8eb6-0ff0bd82a1c1")
+	)
+	(junction
+		(at 293.37 123.19)
+		(diameter 0.82)
+		(color 18 112 62 1)
+		(uuid "9773bfe0-cf79-43de-ac4d-b6bcf45a4e60")
+	)
+	(wire
+		(pts
+			(xy 293.37 123.19)
+			(xy 293.37 119.38)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "e6df0b0f-d59f-4da0-8b1a-a4d25c72ea6b")
+	)
+	(global_label
+		"KEY_START"
+		(shape bidirectional)
+		(at 293.37 119.38 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify left)
+		)
+		(uuid "4990150e-78d4-4888-a717-73f48af036fa")
+	)
+	(wire
+		(pts
+			(xy 356.87 123.19)
+			(xy 369.57 123.19)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "6b1192c1-82b6-4f60-90ac-770a861f9253")
+	)
+	(global_label
+		"GND"
+		(shape bidirectional)
+		(at 369.57 123.19 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify left)
+		)
+		(uuid "5c804739-3cf4-4a76-85a8-ecb21a9e62c4")
+	)
+	(text
+		"GP6    A       GP7    B       GP10    SELECT       GP11    START"
+		(at 214.63 140.97 0)
+		(effects
+			(font
+				(size 1.48 1.48)
+				bold
+			)
+			(justify left)
+		)
+		(uuid "5d7e7582-8e5e-4870-b949-f0e5fee0efa0")
+	)
+	(text
+		"03"
+		(at 20.32 165.1 0)
+		(effects
+			(font
+				(size 1.64 1.64)
+				bold
+				(color 165 74 41 1)
+			)
+			(justify left)
+		)
+		(uuid "0f8c5a77-c4d2-4f66-80f8-8367e4b5cc3f")
+	)
+	(text
+		"Input handling"
+		(at 33.02 165.1 0)
+		(effects
+			(font
+				(size 1.96 1.96)
+				bold
+			)
+			(justify left)
+		)
+		(uuid "8533920e-5b02-4300-bcf0-39ca1dffbefa")
+	)
+	(polyline
+		(pts
+			(xy 20.32 170.18)
+			(xy 203.2 170.18)
+		)
+		(stroke
+			(width 0.24)
+			(type default)
+			(color 93 130 133 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d6a71408-d4f3-43eb-8718-f9933eb63afe")
+	)
+	(text
+		"04"
+		(at 214.63 165.1 0)
+		(effects
+			(font
+				(size 1.64 1.64)
+				bold
+				(color 165 74 41 1)
+			)
+			(justify left)
+		)
+		(uuid "0d625167-334b-42c1-b700-ea477b4d60bc")
+	)
+	(text
+		"UART1    /    USART1"
+		(at 227.33 165.1 0)
+		(effects
+			(font
+				(size 1.96 1.96)
+				bold
+			)
+			(justify left)
+		)
+		(uuid "3f6e0aea-5a91-48e9-8e7d-6e2dd9188c03")
+	)
+	(polyline
+		(pts
+			(xy 214.63 170.18)
+			(xy 397.51 170.18)
+		)
+		(stroke
+			(width 0.24)
+			(type default)
+			(color 93 130 133 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ae797484-2fd7-415f-832e-a504a5a9b733")
+	)
+	(text
+		"RN1 and RN2 contain four isolated 10 kΩ pulls each."
+		(at 20.32 184.15 0)
+		(effects
+			(font
+				(size 1.58 1.58)
+				bold
+			)
+			(justify left)
+		)
+		(uuid "bfdfd276-7663-4565-987b-973580f1569a")
+	)
+	(text
+		"Opposite pairs:   1–8     2–7     3–6     4–5."
+		(at 20.32 193.675 0)
+		(effects
+			(font
+				(size 1.58 1.58)
+			)
+			(justify left)
+		)
+		(uuid "40aab5fa-9fd3-4f53-a904-59c1231fbd8f")
+	)
+	(text
+		"Configure the pins as inputs without internal pulls."
+		(at 20.32 203.2 0)
+		(effects
+			(font
+				(size 1.58 1.58)
+			)
+			(justify left)
+		)
+		(uuid "8de0e840-4f0f-4a97-b2df-4ac186f7f950")
+	)
+	(text
+		"Debounce each input. Accept direction and action together."
+		(at 20.32 212.725 0)
+		(effects
+			(font
+				(size 1.58 1.58)
+			)
+			(justify left)
+		)
+		(uuid "fed0f592-1d8c-4c66-bedb-381c9c6eb9ce")
+	)
+	(text
+		"Reject opposing directions in software."
+		(at 20.32 222.25 0)
+		(effects
+			(font
+				(size 1.58 1.58)
+			)
+			(justify left)
+		)
+		(uuid "b9ae46b6-6c50-4672-b4f7-299f6d47a103")
+	)
+	(text
+		"Hold START + SELECT for the system menu."
+		(at 20.32 231.775 0)
+		(effects
+			(font
+				(size 1.58 1.58)
+			)
+			(justify left)
+		)
+		(uuid "57252d32-84c6-4ee2-8524-689d3b63dde5")
+	)
+	(text
+		"Consume the menu chord until both keys return to idle."
+		(at 20.32 241.3 0)
+		(effects
+			(font
+				(size 1.58 1.58)
+			)
+			(justify left)
+		)
+		(uuid "dd08b361-e504-4b75-9bf9-415f5d81b760")
+	)
+	(symbol
+		(lib_id "Pocket:Serial_Link")
+		(at 300.99 187.96 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d2f83d77-1d44-408c-b3f8-3e88aa6753ff")
+		(property
+			"Reference"
+			"U7"
+			(at 300.99 184.3405 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					bold
+				)
+			)
+		)
+		(property
+			"Value"
+			"TXU0202DCUR"
+			(at 300.99 187.5155 0)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			"Pocket:DCU0008A"
+			(at 300.99 187.5155 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 300.99 187.5155 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Description"
+			"Full duplex across switched and resident supplies. Not a safety channel."
+			(at 300.99 187.5155 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project
+				"Pocket"
+				(path
+					"/3dc1993c-a3b2-4a86-b467-13cb5ca1e8b7/c6084b9c-8eb7-4cb6-a686-e6e8e3a4239d"
+					(reference "U7")
+					(unit 1)
+				)
+			)
+		)
+		(property
+			"MPN"
+			"TXU0202DCUR"
+			(at 300.99 187.5155 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Purpose"
+			"Full duplex across switched and resident supplies. Not a safety channel."
+			(at 300.99 187.5155 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"CandidateCode"
+			"C5186957"
+			(at 300.99 187.5155 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Release"
+			"2c.01 | REVIEW ONLY"
+			(at 300.99 187.5155 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin
+			"3"
+			(uuid "31e2abce-1f1e-4c20-9463-40b9217e6942")
+		)
+		(pin
+			"5"
+			(uuid "69cc73b5-ef59-4516-8662-daae2ba09113")
+		)
+		(pin
+			"4"
+			(uuid "5ccd31af-39bc-4be9-8251-7d4a10c2b2b7")
+		)
+		(pin
+			"6"
+			(uuid "8b883a79-4a4d-4241-8cf5-7f2a9f2b3901")
+		)
+		(pin
+			"7"
+			(uuid "25f5c0d6-b1e3-4137-844f-bfe6e451cdac")
+		)
+		(pin
+			"8"
+			(uuid "ef35d802-2e14-462e-a26b-6e9c40e95ae5")
+		)
+		(pin
+			"1"
+			(uuid "b147a3a0-0e19-4c7d-a9a3-a0dac09f833a")
+		)
+		(pin
+			"2"
+			(uuid "2529058c-2134-4b49-b1dd-4bd59e028171")
+		)
+	)
+	(symbol
+		(lib_id "Pocket:C")
+		(at 241.3 229.87 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d54e51ae-cbf2-43c4-88ee-9114b01e4303")
+		(property
+			"Reference"
+			"C33"
+			(at 247.015 228.346 270)
+			(effects
+				(font
+					(size 1.27 1.27)
+					bold
+				)
+			)
+		)
+		(property
+			"Value"
+			"100n"
+			(at 247.015 231.648 270)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			"Capacitor_SMD:C_0402_1005Metric"
+			(at 247.015 231.648 270)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 247.015 231.648 270)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Description"
+			"U7 SYS_3V3 bypass"
+			(at 247.015 231.648 270)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project
+				"Pocket"
+				(path
+					"/3dc1993c-a3b2-4a86-b467-13cb5ca1e8b7/c6084b9c-8eb7-4cb6-a686-e6e8e3a4239d"
+					(reference "C33")
+					(unit 1)
+				)
+			)
+		)
+		(property
+			"MPN"
+			"CL05B104KO5NNNC"
+			(at 247.015 231.648 270)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Purpose"
+			"U7 SYS_3V3 bypass"
+			(at 247.015 231.648 270)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"CandidateCode"
+			"C1525"
+			(at 247.015 231.648 270)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Release"
+			"2c.01 | REVIEW ONLY"
+			(at 247.015 231.648 270)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin
+			"1"
+			(uuid "3b1a1cf5-160a-4ff3-8356-b50657888266")
+		)
+		(pin
+			"2"
+			(uuid "fc31dcc4-c6ee-4630-88fc-846b4ef6837f")
+		)
+	)
+	(symbol
+		(lib_id "Pocket:C")
+		(at 363.22 229.87 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6724704d-3fed-4125-93e6-4aafacdfd7d9")
+		(property
+			"Reference"
+			"C34"
+			(at 368.935 228.346 270)
+			(effects
+				(font
+					(size 1.27 1.27)
+					bold
+				)
+			)
+		)
+		(property
+			"Value"
+			"100n"
+			(at 368.935 231.648 270)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			"Capacitor_SMD:C_0402_1005Metric"
+			(at 368.935 231.648 270)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 368.935 231.648 270)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Description"
+			"U7 CTRL_3V3 bypass"
+			(at 368.935 231.648 270)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project
+				"Pocket"
+				(path
+					"/3dc1993c-a3b2-4a86-b467-13cb5ca1e8b7/c6084b9c-8eb7-4cb6-a686-e6e8e3a4239d"
+					(reference "C34")
+					(unit 1)
+				)
+			)
+		)
+		(property
+			"MPN"
+			"CL05B104KO5NNNC"
+			(at 368.935 231.648 270)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Purpose"
+			"U7 CTRL_3V3 bypass"
+			(at 368.935 231.648 270)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"CandidateCode"
+			"C1525"
+			(at 368.935 231.648 270)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Release"
+			"2c.01 | REVIEW ONLY"
+			(at 368.935 231.648 270)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin
+			"1"
+			(uuid "f7d077f0-3770-4aa9-bcaf-8c85c93425a5")
+		)
+		(pin
+			"2"
+			(uuid "b4badf2c-3ba2-45c1-b1db-cfc8385609c9")
+		)
+	)
+	(symbol
+		(lib_id "Pocket:TP")
+		(at 245.11 185.42 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "b1ba76d7-0a8b-4516-97fa-e27c42fc77f2")
+		(property
+			"Reference"
+			"TP7"
+			(at 248.412 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					bold
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Value"
+			"AUX_TX"
+			(at 248.412 185.42 0)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property
+			"Footprint"
+			"TestPoint:TestPoint_Pad_D1.0mm"
+			(at 248.412 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 248.412 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Description"
+			"Monitor only: game UART1 TX"
+			(at 248.412 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project
+				"Pocket"
+				(path
+					"/3dc1993c-a3b2-4a86-b467-13cb5ca1e8b7/c6084b9c-8eb7-4cb6-a686-e6e8e3a4239d"
+					(reference "TP7")
+					(unit 1)
+				)
+			)
+		)
+		(property
+			"MPN"
+			""
+			(at 248.412 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Purpose"
+			"Monitor only: game UART1 TX"
+			(at 248.412 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"CandidateCode"
+			""
+			(at 248.412 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Release"
+			"2c.01 | REVIEW ONLY"
+			(at 248.412 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin
+			"1"
+			(uuid "bd37f9ad-ecec-40b2-81f2-72f02489b4bf")
+		)
+	)
+	(wire
+		(pts
+			(xy 240.03 185.42)
+			(xy 233.68 185.42)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "42a8faf6-2f79-4c31-91e1-8f9238c8603a")
+	)
+	(global_label
+		"AUX_TX"
+		(shape bidirectional)
+		(at 233.68 185.42 180)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify right)
+		)
+		(uuid "3f05ceb9-654e-495a-888e-d80cbc719db4")
+	)
+	(symbol
+		(lib_id "Pocket:TP")
+		(at 245.11 201.93 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "438ebccf-1723-4cf7-9fdc-f5df29030c70")
+		(property
+			"Reference"
+			"TP8"
+			(at 248.412 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					bold
+				)
+				(justify left)
+			)
+		)
+		(property
+			"Value"
+			"AUX_RX"
+			(at 248.412 201.93 0)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property
+			"Footprint"
+			"TestPoint:TestPoint_Pad_D1.0mm"
+			(at 248.412 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 248.412 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Description"
+			"Monitor only: game UART1 RX"
+			(at 248.412 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project
+				"Pocket"
+				(path
+					"/3dc1993c-a3b2-4a86-b467-13cb5ca1e8b7/c6084b9c-8eb7-4cb6-a686-e6e8e3a4239d"
+					(reference "TP8")
+					(unit 1)
+				)
+			)
+		)
+		(property
+			"MPN"
+			""
+			(at 248.412 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Purpose"
+			"Monitor only: game UART1 RX"
+			(at 248.412 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"CandidateCode"
+			""
+			(at 248.412 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Release"
+			"2c.01 | REVIEW ONLY"
+			(at 248.412 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin
+			"1"
+			(uuid "90924be1-d646-4424-96f0-51e1647ea3a8")
+		)
+	)
+	(wire
+		(pts
+			(xy 240.03 201.93)
+			(xy 233.68 201.93)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "a28a6647-8669-4854-a851-df80fffe49ba")
+	)
+	(global_label
+		"AUX_RX"
+		(shape bidirectional)
+		(at 233.68 201.93 180)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify right)
+		)
+		(uuid "094c7b50-bc3b-4ad8-8b0c-89f24b9724f9")
+	)
+	(text
+		"GP8  to  PB11      /      PB10  to  GP9"
+		(at 262.89 231.14 0)
+		(effects
+			(font
+				(size 1.56 1.56)
+				bold
+			)
+			(justify left)
+		)
+		(uuid "492b783c-688a-410b-9180-7051ac167048")
+	)
+	(text
+		"Probe only. Do not drive the TX pads."
+		(at 262.89 240.03 0)
+		(effects
+			(font
+				(size 1.44 1.44)
+			)
+			(justify left)
+		)
+		(uuid "6d7aefeb-28ce-463f-b4ca-f3d9d0a35caf")
+	)
+	(polyline
+		(pts
+			(xy 20.32 252.73)
+			(xy 397.51 252.73)
+		)
+		(stroke
+			(width 0.24)
+			(type default)
+			(color 93 130 133 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f6e8ee68-ed8e-49fa-8777-9815384b1441")
+	)
+	(text
+		"The system menu requests actions. The control processor can refuse. Games receive read-only pressure events."
+		(at 20.32 262.89 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+				bold
+			)
+			(justify left)
+		)
+		(uuid "6cd06a08-e83f-4632-9801-74b030ac9214")
+	)
+	(text
+		"U7 translates between the switched and resident rails. No gameplay command can request power or clear a fault."
+		(at 20.32 271.78 0)
+		(effects
+			(font
+				(size 1.44 1.44)
+			)
+			(justify left)
+		)
+		(uuid "797d76e1-0874-40df-b447-f3e0a3e496ab")
+	)
+	(wire
+		(pts
+			(xy 320.04 205.74)
+			(xy 326.39 205.74)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "5af6c421-44fe-4616-9a59-6604c0f05d76")
+	)
+	(global_label
+		"CTRL_TX"
+		(shape bidirectional)
+		(at 326.39 205.74 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify left)
+		)
+		(uuid "3958c4c5-0f97-459c-9caf-8c7a0526f4be")
+	)
+	(wire
+		(pts
+			(xy 320.04 210.82)
+			(xy 326.39 210.82)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "2c4a0f53-4c4f-42ab-819e-179e8e770550")
+	)
+	(global_label
+		"GND"
+		(shape bidirectional)
+		(at 326.39 210.82 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify left)
+		)
+		(uuid "a6a94b16-377b-4e35-915f-b5e32e0c6ad8")
+	)
+	(wire
+		(pts
+			(xy 281.94 195.58)
+			(xy 275.59 195.58)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "54a266ad-554a-48de-8e63-3df6975ccd22")
+	)
+	(global_label
+		"SYS_3V3"
+		(shape bidirectional)
+		(at 275.59 195.58 180)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify right)
+		)
+		(uuid "00db7cd8-c049-43cf-9e35-235518abcb79")
+	)
+	(wire
+		(pts
+			(xy 281.94 205.74)
+			(xy 275.59 205.74)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "add1eefe-6501-455d-a86f-3137726daafb")
+	)
+	(global_label
+		"AUX_RX"
+		(shape bidirectional)
+		(at 275.59 205.74 180)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify right)
+		)
+		(uuid "6f0c089c-4e8c-4f08-85a1-cd3d0cf48f75")
+	)
+	(wire
+		(pts
+			(xy 281.94 200.66)
+			(xy 275.59 200.66)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "9e53a88b-0a8d-4bfa-862c-0df82c43b9a7")
+	)
+	(global_label
+		"AUX_TX"
+		(shape bidirectional)
+		(at 275.59 200.66 180)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify right)
+		)
+		(uuid "e1877313-367b-4b0d-935b-e016b209fecf")
+	)
+	(wire
+		(pts
+			(xy 281.94 210.82)
+			(xy 275.59 210.82)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "683a6349-8f8b-4f96-b3eb-6b3da6c76625")
+	)
+	(global_label
+		"SYS_3V3"
+		(shape bidirectional)
+		(at 275.59 210.82 180)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify right)
+		)
+		(uuid "74ce84ff-512e-4a09-91d9-545e178897ec")
+	)
+	(wire
+		(pts
+			(xy 320.04 195.58)
+			(xy 326.39 195.58)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "09d593d6-bf43-44dc-ba38-ede249ab8f9b")
+	)
+	(global_label
+		"CTRL_3V3"
+		(shape bidirectional)
+		(at 326.39 195.58 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify left)
+		)
+		(uuid "9401b4bd-1185-45f7-8b8b-ab0a4474908b")
+	)
+	(wire
+		(pts
+			(xy 320.04 200.66)
+			(xy 326.39 200.66)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "1d990d70-c9ac-4a40-8256-485ac09cde76")
+	)
+	(global_label
+		"CTRL_RX"
+		(shape bidirectional)
+		(at 326.39 200.66 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify left)
+		)
+		(uuid "a9c7cd07-96cc-4aa1-98bb-8cc61fbd1496")
+	)
+	(wire
+		(pts
+			(xy 241.3 224.79)
+			(xy 241.3 218.44)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "87b4545b-46af-448a-ae86-99c39d8626c3")
+	)
+	(global_label
+		"SYS_3V3"
+		(shape bidirectional)
+		(at 241.3 218.44 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify left)
+		)
+		(uuid "6dd6ce9e-33e4-45fe-9fd6-c25d9c64fec9")
+	)
+	(wire
+		(pts
+			(xy 241.3 234.95)
+			(xy 241.3 241.3)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "b48f9c12-0ddb-49e4-84ac-7405cbcc6828")
+	)
+	(global_label
+		"GND"
+		(shape bidirectional)
+		(at 241.3 241.3 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify left)
+		)
+		(uuid "653c41be-a779-45e9-9937-dfaa64728a9a")
+	)
+	(wire
+		(pts
+			(xy 363.22 224.79)
+			(xy 363.22 218.44)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "df623252-b017-426b-b415-99f9e18cc044")
+	)
+	(global_label
+		"CTRL_3V3"
+		(shape bidirectional)
+		(at 363.22 218.44 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify left)
+		)
+		(uuid "c2719b4a-a597-4a12-a06b-e73ed202ec6f")
+	)
+	(wire
+		(pts
+			(xy 363.22 234.95)
+			(xy 363.22 241.3)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "963ea2e2-751b-4c21-b1fc-117881051bc6")
+	)
+	(global_label
+		"GND"
+		(shape bidirectional)
+		(at 363.22 241.3 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify left)
+		)
+		(uuid "6653c490-7029-427f-b2ca-e48c89ccc742")
+	)
+	(embedded_fonts no)
+)

@@ -1,5 +1,11 @@
 # gameyboy-cart · 2c · Pocket integration
 
+[2c.02 placement review](layout/stage-2c/pocket-02/README.md) · [Groups](layout/stage-2c/pocket-02/placement.png) · [Front and rear](layout/stage-2c/pocket-02/fit.png) · [Find a part](layout/stage-2c/pocket-02/locator.svg) · [KiCad](layout/stage-2c/pocket-02/Pocket.kicad_pro) · [Board](layout/stage-2c/pocket-02/Pocket.kicad_pcb) · [Dimensions](layout/stage-2c/pocket-02/dimensions.csv)
+
+Use 2c.02 to move the 13 groups. The 94 × 132 mm work area does not set the case size. Choose the key spacing, panel position and cartridge location before routing. Keep the cell and heater disconnected. No build or power approval. Run `bash layout/stage-2c/pocket-02/verify.sh` from the repository root.
+
+## 2c.01 · electrical review
+
 [2c.01 handoff](schematic/stage-2c/pocket-01/README.md) · [Drawing](schematic/stage-2c/pocket-01/Pocket.pdf) · [KiCad](schematic/stage-2c/pocket-01/Pocket.kicad_pro) · [Power and data](schematic/stage-2c/pocket-01/map.html) · [Parts](schematic/stage-2c/pocket-01/parts.csv) · [Electrical limits](schematic/stage-2c/pocket-01/review.md)
 
 Use 2c.01 for the combined schematic. Start with the panel voltage on sheet 3 and the charge path on sheet 7. The shared display supply needs a decision before layout. The host tests do not exercise a device. Keep the cell and heater disconnected. No order or power approval.
