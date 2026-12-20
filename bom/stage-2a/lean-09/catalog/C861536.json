@@ -1,0 +1,115 @@
+{
+ "query": "C861536",
+ "searchPT": "2026-12-19T15:57:42-08:00",
+ "total": 1,
+ "size": 0,
+ "rows": [
+  {
+   "componentCode": "C861536",
+   "componentBrandEn": "YAGEO",
+   "componentModelEn": "RT0603BRD076K65L",
+   "componentSpecificationEn": "0603",
+   "componentProductType": 0,
+   "componentLibraryType": "expand",
+   "stockCount": 13145,
+   "preferredComponentFlag": false,
+   "leastPatchNumber": 20,
+   "minPurchaseNum": 1,
+   "preMinPurchaseNum": 376,
+   "lossNumber": 8,
+   "tiers": [
+    [
+     1,
+     199,
+     0.0295
+    ],
+    [
+     200,
+     599,
+     0.024
+    ],
+    [
+     600,
+     4999,
+     0.0209
+    ],
+    [
+     5000,
+     9999,
+     0.0189
+    ],
+    [
+     10000,
+     19999,
+     0.0173
+    ],
+    [
+     20000,
+     -1,
+     0.0165
+    ]
+   ],
+   "fees": {}
+  }
+ ],
+ "detailPT": "2026-12-19T15:57:44-08:00",
+ "detail": {
+  "componentCode": "C861536",
+  "componentBrandEn": "YAGEO",
+  "componentModelEn": "RT0603BRD076K65L",
+  "componentSpecificationEn": "0603",
+  "componentProductType": 0,
+  "componentLibraryType": "expand",
+  "stockCount": 13145,
+  "assemblyMode": "smtWeld",
+  "assemblyModeBatch": "smtWeld",
+  "assemblyProcess": "SMT",
+  "leastNumber": 20,
+  "leastPatchNumber": 20,
+  "minPurchaseNum": 1,
+  "preMinPurchaseNum": 376,
+  "lossNumber": 8,
+  "xrayFlag": false,
+  "tiers": [
+   [
+    1,
+    199,
+    0.0295
+   ],
+   [
+    200,
+    599,
+    0.024
+   ],
+   [
+    600,
+    4999,
+    0.0209
+   ],
+   [
+    5000,
+    9999,
+    0.0189
+   ],
+   [
+    10000,
+    19999,
+    0.0173
+   ],
+   [
+    20000,
+    -1,
+    0.0165
+   ]
+  ],
+  "fees": {
+   "specialComponentFee": 0.0
+  }
+ },
+ "pagePT": "2026-12-19T15:57:47-08:00",
+ "page_model": true,
+ "service": [
+  "Economic and Standard",
+  "SMT Assembly"
+ ]
+}

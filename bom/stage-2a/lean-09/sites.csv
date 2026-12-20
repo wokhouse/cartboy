@@ -1,0 +1,10 @@
+site,photo_ref,action,reason,refs
+1,USB1,substitute,"charging only, independent CC terminations",J1
+2,LED1,combine,status shares RGB package,D1
+3,SW1,substitute,temporary local input,SW1
+4,LED2,combine,one RGB package for both sites,D1
+5,U1,substitute,charger regulation plus feed and CE vetoes; no extra admission clocks,U5 U14 U10 U12 Q1
+14,Q1,substitute,"GPIO-selectable feedback legs, regulated load, timed hardware stop",U1 RN1 U3 U7 U8 U10 U11 U12 Q2 R32
+15,U4,substitute,"one normal policy owner, no game controller",U3
+32,U10,external,requires verified protected external pouch; header is not protection,J2
+34,Q4,external,same pack obligation as site 32; not a second cutoff,J2
