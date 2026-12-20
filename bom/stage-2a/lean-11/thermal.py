@@ -17,10 +17,12 @@ if Path(old.__file__).resolve().parent != OLD:
     raise ImportError(old.__file__)
 
 FAULTS = ("none", "CE-ground", "U12.14", "U15.2", "feed-weld", "U12.13", "U10.13")
-SINKS = {"U10.13": 10, "U12.13": 10, "U12.14": 8, "U15.2": 4, "U15.1": 6, "U15.13": 10}
+SINKS = {"U10.13": 10, "U12.13": 10, "U12.14": 8, "U15.2": 4, "U15.13": 10}
 
 
 def contract(n, m):
+    if not __debug__:
+        raise RuntimeError("assertions required")
     for ref in ("RN4", "RN5", "RN6", "RN7", "RN8", "RN10", "RN12", "RN14"):
         assert m[ref] == "TC164-FR-0710KL"
     assert m["R13"] == m["R15"] == "0603WAF3321T5E" and m["R17"] == "RT0603BRD072K55L"

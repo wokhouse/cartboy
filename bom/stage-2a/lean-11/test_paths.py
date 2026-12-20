@@ -78,6 +78,11 @@ class TestPaths(unittest.TestCase):
                 with self.subTest(fault=fault, ntc=load):
                     cold, run = thermal.trace(N, M, fault, load)
                     self.assertLessEqual(max(x["into_mA"] for x in cold), 0)
+                    self.assertLessEqual(max(x["feed_stage_mA"] for x in cold), 0)
+                    self.assertEqual(run[2]["grants"], "11")
+                    self.assertEqual(run[2]["feed_stage_mA"] > 0, fault == "CE-ground")
+                    self.assertEqual(run[4]["grants"], run[3]["grants"])
+                    self.assertNotEqual(run[3]["grants"], "11")
                     self.assertLessEqual(run[0]["into_mA"], 0)
                     self.assertGreater(run[2]["into_mA"], 400)
                     for j in (3, 4, 5):
@@ -122,3 +127,54 @@ class TestPaths(unittest.TestCase):
         self.assertIn(("want", "0"), pairs("RN1"))
         self.assertIn(("window", "0"), pairs("RN1"))
         self.assertIn(("kill", "v33"), pairs("RN8"))
+
+    def test_energy_path(self):
+        self.assertNotIn(
+            pin("U7", 1), ["out", "lead"], "output bank discharges through the switch"
+        )
+        import power
+
+        q = power.screen(N, M)
+        self.assertLess(q["timeout_max_s"], 5.0)
+        self.assertGreater(q["timeout_min_s"], 1.5)
+        self.assertGreater(q["trip_min_A"], q["load_max_A"])
+        self.assertLess(q["trip_max_A"], 3)
+        self.assertLess(q["blank_max_ms"], 8)
+        self.assertGreater(q["blank_min_ms"], 1.5)
+        self.assertLess(q["off_V"], 0.04)
+        self.assertLess(q["tail_to_50mV_ms"], 150)
+        self.assertEqual(q["restarts"], 0)
+        self.assertEqual(q["positive"], 7)
+        for k, j, v in [
+            ("U15", 1, "nc"),
+            ("U7", 3, "want"),
+            ("U1", 6, "pack"),
+            ("U11", 6, "0"),
+            ("U15", 14, "want"),
+        ]:
+            bad = {**N, k: N[k][:]}
+            bad[k][j - 1] = v
+            with self.assertRaises((AssertionError, ValueError)):
+                power.screen(bad, M)
+
+    def test_deadline_leakage(self):
+        self.assertEqual(
+            M["R38"], "0603WAF1003T5E", "270k cannot reach age trip at 5.1uA leakage"
+        )
+        import power
+
+        z = power.screen(N, M)
+        self.assertGreater(z["timing_headroom_V"], 0.4)
+        self.assertLess(z["reset_to_50mV_s"], 1.5)
+        self.assertEqual(z["credited_physical_interrupt"], False)
+
+    def test_inert_pulse(self):
+        import power
+
+        self.assertTrue(hasattr(power, "bank"))
+        for r in (0.03, 0.05, 0.1):
+            coarse = power.bank(r, 2)
+            fine = power.bank(r, 1)
+            self.assertGreater(fine["peak_A"], 8)
+            self.assertLess(abs(fine["peak_A"] - coarse["peak_A"]), 0.05)
+            self.assertLess(abs(fine["Joule_uJ"] - fine["initial_uJ"]), 0.1)

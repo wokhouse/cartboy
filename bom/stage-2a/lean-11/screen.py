@@ -59,7 +59,7 @@ def inputs(n, m):
                     1 / rd + 1 / (rs + rb) + (1 / rp if rp else 0)
                 )
                 adc = (v - il * rs) * rb / (rs + rb)
-                raw.append(v)
+                raw.append(adc)
                 ratios.append(v / (v / rd + adc / rb + il))
                 codes.append(adc * 4095 / rail)
         bounds.append([floor(min(codes)) - 24, ceil(max(codes)) + 24])
@@ -120,7 +120,7 @@ def levels(n, m):
             e.append(100 * abs(4.7e-9 * cap * lower / 12e-6 - 1))
             # Application eq.6 at typical 2.2 MHz only. Include permanent feedback and bleed.
             peak.append(
-                v / 1.3 + 0.002 + v * (1 - v / 4.2) / (2 * 0.47e-6 * 0.70 * 2.2e6)
+                v / 1.3 + 0.004 + v * (1 - v / 4.2) / (2 * 0.47e-6 * 0.70 * 2.2e6)
             )
         rows.append(
             {
