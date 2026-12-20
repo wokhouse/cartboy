@@ -1,4 +1,12 @@
-# gameyboy-cart · 2a · layout 11c / schematic 11b
+# gameyboy-cart · 2a · core 12
+
+Use [core 12](layout/stage-2a/core-12/README.md) for the standalone functional review. [KiCad](layout/stage-2a/core-12/Minimum.kicad_pro) · [schematic](layout/stage-2a/core-12/Minimum.pdf) · [board](layout/stage-2a/core-12/Minimum.kicad_pcb) · [front](layout/stage-2a/core-12/face.png) · [placement](layout/stage-2a/core-12/floorplan.png) · [copper](layout/stage-2a/core-12/layers.png) · [parts](bom/stage-2a/core-12/parts.csv) · [electrical limits](bom/stage-2a/core-12/DESIGN_SPEC.md) · [unsent questions](layout/stage-2a/core-12/factory-questions.md).
+
+- The board routes all 67 nets on the 50 × 44 mm outline. It has 62 front parts, including 14 semiconductor packages. No game controller or preheat. Reserve `TP06/07` for the future link.
+- A second clock can restart a held draw. An open `R14` defeats the input checks. A short on `CE_N` bypasses the temperature stop. Keep the cell and heater disconnected. No order or power approval.
+- Run `bash layout/stage-2a/core-12/verify.sh` from the repository root. The earlier protection study remains a separate comparison. Do not mix the two pin maps.
+
+## Previous comparison · layout 11c / schematic 11b
 
 Use [11c](layout/stage-2a/lean-11/README.md) for this board. [KiCad](layout/stage-2a/lean-11/Minimum.kicad_pro) · [board](layout/stage-2a/lean-11/Minimum.kicad_pcb) · [schematic](layout/stage-2a/lean-11/Minimum.pdf) · [front](layout/stage-2a/lean-11/face.png) · [copper](layout/stage-2a/lean-11/layers.png) · [electrical evidence](bom/stage-2a/lean-11/DESIGN_SPEC.md) · [86 parts](bom/stage-2a/lean-11/parts.csv) · [factory questions](layout/stage-2a/lean-11/factory-questions.md).
 
