@@ -211,3 +211,81 @@ class TestPaths(unittest.TestCase):
             self.assertGreater(run[2]["into_mA"], 400)
             self.assertLessEqual(max(x["into_mA"] for x in run[3:6]), 0)
             self.assertLessEqual(max(x["into_mA"] for x in denied), 0)
+
+    def test_purchase(self):
+        self.assertTrue((HERE / "report.py").is_file(), "missing ledger check")
+        from copy import deepcopy
+
+        import report
+
+        t = report.snapshot()
+        a = report.price(parts, t)
+        self.assertEqual(sum(i["demand"] for i in a), 5 * len(parts))
+        self.assertEqual({q["code"] for q in a}, set(t))
+        self.assertEqual(
+            {q["refs"] for q in a if "Standard Only" in q["service"]}, {"U1"}
+        )
+        self.assertEqual({q["refs"] for q in a if q["process"] != "SMT"}, {"U4"})
+        for who, field, value in [
+            ("detail", "stockCount", 0),
+            ("search", "componentCode", "other"),
+            ("detail", "tiers", []),
+            ("page", "model", False),
+        ]:
+            bad = deepcopy(t)
+            bad["C19269772"][who][field] = value
+            with self.assertRaises((AssertionError, ValueError)):
+                report.price(parts, bad)
+        with self.assertRaises((AssertionError, ValueError)):
+            report.price(parts + parts[:1], t)
+
+    def test_tiers(self):
+        from copy import deepcopy
+        from decimal import Decimal as D
+
+        import report
+
+        t = report.snapshot()
+        for who, key, x in [
+            ("page", "model", "false"),
+            ("page", "url", "https://invalid.example/C2073319"),
+            ("detail", "lossNumber", -1),
+            ("detail", "leastNumber", 2.5),
+            ("search", "minPurchaseNum", False),
+        ]:
+            case = deepcopy(t)
+            case["C2073319"][who][key] = x
+            with (
+                self.subTest(field=key),
+                self.assertRaises((ValueError, AssertionError)),
+            ):
+                report.price(parts, case)
+        bad = deepcopy(t)
+        for s in ["detail", "search"]:
+            bad["C2073319"][s]["tiers"] = [[1, -1, D("Infinity")]]
+        with self.assertRaises((ValueError, AssertionError)):
+            report.price(parts, bad)
+        with self.assertRaises((ValueError, AssertionError)):
+            report.price([parts[1]] + parts[1:], t)
+        one = t["C19269772"]
+        one["detail"]["tiers"] = one["search"]["tiers"] = [
+            [1, 15, D("1")],
+            [16, 19, D(".60")],
+            [20, -1, D(".55")],
+        ]
+        for minimum, expected, rate in [(5, 19, ".60"), (20, 20, ".55")]:
+            one["detail"]["leastNumber"] = minimum
+            item = next(i for i in report.price(parts, t) if i["code"] == "C19269772")
+            self.assertEqual(
+                (item["quantity"], D(item["usd"]), D(item["loaded_usd"])),
+                (expected, expected * D(rate), D(15)),
+            )
+
+    def test_broken_open_tier(self):
+        import report
+
+        t = report.snapshot()
+        for who in ("detail", "search"):
+            t["C2073319"][who]["tiers"] = [[-2, -1, "0.55"]]
+        with self.assertRaises((ValueError, AssertionError)):
+            report.price(parts, t)
