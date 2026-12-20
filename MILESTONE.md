@@ -1,4 +1,12 @@
-# gameyboy-cart · 2b · Pocket
+# gameyboy-cart · 2c · Pocket integration
+
+[2c.01 handoff](schematic/stage-2c/pocket-01/README.md) · [Drawing](schematic/stage-2c/pocket-01/Pocket.pdf) · [KiCad](schematic/stage-2c/pocket-01/Pocket.kicad_pro) · [Power and data](schematic/stage-2c/pocket-01/map.html) · [Parts](schematic/stage-2c/pocket-01/parts.csv) · [Electrical limits](schematic/stage-2c/pocket-01/review.md)
+
+Use 2c.01 for the combined schematic. Start with the panel voltage on sheet 3 and the charge path on sheet 7. The shared display supply needs a decision before layout. The host tests do not exercise a device. Keep the cell and heater disconnected. No order or power approval.
+
+Run `bash schematic/stage-2c/pocket-01/verify.sh` from the repository root. Both standalone projects remain separate.
+
+## 2b · Pocket standalone
 
 [Pocket 2b.02](layout/stage-2b/pocket-02/README.md) · [KiCad project](layout/stage-2b/pocket-02/Pocket.kicad_pro) · [PCB](layout/stage-2b/pocket-02/Pocket.kicad_pcb) · [Screen options](layout/stage-2b/pocket-02/options.png) · [Preview](layout/stage-2b/pocket-02/preview.png) · [Front](layout/stage-2b/pocket-02/face.png) · [Back](layout/stage-2b/pocket-02/back.png) · [Schematic](layout/stage-2b/pocket-02/Pocket.pdf) · [Parts](layout/stage-2b/pocket-02/parts.csv) · [Ribbon](layout/stage-2b/pocket-02/display.csv)
 

@@ -426,11 +426,12 @@ class Link(unittest.TestCase):
         self.assertEqual(s.card, "check")
         self.assertTrue(s.media_check(clean=True))
         self.assertEqual(s.card, "local")
+
     def test_nonmenu_bytes_cannot_exhaust_slots_or_cancel_a_draw(self):
         self.armed()
         self.d.tick(self.draw)
         original = self.d.slot
-        bogus = packet(self.d.epoch, 0xffffffff, "lock")
+        bogus = packet(self.d.epoch, 0xFFFFFFFF, "lock")
         r = self.d.tick(self.draw, bogus)
         self.assertFalse(r.accepted)
         self.assertEqual(r.request, "draw")
