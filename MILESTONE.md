@@ -1,8 +1,10 @@
 # gameyboy-cart · 2b · Pocket
 
-[Pocket layout](layout/stage-2b/pocket-01/README.md) · [KiCad project](layout/stage-2b/pocket-01/Pocket.kicad_pro) · [PCB](layout/stage-2b/pocket-01/Pocket.kicad_pcb) · [Display preview](layout/stage-2b/pocket-01/preview.png) · [Front](layout/stage-2b/pocket-01/face.png) · [Back](layout/stage-2b/pocket-01/back.png) · [Schematic](layout/stage-2b/pocket-01/Pocket.pdf) · [External parts and checks](schematic/stage-2b/pocket-01/README.md) · [Parts](layout/stage-2b/pocket-01/parts.csv) · [Cable pinout](layout/stage-2b/pocket-01/display.csv)
+[Pocket 2b.02](layout/stage-2b/pocket-02/README.md) · [KiCad project](layout/stage-2b/pocket-02/Pocket.kicad_pro) · [PCB](layout/stage-2b/pocket-02/Pocket.kicad_pcb) · [Screen options](layout/stage-2b/pocket-02/options.png) · [Preview](layout/stage-2b/pocket-02/preview.png) · [Front](layout/stage-2b/pocket-02/face.png) · [Back](layout/stage-2b/pocket-02/back.png) · [Schematic](layout/stage-2b/pocket-02/Pocket.pdf) · [Parts](layout/stage-2b/pocket-02/parts.csv) · [Ribbon](layout/stage-2b/pocket-02/display.csv)
 
-Pocket is a separate 96 × 136 mm game board with 54 front parts and four copper layers. It uses `RP2354A`, a 1.54-inch external color display with microSD, eight keys and mono audio. The serial pads stay open. Review only. No firmware, build or power release. Run `bash layout/stage-2b/pocket-01/verify.sh` from the project root.
+Pocket 2b.02 is a standalone 96 × 136 mm game board. It has a self-powered USB-C data interface, boot and reset keys, a microSD socket and a direct ribbon for a trial 1.54-inch panel. Transfer firmware and peer updates are separate work. Keep the serial pads open. No build or power release. Run `bash layout/stage-2b/pocket-02/verify.sh` from the project root.
+
+[2b.01 carrier version](layout/stage-2b/pocket-01/README.md) · [Original schematic](schematic/stage-2b/pocket-01/README.md)
 
 ## 2a · vape 14
 

@@ -1,0 +1,93 @@
+{
+  "usb_traces_over_ground": 6,
+  "size_mm": [
+    96,
+    136
+  ],
+  "front_sites": 84,
+  "functional_nets": 60,
+  "numbered_lands": 381,
+  "schematic_terminals": 347,
+  "key_combinations": 256,
+  "vias": 200,
+  "segments": 802,
+  "paste_to_bore_mm": 0.2302,
+  "edge_to_copper_mm": 0.5002,
+  "front_apertures": 387,
+  "copper_mm2": {
+    "F": 542.6494,
+    "In1": 12659.8962,
+    "In2": 12621.5171,
+    "B": 125.576
+  },
+  "tracks_mm": {
+    "/03    Display and audio/SPK_N": {
+      "length": 9.5892,
+      "vias": 0
+    },
+    "/03    Display and audio/SPK_P": {
+      "length": 9.2785,
+      "vias": 0
+    },
+    "/05    USB-C/LINK_N": {
+      "length": 18.3462,
+      "vias": 0
+    },
+    "/05    USB-C/LINK_P": {
+      "length": 18.367,
+      "vias": 0
+    },
+    "/05    USB-C/USB_N": {
+      "length": 12.2699,
+      "vias": 0
+    },
+    "/05    USB-C/USB_P": {
+      "length": 12.3099,
+      "vias": 0
+    },
+    "/XIN": {
+      "length": 10.4685,
+      "vias": 0
+    },
+    "/XOUT": {
+      "length": 4.6112,
+      "vias": 0
+    },
+    "/XTAL_RET": {
+      "length": 3.8348,
+      "vias": 0
+    },
+    "BUS_MOSI": {
+      "length": 67.2655,
+      "vias": 0
+    },
+    "BUS_SCK": {
+      "length": 65.507,
+      "vias": 2
+    },
+    "CARD_MISO": {
+      "length": 48.9889,
+      "vias": 3
+    },
+    "CORE_LX": {
+      "length": 6.4213,
+      "vias": 0
+    },
+    "SPI_MOSI": {
+      "length": 2.3956,
+      "vias": 0
+    },
+    "SPI_SCK": {
+      "length": 4.2956,
+      "vias": 0
+    },
+    "USB_DM": {
+      "length": 7.2885,
+      "vias": 0
+    },
+    "USB_DP": {
+      "length": 7.6406,
+      "vias": 0
+    }
+  }
+}

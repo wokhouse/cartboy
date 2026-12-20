@@ -1,0 +1,93 @@
+ref,sheet,fit,value,mpn,code,maker,footprint,purpose
+U1,1,fit,RP2354A,RP2354A,C41378174,Raspberry Pi,Package_DFN_QFN:QFN-60-1EP_7x7mm_P0.4mm_EP3.4x3.4mm,Processor and 2 MB stacked flash
+Y1,1,fit,12 MHz,ABM8-272-T3,C20625731,Abracon LLC,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,"12 MHz, 10 pF specified load"
+TP1,1,bare,GND,,,,TestPoint:TestPoint_Pad_D1.0mm,Service contact only
+TP2,1,bare,SYS_3V3,,,,TestPoint:TestPoint_Pad_D1.0mm,Service contact only
+TP3,1,bare,SWCLK,,,,TestPoint:TestPoint_Pad_D1.0mm,Service contact only
+TP4,1,bare,SWDIO,,,,TestPoint:TestPoint_Pad_D1.0mm,Service contact only
+TP5,1,bare,RUN_N,,,,TestPoint:TestPoint_Pad_D1.0mm,Service contact only
+TP6,1,bare,BOOT_N,,,,TestPoint:TestPoint_Pad_D1.0mm,Service contact only
+TP7,4,bare,AUX_TX,,,,TestPoint:TestPoint_Pad_D1.0mm,Open reserve only. No interconnect.
+TP8,4,bare,AUX_RX,,,,TestPoint:TestPoint_Pad_D1.0mm,Open reserve only. No interconnect.
+J1,2,fit,PH 2P,B2B-PH-SM4-TB(LF)(SN),C160352,JST,Connector_JST:JST_PH_B2B-PH-SM4-TB_1x02-1MP_P2.00mm_Vertical,"Keyed external protected 1S supply, not a charger"
+SW1,2,fit,POWER,PCM12SMTR,C221841,C&K,Button_Switch_SMD:SW_SPDT_PCM12,Logic only. Off leaves enable with R5.
+U2,2,fit,TPS63020DSJR,TPS63020DSJR,C15483,Texas Instruments,Pocket:DSJ0014,"3.211 V nominal, forced PWM"
+L2,2,fit,1.5 uH,XFL4020-152MEC,C3033018,Coilcraft,Inductor_SMD:L_Coilcraft_XxL4020,Buck-boost energy storage
+L1,2,fit,3.3 uH,AOTA-B201610S3R3-101-T,C42411119,Abracon LLC,Pocket:AOTA_B201610,"Core converter, dot at pin 1 on the 1.1 V side"
+J2,3,fit,FH12 / 22P,FH12-22S-0.5SH(55),C597981,HRS(Hirose),Connector_FFC-FPC:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal,"Bottom contacts. Adafruit 4421 trial, no display board."
+U3,3,fit,MAX98357AETE+T,MAX98357AETE+T,C910544,Analog Devices Inc./Maxim Integrated,Package_DFN_QFN:TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm,"Left slot, 6 dB gain, low for shutdown"
+J3,3,fit,PicoBlade 2P,533980271,C122410,MOLEX,Connector_Molex:Molex_PicoBlade_53398-0271_1x02-1MP_P1.25mm_Vertical,"Floating bridge output to Adafruit 4227, 8 ohm speaker"
+R1,1,fit,1k,0402WGF1001TCE,C11702,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,Crystal drive limit
+R2,2,fit,33R,0402WGF330JTCE,C25105,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,Filter core regulator bias
+R3,1,fit,1k,0402WGF1001TCE,C11702,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,Limit boot strap current
+R4,1,fit,10k,0402WGF1002TCE,C25744,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,Reset pull-up
+R5,2,fit,100k,0603WAF1003T5E,C25803,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0603_1608Metric,Off bias at open switch
+R6,3,fit,33R,0402WGF330JTCE,C25105,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,Source termination at GP18
+R7,3,fit,33R,0402WGF330JTCE,C25105,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,Source termination at GP19
+R8,3,fit,1k,0402WGF1001TCE,C11702,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,Mute bias during reset
+C1,1,fit,15p,0402CG150J500NT,C1548,FH (Guangdong Fenghua Advanced Tech),Capacitor_SMD:C_0402_1005Metric,Crystal input load
+C2,1,fit,15p,0402CG150J500NT,C1548,FH (Guangdong Fenghua Advanced Tech),Capacitor_SMD:C_0402_1005Metric,Crystal return load
+C3,2,fit,4.7u,GRM155R60J475ME47D,C82453,Murata Electronics,Capacitor_SMD:C_0402_1005Metric,U1.49 VREG input
+C4,2,fit,4.7u,GRM155R60J475ME47D,C82453,Murata Electronics,Capacitor_SMD:C_0402_1005Metric,U1.46 analogue filter
+C5,2,fit,4.7u,GRM155R60J475ME47D,C82453,Murata Electronics,Capacitor_SMD:C_0402_1005Metric,L1 output at U1.50
+C6,2,fit,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U1.1 bypass
+C7,2,fit,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U1.11 bypass
+C8,2,fit,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U1.20 bypass
+C9,2,fit,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U1.30 bypass
+C10,2,fit,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U1.38 bypass
+C11,2,fit,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U1.45 bypass
+C12,2,fit,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U1.44 bypass
+C13,2,fit,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U1.53 bypass
+C14,2,fit,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U1.54 bypass
+C15,2,fit,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U1.6 bypass
+C16,2,fit,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U1.23 bypass
+C17,2,fit,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U1.39 bypass
+C18,2,fit,10u,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,Capacitor_SMD:C_0805_2012Metric,U2 VIN reservoir
+C19,2,fit,10u,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,Capacitor_SMD:C_0805_2012Metric,U2 VIN reservoir
+C20,2,fit,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U2.1 control bypass
+C21,2,fit,22u,CL32B226KAJNNNE,C309062,Samsung Electro-Mechanics,Capacitor_SMD:C_1210_3225Metric,U2 output bank
+C22,2,fit,22u,CL32B226KAJNNNE,C309062,Samsung Electro-Mechanics,Capacitor_SMD:C_1210_3225Metric,U2 output bank
+C23,2,fit,22u,CL32B226KAJNNNE,C309062,Samsung Electro-Mechanics,Capacitor_SMD:C_1210_3225Metric,U2 output bank
+C24,3,fit,10u,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,Capacitor_SMD:C_0805_2012Metric,Flex supply reservoir
+C25,3,fit,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U3 high-frequency bypass
+C26,3,fit,10u,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,Capacitor_SMD:C_0805_2012Metric,U3 audio reservoir
+RN1,4,fit,4 x 10k,TC164-FR-0710KL,C874126,YAGEO,Pocket:TC164,"Four isolated pulls, opposite pairs"
+SW2,4,fit,UP,TS-1187A-B-A-B,C318884,XKB Connection,Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A,Normally open to ground
+SW3,4,fit,DOWN,TS-1187A-B-A-B,C318884,XKB Connection,Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A,Normally open to ground
+SW4,4,fit,LEFT,TS-1187A-B-A-B,C318884,XKB Connection,Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A,Normally open to ground
+SW5,4,fit,RIGHT,TS-1187A-B-A-B,C318884,XKB Connection,Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A,Normally open to ground
+RN2,4,fit,4 x 10k,TC164-FR-0710KL,C874126,YAGEO,Pocket:TC164,"Four isolated pulls, opposite pairs"
+SW6,4,fit,A,TS-1187A-B-A-B,C318884,XKB Connection,Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A,Normally open to ground
+SW7,4,fit,B,TS-1187A-B-A-B,C318884,XKB Connection,Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A,Normally open to ground
+SW8,4,fit,SELECT,TS-1187A-B-A-B,C318884,XKB Connection,Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A,Normally open to ground
+SW9,4,fit,START,TS-1187A-B-A-B,C318884,XKB Connection,Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A,Normally open to ground
+J4,5,fit,TYPE-C-31-M-12,TYPE-C-31-M-12,C165948,Korean Hroparts Elec,Pocket:HRO_31M12,"Device connector, self-powered only. No VBUS power path."
+D1,5,fit,USBLC6-2SC6,USBLC6-2SC6,C7519,STMicroelectronics,Package_TO_SOT_SMD:SOT-23-6,Data and bus transient suppressor near J4
+U4,5,fit,FSUSB42MUX,FSUSB42MUX,C11355,onsemi,Pocket:FSUSB42_MU,"Disconnect the data pair without VBUS, including ROM boot"
+U5,5,fit,TLV6700,TLV6700DDCR,C2868382,Texas Instruments,Package_TO_SOT_SMD:SOT-23-6,"Separate port gate and host sense, both from the local rail"
+J5,6,fit,1040310811,1040310811,C585350,MOLEX,Connector_Card:microSD_HC_Molex_104031-0811,"microSD push-pull, SPI. Detect unused."
+RN3,6,fit,4 x 10k,TC164-FR-0710KL,C874126,YAGEO,Pocket:TC164,Idle levels DAT2 / DAT0 / CMD / DAT1
+Q1,3,fit,AO3400A,AO3400A,C20917,Alpha & Omega Semicon,Package_TO_SOT_SMD:SOT-23,Backlight low side. GP23 pulses only the gate.
+SW10,5,fit,BOOTSEL,TS-1187A-B-A-B,C318884,XKB Connection,Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A,Independent recovery key
+SW11,5,fit,RESET,TS-1187A-B-A-B,C318884,XKB Connection,Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A,Independent recovery key
+R9,5,fit,27R,0402WGF2700TCE,C25099,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,D- termination
+R10,5,fit,27R,0402WGF2700TCE,C25099,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,D+ termination
+R11,5,fit,5k1,0402WGF5101TCE,C25905,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,Sink A5
+R12,5,fit,5k1,0402WGF5101TCE,C25905,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,Sink B5
+R13,5,fit,91k,0402WGF9102TCE,C4147,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,USB sense high leg
+R14,5,fit,10k,0402WGF1002TCE,C25744,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,USB sense low leg
+R15,5,fit,4k7,0402WGF4701TCE,C25900,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,Port disconnected by default
+R16,5,fit,4k7,0402WGF4701TCE,C25900,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,GP25 logic pull-up
+R17,2,fit,976k,RT0805BRD07976KL,C865713,YAGEO,Resistor_SMD:R_0805_2012Metric,0.1% high leg
+R18,2,fit,180k,RT0805BRD07180KL,C865232,YAGEO,Resistor_SMD:R_0805_2012Metric,0.1% low leg
+R19,3,fit,10k,0402WGF1002TCE,C25744,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,Deselect panel at reset
+R20,3,fit,10k,0402WGF1002TCE,C25744,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,Release panel reset
+R21,3,fit,10k,0402WGF1002TCE,C25744,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,Disable light at reset
+R22,3,fit,75R,0402WGF7500TCE,C25132,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,"Conservative trial, measure current and light output"
+R23,6,fit,10k,0402WGF1002TCE,C25744,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,Deselect card during boot
+C27,5,fit,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,Port filter
+C28,5,fit,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U4 bypass
+C29,5,fit,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U5 bypass
+C30,3,fit,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,Panel bypass
+C31,6,fit,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,Card bypass
+C32,6,fit,10u,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,Capacitor_SMD:C_0805_2012Metric,Card reservoir
