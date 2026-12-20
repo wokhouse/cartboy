@@ -82,3 +82,54 @@ def inputs(n, m):
         adc_max_V=max(max(raw), 5.5 * max(scales) + leakage * (5050 + r_on)),
         divider=[min(scales), max(scales)],
     )
+
+
+def levels(n, m):
+    assert m["U1"] == "TPS62826DMQR" and m["U2"] == "SN74LVC2G66DCTR"
+    assert m["R4"] == "RT0603BRD072K55L" and m["C4"] == "GRM1885C1H472JA01D"
+    assert m["R1"] == "RT0603BRD076K49L" and m["R2"] == m["R3"] == "RT0603BRD071K78L"
+    assert m["C2"] == m["C3"] == "CL21A106KAYNNNE" and m["L1"] == "TFM201610ALC-R47MTAA"
+    assert n["U2"] == "top mid b 0 mid fb a v33".split() and n["R4"] == ["fb", "0"]
+    assert n["RN1"] == "want window a b v33 v33 0 0".split()
+    assert (
+        n["C4"] == ["out", "fb"]
+        and n["R1"] + n["R2"] + n["R3"] == "out top top mid mid fb".split()
+    )
+    # Eq.5: Cff*Rlower=12us independent of the code. 3 V Ron and 1uA per switch
+    # leakage sensitivity. Rated load fitted to wire pads; assumed 20mOhm leads.
+    rows = []
+    for mask in range(4):
+        volts = []
+        e = []
+        peak = []
+        for sign, fb, ron, sink, lo, cap in product(
+            (-0.001, 0.001),
+            (0.594, 0.606),
+            (0, 20),
+            (-2.05e-6, 2.05e-6),
+            (0.999, 1.001),
+            (0.95, 1.05),
+        ):
+            upper = 6490 * (1 + sign)
+            for bit in [1, 2]:
+                step = 1780 * (1 + sign)
+                upper += step * ron / (step + ron) if mask & bit else step
+            lower = 2550 * lo
+            v = fb + upper * (fb / lower + sink)
+            volts.append(v)
+            e.append(100 * abs(4.7e-9 * cap * lower / 12e-6 - 1))
+            # Application eq.6 at typical 2.2 MHz only. Include permanent feedback and bleed.
+            peak.append(
+                v / 1.3 + 0.002 + v * (1 - v / 4.2) / (2 * 0.47e-6 * 0.70 * 2.2e6)
+            )
+        rows.append(
+            {
+                "mask": mask,
+                "min_V": min(volts),
+                "max_V": max(volts),
+                "socket_min_V": min(volts) * 1.3 / (1.3 + 0.020 + 0.0303),
+                "error_pct": max(e),
+                "peak_A": max(peak),
+            }
+        )
+    return rows

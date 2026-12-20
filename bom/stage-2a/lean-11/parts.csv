@@ -1,12 +1,12 @@
 block,ref,qty,code,mpn,maker,package,rating,pins_by_number,purpose,status
-levels,U1,1,C3189972,TPS62827ADMQR,Texas Instruments,VSON-6(1.5x1.5),4 A adjustable forced PWM,want pg fb 0 sw pack,normal enable at PA7; regulate the upstream rail; PG unused,candidate
+levels,U1,1,C2073319,TPS62826DMQR,Texas Instruments,VSON-6(1.5x1.5),3 A adjustable auto PFM/PWM,want pg fb 0 sw pack,lower peak current option; verify PFM transition and startup separately,candidate
 levels,L1,1,C2045043,TFM201610ALC-R47MTAA,TDK,0806,470 nH ±20% 25 mΩ max,sw out,output inductor; Rdcr belongs to L1,candidate
 levels,C1,1,C15850,CL21A106KAYNNNE,Samsung Electro-Mechanics,0805,10 µF 25 V X5R ±10%,pack 0,input reservoir,candidate
-levels,C2,1,C309062,CL32B226KAJNNNE,Samsung Electro-Mechanics,1210,22 µF 25 V X7R ±10%,out 0,"single output bank before U7; bias, stability and fault energy hold",candidate
+levels,C2,1,C15850,CL21A106KAYNNNE,Samsung Electro-Mechanics,0805,10 µF 25 V X5R ±10%,out 0,output filter 1 of 2,candidate
 levels,C4,1,C85980,GRM1885C1H472JA01D,Murata Electronics,0603,4.7 nF C0G ±5%,out fb,feed-forward across complete upper leg,candidate
-levels,R1,1,C861536,RT0603BRD076K65L,YAGEO,0603,6.65 kΩ ±0.1%,out fb,"fixed upper leg, parallel C4",candidate
+levels,R1,1,C861534,RT0603BRD076K49L,YAGEO,0603,6.49 kΩ ±0.1%,out top,base of the upper leg,candidate
 levels,R4,1,C326728,RT0603BRD072K55L,YAGEO,0603,2.55 kΩ ±0.1%,fb 0,fixed lower leg,candidate
-levels,RN1,1,C874126,TC164-FR-0710KL,YAGEO,0603x4,4 × 10 kΩ ±1% isolated,want window a b fb fb 0 0,off pulls on both actuators; two selectable FB legs to PB8/PB7,candidate
+levels,RN1,1,C874126,TC164-FR-0710KL,YAGEO,0603x4,4 × 10 kΩ ±1% isolated,want window a b v33 v33 0 0,off pulls on both actuators; high selector defaults to minimum ratio,candidate
 controls,U3,1,C49118551,CH32X035G8R6,WCH(Jiangsu Qin Heng),QSOP28,QSOP28 internal oscillator,clk sense_n boot feed_clk button v33 0 reset pack_adc cc1_adc cc2_adc red bus_adc ts sh_s lead_s want green blue gate ce_clk b a chg_arm tx rx kill dio,"PA12 feed clock, PB6 CE clock, PB9 arm; PB12 high cancels load; read NTC at PB0",candidate
 controls,C6,1,C1525,CL05B104KO5NNNC,Samsung Electro-Mechanics,0402,100 nF X7R ±10%,v33 0,U3 local bypass,candidate
 controls,C7,1,C1779,CL21A475KAQNNNE,Samsung Electro-Mechanics,0805,4.7 µF X5R ±10%,v33 0,U3 local reservoir,candidate
@@ -71,3 +71,8 @@ charge,RN12,1,C874126,TC164-FR-0710KL,YAGEO,0603x4,4 × 10 kΩ ±1% isolated,v33
 charge,RN14,1,C874126,TC164-FR-0710KL,YAGEO,0603x4,4 × 10 kΩ ±1% isolated,v33 ts 0 0 0 0 ts_mr ts,continuous pouch bias and attenuator; two unused pairs,candidate
 charge,R15,1,C22995,0603WAF3321T5E,UNI-ROYAL(Uniroyal Elec),0603,3.32 kΩ ±1%,cold hot,temperature window span,candidate
 charge,R17,1,C326728,RT0603BRD072K55L,YAGEO,0603,2.55 kΩ ±0.1%,ts_mr 0,charger TS attenuator; external window is mandatory,candidate
+levels,U2,1,C2651913,SN74LVC2G66DCTR,Texas Instruments,MSOP-8,two low-current analog switches,top mid b 0 mid fb a v33,select feedback ratio; no load current,candidate
+levels,C5,1,C1525,CL05B104KO5NNNC,Samsung Electro-Mechanics,0402,100 nF X7R ±10%,v33 0,U2 local bypass,candidate
+levels,R2,1,C861207,RT0603BRD071K78L,YAGEO,0603,1.78 kΩ ±0.1%,top mid,first step; bypass with A,candidate
+levels,R3,1,C861207,RT0603BRD071K78L,YAGEO,0603,1.78 kΩ ±0.1%,mid fb,second step; bypass with B,candidate
+levels,C3,1,C15850,CL21A106KAYNNNE,Samsung Electro-Mechanics,0805,10 µF 25 V X5R ±10%,out 0,output filter 2 of 2,candidate

@@ -96,3 +96,19 @@ class TestPaths(unittest.TestCase):
 
         for margin in thermal.corners(N, M).values():
             self.assertGreater(margin, 0)
+
+    def test_compensation(self):
+        self.assertEqual(
+            [x for x in N if x.startswith("RN") and "fb" in N[x]],
+            [],
+            "selector changes the compensation pole",
+        )
+        import screen
+
+        z = screen.levels(N, M)
+        self.assertEqual(len(z), 4)
+        for row in z:
+            self.assertLess(row["error_pct"], 6)
+            self.assertLess(row["peak_A"], 3.7)
+            self.assertGreater(row["socket_min_V"], 2.0)
+        self.assertTrue(z[3]["max_V"] < z[2]["min_V"] and z[2]["max_V"] < z[0]["min_V"])
