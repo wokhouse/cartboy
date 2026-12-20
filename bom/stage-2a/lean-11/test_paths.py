@@ -82,7 +82,7 @@ class TestPaths(unittest.TestCase):
                     self.assertEqual(run[2]["grants"], "11")
                     self.assertEqual(run[2]["feed_stage_mA"] > 0, fault == "CE-ground")
                     self.assertEqual(run[4]["grants"], run[3]["grants"])
-                    self.assertNotEqual(run[3]["grants"], "11")
+                    self.assertIn(run[3]["grants"], ("00", "10", "01"))
                     self.assertLessEqual(run[0]["into_mA"], 0)
                     self.assertGreater(run[2]["into_mA"], 400)
                     for j in (3, 4, 5):
@@ -178,3 +178,14 @@ class TestPaths(unittest.TestCase):
             self.assertGreater(fine["peak_A"], 8)
             self.assertLess(abs(fine["peak_A"] - coarse["peak_A"]), 0.05)
             self.assertLess(abs(fine["Joule_uJ"] - fine["initial_uJ"]), 0.1)
+
+    def test_damped_output(self):
+        self.assertIn("R22", N, "no board-side damping for bank discharge")
+        self.assertEqual(N["R22"], ["out", "lead"])
+        self.assertEqual(M["R22"], M["R32"])
+        self.assertEqual(pin("RN10", 1), "lead")
+        import power
+
+        for cap in [13, 24]:
+            z = power.bank(0.0594, 1, cap, 3.10)
+            self.assertGreater(z["min_V"], -0.30)

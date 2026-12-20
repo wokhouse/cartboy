@@ -4,7 +4,7 @@ levels,L1,1,C2045043,TFM201610ALC-R47MTAA,TDK,0806,470 nH ±20% 25 mΩ max,sw ou
 levels,C1,1,C15850,CL21A106KAYNNNE,Samsung Electro-Mechanics,0805,10 µF 25 V X5R ±10%,drive_in 0,buck input reservoir downstream of U7,candidate
 levels,C2,1,C15850,CL21A106KAYNNNE,Samsung Electro-Mechanics,0805,10 µF 25 V X5R ±10%,out 0,output filter 1 of 2,candidate
 levels,C4,1,C85980,GRM1885C1H472JA01D,Murata Electronics,0603,4.7 nF C0G ±5%,out fb,feed-forward across complete upper leg,candidate
-levels,R1,1,C861534,RT0603BRD076K49L,YAGEO,0603,6.49 kΩ ±0.1%,out top,base of the upper leg,candidate
+levels,R1,1,C861538,RT0603BRD076K81L,YAGEO,0603,6.81 kΩ ±0.1%,out top,base of the upper leg,candidate
 levels,R4,1,C326728,RT0603BRD072K55L,YAGEO,0603,2.55 kΩ ±0.1%,fb 0,fixed lower leg,candidate
 levels,RN1,1,C874126,TC164-FR-0710KL,YAGEO,0603x4,4 × 10 kΩ ±1% isolated,want window a b v33 v33 0 0,off pulls on both actuators; high selector defaults to minimum ratio,candidate
 controls,U3,1,C49118551,CH32X035G8R6,WCH(Jiangsu Qin Heng),QSOP28,QSOP28 internal oscillator,clk sense_n boot feed_clk button v33 0 reset pack_adc cc1_adc cc2_adc red bus_adc ts sh_s lead_s want green blue gate ce_clk b a chg_arm tx rx kill dio,"PA12 feed clock, PB6 CE clock, PB9 arm; PB12 high cancels load; read NTC at PB0",candidate
@@ -56,7 +56,7 @@ stop,RN7,1,C874126,TC164-FR-0710KL,YAGEO,0603x4,4 × 10 kΩ ±1% isolated,v33 tw
 stop,RN8,1,C874126,TC164-FR-0710KL,YAGEO,0603x4,4 × 10 kΩ ±1% isolated,kill feed_q age bus_hw 0 bleed feed v33,"kill default high; captured feed drive, timer discharge, hardware VBUS return",candidate
 charge,RN9,1,C173315,4D03WGF1003T5E,UNI-ROYAL(Uniroyal Elec),0603x4,4 × 100 kΩ ±1% isolated,v33 ce_clk feed_clk usb bus_hw 0 0 trip,trip reference and bus sense; default both charge clocks low,candidate
 stop,Q2,1,C20917,AO3400A,Alpha & Omega Semicon,SOT-23,N-channel,deny 0 bleed,reset timer storage through limited path while A is cleared,candidate
-stop,RN10,1,C874126,TC164-FR-0710KL,YAGEO,0603x4,4 × 10 kΩ ±1% isolated,out lead_s spent_n chg_arm 0 sense_n 0 lead_s,"output ADC, switch status, charge arm default",candidate
+stop,RN10,1,C874126,TC164-FR-0710KL,YAGEO,0603x4,4 × 10 kΩ ±1% isolated,lead lead_s spent_n chg_arm 0 sense_n 0 lead_s,"output ADC, switch status, charge arm default",candidate
 controls,U17,1,C2866750,TMUX1511PWR,Texas Instruments,TSSOP-14,4 x SPST; powered-off protection to 3.6 V,supply_ok cc1 cc1_adc supply_ok cc2 cc2_adc 0 pack_adc bat_s supply_ok bus_adc usb_s supply_ok v33,isolate cable and divider inputs while control rail is off,candidate
 controls,U18,1,C43698,TPS3808G33DBVR,Texas Instruments,SOT-23-6,3.07 V falling; open-drain reset,supply_ok 0 v33 nc_delay v33 v33,release measurement paths after 3.3 V startup; open CT,candidate
 controls,R16,1,C25804,0603WAF1002T5E,UNI-ROYAL(Uniroyal Elec),0603,10 kΩ ±1%,v33 supply_ok,supervisor output bias,candidate
@@ -82,3 +82,4 @@ stop,R19,1,C25804,0603WAF1002T5E,UNI-ROYAL(Uniroyal Elec),0603,10 kΩ ±1%,out f
 stop,R20,1,C25803,0603WAF1003T5E,UNI-ROYAL(Uniroyal Elec),0603,100 kΩ ±1%,v33 floor_v,positive idle floor for ramp comparison,candidate
 stop,R21,1,C25804,0603WAF1002T5E,UNI-ROYAL(Uniroyal Elec),0603,10 kΩ ±1%,want buck_en,isolate PA7 from independent enable clamp,candidate
 stop,C37,1,C1779,CL21A475KAQNNNE,Samsung Electro-Mechanics,0805,4.7 µF X5R ±10%,ramp 0,rising threshold applied only during powered window,candidate
+stop,R22,1,C304388,LR2512-22R030F4,RALEC,2512,30 mΩ ±1% 2 W,out lead,series pulse damping before socket; check surge separately,candidate

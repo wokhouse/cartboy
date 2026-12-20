@@ -7,6 +7,8 @@ import screen as dc
 
 
 def screen(n, m):
+    if not __debug__:
+        raise RuntimeError("assertions required")
     assert n["U7"] == "pack pack window pack 0 nc_ct drive_in drive_in 0".split()
     assert n["U1"] == "buck_en pg fb 0 sw drive_in".split() and n["C1"] == [
         "drive_in",
@@ -161,15 +163,14 @@ def screen(n, m):
     return result
 
 
-def bank(r, step):
+def bank(r, step, cap=24, v=3.02):
     """Isolated output bank with assumed 30 nH loop. Does NOT model continued drive."""
     from thermal import old
 
     if r < 0.03 or step <= 0:
         raise ValueError("invalid loop")
-    v = 3.02
     sim = old.engine().run(f"""isolated loop
-Cout out 0 24u ic={v}
+Cout out 0 {cap}u ic={v}
 Lloop out tap 30n ic=0
 Rtotal tap 0 {r}
 .tran {step}n 40u 0 {step}n uic
@@ -185,6 +186,6 @@ Rtotal tap 0 {r}
         "peak_A": max(i),
         "min_V": min(sim.vector("out")),
         "Joule_uJ": ii * r * 1e6,
-        "initial_uJ": 0.5 * 24 * v**2,
+        "initial_uJ": 0.5 * cap * v**2,
         "integral_A2s": ii,
     }
