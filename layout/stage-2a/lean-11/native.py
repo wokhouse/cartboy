@@ -5,7 +5,6 @@ import math
 from pathlib import Path
 
 import pcbnew as k
-
 from contract import bare, compare, parts
 
 
@@ -108,9 +107,9 @@ def read():
     for ref, dx, dy, sizes in [
         ("U14", 1.30, 0.95, [1.1, 0.6]),
         ("U13", 0.74, 0.5, [0.67, 0.3]),
-        ("U17",2.90,.65,[1.5,.45]),
-        ("U18",1.3,.95,[1.1,.6]),
-        ("R22",2.645,0,[2.11,3.68]),
+        ("U17", 2.90, 0.65, [1.5, 0.45]),
+        ("U18", 1.3, 0.95, [1.1, 0.6]),
+        ("R22", 2.645, 0, [2.11, 3.68]),
         ("R32", 2.645, 0, [2.11, 3.68]),
     ]:
         r = geometry[ref]

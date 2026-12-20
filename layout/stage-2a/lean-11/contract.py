@@ -1,4 +1,5 @@
 """Read the exact bench candidate; fail on missing, merged or mis-numbered nets."""
+
 import collections
 import csv
 import hashlib
@@ -31,7 +32,9 @@ counts = collections.Counter(expected.values())
 assert (len(expected), len(counts)) == (449, 102)
 assert {n for n, k in counts.items() if k == 1} == {
     "pg",
-    "nc_cbar", "nc_fbar", "nc_delay",
+    "nc_cbar",
+    "nc_fbar",
+    "nc_delay",
     "nc_tm",
     "nc_stat2",
     "nc_stat1",
@@ -84,8 +87,14 @@ def check(xml):
         (("P2", "1"), "/0"),
         (("U14", "1"), "/vinchg"),
         (("U14", "3"), "/0"),
-        (("U15","9"),"/window"), (("U3","14"),"/ts"), (("U17","3"),"/cc1"), (("U15","2"),"/ce_ok"), (("U7","7"),"/pack"), (("R22","1"),"/lead"),
-        (("U12","14"),"/feed_ok"), (("TP05","1"),"/0"),
+        (("U15", "9"), "/window"),
+        (("U3", "14"), "/ts"),
+        (("U17", "3"), "/cc1"),
+        (("U15", "2"), "/ce_ok"),
+        (("U7", "7"), "/pack"),
+        (("R22", "1"), "/lead"),
+        (("U12", "14"), "/feed_ok"),
+        (("TP05", "1"), "/0"),
         (("U3", "27"), "/want"),
     ]:
         try:
