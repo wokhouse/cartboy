@@ -1,5 +1,7 @@
 # gameyboy-cart · stage 2a · lean 08E routed checkpoint
 
+**[09 · MCU-first comparison](bom/stage-2a/lean-09/DESIGN_SPEC.md)** is a separate electrical study. Review the 61-site `select` option, not the 60-site lost-request regression or the 59-site tracking-supply alternative. The [C policy](bom/stage-2a/lean-09/policy.c) ran on host only. It is not for the 08E pins. Verify with `bash bom/stage-2a/lean-09/verify.sh`. Resolve feedback stability, nuisance refusals and independent cold shutdown before a new route.
+
 Start with [08E](layout/stage-2a/lean-08/README.md) for layout work. Open the [project](layout/stage-2a/lean-08/Minimum.kicad_pro) with its local rules and libraries. [Component side](layout/stage-2a/lean-08/face.png) · [floor plan](layout/stage-2a/lean-08/floorplan.png) · [copper](layout/stage-2a/lean-08/layers.png) · [schematic](layout/stage-2a/lean-08/Minimum.pdf) · [sites](layout/stage-2a/lean-08/locator.csv).
 
 The 50 × 44 mm board has 65 top placements and two inner ground planes. It targets Economic assembly. The circuit uses `TPS22917DBVR` at `U14`, not the original ball package. The [lean 08 model](bom/stage-2a/lean-08/DESIGN_SPEC.md) remains a separate control. Do not transfer its switch or safety results to this route.

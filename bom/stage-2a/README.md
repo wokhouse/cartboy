@@ -1,5 +1,7 @@
 # board 2a · prototype review
 
+[09 · MCU-first comparison](lean-09/DESIGN_SPEC.md) · [61-site candidate](lean-09/parts.csv) · [firmware policy, no drivers](lean-09/policy.c) · [restart comparison](lean-09/gaps.csv) · [costs](lean-09/budget.csv). Electrical study only. No new PCB or release. Do not load this policy on the 08E hardware.
+
 [08E · routed checkpoint](../../layout/stage-2a/lean-08/README.md) · [floor plan](../../layout/stage-2a/lean-08/floorplan.png) · [schematic](../../layout/stage-2a/lean-08/Minimum.pdf) · [site index](../../layout/stage-2a/lean-08/locator.csv). For layout work use the 65-site Economic variant with `TPS22917DBVR` at `U14`. Review only. No build or power approval.
 
 **[lean 08 · pre-layout model](lean-08/DESIGN_SPEC.md)** · [65 proposed placements](lean-08/parts.csv) · [comparison](lean-08/delta.csv) · [decision register](lean-08/risks.csv). Target 50. Review above 65. The [user-flow replay](lean-08/ux.csv) covers idle selection, draw, interruption, charging and fresh unlock. This is a pre-schematic study. For a future inventory run `python3 -B bom/stage-2a/lean-08/budget.py --screen PATH` from the root.
