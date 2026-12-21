@@ -1,5 +1,11 @@
 # gameyboy-cart · 2c · Pocket integration
 
+## 2c.08 · manufacturing checkpoint · order on hold
+
+Open the [new board](layout/stage-2c/pocket-08/Pocket.kicad_pro) · [front](layout/stage-2c/pocket-08/front.png) · [back](layout/stage-2c/pocket-08/back.png) · [evidence and decision](layout/stage-2c/check-08/README.md) · [unsent questions](layout/stage-2c/check-08/questions.md).
+
+Same 118 fitted parts and 544 terminals. The USB traces now have adjacent ground outside their layer transitions. J2 has corrected paste. Establish the untrimmed ribbon shoulder profile before changing the slot. Factory acceptance, pack fit, charging and suspend remain open. Additional hardware protection is deferred. No order, assembly or powered operation. Replay `bash layout/stage-2c/check-08/verify.sh`.
+
 ## 2c.07 · routed review
 
 Open [2c.07](layout/stage-2c/pocket-07/Pocket.kicad_pro) for review. [Front and back](layout/stage-2c/pocket-07/assembled.png) · [outer copper](layout/stage-2c/pocket-07/copper.png) · [inner copper](layout/stage-2c/pocket-07/inner.png) · [compare the passes](layout/stage-2c/route-review/compare.png) · [checks and limits](layout/stage-2c/route-review/README.md)
