@@ -1,8 +1,24 @@
 # gameyboy-cart · 2c · Pocket integration
 
-[2c.05 · matched bezel](layout/stage-2c/pocket-05/README.md) · [face](layout/stage-2c/pocket-05/look.png) · [boards](layout/stage-2c/pocket-05/compare.png) · [ribbon](layout/stage-2c/pocket-05/section.png) · [power](layout/stage-2c/pocket-05/power.png) · [actual size](layout/stage-2c/pocket-05/scale.pdf) · [KiCad](layout/stage-2c/pocket-05/Pocket.kicad_pro)
+## 2c.05 · frozen placement
 
-Review the 4.88 mm bezel, lower sensor and moved pack connector. This trial adds a south ribbon slot. Check the full tail profile, insertion, finger and stencil widths, slot strength, service access and pressure seal before routing. The 2c.01 supply and electrical holds still apply. Keep the battery and heater disconnected. Replay with `MEASURE_STEP=1 bash layout/stage-2c/pocket-05/verify.sh`.
+[Front and back](layout/stage-2c/pocket-05-renders/both.png) · [front](layout/stage-2c/pocket-05-renders/front.png) · [back](layout/stage-2c/pocket-05-renders/back.png) · [KiCad](layout/stage-2c/pocket-05/Pocket.kicad_pro) · [STEP](layout/stage-2c/pocket-05/Pocket-2c05-review.step) · [actual size](layout/stage-2c/pocket-05/scale.pdf)
+
+`pocket-2c.05-frozen` preserves the [placement](layout/stage-2c/pocket-05/README.md) from `d1e6c93` and the three views above. Use it as the baseline for the next revision. Leave this copy intact. Keep the 34.50 × 56.73 mm board, the [matched 4.88 mm bezel](layout/stage-2c/pocket-05/fit.png) and the [controls](layout/stage-2c/pocket-05/access.csv) as the targets.
+
+Use the [2c.05 parts](layout/stage-2c/pocket-05/parts.csv) and [pins](layout/stage-2c/pocket-05/pins.csv). The 118 fitted parts and 17 bare contacts occupy 13 groups. The switch footprints differ from 2c.01. The 544 terminal assignments match. The board has 421 intentional open connections and no routes.
+
+The checkpoint records the trial slot, not permission to cut it. Check [ribbon insertion and contacts](layout/stage-2c/pocket-05/README.md#resolve-the-ribbon-before-routing) and [panel voltage](schematic/stage-2c/pocket-01/review.md#display) first. Slot strength, the pressure seal, [rear fit and service access](layout/stage-2c/pocket-05/README.md#rear-space-and-access) and [electrical limits](schematic/stage-2c/pocket-01/review.md) remain open. No routing, orders, assembly or power. Keep the battery and heater disconnected.
+
+[Face comparison](layout/stage-2c/pocket-05/look.png) · [board comparison](layout/stage-2c/pocket-05/compare.png) · [ribbon](layout/stage-2c/pocket-05/section.png) · [power paths](layout/stage-2c/pocket-05/power.png) · [rear stack](layout/stage-2c/pocket-05/carrier.png)
+
+Replay from the repository root:
+
+```sh
+(cd layout/stage-2c/pocket-05-renders && sha256sum --strict -c SHA256SUMS)
+bash schematic/stage-2c/pocket-01/verify.sh
+MEASURE_STEP=1 bash layout/stage-2c/pocket-05/verify.sh
+```
 
 ## 2c.04 · uncut comparison
 
