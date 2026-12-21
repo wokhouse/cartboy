@@ -1,5 +1,11 @@
 # gameyboy-cart · 2c · Pocket integration
 
+[2c.03 compact placement](layout/stage-2c/pocket-03/README.md) · [actual size](layout/stage-2c/pocket-03/scale.pdf) · [controls](layout/stage-2c/pocket-03/fit.png) · [both faces](layout/stage-2c/pocket-03/boards.png) · [KiCad](layout/stage-2c/pocket-03/Pocket.kicad_pro) · [STEP](layout/stage-2c/pocket-03/Pocket-2c03-review.step)
+
+Use 2c.03 for the 34.50 × 56.73 mm trial. Select and start sit on the left. Two rear case pinholes give access to boot and reset. Check the panel fingers, fold, pack and rear clearances before routing. Keep the cell and heater disconnected. Run `MEASURE_STEP=1 bash layout/stage-2c/pocket-03/verify.sh`.
+
+## 2c.02 · unrestricted comparison
+
 [2c.02 placement review](layout/stage-2c/pocket-02/README.md) · [Groups](layout/stage-2c/pocket-02/placement.png) · [Front and rear](layout/stage-2c/pocket-02/fit.png) · [Find a part](layout/stage-2c/pocket-02/locator.svg) · [KiCad](layout/stage-2c/pocket-02/Pocket.kicad_pro) · [Board](layout/stage-2c/pocket-02/Pocket.kicad_pcb) · [Dimensions](layout/stage-2c/pocket-02/dimensions.csv)
 
 Use 2c.02 to move the 13 groups. The 94 × 132 mm work area does not set the case size. Choose the key spacing, panel position and cartridge location before routing. Keep the cell and heater disconnected. No build or power approval. Run `bash layout/stage-2c/pocket-02/verify.sh` from the repository root.

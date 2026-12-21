@@ -1,0 +1,1897 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1640" height="1520" viewBox="0 0 1640 1520">
+<rect x="0" y="0" width="1640" height="1520" fill="#f4f4ef" rx="0" stroke="none" stroke-width="0.1" />
+<defs><linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#303d47"/><stop offset="1" stop-color="#111922"/></linearGradient><linearGradient id="shell" x2="0" y2="1"><stop stop-color="#fdfdfb"/><stop offset="1" stop-color="#e2e4df"/></linearGradient></defs>
+<text x="66" y="68" font-size="40" font-weight="700" font-family="DejaVu Sans" text-anchor="start" fill="#1a212c">where the parts sit</text>
+<text x="68" y="106" font-size="21" font-weight="400" font-family="DejaVu Sans" text-anchor="start" fill="#596571">clearance boxes  /  same scale  /  rear viewed from behind</text>
+<text x="1570" y="64" font-size="20" font-weight="600" font-family="DejaVu Sans Mono" text-anchor="end" fill="#087268">POCKET  /  2C.03</text>
+<text x="1570" y="101" font-size="18" font-weight="400" font-family="DejaVu Sans Mono" text-anchor="end" fill="#596571">PLACEMENT ONLY</text>
+<path d="M66,132 L1574,132" stroke="#c8ceca" fill="none" stroke-width="1.5"/>
+<text x="429.75" y="182.59" font-size="23" font-weight="600" font-family="DejaVu Sans" text-anchor="middle" fill="#273342">front</text>
+<g transform="translate(102 211) scale(19)">
+<rect x="0" y="0" width="34.5" height="56.733333" fill="#18232f" rx="0" stroke="none" stroke-width="0.1" />
+<path d="M0,0 L34.5,0" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="-0.58" y="0.27" font-size="0.72" font-weight="400" font-family="DejaVu Sans Mono" text-anchor="end" fill="#596571">0</text>
+<path d="M0,5 L34.5,5" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="-0.58" y="5.27" font-size="0.72" font-weight="400" font-family="DejaVu Sans Mono" text-anchor="end" fill="#596571">5</text>
+<path d="M0,10 L34.5,10" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="-0.58" y="10.27" font-size="0.72" font-weight="400" font-family="DejaVu Sans Mono" text-anchor="end" fill="#596571">10</text>
+<path d="M0,15 L34.5,15" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="-0.58" y="15.27" font-size="0.72" font-weight="400" font-family="DejaVu Sans Mono" text-anchor="end" fill="#596571">15</text>
+<path d="M0,20 L34.5,20" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="-0.58" y="20.27" font-size="0.72" font-weight="400" font-family="DejaVu Sans Mono" text-anchor="end" fill="#596571">20</text>
+<path d="M0,25 L34.5,25" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="-0.58" y="25.27" font-size="0.72" font-weight="400" font-family="DejaVu Sans Mono" text-anchor="end" fill="#596571">25</text>
+<path d="M0,30 L34.5,30" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="-0.58" y="30.27" font-size="0.72" font-weight="400" font-family="DejaVu Sans Mono" text-anchor="end" fill="#596571">30</text>
+<path d="M0,35 L34.5,35" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="-0.58" y="35.27" font-size="0.72" font-weight="400" font-family="DejaVu Sans Mono" text-anchor="end" fill="#596571">35</text>
+<path d="M0,40 L34.5,40" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="-0.58" y="40.27" font-size="0.72" font-weight="400" font-family="DejaVu Sans Mono" text-anchor="end" fill="#596571">40</text>
+<path d="M0,45 L34.5,45" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="-0.58" y="45.27" font-size="0.72" font-weight="400" font-family="DejaVu Sans Mono" text-anchor="end" fill="#596571">45</text>
+<path d="M0,50 L34.5,50" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="-0.58" y="50.27" font-size="0.72" font-weight="400" font-family="DejaVu Sans Mono" text-anchor="end" fill="#596571">50</text>
+<path d="M0,55 L34.5,55" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="-0.58" y="55.27" font-size="0.72" font-weight="400" font-family="DejaVu Sans Mono" text-anchor="end" fill="#596571">55</text>
+<path d="M0,0 L0,56.733333" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="0" y="58.084133" font-size="0.76" font-weight="400" font-family="DejaVu Sans" text-anchor="middle" fill="#596571">0</text>
+<path d="M5,0 L5,56.733333" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="5" y="58.084133" font-size="0.76" font-weight="400" font-family="DejaVu Sans" text-anchor="middle" fill="#596571">5</text>
+<path d="M10,0 L10,56.733333" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="10" y="58.084133" font-size="0.76" font-weight="400" font-family="DejaVu Sans" text-anchor="middle" fill="#596571">10</text>
+<path d="M15,0 L15,56.733333" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="15" y="58.084133" font-size="0.76" font-weight="400" font-family="DejaVu Sans" text-anchor="middle" fill="#596571">15</text>
+<path d="M20,0 L20,56.733333" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="20" y="58.084133" font-size="0.76" font-weight="400" font-family="DejaVu Sans" text-anchor="middle" fill="#596571">20</text>
+<path d="M25,0 L25,56.733333" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="25" y="58.084133" font-size="0.76" font-weight="400" font-family="DejaVu Sans" text-anchor="middle" fill="#596571">25</text>
+<path d="M30,0 L30,56.733333" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="30" y="58.084133" font-size="0.76" font-weight="400" font-family="DejaVu Sans" text-anchor="middle" fill="#596571">30</text>
+<g data-ref="C1"><title>C1 / 0402CG150J500NT / 01 game core</title>
+<rect x="22.945" y="14.445" width="1.009999999999998" height="1.9100000000000001" fill="#afdfd2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="23.45" cy="14.92" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="23.45" cy="15.88" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(23.45 15.4) scale(1)">
+<g transform="rotate(-90)">
+<rect x="-0.5300479999999991" y="-0.4363199999999992" width="1.0600959999999982" height="0.8726399999999984" fill="#afdfd2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.2771439999999995" font-size="0.8079999999999985" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C1</text>
+</g>
+</g>
+</g>
+<g data-ref="C10"><title>C10 / CL05B104KO5NNNC / 01 game core</title>
+<rect x="12.995" y="4.895" width="1.0100000000000016" height="1.9100000000000001" fill="#afdfd2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="13.5" cy="6.33" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="13.5" cy="5.37" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(13.5 5.85) scale(1)">
+<g transform="rotate(-90)">
+<rect x="-0.7950720000000013" y="-0.4363200000000007" width="1.5901440000000027" height="0.8726400000000014" fill="#afdfd2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.27714400000000045" font-size="0.8080000000000013" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C10</text>
+</g>
+</g>
+</g>
+<g data-ref="C101"><title>C101 / CL21A106KAYNNNE / 12 load regulator</title>
+<rect x="6.955" y="17.625" width="3.49" height="2.0500000000000007" fill="#a4d3b4" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="9.65" cy="18.65" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="7.75" cy="18.65" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(8.7 18.65) scale(1)">
+<g transform="rotate(0)">
+<rect x="-1.28576" y="-0.5292" width="2.57152" height="1.0584" fill="#a4d3b4" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C101</text>
+</g>
+</g>
+</g>
+<g data-ref="C102"><title>C102 / CL32B226KAJNNNE / 12 load regulator</title>
+<rect x="13.105" y="22.555" width="3.289999999999999" height="4.690000000000001" fill="#a4d3b4" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="14.75" cy="23.425" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="14.75" cy="26.375" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(14.75 24.9) scale(1)">
+<g transform="rotate(-90)">
+<rect x="-1.28576" y="-0.5292" width="2.57152" height="1.0584" fill="#a4d3b4" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C102</text>
+</g>
+</g>
+</g>
+<g data-ref="C104"><title>C104 / GRM1885C1H472JA01D / 12 load regulator</title>
+<rect x="7.425" y="22.975" width="3.05" height="1.5499999999999972" fill="#a4d3b4" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="9.725" cy="23.75" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="8.175" cy="23.75" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(8.95 23.75) scale(1)">
+<g transform="rotate(0)">
+<rect x="-1.28576" y="-0.5292" width="2.57152" height="1.0584" fill="#a4d3b4" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C104</text>
+</g>
+</g>
+</g>
+<g data-ref="C106"><title>C106 / CL05B104KO5NNNC / 09 controller + sense</title>
+<rect x="20.315" y="39.615" width="1.0700000000000003" height="1.9699999999999989" fill="#c6baf2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="20.85" cy="40.12" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="20.85" cy="41.08" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(20.85 40.6) scale(1)">
+<g transform="rotate(-90)">
+<rect x="-0.8400079999999995" y="-0.34573499999999985" width="1.680015999999999" height="0.6914699999999997" fill="#c6baf2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.2196057499999999" font-size="0.6402499999999997" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C106</text>
+</g>
+</g>
+</g>
+<g data-ref="C107"><title>C107 / CL21A475KAQNNNE / 09 controller + sense</title>
+<rect x="16.375" y="27.805" width="2.0500000000000007" height="3.490000000000002" fill="#c6baf2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="17.4" cy="28.6" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="17.4" cy="30.5" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(17.4 29.55) scale(1)">
+<g transform="rotate(-90)">
+<rect x="-1.28576" y="-0.5292" width="2.57152" height="1.0584" fill="#c6baf2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C107</text>
+</g>
+</g>
+</g>
+<g data-ref="C108"><title>C108 / CL05B104KO5NNNC / 09 controller + sense</title>
+<rect x="21.665" y="39.615" width="1.0700000000000003" height="1.9699999999999989" fill="#c6baf2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="22.2" cy="40.12" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="22.2" cy="41.08" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(22.2 40.6) scale(1)">
+<g transform="rotate(-90)">
+<rect x="-0.8400079999999995" y="-0.34573499999999985" width="1.680015999999999" height="0.6914699999999997" fill="#c6baf2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.2196057499999999" font-size="0.6402499999999997" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C108</text>
+</g>
+</g>
+</g>
+<g data-ref="C11"><title>C11 / CL05B104KO5NNNC / 01 game core</title>
+<rect x="9.295" y="4.895" width="1.0099999999999998" height="1.9100000000000001" fill="#afdfd2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="9.8" cy="6.33" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.8" cy="5.37" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(9.8 5.85) scale(1)">
+<g transform="rotate(-90)">
+<rect x="-0.795072" y="-0.43631999999999993" width="1.590144" height="0.8726399999999999" fill="#afdfd2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.27714399999999995" font-size="0.8079999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C11</text>
+</g>
+</g>
+</g>
+<g data-ref="C12"><title>C12 / CL05B104KO5NNNC / 01 game core</title>
+<rect x="10.495" y="4.895" width="1.0100000000000016" height="1.9100000000000001" fill="#afdfd2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="11.0" cy="6.33" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="11.0" cy="5.37" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(11.0 5.85) scale(1)">
+<g transform="rotate(-90)">
+<rect x="-0.7950720000000013" y="-0.4363200000000007" width="1.5901440000000027" height="0.8726400000000014" fill="#afdfd2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.27714400000000045" font-size="0.8080000000000013" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C12</text>
+</g>
+</g>
+</g>
+<g data-ref="C13"><title>C13 / CL05B104KO5NNNC / 01 game core</title>
+<rect x="6.595" y="11.995" width="1.910000000000001" height="1.0100000000000016" fill="#afdfd2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="8.03" cy="12.5" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="7.07" cy="12.5" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(7.550000000000001 12.5) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.7950720000000013" y="-0.4363200000000007" width="1.5901440000000027" height="0.8726400000000014" fill="#afdfd2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.27714400000000045" font-size="0.8080000000000013" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C13</text>
+</g>
+</g>
+</g>
+<g data-ref="C14"><title>C14 / CL05B104KO5NNNC / 01 game core</title>
+<rect x="6.595" y="13.245" width="1.910000000000001" height="1.0100000000000016" fill="#afdfd2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="8.03" cy="13.75" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="7.07" cy="13.75" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(7.550000000000001 13.75) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.7950720000000013" y="-0.4363200000000007" width="1.5901440000000027" height="0.8726400000000014" fill="#afdfd2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.27714400000000045" font-size="0.8080000000000013" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C14</text>
+</g>
+</g>
+</g>
+<g data-ref="C15"><title>C15 / CL05B104KO5NNNC / 01 game core</title>
+<rect x="11.495" y="15.495" width="1.0100000000000016" height="1.910000000000002" fill="#afdfd2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="12.0" cy="15.97" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="12.0" cy="16.93" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(12.0 16.45) scale(1)">
+<g transform="rotate(-90)">
+<rect x="-0.7950720000000013" y="-0.4363200000000007" width="1.5901440000000027" height="0.8726400000000014" fill="#afdfd2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.27714400000000045" font-size="0.8080000000000013" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C15</text>
+</g>
+</g>
+</g>
+<g data-ref="C16"><title>C16 / CL05B104KO5NNNC / 01 game core</title>
+<rect x="17.095" y="10.645" width="1.9100000000000001" height="1.0099999999999998" fill="#afdfd2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="17.57" cy="11.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="18.53" cy="11.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(18.049999999999997 11.149999999999999) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.795072" y="-0.43631999999999993" width="1.590144" height="0.8726399999999999" fill="#afdfd2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.27714399999999995" font-size="0.8079999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C16</text>
+</g>
+</g>
+</g>
+<g data-ref="C17"><title>C17 / CL05B104KO5NNNC / 01 game core</title>
+<rect x="11.745" y="4.895" width="1.0100000000000016" height="1.9100000000000001" fill="#afdfd2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="12.25" cy="6.33" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="12.25" cy="5.37" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(12.25 5.85) scale(1)">
+<g transform="rotate(-90)">
+<rect x="-0.7950720000000013" y="-0.4363200000000007" width="1.5901440000000027" height="0.8726400000000014" fill="#afdfd2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.27714400000000045" font-size="0.8080000000000013" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C17</text>
+</g>
+</g>
+</g>
+<g data-ref="C2"><title>C2 / 0402CG150J500NT / 01 game core</title>
+<rect x="20.395" y="8.195" width="1.9100000000000001" height="1.0099999999999998" fill="#afdfd2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="21.83" cy="8.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="20.87" cy="8.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(21.35 8.7) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.530048" y="-0.43631999999999993" width="1.060096" height="0.8726399999999999" fill="#afdfd2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.27714399999999995" font-size="0.8079999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C2</text>
+</g>
+</g>
+</g>
+<g data-ref="C3"><title>C3 / GRM155R60J475ME47D / 01 game core</title>
+<rect x="7.245" y="7.745" width="1.0100000000000007" height="1.9099999999999993" fill="#afdfd2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="7.75" cy="9.18" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="7.75" cy="8.22" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(7.75 8.7) scale(1)">
+<g transform="rotate(-90)">
+<rect x="-0.5300480000000004" y="-0.4363200000000004" width="1.0600960000000008" height="0.8726400000000007" fill="#afdfd2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.2771440000000002" font-size="0.8080000000000006" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C3</text>
+</g>
+</g>
+</g>
+<g data-ref="C31"><title>C31 / CL05B104KO5NNNC / 02 ribbon + card</title>
+<rect x="31.625" y="16.495" width="1.9099999999999966" height="1.009999999999998" fill="#abcce5" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="32.1" cy="17.0" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="33.06" cy="17.0" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(32.58 17.0) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.7950719999999987" y="-0.4363199999999992" width="1.5901439999999973" height="0.8726399999999984" fill="#abcce5" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.2771439999999995" font-size="0.8079999999999985" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C31</text>
+</g>
+</g>
+</g>
+<g data-ref="C32"><title>C32 / CL21A106KAYNNNE / 02 ribbon + card</title>
+<rect x="27.805" y="15.625" width="3.490000000000002" height="2.0500000000000007" fill="#abcce5" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="30.5" cy="16.65" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="28.6" cy="16.65" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(29.55 16.65) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.9643200000000001" y="-0.5292" width="1.9286400000000001" height="1.0584" fill="#abcce5" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C32</text>
+</g>
+</g>
+</g>
+<g data-ref="C33"><title>C33 / CL05B104KO5NNNC / 10 serial link</title>
+<rect x="15.215" y="36.945" width="1.0100000000000016" height="1.9099999999999966" fill="#efb690" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="15.72" cy="38.38" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="15.72" cy="37.42" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(15.72 37.9) scale(1)">
+<g transform="rotate(-90)">
+<rect x="-0.7950720000000013" y="-0.4363200000000007" width="1.5901440000000027" height="0.8726400000000014" fill="#efb690" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.27714400000000045" font-size="0.8080000000000013" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C33</text>
+</g>
+</g>
+</g>
+<g data-ref="C34"><title>C34 / CL05B104KO5NNNC / 10 serial link</title>
+<rect x="11.215" y="34.645" width="1.0099999999999998" height="1.9099999999999966" fill="#efb690" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="11.72" cy="35.12" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="11.72" cy="36.08" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(11.719999999999999 35.6) scale(1)">
+<g transform="rotate(-90)">
+<rect x="-0.795072" y="-0.43631999999999993" width="1.590144" height="0.8726399999999999" fill="#efb690" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.27714399999999995" font-size="0.8079999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C34</text>
+</g>
+</g>
+</g>
+<g data-ref="C4"><title>C4 / GRM155R60J475ME47D / 01 game core</title>
+<rect x="6.395" y="5.595" width="1.9100000000000001" height="1.0100000000000007" fill="#afdfd2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="7.83" cy="6.1" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="6.87" cy="6.1" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(7.35 6.1) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.5300480000000004" y="-0.4363200000000004" width="1.0600960000000008" height="0.8726400000000007" fill="#afdfd2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.2771440000000002" font-size="0.8080000000000006" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C4</text>
+</g>
+</g>
+</g>
+<g data-ref="C5"><title>C5 / GRM155R60J475ME47D / 01 game core</title>
+<rect x="5.945" y="7.745" width="1.0099999999999998" height="1.9099999999999993" fill="#afdfd2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="6.45" cy="9.18" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="6.45" cy="8.22" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(6.45 8.7) scale(1)">
+<g transform="rotate(-90)">
+<rect x="-0.530048" y="-0.43631999999999993" width="1.060096" height="0.8726399999999999" fill="#afdfd2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.27714399999999995" font-size="0.8079999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C5</text>
+</g>
+</g>
+</g>
+<g data-ref="C6"><title>C6 / CL05B104KO5NNNC / 01 game core</title>
+<rect x="9.345" y="15.495" width="1.0099999999999998" height="1.910000000000002" fill="#afdfd2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="9.85" cy="15.97" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.85" cy="16.93" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(9.850000000000001 16.45) scale(1)">
+<g transform="rotate(-90)">
+<rect x="-0.530048" y="-0.43631999999999993" width="1.060096" height="0.8726399999999999" fill="#afdfd2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.27714399999999995" font-size="0.8079999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C6</text>
+</g>
+</g>
+</g>
+<g data-ref="C7"><title>C7 / CL05B104KO5NNNC / 01 game core</title>
+<rect x="13.695" y="15.495" width="1.0099999999999998" height="1.910000000000002" fill="#afdfd2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="14.2" cy="15.97" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="14.2" cy="16.93" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(14.2 16.45) scale(1)">
+<g transform="rotate(-90)">
+<rect x="-0.530048" y="-0.43631999999999993" width="1.060096" height="0.8726399999999999" fill="#afdfd2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.27714399999999995" font-size="0.8079999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C7</text>
+</g>
+</g>
+</g>
+<g data-ref="C8"><title>C8 / CL05B104KO5NNNC / 01 game core</title>
+<rect x="17.095" y="12.195" width="1.9100000000000001" height="1.0099999999999998" fill="#afdfd2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="17.57" cy="12.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="18.53" cy="12.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(18.049999999999997 12.7) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.530048" y="-0.43631999999999993" width="1.060096" height="0.8726399999999999" fill="#afdfd2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.27714399999999995" font-size="0.8079999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C8</text>
+</g>
+</g>
+</g>
+<g data-ref="C9"><title>C9 / CL05B104KO5NNNC / 01 game core</title>
+<rect x="15.395" y="4.895" width="1.0100000000000016" height="1.9100000000000001" fill="#afdfd2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="15.9" cy="6.33" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="15.9" cy="5.37" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(15.9 5.85) scale(1)">
+<g transform="rotate(-90)">
+<rect x="-0.5300480000000009" y="-0.4363200000000007" width="1.0600960000000017" height="0.8726400000000014" fill="#afdfd2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.27714400000000045" font-size="0.8080000000000013" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C9</text>
+</g>
+</g>
+</g>
+<g data-ref="D101"><title>D101 / 19-337/R6GHBHC-A01/2T / 11 air + light</title>
+<rect x="1.005" y="0.925" width="2.79" height="2.45" fill="#dfc5b2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="1.725" cy="1.425" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="1.65" cy="2.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="1.725" cy="2.875" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="3.075" cy="1.425" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="3.15" cy="2.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="3.075" cy="2.875" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(2.4 2.1500000000000004) scale(1)">
+<g transform="rotate(0)">
+<rect x="-1.189656" y="-0.48964500000000005" width="2.379312" height="0.9792900000000001" fill="#dfc5b2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.31101525" font-size="0.9067500000000001" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">D101</text>
+</g>
+</g>
+</g>
+<g data-ref="J5"><title>J5 / 1040310811 / 02 ribbon + card</title>
+<rect x="20.455" y="17.815" width="13.14" height="13.77" fill="#abcce5" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="32.5" cy="21.595" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="32.5" cy="22.695" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="32.5" cy="23.795" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="32.5" cy="24.895" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="32.5" cy="25.995" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="32.5" cy="27.095" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="32.5" cy="28.195" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="32.5" cy="29.245" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="26.35" cy="18.96" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="22.65" cy="18.96" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="32.375" cy="19.135" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="21.675" cy="22.46" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="21.675" cy="28.43" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="32.15" cy="30.455" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(27.025 24.700000000000003) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.64288" y="-0.5292" width="1.28576" height="1.0584" fill="#abcce5" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">J5</text>
+</g>
+</g>
+</g>
+<g data-ref="L1"><title>L1 / AOTA-B201610S3R3-101-T / 01 game core</title>
+<rect x="3.505" y="6.855" width="2.1900000000000004" height="3.59" fill="#afdfd2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="4.6" cy="9.65" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="4.6" cy="7.65" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(4.6 8.65) scale(1)">
+<g transform="rotate(-90)">
+<rect x="-0.64288" y="-0.5292" width="1.28576" height="1.0584" fill="#afdfd2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">L1</text>
+</g>
+</g>
+</g>
+<g data-ref="L101"><title>L101 / TFM201610ALC-R47MTAA / 12 load regulator</title>
+<rect x="10.425" y="19.945" width="3.25" height="2.3099999999999987" fill="#a4d3b4" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="11.222" cy="21.1" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="12.878" cy="21.1" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(12.05 21.1) scale(1)">
+<g transform="rotate(0)">
+<rect x="-1.28576" y="-0.5292" width="2.57152" height="1.0584" fill="#a4d3b4" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">L101</text>
+</g>
+</g>
+</g>
+<g data-ref="R1"><title>R1 / 0402WGF1001TCE / 01 game core</title>
+<rect x="19.435" y="10.425" width="1.0300000000000011" height="1.9499999999999993" fill="#afdfd2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="19.95" cy="11.91" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="19.95" cy="10.89" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(19.95 11.4) scale(1)">
+<g transform="rotate(-90)">
+<rect x="-0.5405440000000007" y="-0.4449600000000005" width="1.0810880000000014" height="0.889920000000001" fill="#afdfd2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.2826320000000003" font-size="0.824000000000001" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R1</text>
+</g>
+</g>
+</g>
+<g data-ref="R10"><title>R10 / 0402WGF2700TCE / 01 game core</title>
+<rect x="4.375" y="11.805" width="1.9500000000000002" height="1.0300000000000011" fill="#afdfd2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="5.86" cy="12.32" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="4.84" cy="12.32" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(5.35 12.32) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.8108160000000011" y="-0.4449600000000005" width="1.6216320000000022" height="0.889920000000001" fill="#afdfd2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.2826320000000003" font-size="0.824000000000001" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R10</text>
+</g>
+</g>
+</g>
+<g data-ref="R101"><title>R101 / RT0603BRD0710K2L / 12 load regulator</title>
+<rect x="7.425" y="24.695" width="3.05" height="1.5500000000000007" fill="#a4d3b4" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="9.775" cy="25.47" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="8.125" cy="25.47" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(8.95 25.47) scale(1)">
+<g transform="rotate(0)">
+<rect x="-1.28576" y="-0.5292" width="2.57152" height="1.0584" fill="#a4d3b4" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R101</text>
+</g>
+</g>
+</g>
+<g data-ref="R104"><title>R104 / RT0603BRD072K67L / 12 load regulator</title>
+<rect x="3.925" y="22.975" width="3.05" height="1.5499999999999972" fill="#a4d3b4" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="4.625" cy="23.75" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="6.275" cy="23.75" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(5.449999999999999 23.75) scale(1)">
+<g transform="rotate(0)">
+<rect x="-1.28576" y="-0.5292" width="2.57152" height="1.0584" fill="#a4d3b4" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R104</text>
+</g>
+</g>
+</g>
+<g data-ref="R2"><title>R2 / 0402WGF330JTCE / 01 game core</title>
+<rect x="4.175" y="5.585" width="1.9500000000000002" height="1.0300000000000002" fill="#afdfd2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="4.64" cy="6.1" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="5.66" cy="6.1" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(5.15 6.1) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.5405440000000002" y="-0.4449600000000002" width="1.0810880000000005" height="0.8899200000000004" fill="#afdfd2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.2826320000000001" font-size="0.8240000000000003" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R2</text>
+</g>
+</g>
+</g>
+<g data-ref="R23"><title>R23 / 0402WGF1002TCE / 02 ribbon + card</title>
+<rect x="17.685" y="20.225" width="1.0300000000000011" height="1.9499999999999993" fill="#abcce5" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="18.2" cy="21.71" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="18.2" cy="20.69" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(18.2 21.200000000000003) scale(1)">
+<g transform="rotate(-90)">
+<rect x="-0.8108160000000011" y="-0.4449600000000005" width="1.6216320000000022" height="0.889920000000001" fill="#abcce5" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.2826320000000003" font-size="0.824000000000001" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R23</text>
+</g>
+</g>
+</g>
+<g data-ref="R3"><title>R3 / 0402WGF1001TCE / 01 game core</title>
+<rect x="6.575" y="14.485" width="1.9500000000000002" height="1.0300000000000011" fill="#afdfd2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="8.06" cy="15.0" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="7.04" cy="15.0" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(7.550000000000001 15.0) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.5405440000000007" y="-0.4449600000000005" width="1.0810880000000014" height="0.889920000000001" fill="#afdfd2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.2826320000000003" font-size="0.824000000000001" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R3</text>
+</g>
+</g>
+</g>
+<g data-ref="R4"><title>R4 / 0402WGF1002TCE / 01 game core</title>
+<rect x="21.075" y="6.885" width="1.9499999999999993" height="1.0300000000000002" fill="#afdfd2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="22.56" cy="7.4" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="21.54" cy="7.4" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(22.049999999999997 7.4) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.5405440000000002" y="-0.4449600000000002" width="1.0810880000000005" height="0.8899200000000004" fill="#afdfd2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.2826320000000001" font-size="0.8240000000000003" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R4</text>
+</g>
+</g>
+</g>
+<g data-ref="R6"><title>R6 / 0402WGF330JTCE / 01 game core</title>
+<rect x="17.435" y="6.575" width="1.0300000000000011" height="1.9500000000000002" fill="#afdfd2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="17.95" cy="8.06" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="17.95" cy="7.04" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(17.95 7.550000000000001) scale(1)">
+<g transform="rotate(-90)">
+<rect x="-0.5405440000000007" y="-0.4449600000000005" width="1.0810880000000014" height="0.889920000000001" fill="#afdfd2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.2826320000000003" font-size="0.824000000000001" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R6</text>
+</g>
+</g>
+</g>
+<g data-ref="R7"><title>R7 / 0402WGF330JTCE / 01 game core</title>
+<rect x="14.185" y="4.875" width="1.0299999999999994" height="1.9500000000000002" fill="#afdfd2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="14.7" cy="6.36" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="14.7" cy="5.34" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(14.7 5.85) scale(1)">
+<g transform="rotate(-90)">
+<rect x="-0.5405439999999997" y="-0.44495999999999974" width="1.0810879999999994" height="0.8899199999999995" fill="#afdfd2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.28263199999999983" font-size="0.8239999999999995" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R7</text>
+</g>
+</g>
+</g>
+<g data-ref="R9"><title>R9 / 0402WGF2700TCE / 01 game core</title>
+<rect x="4.375" y="10.585" width="1.9500000000000002" height="1.0299999999999994" fill="#afdfd2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="5.86" cy="11.1" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="4.84" cy="11.1" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(5.35 11.100000000000001) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.5405439999999997" y="-0.44495999999999974" width="1.0810879999999994" height="0.8899199999999995" fill="#afdfd2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.28263199999999983" font-size="0.8239999999999995" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R9</text>
+</g>
+</g>
+</g>
+<g data-ref="RN1"><title>RN1 / TC164-FR-0710KL / 04 controls</title>
+<rect x="2.205" y="37.455" width="3.1899999999999995" height="3.789999999999999" fill="#f5adbe" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="2.95" cy="38.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="2.95" cy="38.95" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="2.95" cy="39.75" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="2.95" cy="40.55" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="4.65" cy="40.55" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="4.65" cy="39.75" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="4.65" cy="38.95" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="4.65" cy="38.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(3.8 39.349999999999994) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.9643200000000001" y="-0.5292" width="1.9286400000000001" height="1.0584" fill="#f5adbe" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN1</text>
+</g>
+</g>
+</g>
+<g data-ref="RN102"><title>RN102 / TC164-FR-0710KL / 09 controller + sense</title>
+<rect x="16.455" y="39.705" width="3.1900000000000013" height="3.789999999999999" fill="#c6baf2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="18.9" cy="42.8" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="18.9" cy="42.0" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="18.9" cy="41.2" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="18.9" cy="40.4" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="17.2" cy="40.4" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="17.2" cy="41.2" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="17.2" cy="42.0" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="17.2" cy="42.8" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(18.049999999999997 41.599999999999994) scale(1)">
+<g transform="rotate(0)">
+<rect x="-1.6072" y="-0.5292" width="3.2144" height="1.0584" fill="#c6baf2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN102</text>
+</g>
+</g>
+</g>
+<g data-ref="RN103"><title>RN103 / 4D03WGF1001T5E / 09 controller + sense</title>
+<rect x="22.935" y="39.555" width="3.7900000000000027" height="3.1899999999999977" fill="#c6baf2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="23.63" cy="42.05" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="24.43" cy="42.05" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="25.23" cy="42.05" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="26.03" cy="42.05" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="26.03" cy="40.25" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="25.23" cy="40.25" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="24.43" cy="40.25" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="23.63" cy="40.25" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(24.83 41.15) scale(1)">
+<g transform="rotate(0)">
+<rect x="-1.6072" y="-0.5292" width="3.2144" height="1.0584" fill="#c6baf2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN103</text>
+</g>
+</g>
+</g>
+<g data-ref="RN109"><title>RN109 / 4D03WGF1003T5E / 12 load regulator</title>
+<rect x="3.505" y="18.455" width="3.1900000000000004" height="3.7900000000000027" fill="#a4d3b4" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="4.2" cy="19.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="4.2" cy="19.95" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="4.2" cy="20.75" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="4.2" cy="21.55" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="6.0" cy="21.55" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="6.0" cy="20.75" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="6.0" cy="19.95" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="6.0" cy="19.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(5.1 20.35) scale(1)">
+<g transform="rotate(0)">
+<rect x="-1.6072" y="-0.5292" width="3.2144" height="1.0584" fill="#a4d3b4" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN109</text>
+</g>
+</g>
+</g>
+<g data-ref="RN2"><title>RN2 / TC164-FR-0710KL / 04 controls</title>
+<rect x="7.905" y="34.905" width="3.1900000000000004" height="3.789999999999999" fill="#f5adbe" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="8.65" cy="35.6" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="8.65" cy="36.4" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="8.65" cy="37.2" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="8.65" cy="38.0" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="10.35" cy="38.0" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="10.35" cy="37.2" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="10.35" cy="36.4" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="10.35" cy="35.6" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(9.5 36.8) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.9643200000000001" y="-0.5292" width="1.9286400000000001" height="1.0584" fill="#f5adbe" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN2</text>
+</g>
+</g>
+</g>
+<g data-ref="RN3"><title>RN3 / TC164-FR-0710KL / 02 ribbon + card</title>
+<rect x="16.54" y="22.555" width="3.789999999999999" height="3.1900000000000013" fill="#abcce5" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="17.235" cy="25.0" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="18.035" cy="25.0" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="18.835" cy="25.0" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="19.635" cy="25.0" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="19.635" cy="23.3" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="18.835" cy="23.3" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="18.035" cy="23.3" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="17.235" cy="23.3" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(18.435 24.15) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.9643200000000001" y="-0.5292" width="1.9286400000000001" height="1.0584" fill="#abcce5" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN3</text>
+</g>
+</g>
+</g>
+<g data-ref="SW1"><title>SW1 / PCM12SMTR / 03 game supply</title>
+<rect x="29.555" y="32.405" width="5.939999999999998" height="8.89" fill="#f3c58e" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="31.27" cy="40.5" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="33.48" cy="40.5" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="31.27" cy="33.2" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="33.48" cy="33.2" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="30.62" cy="39.1" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="30.62" cy="36.1" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="30.62" cy="34.6" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(32.525 36.85) scale(1)">
+<g transform="rotate(-90)">
+<rect x="-0.9643200000000001" y="-0.5292" width="1.9286400000000001" height="1.0584" fill="#f3c58e" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW1</text>
+</g>
+</g>
+</g>
+<g data-ref="SW2"><title>SW2 / B3U-1000P / 04 controls</title>
+<rect x="6.255" y="41.105" width="4.89" height="3.3900000000000006" fill="#f5adbe" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="10.4" cy="42.8" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="7.0" cy="42.8" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(8.7 42.8) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.9643200000000001" y="-0.5292" width="1.9286400000000001" height="1.0584" fill="#f5adbe" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW2</text>
+</g>
+</g>
+</g>
+<g data-ref="SW3"><title>SW3 / B3U-1000P / 04 controls</title>
+<rect x="6.255" y="50.405" width="4.89" height="3.3900000000000006" fill="#f5adbe" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="10.4" cy="52.1" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="7.0" cy="52.1" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(8.7 52.1) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.9643200000000001" y="-0.5292" width="1.9286400000000001" height="1.0584" fill="#f5adbe" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW3</text>
+</g>
+</g>
+</g>
+<g data-ref="SW4"><title>SW4 / B3U-1000P / 04 controls</title>
+<rect x="2.355" y="45.005" width="3.39" height="4.890000000000001" fill="#f5adbe" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="4.05" cy="45.75" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="4.05" cy="49.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(4.05 47.45) scale(1)">
+<g transform="rotate(-90)">
+<rect x="-0.9643200000000001" y="-0.5292" width="1.9286400000000001" height="1.0584" fill="#f5adbe" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW4</text>
+</g>
+</g>
+</g>
+<g data-ref="SW5"><title>SW5 / B3U-1000P / 04 controls</title>
+<rect x="11.655" y="45.005" width="3.3900000000000006" height="4.890000000000001" fill="#f5adbe" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="13.35" cy="45.75" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="13.35" cy="49.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(13.35 47.45) scale(1)">
+<g transform="rotate(-90)">
+<rect x="-0.9643200000000001" y="-0.5292" width="1.9286400000000001" height="1.0584" fill="#f5adbe" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW5</text>
+</g>
+</g>
+</g>
+<g data-ref="SW6"><title>SW6 / B3U-1000P / 04 controls</title>
+<rect x="27.005" y="43.705" width="4.890000000000001" height="3.3900000000000006" fill="#f5adbe" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="31.15" cy="45.4" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="27.75" cy="45.4" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(29.45 45.4) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.9643200000000001" y="-0.5292" width="1.9286400000000001" height="1.0584" fill="#f5adbe" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW6</text>
+</g>
+</g>
+</g>
+<g data-ref="SW7"><title>SW7 / B3U-1000P / 04 controls</title>
+<rect x="19.205" y="47.955" width="4.890000000000001" height="3.3900000000000006" fill="#f5adbe" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="23.35" cy="49.65" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="19.95" cy="49.65" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(21.65 49.65) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.9643200000000001" y="-0.5292" width="1.9286400000000001" height="1.0584" fill="#f5adbe" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW7</text>
+</g>
+</g>
+</g>
+<g data-ref="SW8"><title>SW8 / B3U-3000P / 04 controls</title>
+<rect x="-0.745" y="6.805" width="4.09" height="4.890000000000001" fill="#f5adbe" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="1.65" cy="7.55" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="1.65" cy="10.95" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(1.2999999999999998 9.25) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.9643200000000001" y="-0.5292" width="1.9286400000000001" height="1.0584" fill="#f5adbe" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW8</text>
+</g>
+</g>
+</g>
+<g data-ref="SW9"><title>SW9 / B3U-3000P / 04 controls</title>
+<rect x="-0.745" y="15.055" width="4.09" height="4.890000000000001" fill="#f5adbe" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="1.65" cy="15.8" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="1.65" cy="19.2" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(1.2999999999999998 17.5) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.9643200000000001" y="-0.5292" width="1.9286400000000001" height="1.0584" fill="#f5adbe" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW9</text>
+</g>
+</g>
+</g>
+<g data-ref="TP1"><title>TP1 / GND / 13 service</title>
+<rect x="25.352447" y="5.053727" width="2.0925509999999967" height="2.0925449999999994" fill="#d0d7db" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="26.4" cy="6.1" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(26.398722499999998 6.0999995) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.8922637463999986" y="-0.4896569339999993" width="1.7845274927999972" height="0.9793138679999986" fill="#d0d7db" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.31102283029999955" font-size="0.9067720999999986" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP1</text>
+</g>
+</g>
+</g>
+<g data-ref="TP2"><title>TP2 / SYS_3V3 / 13 service</title>
+<rect x="27.892447" y="5.053727" width="2.0925510000000003" height="2.0925449999999994" fill="#d0d7db" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="28.94" cy="6.1" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(28.9387225 6.0999995) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.8922637464000001" y="-0.4896569340000001" width="1.7845274928000001" height="0.9793138680000002" fill="#d0d7db" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.31102283030000005" font-size="0.9067721000000001" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP2</text>
+</g>
+</g>
+</g>
+<g data-ref="TP3"><title>TP3 / SWCLK / 13 service</title>
+<rect x="30.432447" y="5.053727" width="2.0925509999999967" height="2.0925449999999994" fill="#d0d7db" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="31.48" cy="6.1" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(31.478722499999996 6.0999995) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.8922637463999986" y="-0.4896569339999993" width="1.7845274927999972" height="0.9793138679999986" fill="#d0d7db" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.31102283029999955" font-size="0.9067720999999986" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP3</text>
+</g>
+</g>
+</g>
+<g data-ref="TP4"><title>TP4 / SWDIO / 13 service</title>
+<rect x="25.352447" y="7.593727" width="2.0925509999999967" height="2.0925450000000003" fill="#d0d7db" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="26.4" cy="8.64" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(26.398722499999998 8.6399995) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.8922637463999986" y="-0.4896569339999993" width="1.7845274927999972" height="0.9793138679999986" fill="#d0d7db" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.31102283029999955" font-size="0.9067720999999986" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP4</text>
+</g>
+</g>
+</g>
+<g data-ref="TP5"><title>TP5 / RUN_N / 13 service</title>
+<rect x="27.892447" y="7.593727" width="2.0925510000000003" height="2.0925450000000003" fill="#d0d7db" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="28.94" cy="8.64" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(28.9387225 8.6399995) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.8922637464000001" y="-0.4896569340000001" width="1.7845274928000001" height="0.9793138680000002" fill="#d0d7db" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.31102283030000005" font-size="0.9067721000000001" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP5</text>
+</g>
+</g>
+</g>
+<g data-ref="TP6"><title>TP6 / BOOT_N / 13 service</title>
+<rect x="30.432447" y="7.593727" width="2.0925509999999967" height="2.0925450000000003" fill="#d0d7db" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="31.48" cy="8.64" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(31.478722499999996 8.6399995) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.8922637463999986" y="-0.4896569339999993" width="1.7845274927999972" height="0.9793138679999986" fill="#d0d7db" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.31102283029999955" font-size="0.9067720999999986" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP6</text>
+</g>
+</g>
+</g>
+<g data-ref="TP7"><title>TP7 / AUX_TX / 13 service</title>
+<rect x="25.352447" y="10.133727" width="2.0925509999999967" height="2.0925449999999994" fill="#d0d7db" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="26.4" cy="11.18" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(26.398722499999998 11.179999500000001) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.8922637463999986" y="-0.4896569339999993" width="1.7845274927999972" height="0.9793138679999986" fill="#d0d7db" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.31102283029999955" font-size="0.9067720999999986" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP7</text>
+</g>
+</g>
+</g>
+<g data-ref="TP8"><title>TP8 / AUX_RX / 13 service</title>
+<rect x="27.892447" y="10.133727" width="2.0925510000000003" height="2.0925449999999994" fill="#d0d7db" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="28.94" cy="11.18" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(28.9387225 11.179999500000001) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.8922637464000001" y="-0.4896569340000001" width="1.7845274928000001" height="0.9793138680000002" fill="#d0d7db" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.31102283030000005" font-size="0.9067721000000001" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP8</text>
+</g>
+</g>
+</g>
+<g data-ref="U1"><title>U1 / RP2354A / 01 game core</title>
+<rect x="8.705" y="7.005" width="8.290000000000001" height="8.29" fill="#afdfd2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="10.05" cy="14.6" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="10.45" cy="14.6" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="10.85" cy="14.6" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="11.25" cy="14.6" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="11.65" cy="14.6" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="12.05" cy="14.6" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="12.45" cy="14.6" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="12.85" cy="14.6" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="13.25" cy="14.6" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="13.65" cy="14.6" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="14.05" cy="14.6" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="14.45" cy="14.6" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="14.85" cy="14.6" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="15.25" cy="14.6" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="15.65" cy="14.6" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="16.3" cy="13.95" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="16.3" cy="13.55" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="16.3" cy="13.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="16.3" cy="12.75" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="16.3" cy="12.35" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="16.3" cy="11.95" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="16.3" cy="11.55" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="16.3" cy="11.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="16.3" cy="10.75" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="16.3" cy="10.35" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="16.3" cy="9.95" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="16.3" cy="9.55" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="16.3" cy="9.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="16.3" cy="8.75" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="16.3" cy="8.35" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="15.65" cy="7.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="15.25" cy="7.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="14.85" cy="7.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="14.45" cy="7.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="14.05" cy="7.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="13.65" cy="7.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="13.25" cy="7.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="12.85" cy="7.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="12.45" cy="7.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="12.05" cy="7.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="11.65" cy="7.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="11.25" cy="7.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="10.85" cy="7.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="10.45" cy="7.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="10.05" cy="7.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.4" cy="8.35" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.4" cy="8.75" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.4" cy="9.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.4" cy="9.55" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.4" cy="9.95" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.4" cy="10.35" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.4" cy="10.75" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.4" cy="11.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.4" cy="11.55" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.4" cy="11.95" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.4" cy="12.35" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.4" cy="12.75" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.4" cy="13.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.4" cy="13.55" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.4" cy="13.95" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="12.85" cy="11.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(12.850000000000001 11.149999999999999) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.64288" y="-0.5292" width="1.28576" height="1.0584" fill="#afdfd2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U1</text>
+</g>
+</g>
+</g>
+<g data-ref="U101"><title>U101 / TPS62826DMQR / 12 load regulator</title>
+<rect x="7.455" y="20.055" width="2.49" height="2.09" fill="#a4d3b4" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="8.05" cy="20.6" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="8.05" cy="21.1" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="8.05" cy="21.6" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.15" cy="21.6" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.15" cy="21.1" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.15" cy="20.6" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(8.7 21.1) scale(1)">
+<g transform="rotate(0)">
+<rect x="-1.0617360000000002" y="-0.4369950000000001" width="2.1234720000000005" height="0.8739900000000002" fill="#a4d3b4" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.2775727500000001" font-size="0.8092500000000001" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U101</text>
+</g>
+</g>
+</g>
+<g data-ref="U103"><title>U103 / CH32X035G8R6 / 09 controller + sense</title>
+<rect x="16.555" y="31.905" width="10.490000000000002" height="7.490000000000002" fill="#c6baf2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="17.6725" cy="38.2875" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="18.3075" cy="38.2875" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="18.9425" cy="38.2875" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="19.5775" cy="38.2875" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="20.2125" cy="38.2875" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="20.8475" cy="38.2875" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="21.4825" cy="38.2875" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="22.1175" cy="38.2875" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="22.7525" cy="38.2875" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="23.3875" cy="38.2875" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="24.0225" cy="38.2875" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="24.6575" cy="38.2875" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="25.2925" cy="38.2875" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="25.9275" cy="38.2875" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="25.9275" cy="33.0125" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="25.2925" cy="33.0125" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="24.6575" cy="33.0125" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="24.0225" cy="33.0125" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="23.3875" cy="33.0125" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="22.7525" cy="33.0125" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="22.1175" cy="33.0125" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="21.4825" cy="33.0125" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="20.8475" cy="33.0125" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="20.2125" cy="33.0125" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="19.5775" cy="33.0125" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="18.9425" cy="33.0125" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="18.3075" cy="33.0125" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="17.6725" cy="33.0125" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(21.8 35.650000000000006) scale(1)">
+<g transform="rotate(0)">
+<rect x="-1.28576" y="-0.5292" width="2.57152" height="1.0584" fill="#c6baf2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U103</text>
+</g>
+</g>
+</g>
+<g data-ref="U117"><title>U117 / TMUX1511PWR / 09 controller + sense</title>
+<rect x="8.255" y="27.705" width="7.889999999999999" height="5.789999999999999" fill="#c6baf2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="9.3" cy="28.65" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.3" cy="29.3" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.3" cy="29.95" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.3" cy="30.6" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.3" cy="31.25" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.3" cy="31.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.3" cy="32.55" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="15.1" cy="32.55" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="15.1" cy="31.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="15.1" cy="31.25" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="15.1" cy="30.6" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="15.1" cy="29.95" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="15.1" cy="29.3" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="15.1" cy="28.65" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(12.2 30.599999999999998) scale(1)">
+<g transform="rotate(0)">
+<rect x="-1.28576" y="-0.5292" width="2.57152" height="1.0584" fill="#c6baf2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U117</text>
+</g>
+</g>
+</g>
+<g data-ref="U7"><title>U7 / TXU0202DCUR / 10 serial link</title>
+<rect x="12.425" y="34.525" width="2.59" height="4.649999999999999" fill="#efb690" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="12.97" cy="38.4" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="13.47" cy="38.4" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="13.97" cy="38.4" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="14.47" cy="38.4" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="14.47" cy="35.3" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="13.97" cy="35.3" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="13.47" cy="35.3" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="12.97" cy="35.3" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(13.72 36.849999999999994) scale(1)">
+<g transform="rotate(-90)">
+<rect x="-0.64288" y="-0.5292" width="1.28576" height="1.0584" fill="#efb690" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U7</text>
+</g>
+</g>
+</g>
+<g data-ref="Y1"><title>Y1 / ABM8-272-T3 / 01 game core</title>
+<rect x="20.805" y="9.855" width="3.59" height="4.289999999999999" fill="#afdfd2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="23.45" cy="13.1" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="23.45" cy="10.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="21.75" cy="10.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="21.75" cy="13.1" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(22.6 12.0) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.64288" y="-0.5292" width="1.28576" height="1.0584" fill="#afdfd2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">Y1</text>
+</g>
+</g>
+</g>
+</g>
+<text x="1211.75" y="182.59" font-size="23" font-weight="600" font-family="DejaVu Sans" text-anchor="middle" fill="#273342">rear</text>
+<g transform="translate(884 211) scale(19)">
+<rect x="0" y="0" width="34.5" height="56.733333" fill="#18232f" rx="0" stroke="none" stroke-width="0.1" />
+<path d="M0,0 L34.5,0" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="-0.58" y="0.27" font-size="0.72" font-weight="400" font-family="DejaVu Sans Mono" text-anchor="end" fill="#596571">0</text>
+<path d="M0,5 L34.5,5" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="-0.58" y="5.27" font-size="0.72" font-weight="400" font-family="DejaVu Sans Mono" text-anchor="end" fill="#596571">5</text>
+<path d="M0,10 L34.5,10" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="-0.58" y="10.27" font-size="0.72" font-weight="400" font-family="DejaVu Sans Mono" text-anchor="end" fill="#596571">10</text>
+<path d="M0,15 L34.5,15" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="-0.58" y="15.27" font-size="0.72" font-weight="400" font-family="DejaVu Sans Mono" text-anchor="end" fill="#596571">15</text>
+<path d="M0,20 L34.5,20" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="-0.58" y="20.27" font-size="0.72" font-weight="400" font-family="DejaVu Sans Mono" text-anchor="end" fill="#596571">20</text>
+<path d="M0,25 L34.5,25" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="-0.58" y="25.27" font-size="0.72" font-weight="400" font-family="DejaVu Sans Mono" text-anchor="end" fill="#596571">25</text>
+<path d="M0,30 L34.5,30" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="-0.58" y="30.27" font-size="0.72" font-weight="400" font-family="DejaVu Sans Mono" text-anchor="end" fill="#596571">30</text>
+<path d="M0,35 L34.5,35" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="-0.58" y="35.27" font-size="0.72" font-weight="400" font-family="DejaVu Sans Mono" text-anchor="end" fill="#596571">35</text>
+<path d="M0,40 L34.5,40" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="-0.58" y="40.27" font-size="0.72" font-weight="400" font-family="DejaVu Sans Mono" text-anchor="end" fill="#596571">40</text>
+<path d="M0,45 L34.5,45" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="-0.58" y="45.27" font-size="0.72" font-weight="400" font-family="DejaVu Sans Mono" text-anchor="end" fill="#596571">45</text>
+<path d="M0,50 L34.5,50" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="-0.58" y="50.27" font-size="0.72" font-weight="400" font-family="DejaVu Sans Mono" text-anchor="end" fill="#596571">50</text>
+<path d="M0,55 L34.5,55" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="-0.58" y="55.27" font-size="0.72" font-weight="400" font-family="DejaVu Sans Mono" text-anchor="end" fill="#596571">55</text>
+<path d="M0,0 L0,56.733333" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="0" y="58.084133" font-size="0.76" font-weight="400" font-family="DejaVu Sans" text-anchor="middle" fill="#596571">0</text>
+<path d="M5,0 L5,56.733333" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="5" y="58.084133" font-size="0.76" font-weight="400" font-family="DejaVu Sans" text-anchor="middle" fill="#596571">5</text>
+<path d="M10,0 L10,56.733333" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="10" y="58.084133" font-size="0.76" font-weight="400" font-family="DejaVu Sans" text-anchor="middle" fill="#596571">10</text>
+<path d="M15,0 L15,56.733333" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="15" y="58.084133" font-size="0.76" font-weight="400" font-family="DejaVu Sans" text-anchor="middle" fill="#596571">15</text>
+<path d="M20,0 L20,56.733333" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="20" y="58.084133" font-size="0.76" font-weight="400" font-family="DejaVu Sans" text-anchor="middle" fill="#596571">20</text>
+<path d="M25,0 L25,56.733333" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="25" y="58.084133" font-size="0.76" font-weight="400" font-family="DejaVu Sans" text-anchor="middle" fill="#596571">25</text>
+<path d="M30,0 L30,56.733333" stroke="#37495a" fill="none" stroke-width="0.035"/>
+<text x="30" y="58.084133" font-size="0.76" font-weight="400" font-family="DejaVu Sans" text-anchor="middle" fill="#596571">30</text>
+<g data-ref="C109"><title>C109 / CL05B104KO5NNNC / 11 air + light</title>
+<rect x="1.0949999999999989" y="6.215" width="1.9700000000000024" height="1.0700000000000003" fill="#dfc5b2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="1.6000000000000014" cy="6.75" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="2.5599999999999987" cy="6.75" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(2.08 6.75) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.8400080000000011" y="-0.34573500000000046" width="1.6800160000000022" height="0.6914700000000009" fill="#dfc5b2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.21960575000000027" font-size="0.6402500000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C109</text>
+</g>
+</g>
+</g>
+<g data-ref="C110"><title>C110 / CL21A475KAQNNNE / 07 charger + pack</title>
+<rect x="22.705" y="37.625" width="3.49" height="2.049999999999997" fill="#e0d79d" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="25.4" cy="38.65" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="23.5" cy="38.65" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(24.45 38.65) scale(1)">
+<g transform="rotate(0)">
+<rect x="-1.28576" y="-0.5292" width="2.57152" height="1.0584" fill="#e0d79d" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C110</text>
+</g>
+</g>
+</g>
+<g data-ref="C111"><title>C111 / CL21A106KAYNNNE / 07 charger + pack</title>
+<rect x="21.855" y="43.475" width="3.49" height="2.049999999999997" fill="#e0d79d" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="24.55" cy="44.5" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="22.65" cy="44.5" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(23.6 44.5) scale(1)">
+<g transform="rotate(0)">
+<rect x="-1.28576" y="-0.5292" width="2.57152" height="1.0584" fill="#e0d79d" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C111</text>
+</g>
+</g>
+</g>
+<g data-ref="C112"><title>C112 / CL21A475KAQNNNE / 07 charger + pack</title>
+<rect x="25.705" y="43.475" width="3.49" height="2.049999999999997" fill="#e0d79d" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="26.5" cy="44.5" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="28.4" cy="44.5" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(27.45 44.5) scale(1)">
+<g transform="rotate(0)">
+<rect x="-1.28576" y="-0.5292" width="2.57152" height="1.0584" fill="#e0d79d" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C112</text>
+</g>
+</g>
+</g>
+<g data-ref="C113"><title>C113 / CL21A106KAYNNNE / 08 controller supply</title>
+<rect x="21.705" y="47.125" width="3.49" height="2.049999999999997" fill="#95c8d0" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="22.5" cy="48.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="24.4" cy="48.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(23.45 48.15) scale(1)">
+<g transform="rotate(0)">
+<rect x="-1.28576" y="-0.5292" width="2.57152" height="1.0584" fill="#95c8d0" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C113</text>
+</g>
+</g>
+</g>
+<g data-ref="C114"><title>C114 / CL05B104KO5NNNC / 08 controller supply</title>
+<rect x="20.415" y="50.165" width="1.0700000000000003" height="1.9699999999999989" fill="#95c8d0" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="20.95" cy="50.67" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="20.95" cy="51.63" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(20.95 51.15) scale(1)">
+<g transform="rotate(-90)">
+<rect x="-0.8400079999999995" y="-0.34573499999999985" width="1.680015999999999" height="0.6914699999999997" fill="#95c8d0" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.2196057499999999" font-size="0.6402499999999997" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C114</text>
+</g>
+</g>
+</g>
+<g data-ref="C115"><title>C115 / CL21A106KAYNNNE / 08 controller supply</title>
+<rect x="21.705" y="53.125" width="3.49" height="2.049999999999997" fill="#95c8d0" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="22.5" cy="54.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="24.4" cy="54.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(23.45 54.15) scale(1)">
+<g transform="rotate(0)">
+<rect x="-1.28576" y="-0.5292" width="2.57152" height="1.0584" fill="#95c8d0" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C115</text>
+</g>
+</g>
+</g>
+<g data-ref="C18"><title>C18 / CL21A106KAYNNNE / 03 game supply</title>
+<rect x="7.504999999999999" y="50.925" width="3.490000000000002" height="2.0500000000000043" fill="#f3c58e" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="10.2" cy="51.95" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="8.3" cy="51.95" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(9.25 51.95) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.9643200000000001" y="-0.5292" width="1.9286400000000001" height="1.0584" fill="#f3c58e" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C18</text>
+</g>
+</g>
+</g>
+<g data-ref="C19"><title>C19 / CL21A106KAYNNNE / 03 game supply</title>
+<rect x="7.355" y="53.175" width="3.4899999999999984" height="2.0500000000000043" fill="#f3c58e" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="10.05" cy="54.2" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="8.149999999999999" cy="54.2" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(9.1 54.2) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.9643200000000001" y="-0.5292" width="1.9286400000000001" height="1.0584" fill="#f3c58e" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C19</text>
+</g>
+</g>
+</g>
+<g data-ref="C20"><title>C20 / CL05B104KO5NNNC / 03 game supply</title>
+<rect x="12.945" y="46.445" width="1.009999999999998" height="1.9099999999999966" fill="#f3c58e" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="13.45" cy="47.88" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="13.45" cy="46.92" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(13.45 47.4) scale(1)">
+<g transform="rotate(-90)">
+<rect x="-0.7950719999999987" y="-0.4363199999999992" width="1.5901439999999973" height="0.8726399999999984" fill="#f3c58e" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.2771439999999995" font-size="0.8079999999999985" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C20</text>
+</g>
+</g>
+</g>
+<g data-ref="C21"><title>C21 / CL32B226KAJNNNE / 03 game supply</title>
+<rect x="7.105" y="42.905" width="4.690000000000001" height="3.289999999999999" fill="#f3c58e" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="10.925" cy="44.55" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="7.975000000000001" cy="44.55" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(9.450000000000001 44.55) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.9643200000000001" y="-0.5292" width="1.9286400000000001" height="1.0584" fill="#f3c58e" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C21</text>
+</g>
+</g>
+</g>
+<g data-ref="C22"><title>C22 / CL32B226KAJNNNE / 03 game supply</title>
+<rect x="7.105" y="39.405" width="4.690000000000001" height="3.289999999999999" fill="#f3c58e" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="10.925" cy="41.05" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="7.975000000000001" cy="41.05" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(9.450000000000001 41.05) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.9643200000000001" y="-0.5292" width="1.9286400000000001" height="1.0584" fill="#f3c58e" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C22</text>
+</g>
+</g>
+</g>
+<g data-ref="C23"><title>C23 / CL32B226KAJNNNE / 03 game supply</title>
+<rect x="2.104999999999997" y="42.905" width="4.690000000000005" height="3.289999999999999" fill="#f3c58e" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="5.925000000000001" cy="44.55" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="2.9750000000000014" cy="44.55" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(4.449999999999999 44.55) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.9643200000000001" y="-0.5292" width="1.9286400000000001" height="1.0584" fill="#f3c58e" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C23</text>
+</g>
+</g>
+</g>
+<g data-ref="C24"><title>C24 / CL21A106KAYNNNE / 02 ribbon + card</title>
+<rect x="25.505000000000003" y="19.375" width="3.4899999999999993" height="2.0500000000000007" fill="#abcce5" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="26.3" cy="20.4" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="28.2" cy="20.4" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(27.250000000000004 20.4) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.9643200000000001" y="-0.5292" width="1.9286400000000001" height="1.0584" fill="#abcce5" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C24</text>
+</g>
+</g>
+</g>
+<g data-ref="C25"><title>C25 / CL05B104KO5NNNC / 05 audio</title>
+<rect x="12.795000000000002" y="25.445" width="1.9099999999999966" height="1.009999999999998" fill="#d0b9e8" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="13.27" cy="25.95" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="14.23" cy="25.95" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(13.75 25.95) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.7950719999999987" y="-0.4363199999999992" width="1.5901439999999973" height="0.8726399999999984" fill="#d0b9e8" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.2771439999999995" font-size="0.8079999999999985" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C25</text>
+</g>
+</g>
+</g>
+<g data-ref="C26"><title>C26 / CL21A106KAYNNNE / 05 audio</title>
+<rect x="10.105" y="21.275" width="3.4899999999999984" height="2.0500000000000007" fill="#d0b9e8" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="10.899999999999999" cy="22.3" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="12.8" cy="22.3" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(11.85 22.299999999999997) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.9643200000000001" y="-0.5292" width="1.9286400000000001" height="1.0584" fill="#d0b9e8" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C26</text>
+</g>
+</g>
+</g>
+<g data-ref="C27"><title>C27 / CL05B104KO5NNNC / 06 usb-c</title>
+<rect x="21.645" y="33.595" width="1.9100000000000001" height="1.009999999999998" fill="#c5d58f" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="22.119999999999997" cy="34.1" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="23.08" cy="34.1" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(22.6 34.099999999999994) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.7950719999999987" y="-0.4363199999999992" width="1.5901439999999973" height="0.8726399999999984" fill="#c5d58f" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.2771439999999995" font-size="0.8079999999999985" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C27</text>
+</g>
+</g>
+</g>
+<g data-ref="C28"><title>C28 / CL05B104KO5NNNC / 06 usb-c</title>
+<rect x="14.195" y="27.545" width="1.9100000000000001" height="1.009999999999998" fill="#c5d58f" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="14.670000000000002" cy="28.05" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="15.629999999999999" cy="28.05" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(15.15 28.05) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.7950719999999987" y="-0.4363199999999992" width="1.5901439999999973" height="0.8726399999999984" fill="#c5d58f" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.2771439999999995" font-size="0.8079999999999985" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C28</text>
+</g>
+</g>
+</g>
+<g data-ref="C29"><title>C29 / CL05B104KO5NNNC / 06 usb-c</title>
+<rect x="14.995000000000001" y="24.945" width="1.9100000000000001" height="1.009999999999998" fill="#c5d58f" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="16.43" cy="25.45" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="15.469999999999999" cy="25.45" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(15.950000000000001 25.45) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.7950719999999987" y="-0.4363199999999992" width="1.5901439999999973" height="0.8726399999999984" fill="#c5d58f" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.2771439999999995" font-size="0.8079999999999985" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C29</text>
+</g>
+</g>
+</g>
+<g data-ref="C30"><title>C30 / CL05B104KO5NNNC / 02 ribbon + card</title>
+<rect x="22.994999999999997" y="19.895" width="1.9100000000000001" height="1.0100000000000016" fill="#abcce5" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="23.47" cy="20.4" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="24.43" cy="20.4" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(23.949999999999996 20.4) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.7950720000000013" y="-0.4363200000000007" width="1.5901440000000027" height="0.8726400000000014" fill="#abcce5" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.27714400000000045" font-size="0.8080000000000013" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C30</text>
+</g>
+</g>
+</g>
+<g data-ref="D1"><title>D1 / USBLC6-2SC6 / 06 usb-c</title>
+<rect x="21.405" y="29.705" width="4.190000000000001" height="3.490000000000002" fill="#c5d58f" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="24.6375" cy="32.4" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="24.6375" cy="31.45" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="24.6375" cy="30.5" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="22.3625" cy="30.5" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="22.3625" cy="31.45" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="22.3625" cy="32.4" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(23.5 31.45) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.64288" y="-0.5292" width="1.28576" height="1.0584" fill="#c5d58f" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">D1</text>
+</g>
+</g>
+</g>
+<g data-ref="J102"><title>J102 / BM03B-AUHKS-GA-TB(LF)(SN) / 07 charger + pack</title>
+<rect x="27.95" y="11.375" width="6.1499999999999995" height="7.649999999999999" fill="#e0d79d" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="32.825" cy="12.25" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="32.825" cy="18.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="29.025" cy="16.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="29.025" cy="15.2" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="29.025" cy="13.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(31.025 15.2) scale(1)">
+<g transform="rotate(0)">
+<rect x="-1.28576" y="-0.5292" width="2.57152" height="1.0584" fill="#e0d79d" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">J102</text>
+</g>
+</g>
+</g>
+<g data-ref="J2"><title>J2 / FH12-30S-0.5SH(55) / 02 ribbon + card</title>
+<rect x="6.655000000000001" y="11.105" width="21.189999999999998" height="7.989999999999998" fill="#abcce5" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="24.5" cy="17.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="24.0" cy="17.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="23.5" cy="17.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="23.0" cy="17.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="22.5" cy="17.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="22.0" cy="17.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="21.5" cy="17.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="21.0" cy="17.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="20.5" cy="17.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="20.0" cy="17.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="19.5" cy="17.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="19.0" cy="17.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="18.5" cy="17.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="18.0" cy="17.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="17.5" cy="17.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="17.0" cy="17.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="16.5" cy="17.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="16.0" cy="17.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="15.5" cy="17.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="15.0" cy="17.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="14.5" cy="17.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="14.0" cy="17.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="13.5" cy="17.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="13.0" cy="17.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="12.5" cy="17.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="12.0" cy="17.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="11.5" cy="17.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="11.0" cy="17.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="10.5" cy="17.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="10.0" cy="17.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="26.4" cy="14.65" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="8.100000000000001" cy="14.65" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(17.25 15.1) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.64288" y="-0.5292" width="1.28576" height="1.0584" fill="#abcce5" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">J2</text>
+</g>
+</g>
+</g>
+<g data-ref="J3"><title>J3 / 533980271 / 05 audio</title>
+<rect x="0.9549999999999983" y="24.225" width="5.990000000000002" height="9.549999999999997" fill="#d0b9e8" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="2.1499999999999986" cy="29.625" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="2.1499999999999986" cy="28.375" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="4.899999999999999" cy="32.175" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="4.899999999999999" cy="25.825" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(3.9499999999999993 29.0) scale(1)">
+<g transform="rotate(-90)">
+<rect x="-0.64288" y="-0.5292" width="1.28576" height="1.0584" fill="#d0b9e8" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">J3</text>
+</g>
+</g>
+</g>
+<g data-ref="J4"><title>J4 / TYPE-C-31-M-12 / 06 usb-c</title>
+<rect x="26.035" y="26.085" width="9.51" height="10.729999999999997" fill="#c5d58f" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="27.61" cy="34.65" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="27.61" cy="33.85" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="27.61" cy="33.2" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="27.61" cy="32.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="27.61" cy="32.2" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="27.61" cy="31.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="27.61" cy="31.2" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="27.61" cy="30.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="27.61" cy="30.2" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="27.61" cy="29.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="27.61" cy="29.05" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="27.61" cy="28.25" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="28.21" cy="35.775" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="28.21" cy="27.125" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="32.39" cy="35.775" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="32.39" cy="27.125" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(30.79 31.45) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.64288" y="-0.5292" width="1.28576" height="1.0584" fill="#c5d58f" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">J4</text>
+</g>
+</g>
+</g>
+<g data-ref="L102"><title>L102 / FXL0630-1R5-M / 08 controller supply</title>
+<rect x="25.855" y="46.655" width="7.59" height="8.990000000000002" fill="#95c8d0" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="29.65" cy="48.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="29.65" cy="54.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(29.65 51.150000000000006) scale(1)">
+<g transform="rotate(0)">
+<rect x="-1.28576" y="-0.5292" width="2.57152" height="1.0584" fill="#95c8d0" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">L102</text>
+</g>
+</g>
+</g>
+<g data-ref="L2"><title>L2 / XFL4020-152MEC / 03 game supply</title>
+<rect x="2.6950000000000003" y="46.395" width="4.609999999999999" height="4.609999999999999" fill="#f3c58e" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="5.0" cy="49.885" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="5.0" cy="47.515" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(5.0 48.7) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.64288" y="-0.5292" width="1.28576" height="1.0584" fill="#f3c58e" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">L2</text>
+</g>
+</g>
+</g>
+<g data-ref="P101"><title>P101 / OUT / 12 load regulator</title>
+<rect x="4.215" y="0.605" width="3.09" height="3.39" fill="#a4d3b4" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="5.760000000000002" cy="2.3" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(5.76 2.3) scale(1)">
+<g transform="rotate(0)">
+<rect x="-1.28576" y="-0.5292" width="2.57152" height="1.0584" fill="#a4d3b4" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">P101</text>
+</g>
+</g>
+</g>
+<g data-ref="P102"><title>P102 / GND / 12 load regulator</title>
+<rect x="4.215" y="4.555" width="3.09" height="3.3900000000000006" fill="#a4d3b4" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="5.760000000000002" cy="6.25" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(5.76 6.25) scale(1)">
+<g transform="rotate(0)">
+<rect x="-1.28576" y="-0.5292" width="2.57152" height="1.0584" fill="#a4d3b4" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">P102</text>
+</g>
+</g>
+</g>
+<g data-ref="Q1"><title>Q1 / AO3400A / 02 ribbon + card</title>
+<rect x="1.6749999999999972" y="20.235" width="3.950000000000003" height="3.490000000000002" fill="#abcce5" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="2.7124999999999986" cy="21.03" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="2.7124999999999986" cy="22.93" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="4.587499999999999" cy="21.98" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(3.6499999999999986 21.98) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.64288" y="-0.5292" width="1.28576" height="1.0584" fill="#abcce5" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">Q1</text>
+</g>
+</g>
+</g>
+<g data-ref="Q101"><title>Q101 / AO6800 / 07 charger + pack</title>
+<rect x="29.405" y="40.68" width="4.39" height="3.740000000000002" fill="#e0d79d" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="32.8" cy="43.5" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="32.8" cy="42.55" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="32.8" cy="41.6" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="30.4" cy="41.6" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="30.4" cy="42.55" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="30.4" cy="43.5" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(31.6 42.55) scale(1)">
+<g transform="rotate(0)">
+<rect x="-1.28576" y="-0.5292" width="2.57152" height="1.0584" fill="#e0d79d" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">Q101</text>
+</g>
+</g>
+</g>
+<g data-ref="R111"><title>R111 / 0603WAF1303T5E / 07 charger + pack</title>
+<rect x="27.975" y="37.875" width="3.0500000000000003" height="1.5499999999999972" fill="#e0d79d" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="30.325" cy="38.65" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="28.675" cy="38.65" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(29.5 38.65) scale(1)">
+<g transform="rotate(0)">
+<rect x="-1.28576" y="-0.5292" width="2.57152" height="1.0584" fill="#e0d79d" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R111</text>
+</g>
+</g>
+</g>
+<g data-ref="R112"><title>R112 / 0603WAF8200T5E / 07 charger + pack</title>
+<rect x="31.525" y="37.175" width="1.55" height="3.0500000000000043" fill="#e0d79d" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="32.3" cy="37.875" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="32.3" cy="39.525" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(32.3 38.7) scale(1)">
+<g transform="rotate(-90)">
+<rect x="-1.28576" y="-0.5292" width="2.57152" height="1.0584" fill="#e0d79d" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R112</text>
+</g>
+</g>
+</g>
+<g data-ref="R13"><title>R13 / 0402WGF9102TCE / 06 usb-c</title>
+<rect x="19.525" y="22.385" width="1.9499999999999993" height="1.0299999999999976" fill="#c5d58f" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="19.990000000000002" cy="22.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="21.009999999999998" cy="22.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(20.5 22.9) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.8108159999999982" y="-0.44495999999999897" width="1.6216319999999964" height="0.8899199999999979" fill="#c5d58f" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.2826319999999994" font-size="0.8239999999999981" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R13</text>
+</g>
+</g>
+</g>
+<g data-ref="R14"><title>R14 / 0402WGF1002TCE / 06 usb-c</title>
+<rect x="16.925" y="22.385" width="1.9499999999999993" height="1.0299999999999976" fill="#c5d58f" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="18.41" cy="22.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="17.39" cy="22.9" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(17.9 22.9) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.8108159999999982" y="-0.44495999999999897" width="1.6216319999999964" height="0.8899199999999979" fill="#c5d58f" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.2826319999999994" font-size="0.8239999999999981" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R14</text>
+</g>
+</g>
+</g>
+<g data-ref="R15"><title>R15 / 0402WGF4701TCE / 06 usb-c</title>
+<rect x="21.725" y="27.935" width="1.950000000000001" height="1.0300000000000011" fill="#c5d58f" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="23.21" cy="28.45" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="22.189999999999998" cy="28.45" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(22.700000000000003 28.45) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.8108160000000011" y="-0.4449600000000005" width="1.6216320000000022" height="0.889920000000001" fill="#c5d58f" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.2826320000000003" font-size="0.824000000000001" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R15</text>
+</g>
+</g>
+</g>
+<g data-ref="R16"><title>R16 / 0402WGF4701TCE / 06 usb-c</title>
+<rect x="21.725" y="26.685" width="1.950000000000001" height="1.0300000000000011" fill="#c5d58f" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="23.21" cy="27.2" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="22.189999999999998" cy="27.2" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(22.700000000000003 27.2) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.8108160000000011" y="-0.4449600000000005" width="1.6216320000000022" height="0.889920000000001" fill="#c5d58f" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.2826320000000003" font-size="0.824000000000001" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R16</text>
+</g>
+</g>
+</g>
+<g data-ref="R17"><title>R17 / RT0805BRD07976KL / 03 game supply</title>
+<rect x="12.024999999999999" y="44.055" width="3.450000000000003" height="1.990000000000002" fill="#f3c58e" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="14.662500000000001" cy="45.05" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="12.837499999999999" cy="45.05" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(13.75 45.05) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.9643200000000001" y="-0.5292" width="1.9286400000000001" height="1.0584" fill="#f3c58e" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R17</text>
+</g>
+</g>
+</g>
+<g data-ref="R18"><title>R18 / RT0805BRD07180KL / 03 game supply</title>
+<rect x="12.024999999999999" y="41.805" width="3.450000000000003" height="1.990000000000002" fill="#f3c58e" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="12.837499999999999" cy="42.8" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="14.662500000000001" cy="42.8" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(13.75 42.8) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.9643200000000001" y="-0.5292" width="1.9286400000000001" height="1.0584" fill="#f3c58e" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R18</text>
+</g>
+</g>
+</g>
+<g data-ref="R19"><title>R19 / 0402WGF1002TCE / 02 ribbon + card</title>
+<rect x="20.775" y="19.885" width="1.9499999999999993" height="1.0299999999999976" fill="#abcce5" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="21.240000000000002" cy="20.4" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="22.259999999999998" cy="20.4" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(21.75 20.4) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.8108159999999982" y="-0.44495999999999897" width="1.6216319999999964" height="0.8899199999999979" fill="#abcce5" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.2826319999999994" font-size="0.8239999999999981" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R19</text>
+</g>
+</g>
+</g>
+<g data-ref="R20"><title>R20 / 0402WGF1002TCE / 02 ribbon + card</title>
+<rect x="18.525" y="20.685" width="1.9499999999999993" height="1.0300000000000011" fill="#abcce5" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="20.009999999999998" cy="21.2" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="18.990000000000002" cy="21.2" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(19.5 21.2) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.8108160000000011" y="-0.4449600000000005" width="1.6216320000000022" height="0.889920000000001" fill="#abcce5" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.2826320000000003" font-size="0.824000000000001" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R20</text>
+</g>
+</g>
+</g>
+<g data-ref="R21"><title>R21 / 0402WGF1002TCE / 02 ribbon + card</title>
+<rect x="6.074999999999999" y="21.485" width="1.9499999999999993" height="1.0300000000000011" fill="#abcce5" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="7.559999999999999" cy="22.0" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="6.539999999999999" cy="22.0" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(7.049999999999999 22.0) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.8108160000000011" y="-0.4449600000000005" width="1.6216320000000022" height="0.889920000000001" fill="#abcce5" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.2826320000000003" font-size="0.824000000000001" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R21</text>
+</g>
+</g>
+</g>
+<g data-ref="R22"><title>R22 / 0402WGF100JTCE / 02 ribbon + card</title>
+<rect x="7.975000000000001" y="19.785" width="1.9499999999999993" height="1.0300000000000011" fill="#abcce5" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="9.46" cy="20.3" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="8.440000000000001" cy="20.3" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(8.950000000000001 20.3) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.8108160000000011" y="-0.4449600000000005" width="1.6216320000000022" height="0.889920000000001" fill="#abcce5" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.2826320000000003" font-size="0.824000000000001" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R22</text>
+</g>
+</g>
+</g>
+<g data-ref="R5"><title>R5 / 0603WAF1003T5E / 03 game supply</title>
+<rect x="12.875" y="49.725" width="1.5500000000000007" height="3.049999999999997" fill="#f3c58e" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="13.649999999999999" cy="52.075" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="13.649999999999999" cy="50.425" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(13.65 51.25) scale(1)">
+<g transform="rotate(-90)">
+<rect x="-0.64288" y="-0.5292" width="1.28576" height="1.0584" fill="#f3c58e" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R5</text>
+</g>
+</g>
+</g>
+<g data-ref="R8"><title>R8 / 0402WGF1001TCE / 05 audio</title>
+<rect x="12.774999999999999" y="23.935" width="1.9500000000000028" height="1.0300000000000011" fill="#d0b9e8" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="13.239999999999998" cy="24.45" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="14.260000000000002" cy="24.45" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(13.75 24.45) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.5405440000000007" y="-0.4449600000000005" width="1.0810880000000014" height="0.889920000000001" fill="#d0b9e8" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.2826320000000003" font-size="0.824000000000001" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R8</text>
+</g>
+</g>
+</g>
+<g data-ref="RN104"><title>RN104 / TC164-FR-0710KL / 07 charger + pack</title>
+<rect x="19.255000000000003" y="39.555" width="3.1899999999999995" height="3.789999999999999" fill="#e0d79d" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="20.0" cy="40.25" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="20.0" cy="41.05" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="20.0" cy="41.85" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="20.0" cy="42.65" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="21.7" cy="42.65" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="21.7" cy="41.85" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="21.7" cy="41.05" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="21.7" cy="40.25" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(20.85 41.45) scale(1)">
+<g transform="rotate(0)">
+<rect x="-1.6072" y="-0.5292" width="3.2144" height="1.0584" fill="#e0d79d" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN104</text>
+</g>
+</g>
+</g>
+<g data-ref="RN111"><title>RN111 / YC164-FR-075K1L / 09 controller + sense</title>
+<rect x="29.455" y="21.005" width="3.19" height="3.7900000000000027" fill="#c6baf2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="31.95" cy="24.1" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="31.95" cy="23.3" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="31.95" cy="22.5" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="31.95" cy="21.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="30.15" cy="21.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="30.15" cy="22.5" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="30.15" cy="23.3" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="30.15" cy="24.1" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(31.049999999999997 22.9) scale(1)">
+<g transform="rotate(0)">
+<rect x="-1.6072" y="-0.5292" width="3.2144" height="1.0584" fill="#c6baf2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN111</text>
+</g>
+</g>
+</g>
+<g data-ref="RN113"><title>RN113 / 4D03WGF1003T5E / 09 controller + sense</title>
+<rect x="14.305" y="36.305" width="3.789999999999999" height="3.1899999999999977" fill="#c6baf2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="15.0" cy="38.8" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="15.8" cy="38.8" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="16.6" cy="38.8" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="17.4" cy="38.8" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="17.4" cy="37.0" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="16.6" cy="37.0" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="15.8" cy="37.0" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="15.0" cy="37.0" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(16.2 37.9) scale(1)">
+<g transform="rotate(0)">
+<rect x="-1.6072" y="-0.5292" width="3.2144" height="1.0584" fill="#c6baf2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN113</text>
+</g>
+</g>
+</g>
+<g data-ref="SW10"><title>SW10 / B3U-1000P / 13 service</title>
+<rect x="1.1049999999999969" y="9.355" width="4.890000000000004" height="3.389999999999999" fill="#d0d7db" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="1.8500000000000014" cy="11.05" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="5.25" cy="11.05" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(3.549999999999999 11.05) scale(1)">
+<g transform="rotate(0)">
+<rect x="-1.28576" y="-0.5292" width="2.57152" height="1.0584" fill="#d0d7db" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW10</text>
+</g>
+</g>
+</g>
+<g data-ref="SW11"><title>SW11 / B3U-1000P / 13 service</title>
+<rect x="1.1049999999999969" y="16.455" width="4.890000000000004" height="3.3900000000000006" fill="#d0d7db" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="1.8500000000000014" cy="18.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="5.25" cy="18.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(3.549999999999999 18.15) scale(1)">
+<g transform="rotate(0)">
+<rect x="-1.28576" y="-0.5292" width="2.57152" height="1.0584" fill="#d0d7db" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW11</text>
+</g>
+</g>
+</g>
+<g data-ref="TP101"><title>TP101 / GND / 13 service</title>
+<rect x="18.225" y="45.875" width="1.7499999999999982" height="1.75" fill="#d0d7db" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="19.1" cy="46.75" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(19.1 46.75) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.7462" y="-0.2457" width="1.4924" height="0.4914" fill="#d0d7db" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.156065" font-size="0.45499999999999996" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP101</text>
+</g>
+</g>
+</g>
+<g data-ref="TP102"><title>TP102 / CTRL_3V3 / 13 service</title>
+<rect x="15.684999999999999" y="45.875" width="1.75" height="1.75" fill="#d0d7db" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="16.56" cy="46.75" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(16.56 46.75) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.7462" y="-0.2457" width="1.4924" height="0.4914" fill="#d0d7db" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.156065" font-size="0.45499999999999996" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP102</text>
+</g>
+</g>
+</g>
+<g data-ref="TP103"><title>TP103 / DIO / 13 service</title>
+<rect x="18.225" y="48.415" width="1.7499999999999982" height="1.75" fill="#d0d7db" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="19.1" cy="49.29" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(19.1 49.29) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.7462" y="-0.2457" width="1.4924" height="0.4914" fill="#d0d7db" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.156065" font-size="0.45499999999999996" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP103</text>
+</g>
+</g>
+</g>
+<g data-ref="TP104"><title>TP104 / CLK / 13 service</title>
+<rect x="15.684999999999999" y="48.415" width="1.75" height="1.75" fill="#d0d7db" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="16.56" cy="49.29" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(16.56 49.29) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.7462" y="-0.2457" width="1.4924" height="0.4914" fill="#d0d7db" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.156065" font-size="0.45499999999999996" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP104</text>
+</g>
+</g>
+</g>
+<g data-ref="TP105"><title>TP105 / RESET / 13 service</title>
+<rect x="18.225" y="50.955" width="1.7499999999999982" height="1.75" fill="#d0d7db" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="19.1" cy="51.83" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(19.1 51.83) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.7462" y="-0.2457" width="1.4924" height="0.4914" fill="#d0d7db" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.156065" font-size="0.45499999999999996" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP105</text>
+</g>
+</g>
+</g>
+<g data-ref="TP106"><title>TP106 / CTRL_TX / 13 service</title>
+<rect x="15.684999999999999" y="50.955" width="1.75" height="1.75" fill="#d0d7db" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="16.56" cy="51.83" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(16.56 51.83) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.7462" y="-0.2457" width="1.4924" height="0.4914" fill="#d0d7db" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.156065" font-size="0.45499999999999996" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP106</text>
+</g>
+</g>
+</g>
+<g data-ref="TP107"><title>TP107 / CTRL_RX / 13 service</title>
+<rect x="18.225" y="53.495" width="1.7499999999999982" height="1.75" fill="#d0d7db" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="19.1" cy="54.37" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(19.1 54.37) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.7462" y="-0.2457" width="1.4924" height="0.4914" fill="#d0d7db" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.156065" font-size="0.45499999999999996" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP107</text>
+</g>
+</g>
+</g>
+<g data-ref="U104"><title>U104 / YLLCGQ-01-2718-DA1 / 11 air + light</title>
+<rect x="1.0249999999999986" y="1.175" width="2.450000000000003" height="3.3500000000000005" fill="#dfc5b2" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="2.8999999999999986" cy="3.835" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="2.25" cy="3.835" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="1.6000000000000014" cy="3.835" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="2.25" cy="1.66" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(2.25 2.8500000000000005) scale(1)">
+<g transform="rotate(-90)">
+<rect x="-1.28576" y="-0.5292" width="2.57152" height="1.0584" fill="#dfc5b2" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U104</text>
+</g>
+</g>
+</g>
+<g data-ref="U105"><title>U105 / BQ25185DLHR / 07 charger + pack</title>
+<rect x="24.205" y="40.005" width="2.59" height="3.1899999999999977" fill="#e0d79d" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="24.7" cy="42.65" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="25.1" cy="42.65" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="25.5" cy="42.65" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="25.9" cy="42.65" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="26.3" cy="42.65" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="26.3" cy="40.55" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="25.9" cy="40.55" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="25.5" cy="40.55" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="25.1" cy="40.55" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="24.7" cy="40.55" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="25.5" cy="41.6" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(25.5 41.6) scale(1)">
+<g transform="rotate(0)">
+<rect x="-1.28576" y="-0.5292" width="2.57152" height="1.0584" fill="#e0d79d" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U105</text>
+</g>
+</g>
+</g>
+<g data-ref="U106"><title>U106 / TPS63031DSKR / 08 controller supply</title>
+<rect x="21.905" y="49.605" width="3.49" height="3.0900000000000034" fill="#95c8d0" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="24.8" cy="52.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="24.8" cy="51.65" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="24.8" cy="51.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="24.8" cy="50.65" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="24.8" cy="50.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="22.5" cy="50.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="22.5" cy="50.65" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="22.5" cy="51.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="22.5" cy="51.65" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="22.5" cy="52.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="23.65" cy="51.15" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(23.650000000000002 51.15) scale(1)">
+<g transform="rotate(0)">
+<rect x="-1.28576" y="-0.5292" width="2.57152" height="1.0584" fill="#95c8d0" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U106</text>
+</g>
+</g>
+</g>
+<g data-ref="U2"><title>U2 / TPS63020DSJR / 03 game supply</title>
+<rect x="7.555" y="46.655" width="5.09" height="4.089999999999996" fill="#f3c58e" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="11.600000000000001" cy="47.3" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="11.100000000000001" cy="47.3" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="10.600000000000001" cy="47.3" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="10.100000000000001" cy="47.3" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.600000000000001" cy="47.3" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.100000000000001" cy="47.3" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="8.600000000000001" cy="47.3" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="8.600000000000001" cy="50.1" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.100000000000001" cy="50.1" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.600000000000001" cy="50.1" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="10.100000000000001" cy="50.1" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="10.600000000000001" cy="50.1" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="11.100000000000001" cy="50.1" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="11.600000000000001" cy="50.1" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="8.325" cy="48.01" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="11.875" cy="48.01" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="8.325" cy="48.47" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="11.875" cy="48.47" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="10.100000000000001" cy="48.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="8.325" cy="48.93" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="11.875" cy="48.93" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="8.325" cy="49.39" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="11.875" cy="49.39" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(10.1 48.7) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.64288" y="-0.5292" width="1.28576" height="1.0584" fill="#f3c58e" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U2</text>
+</g>
+</g>
+</g>
+<g data-ref="U3"><title>U3 / MAX98357AETE+T / 05 audio</title>
+<rect x="8.305" y="23.555" width="4.289999999999999" height="4.289999999999999" fill="#d0b9e8" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="11.8875" cy="26.45" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="11.8875" cy="25.95" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="11.8875" cy="25.45" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="11.8875" cy="24.95" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="11.2" cy="24.2625" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="10.7" cy="24.2625" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="10.2" cy="24.2625" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.7" cy="24.2625" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.0125" cy="24.95" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.0125" cy="25.45" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.0125" cy="25.95" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.0125" cy="26.45" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="9.7" cy="27.1375" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="10.2" cy="27.1375" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="10.7" cy="27.1375" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="11.2" cy="27.1375" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="10.45" cy="25.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(10.45 25.7) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.64288" y="-0.5292" width="1.28576" height="1.0584" fill="#d0b9e8" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U3</text>
+</g>
+</g>
+</g>
+<g data-ref="U4"><title>U4 / FSUSB42MUX / 06 usb-c</title>
+<rect x="14.254999999999999" y="28.905" width="6.290000000000001" height="3.5899999999999963" fill="#c5d58f" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="15.2" cy="29.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="15.2" cy="30.2" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="15.2" cy="30.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="15.2" cy="31.2" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="15.2" cy="31.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="19.6" cy="31.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="19.6" cy="31.2" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="19.6" cy="30.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="19.6" cy="30.2" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="19.6" cy="29.7" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(17.4 30.7) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.64288" y="-0.5292" width="1.28576" height="1.0584" fill="#c5d58f" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U4</text>
+</g>
+</g>
+</g>
+<g data-ref="U5"><title>U5 / TLV6700DDCR / 06 usb-c</title>
+<rect x="17.105" y="23.705" width="4.1899999999999995" height="3.490000000000002" fill="#c5d58f" rx="0.08" stroke="none" stroke-width="0.1" />
+<circle cx="20.3375" cy="26.4" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="20.3375" cy="25.45" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="20.3375" cy="24.5" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="18.0625" cy="24.5" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="18.0625" cy="25.45" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<circle cx="18.0625" cy="26.4" r="0.08" fill="#5f736f" stroke="none" stroke-width="0.1"/>
+<g transform="translate(19.2 25.45) scale(1)">
+<g transform="rotate(0)">
+<rect x="-0.64288" y="-0.5292" width="1.28576" height="1.0584" fill="#c5d58f" rx="0.06" stroke="none" stroke-width="0.1" />
+<text x="0" y="0.33614" font-size="0.98" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U5</text>
+</g>
+</g>
+</g>
+</g>
+<rect x="86" y="1343" width="23" height="23" fill="#afdfd2" rx="3" stroke="none" stroke-width="0.1" />
+<text x="120" y="1360" font-size="18" font-weight="400" font-family="DejaVu Sans" text-anchor="start" fill="#273342">01 game core</text>
+<rect x="389" y="1343" width="23" height="23" fill="#abcce5" rx="3" stroke="none" stroke-width="0.1" />
+<text x="423" y="1360" font-size="18" font-weight="400" font-family="DejaVu Sans" text-anchor="start" fill="#273342">02 ribbon + card</text>
+<rect x="692" y="1343" width="23" height="23" fill="#f3c58e" rx="3" stroke="none" stroke-width="0.1" />
+<text x="726" y="1360" font-size="18" font-weight="400" font-family="DejaVu Sans" text-anchor="start" fill="#273342">03 game supply</text>
+<rect x="995" y="1343" width="23" height="23" fill="#f5adbe" rx="3" stroke="none" stroke-width="0.1" />
+<text x="1029" y="1360" font-size="18" font-weight="400" font-family="DejaVu Sans" text-anchor="start" fill="#273342">04 controls</text>
+<rect x="1298" y="1343" width="23" height="23" fill="#d0b9e8" rx="3" stroke="none" stroke-width="0.1" />
+<text x="1332" y="1360" font-size="18" font-weight="400" font-family="DejaVu Sans" text-anchor="start" fill="#273342">05 audio</text>
+<rect x="86" y="1387" width="23" height="23" fill="#c5d58f" rx="3" stroke="none" stroke-width="0.1" />
+<text x="120" y="1404" font-size="18" font-weight="400" font-family="DejaVu Sans" text-anchor="start" fill="#273342">06 usb-c</text>
+<rect x="389" y="1387" width="23" height="23" fill="#e0d79d" rx="3" stroke="none" stroke-width="0.1" />
+<text x="423" y="1404" font-size="18" font-weight="400" font-family="DejaVu Sans" text-anchor="start" fill="#273342">07 charger + pack</text>
+<rect x="692" y="1387" width="23" height="23" fill="#95c8d0" rx="3" stroke="none" stroke-width="0.1" />
+<text x="726" y="1404" font-size="18" font-weight="400" font-family="DejaVu Sans" text-anchor="start" fill="#273342">08 controller supply</text>
+<rect x="995" y="1387" width="23" height="23" fill="#c6baf2" rx="3" stroke="none" stroke-width="0.1" />
+<text x="1029" y="1404" font-size="18" font-weight="400" font-family="DejaVu Sans" text-anchor="start" fill="#273342">09 controller + sense</text>
+<rect x="1298" y="1387" width="23" height="23" fill="#efb690" rx="3" stroke="none" stroke-width="0.1" />
+<text x="1332" y="1404" font-size="18" font-weight="400" font-family="DejaVu Sans" text-anchor="start" fill="#273342">10 serial link</text>
+<rect x="86" y="1431" width="23" height="23" fill="#dfc5b2" rx="3" stroke="none" stroke-width="0.1" />
+<text x="120" y="1448" font-size="18" font-weight="400" font-family="DejaVu Sans" text-anchor="start" fill="#273342">11 air + light</text>
+<rect x="389" y="1431" width="23" height="23" fill="#a4d3b4" rx="3" stroke="none" stroke-width="0.1" />
+<text x="423" y="1448" font-size="18" font-weight="400" font-family="DejaVu Sans" text-anchor="start" fill="#273342">12 load regulator</text>
+<rect x="692" y="1431" width="23" height="23" fill="#d0d7db" rx="3" stroke="none" stroke-width="0.1" />
+<text x="726" y="1448" font-size="18" font-weight="400" font-family="DejaVu Sans" text-anchor="start" fill="#273342">13 service</text>
+</svg>
