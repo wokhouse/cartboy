@@ -1,5 +1,11 @@
 # gameyboy-cart · 2c · Pocket integration
 
+## 2c.11 · straight ribbon return · order on hold
+
+[KiCad project](layout/stage-2c/pocket-11/Pocket.kicad_pro) · [aligned views](layout/stage-2c/check-11/axis.png) · [flat-panel gauge](layout/stage-2c/check-11/gauge.pdf) · [routing and fit checks](layout/stage-2c/check-11/README.md).
+
+The frame, slot and J2 row now share x 17.25 mm. Use the relaxed tail, not the asymmetric shoulder, to check registration. The actual exit offset and shoulder are not dimensioned. Check the opening and the approach past J4 and J3 before fabrication. Do not pull the ribbon sideways. The HC and electrical holds remain. Replay `bash layout/stage-2c/check-11/verify.sh`.
+
 ## 2c.10 · display socket trial · order on hold
 
 [KiCad project](layout/stage-2c/pocket-10/Pocket.kicad_pro) · [rear placement review](layout/stage-2c/check-10/join.png) · [flat-sample gauge](layout/stage-2c/check-10/gauge.pdf) · [fit and routing evidence](layout/stage-2c/check-10/README.md) · [updated questions, unsent](layout/stage-2c/check-10/questions.md).
