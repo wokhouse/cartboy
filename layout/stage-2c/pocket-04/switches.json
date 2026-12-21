@@ -1,0 +1,118 @@
+[
+  {
+    "search": "2026-12-21T03:41:09+00:00",
+    "detail": "2026-12-21T03:42:14+00:00",
+    "page": "2026-12-21T03:41:57+00:00",
+    "title": "B3U-1000P | Omron Electronics | JLCPCB",
+    "service": "Economic and Standard",
+    "process": "SMT Assembly",
+    "componentCode": "C231329",
+    "componentModelEn": "B3U-1000P",
+    "componentBrandEn": "Omron Electronics",
+    "componentProductType": 0,
+    "componentLibraryType": "expand",
+    "componentSpecificationEn": "SMD,3x2.5mm",
+    "preferredComponentFlag": false,
+    "assemblyProcess": "SMT",
+    "assemblyMode": "smtWeld",
+    "leastNumber": 5,
+    "leastPatchNumber": 5,
+    "minPurchaseNum": 1,
+    "lossNumber": 2,
+    "specialComponentFee": 0.0,
+    "stock": [
+      78893,
+      78893
+    ],
+    "bands": [
+      [
+        1,
+        49,
+        0.1613
+      ],
+      [
+        50,
+        149,
+        0.1228
+      ],
+      [
+        150,
+        499,
+        0.1039
+      ],
+      [
+        500,
+        3499,
+        0.0872
+      ],
+      [
+        3500,
+        6999,
+        0.0826
+      ],
+      [
+        7000,
+        -1,
+        0.0798
+      ]
+    ]
+  },
+  {
+    "search": "2026-12-21T03:41:10+00:00",
+    "detail": "2026-12-21T03:42:14+00:00",
+    "page": "2026-12-21T03:41:58+00:00",
+    "title": "B3U-3000P | Omron Electronics | JLCPCB",
+    "service": "Economic and Standard",
+    "process": "SMT Assembly",
+    "componentCode": "C963349",
+    "componentModelEn": "B3U-3000P",
+    "componentBrandEn": "Omron Electronics",
+    "componentProductType": 0,
+    "componentLibraryType": "expand",
+    "componentSpecificationEn": "SMD,3x2.5mm",
+    "preferredComponentFlag": false,
+    "assemblyProcess": "SMT",
+    "assemblyMode": "smtWeld",
+    "leastNumber": 5,
+    "leastPatchNumber": 5,
+    "minPurchaseNum": 1,
+    "lossNumber": 0,
+    "specialComponentFee": 0.0,
+    "stock": [
+      2542,
+      2542
+    ],
+    "bands": [
+      [
+        1,
+        49,
+        0.3689
+      ],
+      [
+        50,
+        149,
+        0.2868
+      ],
+      [
+        150,
+        499,
+        0.2516
+      ],
+      [
+        500,
+        2499,
+        0.2078
+      ],
+      [
+        2500,
+        3999,
+        0.186
+      ],
+      [
+        4000,
+        -1,
+        0.1743
+      ]
+    ]
+  }
+]

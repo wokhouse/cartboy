@@ -1,0 +1,136 @@
+ref,face,owner,cell,constraint,reason,origin_x,origin_y,origin_move_mm,a_x,a_y,a_move_mm,b_x,b_y,b_move_mm
+C1,F,01 game core,,pin,pin escape and local return / Crystal input load,23.45,15.4,0.0,23.45,15.4,0.0,23.45,15.4,0.0
+C10,F,01 game core,,pin,pin escape and local return / U1.38 bypass,13.5,5.85,0.0,13.505,5.875,0.0255,13.505,5.875,0.0255
+C101,F,12 load regulator,,pin,pin escape and local return / Local U101 input reservoir,8.7,18.65,0.0,8.7,18.65,0.0,8.7,18.65,0.0
+C102,F,12 load regulator,,pin,pin escape and local return / Load reservoir after L101.,14.75,24.9,0.0,14.75,24.9,0.0,14.75,24.9,0.0
+C104,F,12 load regulator,,pin,pin escape and local return / Feed-forward across R101.,8.95,23.75,0.0,8.95,23.75,0.0,8.95,23.75,0.0
+C106,F,09 controller + sense,09a controller,pin,pin escape and local return / U103 bypass,20.85,40.6,0.0,20.85,40.6,0.0,20.85,40.6,0.0
+C107,F,09 controller + sense,09b inputs,pin,pin escape and local return / U117 bypass,17.4,29.55,0.0,17.4,29.55,0.0,17.4,29.55,0.0
+C108,F,09 controller + sense,09a controller,pin,pin escape and local return / reset filter,22.2,40.6,0.0,22.2,40.6,0.0,22.2,40.6,0.0
+C109,B,11 air + light,11a pressure,pin,pin escape and local return / U104 bypass,32.42,6.75,0.0,32.42,6.75,0.0,32.42,6.75,0.0
+C11,F,01 game core,,pin,pin escape and local return / U1.45 bypass,9.8,5.85,0.0,9.8,5.875,0.025,9.8,5.875,0.025
+C110,B,07 charger + pack,07a charger,pin,pin escape and local return / Local charger input capacitor in addition to C27 at the data clamp.,10.05,38.65,0.0,10.05,38.65,0.0,10.05,38.65,0.0
+C111,B,07 charger + pack,07a charger,pin,pin escape and local return / U105 system reservoir,10.9,44.5,0.0,10.9,44.5,0.0,10.9,44.5,0.0
+C112,B,07 charger + pack,07a charger,pin,pin escape and local return / local BAT bypass,7.05,44.5,0.0,7.05,44.5,0.0,7.05,44.5,0.0
+C113,B,08 controller supply,,pin,pin escape and local return / Local logic converter input reservoir.,11.05,48.15,0.0,11.05,48.15,0.0,11.05,48.15,0.0
+C114,B,08 controller supply,,pin,pin escape and local return / Logic analog supply bypass.,13.55,51.15,0.0,13.55,51.15,0.0,13.55,51.15,0.0
+C115,B,08 controller supply,,pin,pin escape and local return / local logic output filter,11.05,54.15,0.0,11.05,54.15,0.0,11.05,54.15,0.0
+C12,F,01 game core,,pin,pin escape and local return / U1.44 bypass,11.0,5.85,0.0,11.035,5.875,0.04301,11.035,5.875,0.04301
+C13,F,01 game core,,pin,pin escape and local return / U1.53 bypass,7.55,12.5,0.0,7.55,12.5,0.0,7.55,12.5,0.0
+C14,F,01 game core,,pin,pin escape and local return / U1.54 bypass,7.55,13.75,0.0,7.55,13.75,0.0,7.55,13.75,0.0
+C15,F,01 game core,,pin,pin escape and local return / U1.6 bypass,12.0,16.45,0.0,12.0,16.45,0.0,12.0,16.45,0.0
+C16,F,01 game core,,pin,pin escape and local return / U1.23 bypass,18.05,11.15,0.0,18.05,11.15,0.0,18.05,11.15,0.0
+C17,F,01 game core,,pin,pin escape and local return / U1.39 bypass,12.25,5.85,0.0,12.27,5.875,0.03202,12.27,5.875,0.03202
+C18,B,03 game supply,03a converter,pin,pin escape and local return / U2 VIN reservoir,25.25,51.95,0.0,25.35,51.95,0.1,25.35,51.95,0.1
+C19,B,03 game supply,03a converter,pin,pin escape and local return / U2 VIN reservoir,25.4,54.2,0.0,25.35,54.2,0.05,25.35,54.2,0.05
+C2,F,01 game core,,pin,pin escape and local return / Crystal return load,21.35,8.7,0.0,21.35,8.7,0.0,21.35,8.7,0.0
+C20,B,03 game supply,03a converter,pin,pin escape and local return / U2.1 control bypass,21.05,47.4,0.0,21.05,47.4,0.0,21.05,47.4,0.0
+C21,B,03 game supply,03a converter,pin,pin escape and local return / U2 output bank,25.05,44.55,0.0,25.05,44.55,0.0,25.05,44.55,0.0
+C22,B,03 game supply,03a converter,pin,pin escape and local return / U2 output bank,25.05,41.05,0.0,25.05,41.05,0.0,25.05,41.05,0.0
+C23,B,03 game supply,03a converter,pin,pin escape and local return / U2 output bank,30.05,44.55,0.0,30.05,44.55,0.0,30.05,44.55,0.0
+C24,B,02 ribbon + card,02a ribbon,pin,pin escape and local return / Flex supply reservoir,7.25,20.4,0.0,7.25,20.4,0.0,7.25,20.4,0.0
+C25,B,05 audio,,pin,pin escape and local return / U3 high-frequency bypass,20.75,25.95,0.0,20.75,25.95,0.0,21.65,27.95,2.19317
+C26,B,05 audio,,pin,pin escape and local return / U3 audio reservoir,22.65,22.3,0.0,23.35,22.3,0.7,24.25,24.3,2.56125
+C27,B,06 usb-c,,pin,pin escape and local return / Port filter,11.9,34.1,0.0,11.6575,34.1,0.2425,11.6575,34.1,0.2425
+C28,B,06 usb-c,,pin,pin escape and local return / U4 bypass,19.35,28.05,0.0,18.82,28.05,0.53,18.78,28.05,0.57
+C29,B,06 usb-c,,pin,pin escape and local return / U5 bypass,18.55,25.45,0.0,18.55,25.45,0.0,12.7,24.05,6.01519
+C3,F,01 game core,,pin,pin escape and local return / U1.49 VREG input,7.75,8.7,0.0,7.75,8.7,0.0,7.75,8.7,0.0
+C30,B,02 ribbon + card,02a ribbon,pin,pin escape and local return / Panel bypass,10.55,20.4,0.0,10.55,20.4,0.0,10.55,20.4,0.0
+C31,F,02 ribbon + card,02b card,pin,pin escape and local return / Card bypass,32.58,17.0,0.0,32.58,17.025,0.025,32.58,17.025,0.025
+C32,F,02 ribbon + card,02b card,pin,pin escape and local return / Card reservoir,29.55,16.65,0.0,29.66,16.65,0.11,29.66,16.65,0.11
+C33,F,10 serial link,,pin,pin escape and local return / U7 SYS_3V3 bypass,15.72,37.9,0.0,15.72,37.9,0.0,15.72,37.9,0.0
+C34,F,10 serial link,,pin,pin escape and local return / U7 CTRL_3V3 bypass,11.72,35.6,0.0,11.72,35.6,0.0,11.72,35.6,0.0
+C4,F,01 game core,,pin,pin escape and local return / U1.46 analogue filter,7.35,6.1,0.0,7.35,6.1,0.0,7.35,6.1,0.0
+C5,F,01 game core,,pin,pin escape and local return / L1 output at U1.50,6.45,8.7,0.0,6.45,8.7,0.0,6.45,8.7,0.0
+C6,F,01 game core,,pin,pin escape and local return / U1.1 bypass,9.85,16.45,0.0,9.85,16.45,0.0,9.85,16.45,0.0
+C7,F,01 game core,,pin,pin escape and local return / U1.11 bypass,14.2,16.45,0.0,14.2,16.45,0.0,14.2,16.45,0.0
+C8,F,01 game core,,pin,pin escape and local return / U1.20 bypass,18.05,12.7,0.0,18.05,12.7,0.0,18.05,12.7,0.0
+C9,F,01 game core,,pin,pin escape and local return / U1.30 bypass,15.9,5.85,0.0,15.975,5.875,0.07906,15.975,5.875,0.07906
+D1,B,06 usb-c,,pin,pin escape and local return / Data and bus transient suppressor near J4,11.0,31.45,0.0,11.0,31.45,0.0,11.0,31.45,0.0
+D101,F,11 air + light,,fixed,light pipe / Status indicator. Keep an optical path to the top light pipe.,2.4,2.15,0.0,2.4,2.15,0.0,2.4,2.15,0.0
+J102,B,07 charger + pack,,fixed,"panel, edge or plug access / Pack positive, thermistor and return. Harness external.",3.325,15.2,0.0,3.325,15.2,0.0,3.325,15.2,0.0
+J2,B,02 ribbon + card,02a ribbon,fixed,"panel, edge or plug access / ER-TFT1.54-3. Bottom contact trial. Verify tail orientation and engagement.",17.25,16.05,0.0,17.25,16.05,0.0,17.25,16.05,0.0
+J3,B,05 audio,,fixed,"panel, edge or plug access / Floating bridge output to Adafruit 4227, 8 ohm speaker",31.1,29.0,0.0,31.1,29.0,0.0,31.1,29.0,0.0
+J4,B,06 usb-c,,fixed,"panel, edge or plug access / Single USB-C port. Data to U1. VBUS to U105 and Q101. CC to RN111 and U117.",3.15,31.45,0.0,3.15,31.45,0.0,3.15,31.45,0.0
+J5,F,02 ribbon + card,02b card,fixed,"panel, edge or plug access / microSD push-pull, SPI. Detect unused.",27.05,24.7,0.0,27.05,24.7,0.0,27.05,24.7,0.0
+L1,F,01 game core,,pin,"pin escape and local return / Core converter, dot at pin 1 on the 1.1 V side",4.6,8.65,0.0,4.6,8.65,0.0,4.6,8.65,0.0
+L101,F,12 load regulator,,pin,pin escape and local return / Convert switching pulses to filtered output current.,12.05,21.1,0.0,12.05,21.1,0.0,12.05,21.1,0.0
+L102,B,08 controller supply,,pin,pin escape and local return / logic converter inductor,4.85,51.15,0.0,4.85,51.15,0.0,4.85,51.15,0.0
+L2,B,03 game supply,03a converter,pin,pin escape and local return / Buck-boost energy storage,29.5,48.7,0.0,29.5,48.7,0.0,29.5,48.7,0.0
+P101,B,12 load regulator,,pin,regulator reservoir and wire exit / External load land. Disconnected.,28.74,2.3,0.0,22.55,30.85,29.21333,15.78,23.18,24.57511
+P102,B,12 load regulator,,pin,regulator reservoir and wire exit / External load land. Disconnected.,28.74,6.25,0.0,22.55,34.55,28.96905,15.78,26.8,24.29535
+Q1,B,02 ribbon + card,02a ribbon,pin,pin escape and local return / GP29 backlight switch. R21 holds off at reset.,30.85,21.98,0.0,30.85,21.98,0.0,30.85,21.98,0.0
+Q101,B,07 charger + pack,07a charger,pin,pin escape and local return / G1 sinks active-low charge enable. USB voltage on G2 clamps the common pulse path.,2.9,42.55,0.0,2.9,42.55,0.0,2.9,42.55,0.0
+R1,F,01 game core,,pin,pin escape and local return / Crystal drive limit,19.95,11.4,0.0,19.95,11.4,0.0,19.95,11.4,0.0
+R10,F,01 game core,,pin,pin escape and local return / D+ termination,5.35,12.32,0.0,5.35,12.32,0.0,5.35,12.32,0.0
+R101,F,12 load regulator,,pin,pin escape and local return / Upper feedback leg. Select a and b before the pulse.,8.95,25.47,0.0,8.95,25.47,0.0,8.95,25.47,0.0
+R104,F,12 load regulator,,pin,pin escape and local return / Common feedback return.,5.45,23.75,0.0,5.45,23.75,0.0,5.45,23.75,0.0
+R111,B,07 charger + pack,07a charger,pin,pin escape and local return / Table 6-1: ILIM500 and 4.1 V termination setting.,5.0,38.65,0.0,5.0,38.65,0.0,5.0,38.65,0.0
+R112,B,07 charger + pack,07a charger,align,align locally after checking signal access / Fast charge setting. Check DPM headroom under concurrent controller load.,2.2,38.7,0.0,2.2,38.65,0.05,2.2,38.65,0.05
+R13,B,06 usb-c,,align,align locally after checking signal access / USB sense high leg,14.0,22.9,0.0,14.0,22.9,0.0,9.75,26.85,5.80215
+R14,B,06 usb-c,,align,align locally after checking signal access / USB sense low leg,16.6,22.9,0.0,16.6,22.9,0.0,12.05,26.85,6.02536
+R15,B,06 usb-c,,align,align locally after checking signal access / Port disconnected by default,11.8,28.45,0.0,11.8,28.45,0.0,12.05,28.35,0.26926
+R16,B,06 usb-c,,align,align locally after checking signal access / GP1 logic pull-up,11.8,27.2,0.0,11.8,27.2,0.0,9.75,28.35,2.35053
+R17,B,03 game supply,03a converter,pin,pin escape and local return / 0.1% high leg,20.75,45.05,0.0,20.75,45.05,0.0,20.75,45.05,0.0
+R18,B,03 game supply,03a converter,pin,pin escape and local return / 0.1% low leg,20.75,42.8,0.0,20.75,42.8,0.0,20.75,42.8,0.0
+R19,B,02 ribbon + card,02a ribbon,align,align locally after checking signal access / Deselect panel at reset,12.75,20.4,0.0,12.75,20.4,0.0,12.75,20.4,0.0
+R2,F,01 game core,,pin,pin escape and local return / Filter core regulator bias,5.15,6.1,0.0,5.15,6.1,0.0,5.15,6.1,0.0
+R20,B,02 ribbon + card,02a ribbon,align,align locally after checking signal access / Release panel reset,15.0,21.2,0.0,14.95,20.4,0.80156,14.95,20.4,0.80156
+R21,B,02 ribbon + card,02a ribbon,align,align locally after checking signal access / Disable light at reset,27.45,22.0,0.0,27.45,21.98,0.02,27.45,21.98,0.02
+R22,B,02 ribbon + card,02a ribbon,align,align locally after checking signal access / 10 ohm 1 percent. Limit the backlight on the game rail.,25.55,20.3,0.0,25.55,20.4,0.1,25.55,20.4,0.1
+R23,F,02 ribbon + card,02b card,align,align locally after checking signal access / Deselect card during boot,18.2,21.2,0.0,18.2,21.2,0.0,18.2,21.2,0.0
+R3,F,01 game core,,align,align locally after checking signal access / Limit boot strap current,7.55,15.0,0.0,7.55,15.0,0.0,7.55,15.0,0.0
+R4,F,01 game core,,align,align locally after checking signal access / Reset pull-up,22.05,7.4,0.0,22.05,7.4,0.0,22.05,7.4,0.0
+R5,B,03 game supply,03a converter,align,align locally after checking signal access / Off bias at open switch,20.85,51.25,0.0,20.85,51.25,0.0,20.85,51.25,0.0
+R6,F,01 game core,,pin,pin escape and local return / GP18 shared clock and write strobe,17.95,7.55,0.0,17.95,7.55,0.0,17.95,7.55,0.0
+R7,F,01 game core,,pin,pin escape and local return / GP19 shared MOSI and LCD D0,14.7,5.85,0.0,14.74,5.875,0.04717,14.74,5.875,0.04717
+R8,B,05 audio,,align,align locally after checking signal access / Mute bias during reset,20.75,24.45,0.0,20.75,24.45,0.0,21.65,26.45,2.19317
+R9,F,01 game core,,pin,pin escape and local return / D- termination,5.35,11.1,0.0,5.35,11.1,0.0,5.35,11.1,0.0
+RN1,F,04 controls,04a d-pad,align,"align locally after checking signal access / Four isolated pulls, opposite pairs",3.8,39.35,0.0,3.8,39.35,0.0,3.8,39.35,0.0
+RN102,F,09 controller + sense,09a controller,align,align locally after checking signal access / Boot and sample enable default low. Both charger status lines have 10 kΩ pull-ups.,18.05,41.6,0.0,18.05,41.6,0.0,18.05,41.6,0.0
+RN103,F,09 controller + sense,09a controller,align,align locally after checking signal access / RGB series elements and controller current limiting into the USB clamp.,24.83,41.15,0.0,24.83,41.15,0.0,24.83,41.15,0.0
+RN104,B,07 charger + pack,07a charger,pin,pin escape and local return / Default CE high and gate low. Divide pack voltage before U117.,13.65,41.45,0.0,13.65,41.45,0.0,13.65,41.45,0.0
+RN109,F,12 load regulator,,pin,pin escape and local return / Two independent preset legs. Default EN and pressure low.,5.1,20.35,0.0,5.1,20.35,0.0,5.1,20.35,0.0
+RN111,B,09 controller + sense,09b inputs,pin,"pin escape and local return / Two CC terminations, bus lower leg and switched pack sense load.",3.45,22.9,0.0,3.45,22.9,0.0,3.45,22.9,0.0
+RN113,B,09 controller + sense,09b inputs,align,align locally after checking signal access / Drain both CC inputs and thermistor readback while isolated. Bus upper leg.,18.3,37.9,0.0,18.3,37.9,0.0,18.3,37.9,0.0
+RN2,F,04 controls,04b action,align,"align locally after checking signal access / Four isolated pulls, opposite pairs",9.5,36.8,0.0,9.5,36.8,0.0,9.5,36.8,0.0
+RN3,F,02 ribbon + card,02b card,align,align locally after checking signal access / Idle levels DAT2 / DAT0 / CMD / DAT1,18.435,24.15,0.0,18.435,24.15,0.0,18.435,24.15,0.0
+SW1,F,03 game supply,,fixed,actuator axis / Game enable only. R5 pulls down when off.,32.05,36.85,0.0,32.05,36.85,0.0,32.05,36.85,0.0
+SW10,B,13 service,13a recovery,fixed,actuator axis / Recessed tool access only,30.95,11.05,0.0,30.95,11.05,0.0,30.95,11.05,0.0
+SW11,B,13 service,13a recovery,fixed,actuator axis / Recessed tool access only,30.95,18.15,0.0,30.95,18.15,0.0,30.95,18.15,0.0
+SW2,F,04 controls,04a d-pad,fixed,"actuator axis / Face control, press to ground",8.7,42.8,0.0,8.7,42.8,0.0,8.7,42.8,0.0
+SW3,F,04 controls,04a d-pad,fixed,"actuator axis / Face control, press to ground",8.7,52.1,0.0,8.7,52.1,0.0,8.7,52.1,0.0
+SW4,F,04 controls,04a d-pad,fixed,"actuator axis / Face control, press to ground",4.05,47.45,0.0,4.05,47.45,0.0,4.05,47.45,0.0
+SW5,F,04 controls,04a d-pad,fixed,"actuator axis / Face control, press to ground",13.35,47.45,0.0,13.35,47.45,0.0,13.35,47.45,0.0
+SW6,F,04 controls,04b action,fixed,"actuator axis / Face control, press to ground",29.45,45.4,0.0,29.45,45.4,0.0,29.45,45.4,0.0
+SW7,F,04 controls,04b action,fixed,"actuator axis / Face control, press to ground",21.65,49.65,0.0,21.65,49.65,0.0,21.65,49.65,0.0
+SW8,F,04 controls,04c menu,fixed,"actuator axis / Left edge, lateral press",1.65,9.25,0.0,1.65,9.25,0.0,1.65,9.25,0.0
+SW9,F,04 controls,04c menu,fixed,"actuator axis / Left edge, lateral press",1.65,17.5,0.0,1.65,17.5,0.0,1.65,17.5,0.0
+TP1,F,13 service,13b game pads,fixed,fixture pitch / Service contact only,26.4,6.1,0.0,26.4,6.1,0.0,26.4,6.1,0.0
+TP101,B,13 service,13c controller pads,fixed,fixture pitch / Monitor or service pad,15.4,46.75,0.0,15.4,46.75,0.0,15.4,46.75,0.0
+TP102,B,13 service,13c controller pads,fixed,fixture pitch / Monitor or service pad,17.94,46.75,0.0,17.94,46.75,0.0,17.94,46.75,0.0
+TP103,B,13 service,13c controller pads,fixed,fixture pitch / Monitor or service pad,15.4,49.29,0.0,15.4,49.29,0.0,15.4,49.29,0.0
+TP104,B,13 service,13c controller pads,fixed,fixture pitch / Monitor or service pad,17.94,49.29,0.0,17.94,49.29,0.0,17.94,49.29,0.0
+TP105,B,13 service,13c controller pads,fixed,fixture pitch / Monitor or service pad,15.4,51.83,0.0,15.4,51.83,0.0,15.4,51.83,0.0
+TP106,B,13 service,13c controller pads,fixed,fixture pitch / Monitor or service pad,17.94,51.83,0.0,17.94,51.83,0.0,17.94,51.83,0.0
+TP107,B,13 service,13c controller pads,fixed,fixture pitch / Monitor or service pad,15.4,54.37,0.0,15.4,54.37,0.0,15.4,54.37,0.0
+TP2,F,13 service,13b game pads,fixed,fixture pitch / Service contact only,28.94,6.1,0.0,28.94,6.1,0.0,28.94,6.1,0.0
+TP3,F,13 service,13b game pads,fixed,fixture pitch / Service contact only,31.48,6.1,0.0,31.48,6.1,0.0,31.48,6.1,0.0
+TP4,F,13 service,13b game pads,fixed,fixture pitch / Service contact only,26.4,8.64,0.0,26.4,8.64,0.0,26.4,8.64,0.0
+TP5,F,13 service,13b game pads,fixed,fixture pitch / Service contact only,28.94,8.64,0.0,28.94,8.64,0.0,28.94,8.64,0.0
+TP6,F,13 service,13b game pads,fixed,fixture pitch / Service contact only,31.48,8.64,0.0,31.48,8.64,0.0,31.48,8.64,0.0
+TP7,F,13 service,13b game pads,fixed,fixture pitch / Monitor only: game UART1 TX,26.4,11.18,0.0,26.4,11.18,0.0,26.4,11.18,0.0
+TP8,F,13 service,13b game pads,fixed,fixture pitch / Monitor only: game UART1 RX,28.94,11.18,0.0,28.94,11.18,0.0,28.94,11.18,0.0
+U1,F,01 game core,,pin,pin escape and local return / Processor and 2 MB stacked flash,12.85,11.15,0.0,12.85,11.15,0.0,12.85,11.15,0.0
+U101,F,12 load regulator,,pin,pin escape and local return / Regulate the load from PACK. PG is not current feedback.,8.7,21.1,0.0,8.7,21.1,0.0,8.7,21.1,0.0
+U103,F,09 controller + sense,09a controller,pin,pin escape and local return / System-menu requests on USART1. Read PG with internal pull-up. Never use PA13 as a key.,21.8,35.65,0.0,21.8,35.65,0.0,21.8,35.65,0.0
+U104,B,11 air + light,11a pressure,fixed,front bore and rear seal / Pressure input. TM open per pin table pending confirmation.,32.25,2.85,0.0,32.25,2.85,0.0,32.25,2.85,0.0
+U105,B,07 charger + pack,07a charger,pin,pin escape and local return / Control supply path and charger only. No game load on SYS.,9.0,41.6,0.0,9.0,41.6,0.0,9.0,41.6,0.0
+U106,B,08 controller supply,,pin,pin escape and local return / Fixed 3.3 V from SYS. PS/SYNC high.,10.85,51.15,0.0,10.85,51.15,0.0,10.85,51.15,0.0
+U117,F,09 controller + sense,09b inputs,pin,"pin escape and local return / Connect CC, pack and thermistor to the ADC only after logic startup.",12.2,30.6,0.0,12.2,30.6,0.0,12.2,30.6,0.0
+U2,B,03 game supply,03a converter,pin,"pin escape and local return / 3.211 V nominal, forced PWM",24.4,48.7,0.0,24.4,48.7,0.0,24.4,48.7,0.0
+U3,B,05 audio,,pin,"pin escape and local return / Left slot, 6 dB gain, low for shutdown",24.05,25.7,0.0,24.05,25.7,0.0,24.95,27.7,2.19317
+U4,B,06 usb-c,,pin,"pin escape and local return / Disconnect the data pair without VBUS, including ROM boot",17.1,30.7,0.0,17.1,30.7,0.0,16.6,30.7,0.5
+U5,B,06 usb-c,,pin,"pin escape and local return / Separate port gate and host sense, both from the local rail",15.3,25.45,0.0,15.3,25.45,0.0,9.45,24.05,6.01519
+U7,F,10 serial link,,pin,pin escape and local return / Full duplex across switched and resident supplies. Not a safety channel.,13.72,36.85,0.0,13.72,36.85,0.0,13.72,36.85,0.0
+Y1,F,01 game core,,pin,"pin escape and local return / 12 MHz, 10 pF specified load",22.6,12.0,0.0,22.6,12.0,0.0,22.6,12.0,0.0

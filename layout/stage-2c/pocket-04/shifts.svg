@@ -1,0 +1,3486 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1640" height="1920" viewBox="0 0 1640 1920">
+<rect x="0" y="0" width="1640" height="1920" fill="#f4f4ef" rx="0" stroke="none" stroke-width="0.1" />
+<defs><linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#303d47"/><stop offset="1" stop-color="#111922"/></linearGradient><linearGradient id="shell" x2="0" y2="1"><stop stop-color="#fdfdfb"/><stop offset="1" stop-color="#e2e4df"/></linearGradient></defs>
+<text x="67" y="67" font-size="42" font-weight="700" font-family="DejaVu Sans" text-anchor="start" fill="#1a212c">placement changes</text>
+<text x="69" y="107" font-size="21" font-weight="400" font-family="DejaVu Sans" text-anchor="start" fill="#596571">white dashes: shared axes or edges     /     arrows: movement from 2c.03     /     dots: moves under 0.42 mm</text>
+<text x="1560" y="62" font-size="19" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="end" fill="#087268">POCKET  /  2C.04</text>
+<text x="1560" y="102" font-size="17" font-weight="400" font-family="DejaVu Sans Mono" text-anchor="end" fill="#596571">ALIGNMENT</text>
+<path d="M68,137 L1564,137" stroke="#c3cfc9" fill="none" stroke-width="1.5"/>
+<text x="332" y="189.25" font-size="25" font-weight="700" font-family="DejaVu Sans" text-anchor="middle" fill="#1a212c">2c.03    /    original</text>
+<g transform="translate(130.52 230) scale(11.68)">
+<rect x="0" y="0" width="34.5" height="56.733333" fill="#1a2835" rx="0" stroke="none" stroke-width="0.1" />
+<g data-site="C109"><title>C109 / 11 air + light</title>
+<rect x="1.0949999999999989" y="6.215" width="1.9700000000000024" height="1.0700000000000003" fill="#e6c3aa" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(2.08 6.75) scale(1)">
+<g>
+<text x="0" y="0.19828050000000028" font-size="0.6008500000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C109</text>
+</g>
+</g>
+</g>
+<g data-site="C110"><title>C110 / 07 charger + pack</title>
+<rect x="22.705" y="37.625" width="3.49" height="2.049999999999997" fill="#e8d78e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(24.45 38.65) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C110</text>
+</g>
+</g>
+</g>
+<g data-site="C111"><title>C111 / 07 charger + pack</title>
+<rect x="21.855" y="43.475" width="3.49" height="2.049999999999997" fill="#e8d78e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(23.6 44.5) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C111</text>
+</g>
+</g>
+</g>
+<g data-site="C112"><title>C112 / 07 charger + pack</title>
+<rect x="25.705" y="43.475" width="3.49" height="2.049999999999997" fill="#e8d78e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(27.45 44.5) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C112</text>
+</g>
+</g>
+</g>
+<g data-site="C113"><title>C113 / 08 controller supply</title>
+<rect x="21.705" y="47.125" width="3.49" height="2.049999999999997" fill="#8cc8d3" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(23.45 48.15) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C113</text>
+</g>
+</g>
+</g>
+<g data-site="C114"><title>C114 / 08 controller supply</title>
+<rect x="20.415" y="50.165" width="1.0700000000000003" height="1.9699999999999989" fill="#8cc8d3" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(20.95 51.15) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.1982804999999999" font-size="0.6008499999999997" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C114</text>
+</g>
+</g>
+</g>
+<g data-site="C115"><title>C115 / 08 controller supply</title>
+<rect x="21.705" y="53.125" width="3.49" height="2.049999999999997" fill="#8cc8d3" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(23.45 54.15) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C115</text>
+</g>
+</g>
+</g>
+<g data-site="C18"><title>C18 / 03 game supply</title>
+<rect x="7.504999999999999" y="50.925" width="3.490000000000002" height="2.0500000000000043" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(9.25 51.95) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C18</text>
+</g>
+</g>
+</g>
+<g data-site="C19"><title>C19 / 03 game supply</title>
+<rect x="7.355" y="53.175" width="3.4899999999999984" height="2.0500000000000043" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(9.1 54.2) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C19</text>
+</g>
+</g>
+</g>
+<g data-site="C20"><title>C20 / 03 game supply</title>
+<rect x="12.945" y="46.445" width="1.009999999999998" height="1.9099999999999966" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(13.45 47.4) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997599999999952" font-size="0.7271999999999985" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C20</text>
+</g>
+</g>
+</g>
+<g data-site="C21"><title>C21 / 03 game supply</title>
+<rect x="7.105" y="42.905" width="4.690000000000001" height="3.289999999999999" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(9.450000000000001 44.55) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C21</text>
+</g>
+</g>
+</g>
+<g data-site="C22"><title>C22 / 03 game supply</title>
+<rect x="7.105" y="39.405" width="4.690000000000001" height="3.289999999999999" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(9.450000000000001 41.05) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C22</text>
+</g>
+</g>
+</g>
+<g data-site="C23"><title>C23 / 03 game supply</title>
+<rect x="2.104999999999997" y="42.905" width="4.690000000000005" height="3.289999999999999" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(4.449999999999999 44.55) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C23</text>
+</g>
+</g>
+</g>
+<g data-site="C24"><title>C24 / 02 ribbon + card</title>
+<rect x="25.505000000000003" y="19.375" width="3.4899999999999993" height="2.0500000000000007" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(27.250000000000004 20.4) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C24</text>
+</g>
+</g>
+</g>
+<g data-site="C25"><title>C25 / 05 audio</title>
+<rect x="12.795000000000002" y="25.445" width="1.9099999999999966" height="1.009999999999998" fill="#ceb3ef" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(13.75 25.95) scale(1)">
+<g>
+<text x="0" y="0.23997599999999952" font-size="0.7271999999999985" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C25</text>
+</g>
+</g>
+</g>
+<g data-site="C26"><title>C26 / 05 audio</title>
+<rect x="10.105" y="21.275" width="3.4899999999999984" height="2.0500000000000007" fill="#ceb3ef" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(11.85 22.299999999999997) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C26</text>
+</g>
+</g>
+</g>
+<g data-site="C27"><title>C27 / 06 usb-c</title>
+<rect x="21.645" y="33.595" width="1.9100000000000001" height="1.009999999999998" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(22.6 34.099999999999994) scale(1)">
+<g>
+<text x="0" y="0.23997599999999952" font-size="0.7271999999999985" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C27</text>
+</g>
+</g>
+</g>
+<g data-site="C28"><title>C28 / 06 usb-c</title>
+<rect x="14.195" y="27.545" width="1.9100000000000001" height="1.009999999999998" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(15.15 28.05) scale(1)">
+<g>
+<text x="0" y="0.23997599999999952" font-size="0.7271999999999985" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C28</text>
+</g>
+</g>
+</g>
+<g data-site="C29"><title>C29 / 06 usb-c</title>
+<rect x="14.995000000000001" y="24.945" width="1.9100000000000001" height="1.009999999999998" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(15.950000000000001 25.45) scale(1)">
+<g>
+<text x="0" y="0.23997599999999952" font-size="0.7271999999999985" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C29</text>
+</g>
+</g>
+</g>
+<g data-site="C30"><title>C30 / 02 ribbon + card</title>
+<rect x="22.994999999999997" y="19.895" width="1.9100000000000001" height="1.0100000000000016" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(23.949999999999996 20.4) scale(1)">
+<g>
+<text x="0" y="0.23997600000000036" font-size="0.7272000000000011" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C30</text>
+</g>
+</g>
+</g>
+<g data-site="D1"><title>D1 / 06 usb-c</title>
+<rect x="21.405" y="29.705" width="4.190000000000001" height="3.490000000000002" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(23.5 31.45) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">D1</text>
+</g>
+</g>
+</g>
+<g data-site="J102"><title>J102 / 07 charger + pack</title>
+<rect x="27.95" y="11.375" width="6.1499999999999995" height="7.649999999999999" fill="#e8d78e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(31.025 15.2) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">J102</text>
+</g>
+</g>
+</g>
+<g data-site="J2"><title>J2 / 02 ribbon + card</title>
+<rect x="6.655000000000001" y="11.105" width="21.189999999999998" height="7.989999999999998" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(17.25 15.1) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">J2</text>
+</g>
+</g>
+</g>
+<g data-site="J3"><title>J3 / 05 audio</title>
+<rect x="0.9549999999999983" y="24.225" width="5.990000000000002" height="9.549999999999997" fill="#ceb3ef" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(3.9499999999999993 29.0) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">J3</text>
+</g>
+</g>
+</g>
+<g data-site="J4"><title>J4 / 06 usb-c</title>
+<rect x="26.035" y="26.085" width="9.51" height="10.729999999999997" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(30.79 31.45) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">J4</text>
+</g>
+</g>
+</g>
+<g data-site="L102"><title>L102 / 08 controller supply</title>
+<rect x="25.855" y="46.655" width="7.59" height="8.990000000000002" fill="#8cc8d3" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(29.65 51.150000000000006) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">L102</text>
+</g>
+</g>
+</g>
+<g data-site="L2"><title>L2 / 03 game supply</title>
+<rect x="2.6950000000000003" y="46.395" width="4.609999999999999" height="4.609999999999999" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(5.0 48.7) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">L2</text>
+</g>
+</g>
+</g>
+<g data-site="P101"><title>P101 / 12 load regulator</title>
+<rect x="4.215" y="0.605" width="3.09" height="3.39" fill="#f2d060" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(5.76 2.3) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">P101</text>
+</g>
+</g>
+</g>
+<g data-site="P102"><title>P102 / 12 load regulator</title>
+<rect x="4.215" y="4.555" width="3.09" height="3.3900000000000006" fill="#f2d060" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(5.76 6.25) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">P102</text>
+</g>
+</g>
+</g>
+<g data-site="Q1"><title>Q1 / 02 ribbon + card</title>
+<rect x="1.6749999999999972" y="20.235" width="3.950000000000003" height="3.490000000000002" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(3.6499999999999986 21.98) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">Q1</text>
+</g>
+</g>
+</g>
+<g data-site="Q101"><title>Q101 / 07 charger + pack</title>
+<rect x="29.405" y="40.68" width="4.39" height="3.740000000000002" fill="#e8d78e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(31.6 42.55) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">Q101</text>
+</g>
+</g>
+</g>
+<g data-site="R111"><title>R111 / 07 charger + pack</title>
+<rect x="27.975" y="37.875" width="3.0500000000000003" height="1.5499999999999972" fill="#e8d78e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(29.5 38.65) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R111</text>
+</g>
+</g>
+</g>
+<g data-site="R112"><title>R112 / 07 charger + pack</title>
+<rect x="31.525" y="37.175" width="1.55" height="3.0500000000000043" fill="#e8d78e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(32.3 38.7) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R112</text>
+</g>
+</g>
+</g>
+<g data-site="R13"><title>R13 / 06 usb-c</title>
+<rect x="19.525" y="22.385" width="1.9499999999999993" height="1.0299999999999976" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(20.5 22.9) scale(1)">
+<g>
+<text x="0" y="0.24472799999999945" font-size="0.7415999999999983" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R13</text>
+</g>
+</g>
+</g>
+<g data-site="R14"><title>R14 / 06 usb-c</title>
+<rect x="16.925" y="22.385" width="1.9499999999999993" height="1.0299999999999976" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(17.9 22.9) scale(1)">
+<g>
+<text x="0" y="0.24472799999999945" font-size="0.7415999999999983" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R14</text>
+</g>
+</g>
+</g>
+<g data-site="R15"><title>R15 / 06 usb-c</title>
+<rect x="21.725" y="27.935" width="1.950000000000001" height="1.0300000000000011" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(22.700000000000003 28.45) scale(1)">
+<g>
+<text x="0" y="0.24472800000000028" font-size="0.7416000000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R15</text>
+</g>
+</g>
+</g>
+<g data-site="R16"><title>R16 / 06 usb-c</title>
+<rect x="21.725" y="26.685" width="1.950000000000001" height="1.0300000000000011" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(22.700000000000003 27.2) scale(1)">
+<g>
+<text x="0" y="0.24472800000000028" font-size="0.7416000000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R16</text>
+</g>
+</g>
+</g>
+<g data-site="R17"><title>R17 / 03 game supply</title>
+<rect x="12.024999999999999" y="44.055" width="3.450000000000003" height="1.990000000000002" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(13.75 45.05) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R17</text>
+</g>
+</g>
+</g>
+<g data-site="R18"><title>R18 / 03 game supply</title>
+<rect x="12.024999999999999" y="41.805" width="3.450000000000003" height="1.990000000000002" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(13.75 42.8) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R18</text>
+</g>
+</g>
+</g>
+<g data-site="R19"><title>R19 / 02 ribbon + card</title>
+<rect x="20.775" y="19.885" width="1.9499999999999993" height="1.0299999999999976" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(21.75 20.4) scale(1)">
+<g>
+<text x="0" y="0.24472799999999945" font-size="0.7415999999999983" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R19</text>
+</g>
+</g>
+</g>
+<g data-site="R20"><title>R20 / 02 ribbon + card</title>
+<rect x="18.525" y="20.685" width="1.9499999999999993" height="1.0300000000000011" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(19.5 21.2) scale(1)">
+<g>
+<text x="0" y="0.24472800000000028" font-size="0.7416000000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R20</text>
+</g>
+</g>
+</g>
+<g data-site="R21"><title>R21 / 02 ribbon + card</title>
+<rect x="6.074999999999999" y="21.485" width="1.9499999999999993" height="1.0300000000000011" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(7.049999999999999 22.0) scale(1)">
+<g>
+<text x="0" y="0.24472800000000028" font-size="0.7416000000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R21</text>
+</g>
+</g>
+</g>
+<g data-site="R22"><title>R22 / 02 ribbon + card</title>
+<rect x="7.975000000000001" y="19.785" width="1.9499999999999993" height="1.0300000000000011" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(8.950000000000001 20.3) scale(1)">
+<g>
+<text x="0" y="0.24472800000000028" font-size="0.7416000000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R22</text>
+</g>
+</g>
+</g>
+<g data-site="R5"><title>R5 / 03 game supply</title>
+<rect x="12.875" y="49.725" width="1.5500000000000007" height="3.049999999999997" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(13.65 51.25) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R5</text>
+</g>
+</g>
+</g>
+<g data-site="R8"><title>R8 / 05 audio</title>
+<rect x="12.774999999999999" y="23.935" width="1.9500000000000028" height="1.0300000000000011" fill="#ceb3ef" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(13.75 24.45) scale(1)">
+<g>
+<text x="0" y="0.24472800000000028" font-size="0.7416000000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R8</text>
+</g>
+</g>
+</g>
+<g data-site="RN104"><title>RN104 / 07 charger + pack</title>
+<rect x="19.255000000000003" y="39.555" width="3.1899999999999995" height="3.789999999999999" fill="#e8d78e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(20.85 41.45) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN104</text>
+</g>
+</g>
+</g>
+<g data-site="RN111"><title>RN111 / 09 controller + sense</title>
+<rect x="29.455" y="21.005" width="3.19" height="3.7900000000000027" fill="#baa8e9" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(31.049999999999997 22.9) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN111</text>
+</g>
+</g>
+</g>
+<g data-site="RN113"><title>RN113 / 09 controller + sense</title>
+<rect x="14.305" y="36.305" width="3.789999999999999" height="3.1899999999999977" fill="#baa8e9" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(16.2 37.9) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN113</text>
+</g>
+</g>
+</g>
+<g data-site="SW10"><title>SW10 / 13 service</title>
+<rect x="1.1049999999999969" y="9.355" width="4.890000000000004" height="3.389999999999999" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(3.549999999999999 11.05) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW10</text>
+</g>
+</g>
+</g>
+<g data-site="SW11"><title>SW11 / 13 service</title>
+<rect x="1.1049999999999969" y="16.455" width="4.890000000000004" height="3.3900000000000006" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(3.549999999999999 18.15) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW11</text>
+</g>
+</g>
+</g>
+<g data-site="TP101"><title>TP101 / 13 service</title>
+<rect x="18.225" y="45.875" width="1.7499999999999982" height="1.75" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(19.1 46.75) scale(1)">
+<g>
+<text x="0" y="0.14090999999999998" font-size="0.42699999999999994" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP101</text>
+</g>
+</g>
+</g>
+<g data-site="TP102"><title>TP102 / 13 service</title>
+<rect x="15.684999999999999" y="45.875" width="1.75" height="1.75" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(16.56 46.75) scale(1)">
+<g>
+<text x="0" y="0.14090999999999998" font-size="0.42699999999999994" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP102</text>
+</g>
+</g>
+</g>
+<g data-site="TP103"><title>TP103 / 13 service</title>
+<rect x="18.225" y="48.415" width="1.7499999999999982" height="1.75" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(19.1 49.29) scale(1)">
+<g>
+<text x="0" y="0.14090999999999998" font-size="0.42699999999999994" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP103</text>
+</g>
+</g>
+</g>
+<g data-site="TP104"><title>TP104 / 13 service</title>
+<rect x="15.684999999999999" y="48.415" width="1.75" height="1.75" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(16.56 49.29) scale(1)">
+<g>
+<text x="0" y="0.14090999999999998" font-size="0.42699999999999994" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP104</text>
+</g>
+</g>
+</g>
+<g data-site="TP105"><title>TP105 / 13 service</title>
+<rect x="18.225" y="50.955" width="1.7499999999999982" height="1.75" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(19.1 51.83) scale(1)">
+<g>
+<text x="0" y="0.14090999999999998" font-size="0.42699999999999994" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP105</text>
+</g>
+</g>
+</g>
+<g data-site="TP106"><title>TP106 / 13 service</title>
+<rect x="15.684999999999999" y="50.955" width="1.75" height="1.75" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(16.56 51.83) scale(1)">
+<g>
+<text x="0" y="0.14090999999999998" font-size="0.42699999999999994" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP106</text>
+</g>
+</g>
+</g>
+<g data-site="TP107"><title>TP107 / 13 service</title>
+<rect x="18.225" y="53.495" width="1.7499999999999982" height="1.75" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(19.1 54.37) scale(1)">
+<g>
+<text x="0" y="0.14090999999999998" font-size="0.42699999999999994" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP107</text>
+</g>
+</g>
+</g>
+<g data-site="U104"><title>U104 / 11 air + light</title>
+<rect x="1.0249999999999986" y="1.175" width="2.450000000000003" height="3.3500000000000005" fill="#e6c3aa" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(2.25 2.8500000000000005) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U104</text>
+</g>
+</g>
+</g>
+<g data-site="U105"><title>U105 / 07 charger + pack</title>
+<rect x="24.205" y="40.005" width="2.59" height="3.1899999999999977" fill="#e8d78e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(25.5 41.6) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U105</text>
+</g>
+</g>
+</g>
+<g data-site="U106"><title>U106 / 08 controller supply</title>
+<rect x="21.905" y="49.605" width="3.49" height="3.0900000000000034" fill="#8cc8d3" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(23.650000000000002 51.15) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U106</text>
+</g>
+</g>
+</g>
+<g data-site="U2"><title>U2 / 03 game supply</title>
+<rect x="7.555" y="46.655" width="5.09" height="4.089999999999996" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(10.1 48.7) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U2</text>
+</g>
+</g>
+</g>
+<g data-site="U3"><title>U3 / 05 audio</title>
+<rect x="8.305" y="23.555" width="4.289999999999999" height="4.289999999999999" fill="#ceb3ef" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(10.45 25.7) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U3</text>
+</g>
+</g>
+</g>
+<g data-site="U4"><title>U4 / 06 usb-c</title>
+<rect x="14.254999999999999" y="28.905" width="6.290000000000001" height="3.5899999999999963" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(17.4 30.7) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U4</text>
+</g>
+</g>
+</g>
+<g data-site="U5"><title>U5 / 06 usb-c</title>
+<rect x="17.105" y="23.705" width="4.1899999999999995" height="3.490000000000002" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(19.2 25.45) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U5</text>
+</g>
+</g>
+</g>
+</g>
+<g transform="translate(130.52 1008) scale(11.68)">
+<rect x="0" y="0" width="34.5" height="56.733333" fill="#1a2835" rx="0" stroke="none" stroke-width="0.1" />
+<g data-site="C1"><title>C1 / 01 game core</title>
+<rect x="22.945" y="14.445" width="1.009999999999998" height="1.9100000000000001" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(23.45 15.4) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997599999999952" font-size="0.7271999999999985" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C1</text>
+</g>
+</g>
+</g>
+<g data-site="C10"><title>C10 / 01 game core</title>
+<rect x="12.995" y="4.895" width="1.0100000000000016" height="1.9100000000000001" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(13.5 5.85) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997600000000036" font-size="0.7272000000000011" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C10</text>
+</g>
+</g>
+</g>
+<g data-site="C101"><title>C101 / 12 load regulator</title>
+<rect x="6.955" y="17.625" width="3.49" height="2.0500000000000007" fill="#f2d060" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(8.7 18.65) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C101</text>
+</g>
+</g>
+</g>
+<g data-site="C102"><title>C102 / 12 load regulator</title>
+<rect x="13.105" y="22.555" width="3.289999999999999" height="4.690000000000001" fill="#f2d060" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(14.75 24.9) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C102</text>
+</g>
+</g>
+</g>
+<g data-site="C104"><title>C104 / 12 load regulator</title>
+<rect x="7.425" y="22.975" width="3.05" height="1.5499999999999972" fill="#f2d060" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(8.95 23.75) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C104</text>
+</g>
+</g>
+</g>
+<g data-site="C106"><title>C106 / 09 controller + sense</title>
+<rect x="20.315" y="39.615" width="1.0700000000000003" height="1.9699999999999989" fill="#baa8e9" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(20.85 40.6) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.1982804999999999" font-size="0.6008499999999997" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C106</text>
+</g>
+</g>
+</g>
+<g data-site="C107"><title>C107 / 09 controller + sense</title>
+<rect x="16.375" y="27.805" width="2.0500000000000007" height="3.490000000000002" fill="#baa8e9" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(17.4 29.55) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C107</text>
+</g>
+</g>
+</g>
+<g data-site="C108"><title>C108 / 09 controller + sense</title>
+<rect x="21.665" y="39.615" width="1.0700000000000003" height="1.9699999999999989" fill="#baa8e9" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(22.2 40.6) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.1982804999999999" font-size="0.6008499999999997" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C108</text>
+</g>
+</g>
+</g>
+<g data-site="C11"><title>C11 / 01 game core</title>
+<rect x="9.295" y="4.895" width="1.0099999999999998" height="1.9100000000000001" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(9.8 5.85) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997599999999997" font-size="0.7271999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C11</text>
+</g>
+</g>
+</g>
+<g data-site="C12"><title>C12 / 01 game core</title>
+<rect x="10.495" y="4.895" width="1.0100000000000016" height="1.9100000000000001" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(11.0 5.85) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997600000000036" font-size="0.7272000000000011" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C12</text>
+</g>
+</g>
+</g>
+<g data-site="C13"><title>C13 / 01 game core</title>
+<rect x="6.595" y="11.995" width="1.910000000000001" height="1.0100000000000016" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(7.550000000000001 12.5) scale(1)">
+<g>
+<text x="0" y="0.23997600000000036" font-size="0.7272000000000011" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C13</text>
+</g>
+</g>
+</g>
+<g data-site="C14"><title>C14 / 01 game core</title>
+<rect x="6.595" y="13.245" width="1.910000000000001" height="1.0100000000000016" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(7.550000000000001 13.75) scale(1)">
+<g>
+<text x="0" y="0.23997600000000036" font-size="0.7272000000000011" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C14</text>
+</g>
+</g>
+</g>
+<g data-site="C15"><title>C15 / 01 game core</title>
+<rect x="11.495" y="15.495" width="1.0100000000000016" height="1.910000000000002" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(12.0 16.45) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997600000000036" font-size="0.7272000000000011" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C15</text>
+</g>
+</g>
+</g>
+<g data-site="C16"><title>C16 / 01 game core</title>
+<rect x="17.095" y="10.645" width="1.9100000000000001" height="1.0099999999999998" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(18.049999999999997 11.149999999999999) scale(1)">
+<g>
+<text x="0" y="0.23997599999999997" font-size="0.7271999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C16</text>
+</g>
+</g>
+</g>
+<g data-site="C17"><title>C17 / 01 game core</title>
+<rect x="11.745" y="4.895" width="1.0100000000000016" height="1.9100000000000001" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(12.25 5.85) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997600000000036" font-size="0.7272000000000011" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C17</text>
+</g>
+</g>
+</g>
+<g data-site="C2"><title>C2 / 01 game core</title>
+<rect x="20.395" y="8.195" width="1.9100000000000001" height="1.0099999999999998" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(21.35 8.7) scale(1)">
+<g>
+<text x="0" y="0.23997599999999997" font-size="0.7271999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C2</text>
+</g>
+</g>
+</g>
+<g data-site="C3"><title>C3 / 01 game core</title>
+<rect x="7.245" y="7.745" width="1.0100000000000007" height="1.9099999999999993" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(7.75 8.7) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2399760000000002" font-size="0.7272000000000005" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C3</text>
+</g>
+</g>
+</g>
+<g data-site="C31"><title>C31 / 02 ribbon + card</title>
+<rect x="31.625" y="16.495" width="1.9099999999999966" height="1.009999999999998" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(32.58 17.0) scale(1)">
+<g>
+<text x="0" y="0.23997599999999952" font-size="0.7271999999999985" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C31</text>
+</g>
+</g>
+</g>
+<g data-site="C32"><title>C32 / 02 ribbon + card</title>
+<rect x="27.805" y="15.625" width="3.490000000000002" height="2.0500000000000007" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(29.55 16.65) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C32</text>
+</g>
+</g>
+</g>
+<g data-site="C33"><title>C33 / 10 serial link</title>
+<rect x="15.215" y="36.945" width="1.0100000000000016" height="1.9099999999999966" fill="#eca984" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(15.72 37.9) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997600000000036" font-size="0.7272000000000011" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C33</text>
+</g>
+</g>
+</g>
+<g data-site="C34"><title>C34 / 10 serial link</title>
+<rect x="11.215" y="34.645" width="1.0099999999999998" height="1.9099999999999966" fill="#eca984" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(11.719999999999999 35.6) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997599999999997" font-size="0.7271999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C34</text>
+</g>
+</g>
+</g>
+<g data-site="C4"><title>C4 / 01 game core</title>
+<rect x="6.395" y="5.595" width="1.9100000000000001" height="1.0100000000000007" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(7.35 6.1) scale(1)">
+<g>
+<text x="0" y="0.2399760000000002" font-size="0.7272000000000005" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C4</text>
+</g>
+</g>
+</g>
+<g data-site="C5"><title>C5 / 01 game core</title>
+<rect x="5.945" y="7.745" width="1.0099999999999998" height="1.9099999999999993" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(6.45 8.7) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997599999999997" font-size="0.7271999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C5</text>
+</g>
+</g>
+</g>
+<g data-site="C6"><title>C6 / 01 game core</title>
+<rect x="9.345" y="15.495" width="1.0099999999999998" height="1.910000000000002" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(9.850000000000001 16.45) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997599999999997" font-size="0.7271999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C6</text>
+</g>
+</g>
+</g>
+<g data-site="C7"><title>C7 / 01 game core</title>
+<rect x="13.695" y="15.495" width="1.0099999999999998" height="1.910000000000002" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(14.2 16.45) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997599999999997" font-size="0.7271999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C7</text>
+</g>
+</g>
+</g>
+<g data-site="C8"><title>C8 / 01 game core</title>
+<rect x="17.095" y="12.195" width="1.9100000000000001" height="1.0099999999999998" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(18.049999999999997 12.7) scale(1)">
+<g>
+<text x="0" y="0.23997599999999997" font-size="0.7271999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C8</text>
+</g>
+</g>
+</g>
+<g data-site="C9"><title>C9 / 01 game core</title>
+<rect x="15.395" y="4.895" width="1.0100000000000016" height="1.9100000000000001" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(15.9 5.85) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997600000000036" font-size="0.7272000000000011" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C9</text>
+</g>
+</g>
+</g>
+<g data-site="D101"><title>D101 / 11 air + light</title>
+<rect x="1.005" y="0.925" width="2.79" height="2.45" fill="#e6c3aa" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(2.4 2.1500000000000004) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">D101</text>
+</g>
+</g>
+</g>
+<g data-site="J5"><title>J5 / 02 ribbon + card</title>
+<rect x="20.455" y="17.815" width="13.14" height="13.77" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(27.025 24.700000000000003) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">J5</text>
+</g>
+</g>
+</g>
+<g data-site="L1"><title>L1 / 01 game core</title>
+<rect x="3.505" y="6.855" width="2.1900000000000004" height="3.59" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(4.6 8.65) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">L1</text>
+</g>
+</g>
+</g>
+<g data-site="L101"><title>L101 / 12 load regulator</title>
+<rect x="10.425" y="19.945" width="3.25" height="2.3099999999999987" fill="#f2d060" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(12.05 21.1) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">L101</text>
+</g>
+</g>
+</g>
+<g data-site="R1"><title>R1 / 01 game core</title>
+<rect x="19.435" y="10.425" width="1.0300000000000011" height="1.9499999999999993" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(19.95 11.4) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.24472800000000028" font-size="0.7416000000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R1</text>
+</g>
+</g>
+</g>
+<g data-site="R10"><title>R10 / 01 game core</title>
+<rect x="4.375" y="11.805" width="1.9500000000000002" height="1.0300000000000011" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(5.35 12.32) scale(1)">
+<g>
+<text x="0" y="0.24472800000000028" font-size="0.7416000000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R10</text>
+</g>
+</g>
+</g>
+<g data-site="R101"><title>R101 / 12 load regulator</title>
+<rect x="7.425" y="24.695" width="3.05" height="1.5500000000000007" fill="#f2d060" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(8.95 25.47) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R101</text>
+</g>
+</g>
+</g>
+<g data-site="R104"><title>R104 / 12 load regulator</title>
+<rect x="3.925" y="22.975" width="3.05" height="1.5499999999999972" fill="#f2d060" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(5.449999999999999 23.75) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R104</text>
+</g>
+</g>
+</g>
+<g data-site="R2"><title>R2 / 01 game core</title>
+<rect x="4.175" y="5.585" width="1.9500000000000002" height="1.0300000000000002" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(5.15 6.1) scale(1)">
+<g>
+<text x="0" y="0.24472800000000006" font-size="0.7416000000000001" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R2</text>
+</g>
+</g>
+</g>
+<g data-site="R23"><title>R23 / 02 ribbon + card</title>
+<rect x="17.685" y="20.225" width="1.0300000000000011" height="1.9499999999999993" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(18.2 21.200000000000003) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.24472800000000028" font-size="0.7416000000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R23</text>
+</g>
+</g>
+</g>
+<g data-site="R3"><title>R3 / 01 game core</title>
+<rect x="6.575" y="14.485" width="1.9500000000000002" height="1.0300000000000011" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(7.550000000000001 15.0) scale(1)">
+<g>
+<text x="0" y="0.24472800000000028" font-size="0.7416000000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R3</text>
+</g>
+</g>
+</g>
+<g data-site="R4"><title>R4 / 01 game core</title>
+<rect x="21.075" y="6.885" width="1.9499999999999993" height="1.0300000000000002" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(22.049999999999997 7.4) scale(1)">
+<g>
+<text x="0" y="0.24472800000000006" font-size="0.7416000000000001" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R4</text>
+</g>
+</g>
+</g>
+<g data-site="R6"><title>R6 / 01 game core</title>
+<rect x="17.435" y="6.575" width="1.0300000000000011" height="1.9500000000000002" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(17.95 7.550000000000001) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.24472800000000028" font-size="0.7416000000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R6</text>
+</g>
+</g>
+</g>
+<g data-site="R7"><title>R7 / 01 game core</title>
+<rect x="14.185" y="4.875" width="1.0299999999999994" height="1.9500000000000002" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(14.7 5.85) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.24472799999999983" font-size="0.7415999999999995" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R7</text>
+</g>
+</g>
+</g>
+<g data-site="R9"><title>R9 / 01 game core</title>
+<rect x="4.375" y="10.585" width="1.9500000000000002" height="1.0299999999999994" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(5.35 11.100000000000001) scale(1)">
+<g>
+<text x="0" y="0.24472799999999983" font-size="0.7415999999999995" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R9</text>
+</g>
+</g>
+</g>
+<g data-site="RN1"><title>RN1 / 04 controls</title>
+<rect x="2.205" y="37.455" width="3.1899999999999995" height="3.789999999999999" fill="#e5a3b5" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(3.8 39.349999999999994) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN1</text>
+</g>
+</g>
+</g>
+<g data-site="RN102"><title>RN102 / 09 controller + sense</title>
+<rect x="16.455" y="39.705" width="3.1900000000000013" height="3.789999999999999" fill="#baa8e9" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(18.049999999999997 41.599999999999994) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN102</text>
+</g>
+</g>
+</g>
+<g data-site="RN103"><title>RN103 / 09 controller + sense</title>
+<rect x="22.935" y="39.555" width="3.7900000000000027" height="3.1899999999999977" fill="#baa8e9" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(24.83 41.15) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN103</text>
+</g>
+</g>
+</g>
+<g data-site="RN109"><title>RN109 / 12 load regulator</title>
+<rect x="3.505" y="18.455" width="3.1900000000000004" height="3.7900000000000027" fill="#f2d060" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(5.1 20.35) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN109</text>
+</g>
+</g>
+</g>
+<g data-site="RN2"><title>RN2 / 04 controls</title>
+<rect x="7.905" y="34.905" width="3.1900000000000004" height="3.789999999999999" fill="#e5a3b5" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(9.5 36.8) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN2</text>
+</g>
+</g>
+</g>
+<g data-site="RN3"><title>RN3 / 02 ribbon + card</title>
+<rect x="16.54" y="22.555" width="3.789999999999999" height="3.1900000000000013" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(18.435 24.15) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN3</text>
+</g>
+</g>
+</g>
+<g data-site="SW1"><title>SW1 / 03 game supply</title>
+<rect x="29.555" y="32.405" width="5.939999999999998" height="8.89" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(32.525 36.85) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW1</text>
+</g>
+</g>
+</g>
+<g data-site="SW2"><title>SW2 / 04 controls</title>
+<rect x="6.255" y="41.105" width="4.89" height="3.3900000000000006" fill="#e5a3b5" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(8.7 42.8) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW2</text>
+</g>
+</g>
+</g>
+<g data-site="SW3"><title>SW3 / 04 controls</title>
+<rect x="6.255" y="50.405" width="4.89" height="3.3900000000000006" fill="#e5a3b5" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(8.7 52.1) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW3</text>
+</g>
+</g>
+</g>
+<g data-site="SW4"><title>SW4 / 04 controls</title>
+<rect x="2.355" y="45.005" width="3.39" height="4.890000000000001" fill="#e5a3b5" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(4.05 47.45) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW4</text>
+</g>
+</g>
+</g>
+<g data-site="SW5"><title>SW5 / 04 controls</title>
+<rect x="11.655" y="45.005" width="3.3900000000000006" height="4.890000000000001" fill="#e5a3b5" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(13.35 47.45) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW5</text>
+</g>
+</g>
+</g>
+<g data-site="SW6"><title>SW6 / 04 controls</title>
+<rect x="27.005" y="43.705" width="4.890000000000001" height="3.3900000000000006" fill="#e5a3b5" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(29.45 45.4) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW6</text>
+</g>
+</g>
+</g>
+<g data-site="SW7"><title>SW7 / 04 controls</title>
+<rect x="19.205" y="47.955" width="4.890000000000001" height="3.3900000000000006" fill="#e5a3b5" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(21.65 49.65) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW7</text>
+</g>
+</g>
+</g>
+<g data-site="SW8"><title>SW8 / 04 controls</title>
+<rect x="-0.745" y="6.805" width="4.09" height="4.890000000000001" fill="#e5a3b5" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(1.2999999999999998 9.25) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW8</text>
+</g>
+</g>
+</g>
+<g data-site="SW9"><title>SW9 / 04 controls</title>
+<rect x="-0.745" y="15.055" width="4.09" height="4.890000000000001" fill="#e5a3b5" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(1.2999999999999998 17.5) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW9</text>
+</g>
+</g>
+</g>
+<g data-site="TP1"><title>TP1 / 13 service</title>
+<rect x="25.352447" y="5.053727" width="2.0925509999999967" height="2.0925449999999994" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(26.398722499999998 6.0999995) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP1</text>
+</g>
+</g>
+</g>
+<g data-site="TP2"><title>TP2 / 13 service</title>
+<rect x="27.892447" y="5.053727" width="2.0925510000000003" height="2.0925449999999994" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(28.9387225 6.0999995) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP2</text>
+</g>
+</g>
+</g>
+<g data-site="TP3"><title>TP3 / 13 service</title>
+<rect x="30.432447" y="5.053727" width="2.0925509999999967" height="2.0925449999999994" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(31.478722499999996 6.0999995) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP3</text>
+</g>
+</g>
+</g>
+<g data-site="TP4"><title>TP4 / 13 service</title>
+<rect x="25.352447" y="7.593727" width="2.0925509999999967" height="2.0925450000000003" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(26.398722499999998 8.6399995) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP4</text>
+</g>
+</g>
+</g>
+<g data-site="TP5"><title>TP5 / 13 service</title>
+<rect x="27.892447" y="7.593727" width="2.0925510000000003" height="2.0925450000000003" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(28.9387225 8.6399995) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP5</text>
+</g>
+</g>
+</g>
+<g data-site="TP6"><title>TP6 / 13 service</title>
+<rect x="30.432447" y="7.593727" width="2.0925509999999967" height="2.0925450000000003" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(31.478722499999996 8.6399995) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP6</text>
+</g>
+</g>
+</g>
+<g data-site="TP7"><title>TP7 / 13 service</title>
+<rect x="25.352447" y="10.133727" width="2.0925509999999967" height="2.0925449999999994" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(26.398722499999998 11.179999500000001) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP7</text>
+</g>
+</g>
+</g>
+<g data-site="TP8"><title>TP8 / 13 service</title>
+<rect x="27.892447" y="10.133727" width="2.0925510000000003" height="2.0925449999999994" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(28.9387225 11.179999500000001) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP8</text>
+</g>
+</g>
+</g>
+<g data-site="U1"><title>U1 / 01 game core</title>
+<rect x="8.705" y="7.005" width="8.290000000000001" height="8.29" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(12.850000000000001 11.149999999999999) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U1</text>
+</g>
+</g>
+</g>
+<g data-site="U101"><title>U101 / 12 load regulator</title>
+<rect x="7.455" y="20.055" width="2.49" height="2.09" fill="#f2d060" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(8.7 21.1) scale(1)">
+<g>
+<text x="0" y="0.2506185" font-size="0.7594500000000001" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U101</text>
+</g>
+</g>
+</g>
+<g data-site="U103"><title>U103 / 09 controller + sense</title>
+<rect x="16.555" y="31.905" width="10.490000000000002" height="7.490000000000002" fill="#baa8e9" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(21.8 35.650000000000006) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U103</text>
+</g>
+</g>
+</g>
+<g data-site="U117"><title>U117 / 09 controller + sense</title>
+<rect x="8.255" y="27.705" width="7.889999999999999" height="5.789999999999999" fill="#baa8e9" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(12.2 30.599999999999998) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U117</text>
+</g>
+</g>
+</g>
+<g data-site="U7"><title>U7 / 10 serial link</title>
+<rect x="12.425" y="34.525" width="2.59" height="4.649999999999999" fill="#eca984" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(13.72 36.849999999999994) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U7</text>
+</g>
+</g>
+</g>
+<g data-site="Y1"><title>Y1 / 01 game core</title>
+<rect x="20.805" y="9.855" width="3.59" height="4.289999999999999" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(22.6 12.0) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">Y1</text>
+</g>
+</g>
+</g>
+</g>
+<text x="821" y="189.25" font-size="25" font-weight="700" font-family="DejaVu Sans" text-anchor="middle" fill="#1a212c">a    /    local alignment</text>
+<g transform="translate(619.52 230) scale(11.68)">
+<rect x="0" y="0" width="34.5" height="56.733333" fill="#1a2835" rx="0" stroke="none" stroke-width="0.1" />
+<g data-site="C109"><title>C109 / 11 air + light</title>
+<rect x="1.0949999999999989" y="6.215" width="1.9700000000000024" height="1.0700000000000003" fill="#e6c3aa" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(2.08 6.75) scale(1)">
+<g>
+<text x="0" y="0.19828050000000028" font-size="0.6008500000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C109</text>
+</g>
+</g>
+</g>
+<g data-site="C110"><title>C110 / 07 charger + pack</title>
+<rect x="22.705" y="37.625" width="3.49" height="2.049999999999997" fill="#e8d78e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(24.45 38.65) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C110</text>
+</g>
+</g>
+</g>
+<g data-site="C111"><title>C111 / 07 charger + pack</title>
+<rect x="21.855" y="43.475" width="3.49" height="2.049999999999997" fill="#e8d78e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(23.6 44.5) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C111</text>
+</g>
+</g>
+</g>
+<g data-site="C112"><title>C112 / 07 charger + pack</title>
+<rect x="25.705" y="43.475" width="3.49" height="2.049999999999997" fill="#e8d78e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(27.45 44.5) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C112</text>
+</g>
+</g>
+</g>
+<g data-site="C113"><title>C113 / 08 controller supply</title>
+<rect x="21.705" y="47.125" width="3.49" height="2.049999999999997" fill="#8cc8d3" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(23.45 48.15) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C113</text>
+</g>
+</g>
+</g>
+<g data-site="C114"><title>C114 / 08 controller supply</title>
+<rect x="20.415" y="50.165" width="1.0700000000000003" height="1.9699999999999989" fill="#8cc8d3" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(20.95 51.15) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.1982804999999999" font-size="0.6008499999999997" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C114</text>
+</g>
+</g>
+</g>
+<g data-site="C115"><title>C115 / 08 controller supply</title>
+<rect x="21.705" y="53.125" width="3.49" height="2.049999999999997" fill="#8cc8d3" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(23.45 54.15) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C115</text>
+</g>
+</g>
+</g>
+<g data-site="C18"><title>C18 / 03 game supply</title>
+<rect x="7.405000000000001" y="50.925" width="3.4899999999999984" height="2.0500000000000043" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(9.15 51.95) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C18</text>
+</g>
+</g>
+</g>
+<g data-site="C19"><title>C19 / 03 game supply</title>
+<rect x="7.405000000000001" y="53.175" width="3.4899999999999984" height="2.0500000000000043" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(9.15 54.2) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C19</text>
+</g>
+</g>
+</g>
+<g data-site="C20"><title>C20 / 03 game supply</title>
+<rect x="12.945" y="46.445" width="1.009999999999998" height="1.9099999999999966" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(13.45 47.4) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997599999999952" font-size="0.7271999999999985" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C20</text>
+</g>
+</g>
+</g>
+<g data-site="C21"><title>C21 / 03 game supply</title>
+<rect x="7.105" y="42.905" width="4.690000000000001" height="3.289999999999999" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(9.450000000000001 44.55) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C21</text>
+</g>
+</g>
+</g>
+<g data-site="C22"><title>C22 / 03 game supply</title>
+<rect x="7.105" y="39.405" width="4.690000000000001" height="3.289999999999999" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(9.450000000000001 41.05) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C22</text>
+</g>
+</g>
+</g>
+<g data-site="C23"><title>C23 / 03 game supply</title>
+<rect x="2.104999999999997" y="42.905" width="4.690000000000005" height="3.289999999999999" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(4.449999999999999 44.55) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C23</text>
+</g>
+</g>
+</g>
+<g data-site="C24"><title>C24 / 02 ribbon + card</title>
+<rect x="25.505000000000003" y="19.375" width="3.4899999999999993" height="2.0500000000000007" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(27.250000000000004 20.4) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C24</text>
+</g>
+</g>
+</g>
+<g data-site="C25"><title>C25 / 05 audio</title>
+<rect x="12.795000000000002" y="25.445" width="1.9099999999999966" height="1.009999999999998" fill="#ceb3ef" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(13.75 25.95) scale(1)">
+<g>
+<text x="0" y="0.23997599999999952" font-size="0.7271999999999985" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C25</text>
+</g>
+</g>
+</g>
+<g data-site="C26"><title>C26 / 05 audio</title>
+<rect x="9.405000000000001" y="21.275" width="3.4899999999999984" height="2.0500000000000007" fill="#ceb3ef" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(11.15 22.299999999999997) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C26</text>
+</g>
+</g>
+</g>
+<g data-site="C27"><title>C27 / 06 usb-c</title>
+<rect x="21.8875" y="33.595" width="1.9100000000000001" height="1.009999999999998" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(22.8425 34.099999999999994) scale(1)">
+<g>
+<text x="0" y="0.23997599999999952" font-size="0.7271999999999985" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C27</text>
+</g>
+</g>
+</g>
+<g data-site="C28"><title>C28 / 06 usb-c</title>
+<rect x="14.725000000000001" y="27.545" width="1.9100000000000001" height="1.009999999999998" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(15.680000000000001 28.05) scale(1)">
+<g>
+<text x="0" y="0.23997599999999952" font-size="0.7271999999999985" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C28</text>
+</g>
+</g>
+</g>
+<g data-site="C29"><title>C29 / 06 usb-c</title>
+<rect x="14.995000000000001" y="24.945" width="1.9100000000000001" height="1.009999999999998" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(15.950000000000001 25.45) scale(1)">
+<g>
+<text x="0" y="0.23997599999999952" font-size="0.7271999999999985" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C29</text>
+</g>
+</g>
+</g>
+<g data-site="C30"><title>C30 / 02 ribbon + card</title>
+<rect x="22.994999999999997" y="19.895" width="1.9100000000000001" height="1.0100000000000016" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(23.949999999999996 20.4) scale(1)">
+<g>
+<text x="0" y="0.23997600000000036" font-size="0.7272000000000011" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C30</text>
+</g>
+</g>
+</g>
+<g data-site="D1"><title>D1 / 06 usb-c</title>
+<rect x="21.405" y="29.705" width="4.190000000000001" height="3.490000000000002" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(23.5 31.45) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">D1</text>
+</g>
+</g>
+</g>
+<g data-site="J102"><title>J102 / 07 charger + pack</title>
+<rect x="27.95" y="11.375" width="6.1499999999999995" height="7.649999999999999" fill="#e8d78e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(31.025 15.2) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">J102</text>
+</g>
+</g>
+</g>
+<g data-site="J2"><title>J2 / 02 ribbon + card</title>
+<rect x="6.655000000000001" y="11.105" width="21.189999999999998" height="7.989999999999998" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(17.25 15.1) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">J2</text>
+</g>
+</g>
+</g>
+<g data-site="J3"><title>J3 / 05 audio</title>
+<rect x="0.9549999999999983" y="24.225" width="5.990000000000002" height="9.549999999999997" fill="#ceb3ef" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(3.9499999999999993 29.0) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">J3</text>
+</g>
+</g>
+</g>
+<g data-site="J4"><title>J4 / 06 usb-c</title>
+<rect x="26.035" y="26.085" width="9.51" height="10.729999999999997" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(30.79 31.45) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">J4</text>
+</g>
+</g>
+</g>
+<g data-site="L102"><title>L102 / 08 controller supply</title>
+<rect x="25.855" y="46.655" width="7.59" height="8.990000000000002" fill="#8cc8d3" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(29.65 51.150000000000006) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">L102</text>
+</g>
+</g>
+</g>
+<g data-site="L2"><title>L2 / 03 game supply</title>
+<rect x="2.6950000000000003" y="46.395" width="4.609999999999999" height="4.609999999999999" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(5.0 48.7) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">L2</text>
+</g>
+</g>
+</g>
+<g data-site="P101"><title>P101 / 12 load regulator</title>
+<rect x="10.405000000000001" y="29.155" width="3.09" height="3.3900000000000006" fill="#f2d060" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(11.950000000000001 30.85) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">P101</text>
+</g>
+</g>
+</g>
+<g data-site="P102"><title>P102 / 12 load regulator</title>
+<rect x="10.405000000000001" y="32.855" width="3.09" height="3.3900000000000006" fill="#f2d060" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(11.950000000000001 34.55) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">P102</text>
+</g>
+</g>
+</g>
+<g data-site="Q1"><title>Q1 / 02 ribbon + card</title>
+<rect x="1.6749999999999972" y="20.235" width="3.950000000000003" height="3.490000000000002" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(3.6499999999999986 21.98) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">Q1</text>
+</g>
+</g>
+</g>
+<g data-site="Q101"><title>Q101 / 07 charger + pack</title>
+<rect x="29.405" y="40.68" width="4.39" height="3.740000000000002" fill="#e8d78e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(31.6 42.55) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">Q101</text>
+</g>
+</g>
+</g>
+<g data-site="R111"><title>R111 / 07 charger + pack</title>
+<rect x="27.975" y="37.875" width="3.0500000000000003" height="1.5499999999999972" fill="#e8d78e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(29.5 38.65) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R111</text>
+</g>
+</g>
+</g>
+<g data-site="R112"><title>R112 / 07 charger + pack</title>
+<rect x="31.525" y="37.125" width="1.55" height="3.049999999999997" fill="#e8d78e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(32.3 38.65) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R112</text>
+</g>
+</g>
+</g>
+<g data-site="R13"><title>R13 / 06 usb-c</title>
+<rect x="19.525" y="22.385" width="1.9499999999999993" height="1.0299999999999976" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(20.5 22.9) scale(1)">
+<g>
+<text x="0" y="0.24472799999999945" font-size="0.7415999999999983" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R13</text>
+</g>
+</g>
+</g>
+<g data-site="R14"><title>R14 / 06 usb-c</title>
+<rect x="16.925" y="22.385" width="1.9499999999999993" height="1.0299999999999976" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(17.9 22.9) scale(1)">
+<g>
+<text x="0" y="0.24472799999999945" font-size="0.7415999999999983" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R14</text>
+</g>
+</g>
+</g>
+<g data-site="R15"><title>R15 / 06 usb-c</title>
+<rect x="21.725" y="27.935" width="1.950000000000001" height="1.0300000000000011" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(22.700000000000003 28.45) scale(1)">
+<g>
+<text x="0" y="0.24472800000000028" font-size="0.7416000000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R15</text>
+</g>
+</g>
+</g>
+<g data-site="R16"><title>R16 / 06 usb-c</title>
+<rect x="21.725" y="26.685" width="1.950000000000001" height="1.0300000000000011" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(22.700000000000003 27.2) scale(1)">
+<g>
+<text x="0" y="0.24472800000000028" font-size="0.7416000000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R16</text>
+</g>
+</g>
+</g>
+<g data-site="R17"><title>R17 / 03 game supply</title>
+<rect x="12.024999999999999" y="44.055" width="3.450000000000003" height="1.990000000000002" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(13.75 45.05) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R17</text>
+</g>
+</g>
+</g>
+<g data-site="R18"><title>R18 / 03 game supply</title>
+<rect x="12.024999999999999" y="41.805" width="3.450000000000003" height="1.990000000000002" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(13.75 42.8) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R18</text>
+</g>
+</g>
+</g>
+<g data-site="R19"><title>R19 / 02 ribbon + card</title>
+<rect x="20.775" y="19.885" width="1.9499999999999993" height="1.0299999999999976" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(21.75 20.4) scale(1)">
+<g>
+<text x="0" y="0.24472799999999945" font-size="0.7415999999999983" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R19</text>
+</g>
+</g>
+</g>
+<g data-site="R20"><title>R20 / 02 ribbon + card</title>
+<rect x="18.575" y="19.885" width="1.950000000000001" height="1.0299999999999976" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(19.55 20.4) scale(1)">
+<g>
+<text x="0" y="0.24472799999999945" font-size="0.7415999999999983" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R20</text>
+</g>
+</g>
+</g>
+<g data-site="R21"><title>R21 / 02 ribbon + card</title>
+<rect x="6.074999999999999" y="21.465" width="1.9499999999999993" height="1.0300000000000011" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(7.049999999999999 21.98) scale(1)">
+<g>
+<text x="0" y="0.24472800000000028" font-size="0.7416000000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R21</text>
+</g>
+</g>
+</g>
+<g data-site="R22"><title>R22 / 02 ribbon + card</title>
+<rect x="7.975000000000001" y="19.885" width="1.9499999999999993" height="1.0299999999999976" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(8.950000000000001 20.4) scale(1)">
+<g>
+<text x="0" y="0.24472799999999945" font-size="0.7415999999999983" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R22</text>
+</g>
+</g>
+</g>
+<g data-site="R5"><title>R5 / 03 game supply</title>
+<rect x="12.875" y="49.725" width="1.5500000000000007" height="3.049999999999997" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(13.65 51.25) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R5</text>
+</g>
+</g>
+</g>
+<g data-site="R8"><title>R8 / 05 audio</title>
+<rect x="12.774999999999999" y="23.935" width="1.9500000000000028" height="1.0300000000000011" fill="#ceb3ef" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(13.75 24.45) scale(1)">
+<g>
+<text x="0" y="0.24472800000000028" font-size="0.7416000000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R8</text>
+</g>
+</g>
+</g>
+<g data-site="RN104"><title>RN104 / 07 charger + pack</title>
+<rect x="19.255000000000003" y="39.555" width="3.1899999999999995" height="3.789999999999999" fill="#e8d78e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(20.85 41.45) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN104</text>
+</g>
+</g>
+</g>
+<g data-site="RN111"><title>RN111 / 09 controller + sense</title>
+<rect x="29.455" y="21.005" width="3.19" height="3.7900000000000027" fill="#baa8e9" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(31.049999999999997 22.9) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN111</text>
+</g>
+</g>
+</g>
+<g data-site="RN113"><title>RN113 / 09 controller + sense</title>
+<rect x="14.305" y="36.305" width="3.789999999999999" height="3.1899999999999977" fill="#baa8e9" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(16.2 37.9) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN113</text>
+</g>
+</g>
+</g>
+<g data-site="SW10"><title>SW10 / 13 service</title>
+<rect x="1.1049999999999969" y="9.355" width="4.890000000000004" height="3.389999999999999" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(3.549999999999999 11.05) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW10</text>
+</g>
+</g>
+</g>
+<g data-site="SW11"><title>SW11 / 13 service</title>
+<rect x="1.1049999999999969" y="16.455" width="4.890000000000004" height="3.3900000000000006" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(3.549999999999999 18.15) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW11</text>
+</g>
+</g>
+</g>
+<g data-site="TP101"><title>TP101 / 13 service</title>
+<rect x="18.225" y="45.875" width="1.7499999999999982" height="1.75" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(19.1 46.75) scale(1)">
+<g>
+<text x="0" y="0.14090999999999998" font-size="0.42699999999999994" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP101</text>
+</g>
+</g>
+</g>
+<g data-site="TP102"><title>TP102 / 13 service</title>
+<rect x="15.684999999999999" y="45.875" width="1.75" height="1.75" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(16.56 46.75) scale(1)">
+<g>
+<text x="0" y="0.14090999999999998" font-size="0.42699999999999994" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP102</text>
+</g>
+</g>
+</g>
+<g data-site="TP103"><title>TP103 / 13 service</title>
+<rect x="18.225" y="48.415" width="1.7499999999999982" height="1.75" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(19.1 49.29) scale(1)">
+<g>
+<text x="0" y="0.14090999999999998" font-size="0.42699999999999994" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP103</text>
+</g>
+</g>
+</g>
+<g data-site="TP104"><title>TP104 / 13 service</title>
+<rect x="15.684999999999999" y="48.415" width="1.75" height="1.75" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(16.56 49.29) scale(1)">
+<g>
+<text x="0" y="0.14090999999999998" font-size="0.42699999999999994" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP104</text>
+</g>
+</g>
+</g>
+<g data-site="TP105"><title>TP105 / 13 service</title>
+<rect x="18.225" y="50.955" width="1.7499999999999982" height="1.75" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(19.1 51.83) scale(1)">
+<g>
+<text x="0" y="0.14090999999999998" font-size="0.42699999999999994" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP105</text>
+</g>
+</g>
+</g>
+<g data-site="TP106"><title>TP106 / 13 service</title>
+<rect x="15.684999999999999" y="50.955" width="1.75" height="1.75" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(16.56 51.83) scale(1)">
+<g>
+<text x="0" y="0.14090999999999998" font-size="0.42699999999999994" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP106</text>
+</g>
+</g>
+</g>
+<g data-site="TP107"><title>TP107 / 13 service</title>
+<rect x="18.225" y="53.495" width="1.7499999999999982" height="1.75" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(19.1 54.37) scale(1)">
+<g>
+<text x="0" y="0.14090999999999998" font-size="0.42699999999999994" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP107</text>
+</g>
+</g>
+</g>
+<g data-site="U104"><title>U104 / 11 air + light</title>
+<rect x="1.0249999999999986" y="1.175" width="2.450000000000003" height="3.3500000000000005" fill="#e6c3aa" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(2.25 2.8500000000000005) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U104</text>
+</g>
+</g>
+</g>
+<g data-site="U105"><title>U105 / 07 charger + pack</title>
+<rect x="24.205" y="40.005" width="2.59" height="3.1899999999999977" fill="#e8d78e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(25.5 41.6) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U105</text>
+</g>
+</g>
+</g>
+<g data-site="U106"><title>U106 / 08 controller supply</title>
+<rect x="21.905" y="49.605" width="3.49" height="3.0900000000000034" fill="#8cc8d3" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(23.650000000000002 51.15) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U106</text>
+</g>
+</g>
+</g>
+<g data-site="U2"><title>U2 / 03 game supply</title>
+<rect x="7.555" y="46.655" width="5.09" height="4.089999999999996" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(10.1 48.7) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U2</text>
+</g>
+</g>
+</g>
+<g data-site="U3"><title>U3 / 05 audio</title>
+<rect x="8.305" y="23.555" width="4.289999999999999" height="4.289999999999999" fill="#ceb3ef" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(10.45 25.7) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U3</text>
+</g>
+</g>
+</g>
+<g data-site="U4"><title>U4 / 06 usb-c</title>
+<rect x="14.254999999999999" y="28.905" width="6.290000000000001" height="3.5899999999999963" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(17.4 30.7) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U4</text>
+</g>
+</g>
+</g>
+<g data-site="U5"><title>U5 / 06 usb-c</title>
+<rect x="17.105" y="23.705" width="4.1899999999999995" height="3.490000000000002" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(19.2 25.45) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U5</text>
+</g>
+</g>
+</g>
+<path d="M27.25 20.4 L8.95 20.4" stroke="#f7fcfa" stroke-width=".1" stroke-dasharray=".24 .14"/>
+<path d="M9.149999999999999 51.95 L9.149999999999999 54.2" stroke="#f7fcfa" stroke-width=".1" stroke-dasharray=".24 .14"/>
+<path d="M11.95 30.85 L11.95 34.55" stroke="#f7fcfa" stroke-width=".1" stroke-dasharray=".24 .14"/>
+<path d="M20.5 22.9 L17.9 22.9" stroke="#f7fcfa" stroke-width=".1" stroke-dasharray=".24 .14"/>
+<path d="M7.050000000000001 21.98 L3.6499999999999986 21.98" stroke="#f7fcfa" stroke-width=".1" stroke-dasharray=".24 .14"/>
+<circle cx="9.149999999999999" cy="51.95" r="0.145" fill="#cb4631" stroke="white" stroke-width="0.04"/>
+<circle cx="9.149999999999999" cy="54.2" r="0.145" fill="#cb4631" stroke="white" stroke-width="0.04"/>
+<circle cx="11.850000000000001" cy="22.3" r="0.2" fill="white" stroke="#a93e1e" stroke-width="0.085"/>
+<path d="M11.850000000000001,22.3 L11.149999999999999,22.3" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M11.149999999999999,22.3 L11.627300548822706,22.026715924185947" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M11.149999999999999,22.3 L11.627300548822706,22.573284075814055" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M11.850000000000001,22.3 L11.149999999999999,22.3" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M11.149999999999999,22.3 L11.627300548822706,22.026715924185947" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M11.149999999999999,22.3 L11.627300548822706,22.573284075814055" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<circle cx="22.8425" cy="34.1" r="0.145" fill="#cb4631" stroke="white" stroke-width="0.04"/>
+<circle cx="15.149999999999999" cy="28.05" r="0.2" fill="white" stroke="#a93e1e" stroke-width="0.085"/>
+<path d="M15.149999999999999,28.05 L15.68,28.05" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M15.68,28.05 L15.202699451177292,28.323284075814055" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M15.68,28.05 L15.202699451177292,27.776715924185947" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M15.149999999999999,28.05 L15.68,28.05" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M15.68,28.05 L15.202699451177292,28.323284075814055" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M15.68,28.05 L15.202699451177292,27.776715924185947" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<circle cx="5.760000000000002" cy="2.3" r="0.2" fill="white" stroke="#a93e1e" stroke-width="0.085"/>
+<path d="M5.760000000000002,2.3 L11.95,30.85" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M11.95,30.85 L11.581786205993943,30.441443269662994" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M11.95,30.85 L12.115943769792949,30.325631174394488" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M5.760000000000002,2.3 L11.95,30.85" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M11.95,30.85 L11.581786205993943,30.441443269662994" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M11.95,30.85 L12.115943769792949,30.325631174394488" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<circle cx="5.760000000000002" cy="6.25" r="0.2" fill="white" stroke="#a93e1e" stroke-width="0.085"/>
+<path d="M5.760000000000002,6.25 L11.95,34.55" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M11.95,34.55 L11.581039740653216,34.14211726314692" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M11.95,34.55 L12.114984639086472,34.02532860868396" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M5.760000000000002,6.25 L11.95,34.55" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M11.95,34.55 L11.581039740653216,34.14211726314692" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M11.95,34.55 L12.114984639086472,34.02532860868396" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<circle cx="32.3" cy="38.65" r="0.145" fill="#cb4631" stroke="white" stroke-width="0.04"/>
+<circle cx="19.5" cy="21.2" r="0.2" fill="white" stroke="#a93e1e" stroke-width="0.085"/>
+<path d="M19.5,21.2 L19.55,20.4" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M19.55,20.4 L19.792978686308043,20.89341803574658" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M19.55,20.4 L19.24747493325898,20.859324051181016" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M19.5,21.2 L19.55,20.4" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M19.55,20.4 L19.792978686308043,20.89341803574658" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M19.55,20.4 L19.24747493325898,20.859324051181016" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<circle cx="7.050000000000001" cy="21.98" r="0.145" fill="#cb4631" stroke="white" stroke-width="0.04"/>
+<circle cx="8.95" cy="20.4" r="0.145" fill="#cb4631" stroke="white" stroke-width="0.04"/>
+</g>
+<g transform="translate(619.52 1008) scale(11.68)">
+<rect x="0" y="0" width="34.5" height="56.733333" fill="#1a2835" rx="0" stroke="none" stroke-width="0.1" />
+<g data-site="C1"><title>C1 / 01 game core</title>
+<rect x="22.945" y="14.445" width="1.009999999999998" height="1.9100000000000001" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(23.45 15.4) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997599999999952" font-size="0.7271999999999985" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C1</text>
+</g>
+</g>
+</g>
+<g data-site="C10"><title>C10 / 01 game core</title>
+<rect x="13.0" y="4.92" width="1.0099999999999998" height="1.9100000000000001" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(13.504999999999999 5.875) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997599999999997" font-size="0.7271999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C10</text>
+</g>
+</g>
+</g>
+<g data-site="C101"><title>C101 / 12 load regulator</title>
+<rect x="6.955" y="17.625" width="3.49" height="2.0500000000000007" fill="#f2d060" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(8.7 18.65) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C101</text>
+</g>
+</g>
+</g>
+<g data-site="C102"><title>C102 / 12 load regulator</title>
+<rect x="13.105" y="22.555" width="3.289999999999999" height="4.690000000000001" fill="#f2d060" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(14.75 24.9) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C102</text>
+</g>
+</g>
+</g>
+<g data-site="C104"><title>C104 / 12 load regulator</title>
+<rect x="7.425" y="22.975" width="3.05" height="1.5499999999999972" fill="#f2d060" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(8.95 23.75) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C104</text>
+</g>
+</g>
+</g>
+<g data-site="C106"><title>C106 / 09 controller + sense</title>
+<rect x="20.315" y="39.615" width="1.0700000000000003" height="1.9699999999999989" fill="#baa8e9" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(20.85 40.6) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.1982804999999999" font-size="0.6008499999999997" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C106</text>
+</g>
+</g>
+</g>
+<g data-site="C107"><title>C107 / 09 controller + sense</title>
+<rect x="16.375" y="27.805" width="2.0500000000000007" height="3.490000000000002" fill="#baa8e9" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(17.4 29.55) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C107</text>
+</g>
+</g>
+</g>
+<g data-site="C108"><title>C108 / 09 controller + sense</title>
+<rect x="21.665" y="39.615" width="1.0700000000000003" height="1.9699999999999989" fill="#baa8e9" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(22.2 40.6) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.1982804999999999" font-size="0.6008499999999997" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C108</text>
+</g>
+</g>
+</g>
+<g data-site="C11"><title>C11 / 01 game core</title>
+<rect x="9.295" y="4.92" width="1.0099999999999998" height="1.9100000000000001" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(9.8 5.875) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997599999999997" font-size="0.7271999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C11</text>
+</g>
+</g>
+</g>
+<g data-site="C12"><title>C12 / 01 game core</title>
+<rect x="10.53" y="4.92" width="1.0099999999999998" height="1.9100000000000001" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(11.035 5.875) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997599999999997" font-size="0.7271999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C12</text>
+</g>
+</g>
+</g>
+<g data-site="C13"><title>C13 / 01 game core</title>
+<rect x="6.595" y="11.995" width="1.910000000000001" height="1.0100000000000016" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(7.550000000000001 12.5) scale(1)">
+<g>
+<text x="0" y="0.23997600000000036" font-size="0.7272000000000011" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C13</text>
+</g>
+</g>
+</g>
+<g data-site="C14"><title>C14 / 01 game core</title>
+<rect x="6.595" y="13.245" width="1.910000000000001" height="1.0100000000000016" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(7.550000000000001 13.75) scale(1)">
+<g>
+<text x="0" y="0.23997600000000036" font-size="0.7272000000000011" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C14</text>
+</g>
+</g>
+</g>
+<g data-site="C15"><title>C15 / 01 game core</title>
+<rect x="11.495" y="15.495" width="1.0100000000000016" height="1.910000000000002" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(12.0 16.45) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997600000000036" font-size="0.7272000000000011" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C15</text>
+</g>
+</g>
+</g>
+<g data-site="C16"><title>C16 / 01 game core</title>
+<rect x="17.095" y="10.645" width="1.9100000000000001" height="1.0099999999999998" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(18.049999999999997 11.149999999999999) scale(1)">
+<g>
+<text x="0" y="0.23997599999999997" font-size="0.7271999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C16</text>
+</g>
+</g>
+</g>
+<g data-site="C17"><title>C17 / 01 game core</title>
+<rect x="11.765" y="4.92" width="1.0099999999999998" height="1.9100000000000001" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(12.27 5.875) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997599999999997" font-size="0.7271999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C17</text>
+</g>
+</g>
+</g>
+<g data-site="C2"><title>C2 / 01 game core</title>
+<rect x="20.395" y="8.195" width="1.9100000000000001" height="1.0099999999999998" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(21.35 8.7) scale(1)">
+<g>
+<text x="0" y="0.23997599999999997" font-size="0.7271999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C2</text>
+</g>
+</g>
+</g>
+<g data-site="C3"><title>C3 / 01 game core</title>
+<rect x="7.245" y="7.745" width="1.0100000000000007" height="1.9099999999999993" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(7.75 8.7) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2399760000000002" font-size="0.7272000000000005" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C3</text>
+</g>
+</g>
+</g>
+<g data-site="C31"><title>C31 / 02 ribbon + card</title>
+<rect x="31.625" y="16.52" width="1.9099999999999966" height="1.0100000000000016" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(32.58 17.025) scale(1)">
+<g>
+<text x="0" y="0.23997600000000036" font-size="0.7272000000000011" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C31</text>
+</g>
+</g>
+</g>
+<g data-site="C32"><title>C32 / 02 ribbon + card</title>
+<rect x="27.915" y="15.625" width="3.490000000000002" height="2.0500000000000007" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(29.66 16.65) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C32</text>
+</g>
+</g>
+</g>
+<g data-site="C33"><title>C33 / 10 serial link</title>
+<rect x="15.215" y="36.945" width="1.0100000000000016" height="1.9099999999999966" fill="#eca984" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(15.72 37.9) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997600000000036" font-size="0.7272000000000011" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C33</text>
+</g>
+</g>
+</g>
+<g data-site="C34"><title>C34 / 10 serial link</title>
+<rect x="11.215" y="34.645" width="1.0099999999999998" height="1.9099999999999966" fill="#eca984" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(11.719999999999999 35.6) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997599999999997" font-size="0.7271999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C34</text>
+</g>
+</g>
+</g>
+<g data-site="C4"><title>C4 / 01 game core</title>
+<rect x="6.395" y="5.595" width="1.9100000000000001" height="1.0100000000000007" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(7.35 6.1) scale(1)">
+<g>
+<text x="0" y="0.2399760000000002" font-size="0.7272000000000005" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C4</text>
+</g>
+</g>
+</g>
+<g data-site="C5"><title>C5 / 01 game core</title>
+<rect x="5.945" y="7.745" width="1.0099999999999998" height="1.9099999999999993" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(6.45 8.7) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997599999999997" font-size="0.7271999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C5</text>
+</g>
+</g>
+</g>
+<g data-site="C6"><title>C6 / 01 game core</title>
+<rect x="9.345" y="15.495" width="1.0099999999999998" height="1.910000000000002" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(9.850000000000001 16.45) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997599999999997" font-size="0.7271999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C6</text>
+</g>
+</g>
+</g>
+<g data-site="C7"><title>C7 / 01 game core</title>
+<rect x="13.695" y="15.495" width="1.0099999999999998" height="1.910000000000002" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(14.2 16.45) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997599999999997" font-size="0.7271999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C7</text>
+</g>
+</g>
+</g>
+<g data-site="C8"><title>C8 / 01 game core</title>
+<rect x="17.095" y="12.195" width="1.9100000000000001" height="1.0099999999999998" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(18.049999999999997 12.7) scale(1)">
+<g>
+<text x="0" y="0.23997599999999997" font-size="0.7271999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C8</text>
+</g>
+</g>
+</g>
+<g data-site="C9"><title>C9 / 01 game core</title>
+<rect x="15.47" y="4.92" width="1.0099999999999998" height="1.9100000000000001" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(15.975000000000001 5.875) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997599999999997" font-size="0.7271999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C9</text>
+</g>
+</g>
+</g>
+<g data-site="D101"><title>D101 / 11 air + light</title>
+<rect x="1.005" y="0.925" width="2.79" height="2.45" fill="#e6c3aa" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(2.4 2.1500000000000004) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">D101</text>
+</g>
+</g>
+</g>
+<g data-site="J5"><title>J5 / 02 ribbon + card</title>
+<rect x="20.455" y="17.815" width="13.14" height="13.77" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(27.025 24.700000000000003) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">J5</text>
+</g>
+</g>
+</g>
+<g data-site="L1"><title>L1 / 01 game core</title>
+<rect x="3.505" y="6.855" width="2.1900000000000004" height="3.59" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(4.6 8.65) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">L1</text>
+</g>
+</g>
+</g>
+<g data-site="L101"><title>L101 / 12 load regulator</title>
+<rect x="10.425" y="19.945" width="3.25" height="2.3099999999999987" fill="#f2d060" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(12.05 21.1) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">L101</text>
+</g>
+</g>
+</g>
+<g data-site="R1"><title>R1 / 01 game core</title>
+<rect x="19.435" y="10.425" width="1.0300000000000011" height="1.9499999999999993" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(19.95 11.4) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.24472800000000028" font-size="0.7416000000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R1</text>
+</g>
+</g>
+</g>
+<g data-site="R10"><title>R10 / 01 game core</title>
+<rect x="4.375" y="11.805" width="1.9500000000000002" height="1.0300000000000011" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(5.35 12.32) scale(1)">
+<g>
+<text x="0" y="0.24472800000000028" font-size="0.7416000000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R10</text>
+</g>
+</g>
+</g>
+<g data-site="R101"><title>R101 / 12 load regulator</title>
+<rect x="7.425" y="24.695" width="3.05" height="1.5500000000000007" fill="#f2d060" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(8.95 25.47) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R101</text>
+</g>
+</g>
+</g>
+<g data-site="R104"><title>R104 / 12 load regulator</title>
+<rect x="3.925" y="22.975" width="3.05" height="1.5499999999999972" fill="#f2d060" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(5.449999999999999 23.75) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R104</text>
+</g>
+</g>
+</g>
+<g data-site="R2"><title>R2 / 01 game core</title>
+<rect x="4.175" y="5.585" width="1.9500000000000002" height="1.0300000000000002" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(5.15 6.1) scale(1)">
+<g>
+<text x="0" y="0.24472800000000006" font-size="0.7416000000000001" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R2</text>
+</g>
+</g>
+</g>
+<g data-site="R23"><title>R23 / 02 ribbon + card</title>
+<rect x="17.685" y="20.225" width="1.0300000000000011" height="1.9499999999999993" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(18.2 21.200000000000003) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.24472800000000028" font-size="0.7416000000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R23</text>
+</g>
+</g>
+</g>
+<g data-site="R3"><title>R3 / 01 game core</title>
+<rect x="6.575" y="14.485" width="1.9500000000000002" height="1.0300000000000011" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(7.550000000000001 15.0) scale(1)">
+<g>
+<text x="0" y="0.24472800000000028" font-size="0.7416000000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R3</text>
+</g>
+</g>
+</g>
+<g data-site="R4"><title>R4 / 01 game core</title>
+<rect x="21.075" y="6.885" width="1.9499999999999993" height="1.0300000000000002" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(22.049999999999997 7.4) scale(1)">
+<g>
+<text x="0" y="0.24472800000000006" font-size="0.7416000000000001" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R4</text>
+</g>
+</g>
+</g>
+<g data-site="R6"><title>R6 / 01 game core</title>
+<rect x="17.435" y="6.575" width="1.0300000000000011" height="1.9500000000000002" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(17.95 7.550000000000001) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.24472800000000028" font-size="0.7416000000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R6</text>
+</g>
+</g>
+</g>
+<g data-site="R7"><title>R7 / 01 game core</title>
+<rect x="14.225" y="4.9" width="1.0300000000000011" height="1.9499999999999993" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(14.74 5.875) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.24472800000000028" font-size="0.7416000000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R7</text>
+</g>
+</g>
+</g>
+<g data-site="R9"><title>R9 / 01 game core</title>
+<rect x="4.375" y="10.585" width="1.9500000000000002" height="1.0299999999999994" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(5.35 11.100000000000001) scale(1)">
+<g>
+<text x="0" y="0.24472799999999983" font-size="0.7415999999999995" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R9</text>
+</g>
+</g>
+</g>
+<g data-site="RN1"><title>RN1 / 04 controls</title>
+<rect x="2.205" y="37.455" width="3.1899999999999995" height="3.789999999999999" fill="#e5a3b5" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(3.8 39.349999999999994) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN1</text>
+</g>
+</g>
+</g>
+<g data-site="RN102"><title>RN102 / 09 controller + sense</title>
+<rect x="16.455" y="39.705" width="3.1900000000000013" height="3.789999999999999" fill="#baa8e9" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(18.049999999999997 41.599999999999994) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN102</text>
+</g>
+</g>
+</g>
+<g data-site="RN103"><title>RN103 / 09 controller + sense</title>
+<rect x="22.935" y="39.555" width="3.7900000000000027" height="3.1899999999999977" fill="#baa8e9" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(24.83 41.15) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN103</text>
+</g>
+</g>
+</g>
+<g data-site="RN109"><title>RN109 / 12 load regulator</title>
+<rect x="3.505" y="18.455" width="3.1900000000000004" height="3.7900000000000027" fill="#f2d060" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(5.1 20.35) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN109</text>
+</g>
+</g>
+</g>
+<g data-site="RN2"><title>RN2 / 04 controls</title>
+<rect x="7.905" y="34.905" width="3.1900000000000004" height="3.789999999999999" fill="#e5a3b5" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(9.5 36.8) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN2</text>
+</g>
+</g>
+</g>
+<g data-site="RN3"><title>RN3 / 02 ribbon + card</title>
+<rect x="16.54" y="22.555" width="3.789999999999999" height="3.1900000000000013" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(18.435 24.15) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN3</text>
+</g>
+</g>
+</g>
+<g data-site="SW1"><title>SW1 / 03 game supply</title>
+<rect x="29.555" y="32.405" width="5.939999999999998" height="8.89" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(32.525 36.85) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW1</text>
+</g>
+</g>
+</g>
+<g data-site="SW2"><title>SW2 / 04 controls</title>
+<rect x="6.255" y="41.105" width="4.89" height="3.3900000000000006" fill="#e5a3b5" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(8.7 42.8) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW2</text>
+</g>
+</g>
+</g>
+<g data-site="SW3"><title>SW3 / 04 controls</title>
+<rect x="6.255" y="50.405" width="4.89" height="3.3900000000000006" fill="#e5a3b5" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(8.7 52.1) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW3</text>
+</g>
+</g>
+</g>
+<g data-site="SW4"><title>SW4 / 04 controls</title>
+<rect x="2.355" y="45.005" width="3.39" height="4.890000000000001" fill="#e5a3b5" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(4.05 47.45) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW4</text>
+</g>
+</g>
+</g>
+<g data-site="SW5"><title>SW5 / 04 controls</title>
+<rect x="11.655" y="45.005" width="3.3900000000000006" height="4.890000000000001" fill="#e5a3b5" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(13.35 47.45) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW5</text>
+</g>
+</g>
+</g>
+<g data-site="SW6"><title>SW6 / 04 controls</title>
+<rect x="27.005" y="43.705" width="4.890000000000001" height="3.3900000000000006" fill="#e5a3b5" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(29.45 45.4) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW6</text>
+</g>
+</g>
+</g>
+<g data-site="SW7"><title>SW7 / 04 controls</title>
+<rect x="19.205" y="47.955" width="4.890000000000001" height="3.3900000000000006" fill="#e5a3b5" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(21.65 49.65) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW7</text>
+</g>
+</g>
+</g>
+<g data-site="SW8"><title>SW8 / 04 controls</title>
+<rect x="-0.745" y="6.805" width="4.09" height="4.890000000000001" fill="#e5a3b5" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(1.2999999999999998 9.25) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW8</text>
+</g>
+</g>
+</g>
+<g data-site="SW9"><title>SW9 / 04 controls</title>
+<rect x="-0.745" y="15.055" width="4.09" height="4.890000000000001" fill="#e5a3b5" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(1.2999999999999998 17.5) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW9</text>
+</g>
+</g>
+</g>
+<g data-site="TP1"><title>TP1 / 13 service</title>
+<rect x="25.352447" y="5.053727" width="2.0925509999999967" height="2.0925449999999994" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(26.398722499999998 6.0999995) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP1</text>
+</g>
+</g>
+</g>
+<g data-site="TP2"><title>TP2 / 13 service</title>
+<rect x="27.892447" y="5.053727" width="2.0925510000000003" height="2.0925449999999994" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(28.9387225 6.0999995) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP2</text>
+</g>
+</g>
+</g>
+<g data-site="TP3"><title>TP3 / 13 service</title>
+<rect x="30.432447" y="5.053727" width="2.0925509999999967" height="2.0925449999999994" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(31.478722499999996 6.0999995) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP3</text>
+</g>
+</g>
+</g>
+<g data-site="TP4"><title>TP4 / 13 service</title>
+<rect x="25.352447" y="7.593727" width="2.0925509999999967" height="2.0925450000000003" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(26.398722499999998 8.6399995) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP4</text>
+</g>
+</g>
+</g>
+<g data-site="TP5"><title>TP5 / 13 service</title>
+<rect x="27.892447" y="7.593727" width="2.0925510000000003" height="2.0925450000000003" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(28.9387225 8.6399995) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP5</text>
+</g>
+</g>
+</g>
+<g data-site="TP6"><title>TP6 / 13 service</title>
+<rect x="30.432447" y="7.593727" width="2.0925509999999967" height="2.0925450000000003" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(31.478722499999996 8.6399995) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP6</text>
+</g>
+</g>
+</g>
+<g data-site="TP7"><title>TP7 / 13 service</title>
+<rect x="25.352447" y="10.133727" width="2.0925509999999967" height="2.0925449999999994" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(26.398722499999998 11.179999500000001) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP7</text>
+</g>
+</g>
+</g>
+<g data-site="TP8"><title>TP8 / 13 service</title>
+<rect x="27.892447" y="10.133727" width="2.0925510000000003" height="2.0925449999999994" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(28.9387225 11.179999500000001) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP8</text>
+</g>
+</g>
+</g>
+<g data-site="U1"><title>U1 / 01 game core</title>
+<rect x="8.705" y="7.005" width="8.290000000000001" height="8.29" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(12.850000000000001 11.149999999999999) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U1</text>
+</g>
+</g>
+</g>
+<g data-site="U101"><title>U101 / 12 load regulator</title>
+<rect x="7.455" y="20.055" width="2.49" height="2.09" fill="#f2d060" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(8.7 21.1) scale(1)">
+<g>
+<text x="0" y="0.2506185" font-size="0.7594500000000001" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U101</text>
+</g>
+</g>
+</g>
+<g data-site="U103"><title>U103 / 09 controller + sense</title>
+<rect x="16.555" y="31.905" width="10.490000000000002" height="7.490000000000002" fill="#baa8e9" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(21.8 35.650000000000006) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U103</text>
+</g>
+</g>
+</g>
+<g data-site="U117"><title>U117 / 09 controller + sense</title>
+<rect x="8.255" y="27.705" width="7.889999999999999" height="5.789999999999999" fill="#baa8e9" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(12.2 30.599999999999998) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U117</text>
+</g>
+</g>
+</g>
+<g data-site="U7"><title>U7 / 10 serial link</title>
+<rect x="12.425" y="34.525" width="2.59" height="4.649999999999999" fill="#eca984" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(13.72 36.849999999999994) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U7</text>
+</g>
+</g>
+</g>
+<g data-site="Y1"><title>Y1 / 01 game core</title>
+<rect x="20.805" y="9.855" width="3.59" height="4.289999999999999" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(22.6 12.0) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">Y1</text>
+</g>
+</g>
+</g>
+<path d="M9.8 5.875 L15.975 5.875" stroke="#f7fcfa" stroke-width=".1" stroke-dasharray=".24 .14"/>
+<path d="M32.58 17.275 L29.66 17.275" stroke="#f7fcfa" stroke-width=".1" stroke-dasharray=".24 .14"/>
+<path d="M26.4 6.1 L31.48 6.1" stroke="#f7fcfa" stroke-width=".1" stroke-dasharray=".24 .14"/>
+<circle cx="13.505" cy="5.875" r="0.145" fill="#cb4631" stroke="white" stroke-width="0.04"/>
+<circle cx="9.8" cy="5.875" r="0.145" fill="#cb4631" stroke="white" stroke-width="0.04"/>
+<circle cx="11.035" cy="5.875" r="0.145" fill="#cb4631" stroke="white" stroke-width="0.04"/>
+<circle cx="12.27" cy="5.875" r="0.145" fill="#cb4631" stroke="white" stroke-width="0.04"/>
+<circle cx="32.58" cy="17.025" r="0.145" fill="#cb4631" stroke="white" stroke-width="0.04"/>
+<circle cx="29.66" cy="16.65" r="0.145" fill="#cb4631" stroke="white" stroke-width="0.04"/>
+<circle cx="15.975" cy="5.875" r="0.145" fill="#cb4631" stroke="white" stroke-width="0.04"/>
+<circle cx="14.74" cy="5.875" r="0.145" fill="#cb4631" stroke="white" stroke-width="0.04"/>
+</g>
+<text x="1310" y="189.25" font-size="25" font-weight="700" font-family="DejaVu Sans" text-anchor="middle" fill="#087268">b    /    regrouped</text>
+<g transform="translate(1108.52 230) scale(11.68)">
+<rect x="0" y="0" width="34.5" height="56.733333" fill="#1a2835" rx="0" stroke="none" stroke-width="0.1" />
+<g data-site="C109"><title>C109 / 11 air + light</title>
+<rect x="1.0949999999999989" y="6.215" width="1.9700000000000024" height="1.0700000000000003" fill="#e6c3aa" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(2.08 6.75) scale(1)">
+<g>
+<text x="0" y="0.19828050000000028" font-size="0.6008500000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C109</text>
+</g>
+</g>
+</g>
+<g data-site="C110"><title>C110 / 07 charger + pack</title>
+<rect x="22.705" y="37.625" width="3.49" height="2.049999999999997" fill="#e8d78e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(24.45 38.65) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C110</text>
+</g>
+</g>
+</g>
+<g data-site="C111"><title>C111 / 07 charger + pack</title>
+<rect x="21.855" y="43.475" width="3.49" height="2.049999999999997" fill="#e8d78e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(23.6 44.5) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C111</text>
+</g>
+</g>
+</g>
+<g data-site="C112"><title>C112 / 07 charger + pack</title>
+<rect x="25.705" y="43.475" width="3.49" height="2.049999999999997" fill="#e8d78e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(27.45 44.5) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C112</text>
+</g>
+</g>
+</g>
+<g data-site="C113"><title>C113 / 08 controller supply</title>
+<rect x="21.705" y="47.125" width="3.49" height="2.049999999999997" fill="#8cc8d3" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(23.45 48.15) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C113</text>
+</g>
+</g>
+</g>
+<g data-site="C114"><title>C114 / 08 controller supply</title>
+<rect x="20.415" y="50.165" width="1.0700000000000003" height="1.9699999999999989" fill="#8cc8d3" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(20.95 51.15) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.1982804999999999" font-size="0.6008499999999997" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C114</text>
+</g>
+</g>
+</g>
+<g data-site="C115"><title>C115 / 08 controller supply</title>
+<rect x="21.705" y="53.125" width="3.49" height="2.049999999999997" fill="#8cc8d3" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(23.45 54.15) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C115</text>
+</g>
+</g>
+</g>
+<g data-site="C18"><title>C18 / 03 game supply</title>
+<rect x="7.405000000000001" y="50.925" width="3.4899999999999984" height="2.0500000000000043" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(9.15 51.95) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C18</text>
+</g>
+</g>
+</g>
+<g data-site="C19"><title>C19 / 03 game supply</title>
+<rect x="7.405000000000001" y="53.175" width="3.4899999999999984" height="2.0500000000000043" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(9.15 54.2) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C19</text>
+</g>
+</g>
+</g>
+<g data-site="C20"><title>C20 / 03 game supply</title>
+<rect x="12.945" y="46.445" width="1.009999999999998" height="1.9099999999999966" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(13.45 47.4) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997599999999952" font-size="0.7271999999999985" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C20</text>
+</g>
+</g>
+</g>
+<g data-site="C21"><title>C21 / 03 game supply</title>
+<rect x="7.105" y="42.905" width="4.690000000000001" height="3.289999999999999" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(9.450000000000001 44.55) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C21</text>
+</g>
+</g>
+</g>
+<g data-site="C22"><title>C22 / 03 game supply</title>
+<rect x="7.105" y="39.405" width="4.690000000000001" height="3.289999999999999" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(9.450000000000001 41.05) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C22</text>
+</g>
+</g>
+</g>
+<g data-site="C23"><title>C23 / 03 game supply</title>
+<rect x="2.104999999999997" y="42.905" width="4.690000000000005" height="3.289999999999999" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(4.449999999999999 44.55) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C23</text>
+</g>
+</g>
+</g>
+<g data-site="C24"><title>C24 / 02 ribbon + card</title>
+<rect x="25.505000000000003" y="19.375" width="3.4899999999999993" height="2.0500000000000007" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(27.250000000000004 20.4) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C24</text>
+</g>
+</g>
+</g>
+<g data-site="C25"><title>C25 / 05 audio</title>
+<rect x="11.895" y="27.445" width="1.9100000000000001" height="1.009999999999998" fill="#ceb3ef" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(12.85 27.95) scale(1)">
+<g>
+<text x="0" y="0.23997599999999952" font-size="0.7271999999999985" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C25</text>
+</g>
+</g>
+</g>
+<g data-site="C26"><title>C26 / 05 audio</title>
+<rect x="8.504999999999999" y="23.275" width="3.490000000000002" height="2.0500000000000007" fill="#ceb3ef" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(10.25 24.299999999999997) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C26</text>
+</g>
+</g>
+</g>
+<g data-site="C27"><title>C27 / 06 usb-c</title>
+<rect x="21.8875" y="33.595" width="1.9100000000000001" height="1.009999999999998" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(22.8425 34.099999999999994) scale(1)">
+<g>
+<text x="0" y="0.23997599999999952" font-size="0.7271999999999985" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C27</text>
+</g>
+</g>
+</g>
+<g data-site="C28"><title>C28 / 06 usb-c</title>
+<rect x="14.765" y="27.545" width="1.9100000000000001" height="1.009999999999998" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(15.72 28.05) scale(1)">
+<g>
+<text x="0" y="0.23997599999999952" font-size="0.7271999999999985" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C28</text>
+</g>
+</g>
+</g>
+<g data-site="C29"><title>C29 / 06 usb-c</title>
+<rect x="20.845" y="23.545" width="1.9100000000000001" height="1.009999999999998" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(21.799999999999997 24.05) scale(1)">
+<g>
+<text x="0" y="0.23997599999999952" font-size="0.7271999999999985" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C29</text>
+</g>
+</g>
+</g>
+<g data-site="C30"><title>C30 / 02 ribbon + card</title>
+<rect x="22.994999999999997" y="19.895" width="1.9100000000000001" height="1.0100000000000016" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(23.949999999999996 20.4) scale(1)">
+<g>
+<text x="0" y="0.23997600000000036" font-size="0.7272000000000011" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C30</text>
+</g>
+</g>
+</g>
+<g data-site="D1"><title>D1 / 06 usb-c</title>
+<rect x="21.405" y="29.705" width="4.190000000000001" height="3.490000000000002" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(23.5 31.45) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">D1</text>
+</g>
+</g>
+</g>
+<g data-site="J102"><title>J102 / 07 charger + pack</title>
+<rect x="27.95" y="11.375" width="6.1499999999999995" height="7.649999999999999" fill="#e8d78e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(31.025 15.2) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">J102</text>
+</g>
+</g>
+</g>
+<g data-site="J2"><title>J2 / 02 ribbon + card</title>
+<rect x="6.655000000000001" y="11.105" width="21.189999999999998" height="7.989999999999998" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(17.25 15.1) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">J2</text>
+</g>
+</g>
+</g>
+<g data-site="J3"><title>J3 / 05 audio</title>
+<rect x="0.9549999999999983" y="24.225" width="5.990000000000002" height="9.549999999999997" fill="#ceb3ef" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(3.9499999999999993 29.0) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">J3</text>
+</g>
+</g>
+</g>
+<g data-site="J4"><title>J4 / 06 usb-c</title>
+<rect x="26.035" y="26.085" width="9.51" height="10.729999999999997" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(30.79 31.45) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">J4</text>
+</g>
+</g>
+</g>
+<g data-site="L102"><title>L102 / 08 controller supply</title>
+<rect x="25.855" y="46.655" width="7.59" height="8.990000000000002" fill="#8cc8d3" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(29.65 51.150000000000006) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">L102</text>
+</g>
+</g>
+</g>
+<g data-site="L2"><title>L2 / 03 game supply</title>
+<rect x="2.6950000000000003" y="46.395" width="4.609999999999999" height="4.609999999999999" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(5.0 48.7) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">L2</text>
+</g>
+</g>
+</g>
+<g data-site="P101"><title>P101 / 12 load regulator</title>
+<rect x="17.175" y="21.485" width="3.09" height="3.3900000000000006" fill="#f2d060" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(18.72 23.18) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">P101</text>
+</g>
+</g>
+</g>
+<g data-site="P102"><title>P102 / 12 load regulator</title>
+<rect x="17.175" y="25.105" width="3.09" height="3.3900000000000006" fill="#f2d060" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(18.72 26.8) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">P102</text>
+</g>
+</g>
+</g>
+<g data-site="Q1"><title>Q1 / 02 ribbon + card</title>
+<rect x="1.6749999999999972" y="20.235" width="3.950000000000003" height="3.490000000000002" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(3.6499999999999986 21.98) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">Q1</text>
+</g>
+</g>
+</g>
+<g data-site="Q101"><title>Q101 / 07 charger + pack</title>
+<rect x="29.405" y="40.68" width="4.39" height="3.740000000000002" fill="#e8d78e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(31.6 42.55) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">Q101</text>
+</g>
+</g>
+</g>
+<g data-site="R111"><title>R111 / 07 charger + pack</title>
+<rect x="27.975" y="37.875" width="3.0500000000000003" height="1.5499999999999972" fill="#e8d78e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(29.5 38.65) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R111</text>
+</g>
+</g>
+</g>
+<g data-site="R112"><title>R112 / 07 charger + pack</title>
+<rect x="31.525" y="37.125" width="1.55" height="3.049999999999997" fill="#e8d78e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(32.3 38.65) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R112</text>
+</g>
+</g>
+</g>
+<g data-site="R13"><title>R13 / 06 usb-c</title>
+<rect x="23.775" y="26.335" width="1.9499999999999993" height="1.0299999999999976" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(24.75 26.85) scale(1)">
+<g>
+<text x="0" y="0.24472799999999945" font-size="0.7415999999999983" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R13</text>
+</g>
+</g>
+</g>
+<g data-site="R14"><title>R14 / 06 usb-c</title>
+<rect x="21.475" y="26.335" width="1.950000000000001" height="1.0299999999999976" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(22.450000000000003 26.85) scale(1)">
+<g>
+<text x="0" y="0.24472799999999945" font-size="0.7415999999999983" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R14</text>
+</g>
+</g>
+</g>
+<g data-site="R15"><title>R15 / 06 usb-c</title>
+<rect x="21.475" y="27.835" width="1.950000000000001" height="1.0299999999999976" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(22.450000000000003 28.35) scale(1)">
+<g>
+<text x="0" y="0.24472799999999945" font-size="0.7415999999999983" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R15</text>
+</g>
+</g>
+</g>
+<g data-site="R16"><title>R16 / 06 usb-c</title>
+<rect x="23.775" y="27.835" width="1.9499999999999993" height="1.0299999999999976" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(24.75 28.35) scale(1)">
+<g>
+<text x="0" y="0.24472799999999945" font-size="0.7415999999999983" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R16</text>
+</g>
+</g>
+</g>
+<g data-site="R17"><title>R17 / 03 game supply</title>
+<rect x="12.024999999999999" y="44.055" width="3.450000000000003" height="1.990000000000002" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(13.75 45.05) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R17</text>
+</g>
+</g>
+</g>
+<g data-site="R18"><title>R18 / 03 game supply</title>
+<rect x="12.024999999999999" y="41.805" width="3.450000000000003" height="1.990000000000002" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(13.75 42.8) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R18</text>
+</g>
+</g>
+</g>
+<g data-site="R19"><title>R19 / 02 ribbon + card</title>
+<rect x="20.775" y="19.885" width="1.9499999999999993" height="1.0299999999999976" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(21.75 20.4) scale(1)">
+<g>
+<text x="0" y="0.24472799999999945" font-size="0.7415999999999983" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R19</text>
+</g>
+</g>
+</g>
+<g data-site="R20"><title>R20 / 02 ribbon + card</title>
+<rect x="18.575" y="19.885" width="1.950000000000001" height="1.0299999999999976" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(19.55 20.4) scale(1)">
+<g>
+<text x="0" y="0.24472799999999945" font-size="0.7415999999999983" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R20</text>
+</g>
+</g>
+</g>
+<g data-site="R21"><title>R21 / 02 ribbon + card</title>
+<rect x="6.074999999999999" y="21.465" width="1.9499999999999993" height="1.0300000000000011" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(7.049999999999999 21.98) scale(1)">
+<g>
+<text x="0" y="0.24472800000000028" font-size="0.7416000000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R21</text>
+</g>
+</g>
+</g>
+<g data-site="R22"><title>R22 / 02 ribbon + card</title>
+<rect x="7.975000000000001" y="19.885" width="1.9499999999999993" height="1.0299999999999976" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(8.950000000000001 20.4) scale(1)">
+<g>
+<text x="0" y="0.24472799999999945" font-size="0.7415999999999983" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R22</text>
+</g>
+</g>
+</g>
+<g data-site="R5"><title>R5 / 03 game supply</title>
+<rect x="12.875" y="49.725" width="1.5500000000000007" height="3.049999999999997" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(13.65 51.25) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R5</text>
+</g>
+</g>
+</g>
+<g data-site="R8"><title>R8 / 05 audio</title>
+<rect x="11.875" y="25.935" width="1.9499999999999993" height="1.0300000000000011" fill="#ceb3ef" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(12.85 26.45) scale(1)">
+<g>
+<text x="0" y="0.24472800000000028" font-size="0.7416000000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R8</text>
+</g>
+</g>
+</g>
+<g data-site="RN104"><title>RN104 / 07 charger + pack</title>
+<rect x="19.255000000000003" y="39.555" width="3.1899999999999995" height="3.789999999999999" fill="#e8d78e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(20.85 41.45) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN104</text>
+</g>
+</g>
+</g>
+<g data-site="RN111"><title>RN111 / 09 controller + sense</title>
+<rect x="29.455" y="21.005" width="3.19" height="3.7900000000000027" fill="#baa8e9" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(31.049999999999997 22.9) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN111</text>
+</g>
+</g>
+</g>
+<g data-site="RN113"><title>RN113 / 09 controller + sense</title>
+<rect x="14.305" y="36.305" width="3.789999999999999" height="3.1899999999999977" fill="#baa8e9" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(16.2 37.9) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN113</text>
+</g>
+</g>
+</g>
+<g data-site="SW10"><title>SW10 / 13 service</title>
+<rect x="1.1049999999999969" y="9.355" width="4.890000000000004" height="3.389999999999999" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(3.549999999999999 11.05) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW10</text>
+</g>
+</g>
+</g>
+<g data-site="SW11"><title>SW11 / 13 service</title>
+<rect x="1.1049999999999969" y="16.455" width="4.890000000000004" height="3.3900000000000006" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(3.549999999999999 18.15) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW11</text>
+</g>
+</g>
+</g>
+<g data-site="TP101"><title>TP101 / 13 service</title>
+<rect x="18.225" y="45.875" width="1.7499999999999982" height="1.75" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(19.1 46.75) scale(1)">
+<g>
+<text x="0" y="0.14090999999999998" font-size="0.42699999999999994" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP101</text>
+</g>
+</g>
+</g>
+<g data-site="TP102"><title>TP102 / 13 service</title>
+<rect x="15.684999999999999" y="45.875" width="1.75" height="1.75" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(16.56 46.75) scale(1)">
+<g>
+<text x="0" y="0.14090999999999998" font-size="0.42699999999999994" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP102</text>
+</g>
+</g>
+</g>
+<g data-site="TP103"><title>TP103 / 13 service</title>
+<rect x="18.225" y="48.415" width="1.7499999999999982" height="1.75" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(19.1 49.29) scale(1)">
+<g>
+<text x="0" y="0.14090999999999998" font-size="0.42699999999999994" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP103</text>
+</g>
+</g>
+</g>
+<g data-site="TP104"><title>TP104 / 13 service</title>
+<rect x="15.684999999999999" y="48.415" width="1.75" height="1.75" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(16.56 49.29) scale(1)">
+<g>
+<text x="0" y="0.14090999999999998" font-size="0.42699999999999994" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP104</text>
+</g>
+</g>
+</g>
+<g data-site="TP105"><title>TP105 / 13 service</title>
+<rect x="18.225" y="50.955" width="1.7499999999999982" height="1.75" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(19.1 51.83) scale(1)">
+<g>
+<text x="0" y="0.14090999999999998" font-size="0.42699999999999994" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP105</text>
+</g>
+</g>
+</g>
+<g data-site="TP106"><title>TP106 / 13 service</title>
+<rect x="15.684999999999999" y="50.955" width="1.75" height="1.75" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(16.56 51.83) scale(1)">
+<g>
+<text x="0" y="0.14090999999999998" font-size="0.42699999999999994" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP106</text>
+</g>
+</g>
+</g>
+<g data-site="TP107"><title>TP107 / 13 service</title>
+<rect x="18.225" y="53.495" width="1.7499999999999982" height="1.75" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(19.1 54.37) scale(1)">
+<g>
+<text x="0" y="0.14090999999999998" font-size="0.42699999999999994" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP107</text>
+</g>
+</g>
+</g>
+<g data-site="U104"><title>U104 / 11 air + light</title>
+<rect x="1.0249999999999986" y="1.175" width="2.450000000000003" height="3.3500000000000005" fill="#e6c3aa" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(2.25 2.8500000000000005) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U104</text>
+</g>
+</g>
+</g>
+<g data-site="U105"><title>U105 / 07 charger + pack</title>
+<rect x="24.205" y="40.005" width="2.59" height="3.1899999999999977" fill="#e8d78e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(25.5 41.6) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U105</text>
+</g>
+</g>
+</g>
+<g data-site="U106"><title>U106 / 08 controller supply</title>
+<rect x="21.905" y="49.605" width="3.49" height="3.0900000000000034" fill="#8cc8d3" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(23.650000000000002 51.15) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U106</text>
+</g>
+</g>
+</g>
+<g data-site="U2"><title>U2 / 03 game supply</title>
+<rect x="7.555" y="46.655" width="5.09" height="4.089999999999996" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(10.1 48.7) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U2</text>
+</g>
+</g>
+</g>
+<g data-site="U3"><title>U3 / 05 audio</title>
+<rect x="7.405000000000001" y="25.555" width="4.289999999999999" height="4.289999999999999" fill="#ceb3ef" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(9.55 27.7) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U3</text>
+</g>
+</g>
+</g>
+<g data-site="U4"><title>U4 / 06 usb-c</title>
+<rect x="14.754999999999999" y="28.905" width="6.290000000000001" height="3.5899999999999963" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(17.9 30.7) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U4</text>
+</g>
+</g>
+</g>
+<g data-site="U5"><title>U5 / 06 usb-c</title>
+<rect x="22.955" y="22.305" width="4.1899999999999995" height="3.490000000000002" fill="#bfda87" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(25.049999999999997 24.05) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U5</text>
+</g>
+</g>
+</g>
+<path d="M27.25 20.4 L8.95 20.4" stroke="#f7fcfa" stroke-width=".1" stroke-dasharray=".24 .14"/>
+<path d="M9.149999999999999 51.95 L9.149999999999999 54.2" stroke="#f7fcfa" stroke-width=".1" stroke-dasharray=".24 .14"/>
+<path d="M18.72 23.18 L18.72 26.8" stroke="#f7fcfa" stroke-width=".1" stroke-dasharray=".24 .14"/>
+<path d="M24.75 26.85 L22.45 26.85" stroke="#f7fcfa" stroke-width=".1" stroke-dasharray=".24 .14"/>
+<path d="M7.050000000000001 21.98 L3.6499999999999986 21.98" stroke="#f7fcfa" stroke-width=".1" stroke-dasharray=".24 .14"/>
+<circle cx="9.149999999999999" cy="51.95" r="0.145" fill="#cb4631" stroke="white" stroke-width="0.04"/>
+<circle cx="9.149999999999999" cy="54.2" r="0.145" fill="#cb4631" stroke="white" stroke-width="0.04"/>
+<circle cx="13.75" cy="25.95" r="0.2" fill="white" stroke="#a93e1e" stroke-width="0.085"/>
+<path d="M13.75,25.95 L12.850000000000001,27.95" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M12.850000000000001,27.95 L12.79665365994975,27.40259323350616" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M12.850000000000001,27.95 L13.29508091146323,27.626885496687226" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M13.75,25.95 L12.850000000000001,27.95" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M12.850000000000001,27.95 L12.79665365994975,27.40259323350616" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M12.850000000000001,27.95 L13.29508091146323,27.626885496687226" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<circle cx="11.850000000000001" cy="22.3" r="0.2" fill="white" stroke="#a93e1e" stroke-width="0.085"/>
+<path d="M11.850000000000001,22.3 L10.25,24.3" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M10.25,24.3 L10.334768278123894,23.75657167995778" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M10.25,24.3 L10.761566299965214,24.098010097430837" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M11.850000000000001,22.3 L10.25,24.3" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M10.25,24.3 L10.334768278123894,23.75657167995778" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M10.25,24.3 L10.761566299965214,24.098010097430837" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<circle cx="22.8425" cy="34.1" r="0.145" fill="#cb4631" stroke="white" stroke-width="0.04"/>
+<circle cx="15.149999999999999" cy="28.05" r="0.2" fill="white" stroke="#a93e1e" stroke-width="0.085"/>
+<path d="M15.149999999999999,28.05 L15.719999999999999,28.05" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M15.719999999999999,28.05 L15.242699451177291,28.323284075814055" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M15.719999999999999,28.05 L15.242699451177291,27.776715924185947" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M15.149999999999999,28.05 L15.719999999999999,28.05" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M15.719999999999999,28.05 L15.242699451177291,28.323284075814055" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M15.719999999999999,28.05 L15.242699451177291,27.776715924185947" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<circle cx="15.95" cy="25.45" r="0.2" fill="white" stroke="#a93e1e" stroke-width="0.085"/>
+<path d="M15.95,25.45 L21.8,24.05" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M21.8,24.05 L21.399412344088233,24.426868053741778" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M21.8,24.05 L21.27220181112019,23.895309755268173" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M15.95,25.45 L21.8,24.05" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M21.8,24.05 L21.399412344088233,24.426868053741778" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M21.8,24.05 L21.27220181112019,23.895309755268173" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<circle cx="5.760000000000002" cy="2.3" r="0.2" fill="white" stroke="#a93e1e" stroke-width="0.085"/>
+<path d="M5.760000000000002,2.3 L18.72,23.18" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M18.72,23.18 L18.236096289050625,22.918586154671516" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M18.72,23.18 L18.700482544238533,22.630346410072125" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M5.760000000000002,2.3 L18.72,23.18" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M18.72,23.18 L18.236096289050625,22.918586154671516" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M18.72,23.18 L18.700482544238533,22.630346410072125" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<circle cx="5.760000000000002" cy="6.25" r="0.2" fill="white" stroke="#a93e1e" stroke-width="0.085"/>
+<path d="M5.760000000000002,6.25 L18.72,26.8" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M18.72,26.8 L18.234236173294576,26.54205910625784" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M18.72,26.8 L18.696545827832963,26.250500316826336" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M5.760000000000002,6.25 L18.72,26.8" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M18.72,26.8 L18.234236173294576,26.54205910625784" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M18.72,26.8 L18.696545827832963,26.250500316826336" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<circle cx="32.3" cy="38.65" r="0.145" fill="#cb4631" stroke="white" stroke-width="0.04"/>
+<circle cx="20.5" cy="22.9" r="0.2" fill="white" stroke="#a93e1e" stroke-width="0.085"/>
+<path d="M20.5,22.9 L24.75,26.85" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M24.75,26.85 L24.214337034427373,26.725239480147213" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M24.75,26.85 L24.586430555491873,26.32488569166009" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M20.5,22.9 L24.75,26.85" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M24.75,26.85 L24.214337034427373,26.725239480147213" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M24.75,26.85 L24.586430555491873,26.32488569166009" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<circle cx="17.9" cy="22.9" r="0.2" fill="white" stroke="#a93e1e" stroke-width="0.085"/>
+<path d="M17.9,22.9 L22.45,26.85" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M22.45,26.85 L21.91041598415742,26.743467892881085" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M22.45,26.85 L22.26872538021797,26.33073175311514" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M17.9,22.9 L22.45,26.85" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M22.45,26.85 L21.91041598415742,26.743467892881085" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M22.45,26.85 L22.26872538021797,26.33073175311514" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<circle cx="22.45" cy="28.35" r="0.145" fill="#cb4631" stroke="white" stroke-width="0.04"/>
+<circle cx="22.7" cy="27.2" r="0.2" fill="white" stroke="#a93e1e" stroke-width="0.085"/>
+<path d="M22.7,27.2 L24.75,28.35" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M24.75,28.35 L24.200021147476445,28.35482304643096" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M24.75,28.35 L24.467430148172692,27.87813743649417" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M22.7,27.2 L24.75,28.35" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M24.75,28.35 L24.200021147476445,28.35482304643096" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M24.75,28.35 L24.467430148172692,27.87813743649417" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<circle cx="19.5" cy="21.2" r="0.2" fill="white" stroke="#a93e1e" stroke-width="0.085"/>
+<path d="M19.5,21.2 L19.55,20.4" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M19.55,20.4 L19.792978686308043,20.89341803574658" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M19.55,20.4 L19.24747493325898,20.859324051181016" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M19.5,21.2 L19.55,20.4" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M19.55,20.4 L19.792978686308043,20.89341803574658" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M19.55,20.4 L19.24747493325898,20.859324051181016" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<circle cx="7.050000000000001" cy="21.98" r="0.145" fill="#cb4631" stroke="white" stroke-width="0.04"/>
+<circle cx="8.95" cy="20.4" r="0.145" fill="#cb4631" stroke="white" stroke-width="0.04"/>
+<circle cx="13.75" cy="24.45" r="0.2" fill="white" stroke="#a93e1e" stroke-width="0.085"/>
+<path d="M13.75,24.45 L12.850000000000001,26.45" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M12.850000000000001,26.45 L12.79665365994975,25.90259323350616" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M12.850000000000001,26.45 L13.29508091146323,26.126885496687226" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M13.75,24.45 L12.850000000000001,26.45" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M12.850000000000001,26.45 L12.79665365994975,25.90259323350616" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M12.850000000000001,26.45 L13.29508091146323,26.126885496687226" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<circle cx="10.45" cy="25.7" r="0.2" fill="white" stroke="#a93e1e" stroke-width="0.085"/>
+<path d="M10.45,25.7 L9.55,27.7" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M9.55,27.7 L9.496653659949748,27.15259323350616" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M9.55,27.7 L9.99508091146323,27.376885496687226" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M10.45,25.7 L9.55,27.7" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M9.55,27.7 L9.496653659949748,27.15259323350616" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M9.55,27.7 L9.99508091146323,27.376885496687226" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<circle cx="17.4" cy="30.7" r="0.2" fill="white" stroke="#a93e1e" stroke-width="0.085"/>
+<path d="M17.4,30.7 L17.9,30.7" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M17.9,30.7 L17.42269945117729,30.973284075814053" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M17.9,30.7 L17.42269945117729,30.426715924185945" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M17.4,30.7 L17.9,30.7" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M17.9,30.7 L17.42269945117729,30.973284075814053" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M17.9,30.7 L17.42269945117729,30.426715924185945" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<circle cx="19.2" cy="25.45" r="0.2" fill="white" stroke="#a93e1e" stroke-width="0.085"/>
+<path d="M19.2,25.45 L25.05,24.05" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M25.05,24.05 L24.649412344088233,24.426868053741778" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M25.05,24.05 L24.52220181112019,23.895309755268173" stroke="#fffef2" fill="none" stroke-width="0.18"/>
+<path d="M19.2,25.45 L25.05,24.05" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M25.05,24.05 L24.649412344088233,24.426868053741778" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+<path d="M25.05,24.05 L24.52220181112019,23.895309755268173" stroke="#ba3325" fill="none" stroke-width="0.09"/>
+</g>
+<g transform="translate(1108.52 1008) scale(11.68)">
+<rect x="0" y="0" width="34.5" height="56.733333" fill="#1a2835" rx="0" stroke="none" stroke-width="0.1" />
+<g data-site="C1"><title>C1 / 01 game core</title>
+<rect x="22.945" y="14.445" width="1.009999999999998" height="1.9100000000000001" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(23.45 15.4) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997599999999952" font-size="0.7271999999999985" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C1</text>
+</g>
+</g>
+</g>
+<g data-site="C10"><title>C10 / 01 game core</title>
+<rect x="13.0" y="4.92" width="1.0099999999999998" height="1.9100000000000001" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(13.504999999999999 5.875) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997599999999997" font-size="0.7271999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C10</text>
+</g>
+</g>
+</g>
+<g data-site="C101"><title>C101 / 12 load regulator</title>
+<rect x="6.955" y="17.625" width="3.49" height="2.0500000000000007" fill="#f2d060" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(8.7 18.65) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C101</text>
+</g>
+</g>
+</g>
+<g data-site="C102"><title>C102 / 12 load regulator</title>
+<rect x="13.105" y="22.555" width="3.289999999999999" height="4.690000000000001" fill="#f2d060" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(14.75 24.9) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C102</text>
+</g>
+</g>
+</g>
+<g data-site="C104"><title>C104 / 12 load regulator</title>
+<rect x="7.425" y="22.975" width="3.05" height="1.5499999999999972" fill="#f2d060" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(8.95 23.75) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C104</text>
+</g>
+</g>
+</g>
+<g data-site="C106"><title>C106 / 09 controller + sense</title>
+<rect x="20.315" y="39.615" width="1.0700000000000003" height="1.9699999999999989" fill="#baa8e9" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(20.85 40.6) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.1982804999999999" font-size="0.6008499999999997" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C106</text>
+</g>
+</g>
+</g>
+<g data-site="C107"><title>C107 / 09 controller + sense</title>
+<rect x="16.375" y="27.805" width="2.0500000000000007" height="3.490000000000002" fill="#baa8e9" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(17.4 29.55) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C107</text>
+</g>
+</g>
+</g>
+<g data-site="C108"><title>C108 / 09 controller + sense</title>
+<rect x="21.665" y="39.615" width="1.0700000000000003" height="1.9699999999999989" fill="#baa8e9" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(22.2 40.6) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.1982804999999999" font-size="0.6008499999999997" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C108</text>
+</g>
+</g>
+</g>
+<g data-site="C11"><title>C11 / 01 game core</title>
+<rect x="9.295" y="4.92" width="1.0099999999999998" height="1.9100000000000001" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(9.8 5.875) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997599999999997" font-size="0.7271999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C11</text>
+</g>
+</g>
+</g>
+<g data-site="C12"><title>C12 / 01 game core</title>
+<rect x="10.53" y="4.92" width="1.0099999999999998" height="1.9100000000000001" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(11.035 5.875) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997599999999997" font-size="0.7271999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C12</text>
+</g>
+</g>
+</g>
+<g data-site="C13"><title>C13 / 01 game core</title>
+<rect x="6.595" y="11.995" width="1.910000000000001" height="1.0100000000000016" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(7.550000000000001 12.5) scale(1)">
+<g>
+<text x="0" y="0.23997600000000036" font-size="0.7272000000000011" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C13</text>
+</g>
+</g>
+</g>
+<g data-site="C14"><title>C14 / 01 game core</title>
+<rect x="6.595" y="13.245" width="1.910000000000001" height="1.0100000000000016" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(7.550000000000001 13.75) scale(1)">
+<g>
+<text x="0" y="0.23997600000000036" font-size="0.7272000000000011" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C14</text>
+</g>
+</g>
+</g>
+<g data-site="C15"><title>C15 / 01 game core</title>
+<rect x="11.495" y="15.495" width="1.0100000000000016" height="1.910000000000002" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(12.0 16.45) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997600000000036" font-size="0.7272000000000011" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C15</text>
+</g>
+</g>
+</g>
+<g data-site="C16"><title>C16 / 01 game core</title>
+<rect x="17.095" y="10.645" width="1.9100000000000001" height="1.0099999999999998" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(18.049999999999997 11.149999999999999) scale(1)">
+<g>
+<text x="0" y="0.23997599999999997" font-size="0.7271999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C16</text>
+</g>
+</g>
+</g>
+<g data-site="C17"><title>C17 / 01 game core</title>
+<rect x="11.765" y="4.92" width="1.0099999999999998" height="1.9100000000000001" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(12.27 5.875) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997599999999997" font-size="0.7271999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C17</text>
+</g>
+</g>
+</g>
+<g data-site="C2"><title>C2 / 01 game core</title>
+<rect x="20.395" y="8.195" width="1.9100000000000001" height="1.0099999999999998" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(21.35 8.7) scale(1)">
+<g>
+<text x="0" y="0.23997599999999997" font-size="0.7271999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C2</text>
+</g>
+</g>
+</g>
+<g data-site="C3"><title>C3 / 01 game core</title>
+<rect x="7.245" y="7.745" width="1.0100000000000007" height="1.9099999999999993" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(7.75 8.7) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2399760000000002" font-size="0.7272000000000005" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C3</text>
+</g>
+</g>
+</g>
+<g data-site="C31"><title>C31 / 02 ribbon + card</title>
+<rect x="31.625" y="16.52" width="1.9099999999999966" height="1.0100000000000016" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(32.58 17.025) scale(1)">
+<g>
+<text x="0" y="0.23997600000000036" font-size="0.7272000000000011" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C31</text>
+</g>
+</g>
+</g>
+<g data-site="C32"><title>C32 / 02 ribbon + card</title>
+<rect x="27.915" y="15.625" width="3.490000000000002" height="2.0500000000000007" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(29.66 16.65) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C32</text>
+</g>
+</g>
+</g>
+<g data-site="C33"><title>C33 / 10 serial link</title>
+<rect x="15.215" y="36.945" width="1.0100000000000016" height="1.9099999999999966" fill="#eca984" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(15.72 37.9) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997600000000036" font-size="0.7272000000000011" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C33</text>
+</g>
+</g>
+</g>
+<g data-site="C34"><title>C34 / 10 serial link</title>
+<rect x="11.215" y="34.645" width="1.0099999999999998" height="1.9099999999999966" fill="#eca984" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(11.719999999999999 35.6) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997599999999997" font-size="0.7271999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C34</text>
+</g>
+</g>
+</g>
+<g data-site="C4"><title>C4 / 01 game core</title>
+<rect x="6.395" y="5.595" width="1.9100000000000001" height="1.0100000000000007" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(7.35 6.1) scale(1)">
+<g>
+<text x="0" y="0.2399760000000002" font-size="0.7272000000000005" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C4</text>
+</g>
+</g>
+</g>
+<g data-site="C5"><title>C5 / 01 game core</title>
+<rect x="5.945" y="7.745" width="1.0099999999999998" height="1.9099999999999993" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(6.45 8.7) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997599999999997" font-size="0.7271999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C5</text>
+</g>
+</g>
+</g>
+<g data-site="C6"><title>C6 / 01 game core</title>
+<rect x="9.345" y="15.495" width="1.0099999999999998" height="1.910000000000002" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(9.850000000000001 16.45) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997599999999997" font-size="0.7271999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C6</text>
+</g>
+</g>
+</g>
+<g data-site="C7"><title>C7 / 01 game core</title>
+<rect x="13.695" y="15.495" width="1.0099999999999998" height="1.910000000000002" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(14.2 16.45) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997599999999997" font-size="0.7271999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C7</text>
+</g>
+</g>
+</g>
+<g data-site="C8"><title>C8 / 01 game core</title>
+<rect x="17.095" y="12.195" width="1.9100000000000001" height="1.0099999999999998" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(18.049999999999997 12.7) scale(1)">
+<g>
+<text x="0" y="0.23997599999999997" font-size="0.7271999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C8</text>
+</g>
+</g>
+</g>
+<g data-site="C9"><title>C9 / 01 game core</title>
+<rect x="15.47" y="4.92" width="1.0099999999999998" height="1.9100000000000001" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(15.975000000000001 5.875) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.23997599999999997" font-size="0.7271999999999998" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">C9</text>
+</g>
+</g>
+</g>
+<g data-site="D101"><title>D101 / 11 air + light</title>
+<rect x="1.005" y="0.925" width="2.79" height="2.45" fill="#e6c3aa" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(2.4 2.1500000000000004) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">D101</text>
+</g>
+</g>
+</g>
+<g data-site="J5"><title>J5 / 02 ribbon + card</title>
+<rect x="20.455" y="17.815" width="13.14" height="13.77" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(27.025 24.700000000000003) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">J5</text>
+</g>
+</g>
+</g>
+<g data-site="L1"><title>L1 / 01 game core</title>
+<rect x="3.505" y="6.855" width="2.1900000000000004" height="3.59" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(4.6 8.65) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">L1</text>
+</g>
+</g>
+</g>
+<g data-site="L101"><title>L101 / 12 load regulator</title>
+<rect x="10.425" y="19.945" width="3.25" height="2.3099999999999987" fill="#f2d060" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(12.05 21.1) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">L101</text>
+</g>
+</g>
+</g>
+<g data-site="R1"><title>R1 / 01 game core</title>
+<rect x="19.435" y="10.425" width="1.0300000000000011" height="1.9499999999999993" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(19.95 11.4) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.24472800000000028" font-size="0.7416000000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R1</text>
+</g>
+</g>
+</g>
+<g data-site="R10"><title>R10 / 01 game core</title>
+<rect x="4.375" y="11.805" width="1.9500000000000002" height="1.0300000000000011" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(5.35 12.32) scale(1)">
+<g>
+<text x="0" y="0.24472800000000028" font-size="0.7416000000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R10</text>
+</g>
+</g>
+</g>
+<g data-site="R101"><title>R101 / 12 load regulator</title>
+<rect x="7.425" y="24.695" width="3.05" height="1.5500000000000007" fill="#f2d060" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(8.95 25.47) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R101</text>
+</g>
+</g>
+</g>
+<g data-site="R104"><title>R104 / 12 load regulator</title>
+<rect x="3.925" y="22.975" width="3.05" height="1.5499999999999972" fill="#f2d060" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(5.449999999999999 23.75) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R104</text>
+</g>
+</g>
+</g>
+<g data-site="R2"><title>R2 / 01 game core</title>
+<rect x="4.175" y="5.585" width="1.9500000000000002" height="1.0300000000000002" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(5.15 6.1) scale(1)">
+<g>
+<text x="0" y="0.24472800000000006" font-size="0.7416000000000001" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R2</text>
+</g>
+</g>
+</g>
+<g data-site="R23"><title>R23 / 02 ribbon + card</title>
+<rect x="17.685" y="20.225" width="1.0300000000000011" height="1.9499999999999993" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(18.2 21.200000000000003) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.24472800000000028" font-size="0.7416000000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R23</text>
+</g>
+</g>
+</g>
+<g data-site="R3"><title>R3 / 01 game core</title>
+<rect x="6.575" y="14.485" width="1.9500000000000002" height="1.0300000000000011" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(7.550000000000001 15.0) scale(1)">
+<g>
+<text x="0" y="0.24472800000000028" font-size="0.7416000000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R3</text>
+</g>
+</g>
+</g>
+<g data-site="R4"><title>R4 / 01 game core</title>
+<rect x="21.075" y="6.885" width="1.9499999999999993" height="1.0300000000000002" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(22.049999999999997 7.4) scale(1)">
+<g>
+<text x="0" y="0.24472800000000006" font-size="0.7416000000000001" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R4</text>
+</g>
+</g>
+</g>
+<g data-site="R6"><title>R6 / 01 game core</title>
+<rect x="17.435" y="6.575" width="1.0300000000000011" height="1.9500000000000002" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(17.95 7.550000000000001) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.24472800000000028" font-size="0.7416000000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R6</text>
+</g>
+</g>
+</g>
+<g data-site="R7"><title>R7 / 01 game core</title>
+<rect x="14.225" y="4.9" width="1.0300000000000011" height="1.9499999999999993" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(14.74 5.875) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.24472800000000028" font-size="0.7416000000000008" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R7</text>
+</g>
+</g>
+</g>
+<g data-site="R9"><title>R9 / 01 game core</title>
+<rect x="4.375" y="10.585" width="1.9500000000000002" height="1.0299999999999994" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(5.35 11.100000000000001) scale(1)">
+<g>
+<text x="0" y="0.24472799999999983" font-size="0.7415999999999995" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">R9</text>
+</g>
+</g>
+</g>
+<g data-site="RN1"><title>RN1 / 04 controls</title>
+<rect x="2.205" y="37.455" width="3.1899999999999995" height="3.789999999999999" fill="#e5a3b5" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(3.8 39.349999999999994) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN1</text>
+</g>
+</g>
+</g>
+<g data-site="RN102"><title>RN102 / 09 controller + sense</title>
+<rect x="16.455" y="39.705" width="3.1900000000000013" height="3.789999999999999" fill="#baa8e9" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(18.049999999999997 41.599999999999994) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN102</text>
+</g>
+</g>
+</g>
+<g data-site="RN103"><title>RN103 / 09 controller + sense</title>
+<rect x="22.935" y="39.555" width="3.7900000000000027" height="3.1899999999999977" fill="#baa8e9" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(24.83 41.15) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN103</text>
+</g>
+</g>
+</g>
+<g data-site="RN109"><title>RN109 / 12 load regulator</title>
+<rect x="3.505" y="18.455" width="3.1900000000000004" height="3.7900000000000027" fill="#f2d060" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(5.1 20.35) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN109</text>
+</g>
+</g>
+</g>
+<g data-site="RN2"><title>RN2 / 04 controls</title>
+<rect x="7.905" y="34.905" width="3.1900000000000004" height="3.789999999999999" fill="#e5a3b5" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(9.5 36.8) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN2</text>
+</g>
+</g>
+</g>
+<g data-site="RN3"><title>RN3 / 02 ribbon + card</title>
+<rect x="16.54" y="22.555" width="3.789999999999999" height="3.1900000000000013" fill="#a0c9ea" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(18.435 24.15) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">RN3</text>
+</g>
+</g>
+</g>
+<g data-site="SW1"><title>SW1 / 03 game supply</title>
+<rect x="29.555" y="32.405" width="5.939999999999998" height="8.89" fill="#ecbb7e" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(32.525 36.85) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW1</text>
+</g>
+</g>
+</g>
+<g data-site="SW2"><title>SW2 / 04 controls</title>
+<rect x="6.255" y="41.105" width="4.89" height="3.3900000000000006" fill="#e5a3b5" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(8.7 42.8) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW2</text>
+</g>
+</g>
+</g>
+<g data-site="SW3"><title>SW3 / 04 controls</title>
+<rect x="6.255" y="50.405" width="4.89" height="3.3900000000000006" fill="#e5a3b5" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(8.7 52.1) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW3</text>
+</g>
+</g>
+</g>
+<g data-site="SW4"><title>SW4 / 04 controls</title>
+<rect x="2.355" y="45.005" width="3.39" height="4.890000000000001" fill="#e5a3b5" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(4.05 47.45) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW4</text>
+</g>
+</g>
+</g>
+<g data-site="SW5"><title>SW5 / 04 controls</title>
+<rect x="11.655" y="45.005" width="3.3900000000000006" height="4.890000000000001" fill="#e5a3b5" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(13.35 47.45) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW5</text>
+</g>
+</g>
+</g>
+<g data-site="SW6"><title>SW6 / 04 controls</title>
+<rect x="27.005" y="43.705" width="4.890000000000001" height="3.3900000000000006" fill="#e5a3b5" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(29.45 45.4) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW6</text>
+</g>
+</g>
+</g>
+<g data-site="SW7"><title>SW7 / 04 controls</title>
+<rect x="19.205" y="47.955" width="4.890000000000001" height="3.3900000000000006" fill="#e5a3b5" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(21.65 49.65) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW7</text>
+</g>
+</g>
+</g>
+<g data-site="SW8"><title>SW8 / 04 controls</title>
+<rect x="-0.745" y="6.805" width="4.09" height="4.890000000000001" fill="#e5a3b5" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(1.2999999999999998 9.25) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW8</text>
+</g>
+</g>
+</g>
+<g data-site="SW9"><title>SW9 / 04 controls</title>
+<rect x="-0.745" y="15.055" width="4.09" height="4.890000000000001" fill="#e5a3b5" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(1.2999999999999998 17.5) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">SW9</text>
+</g>
+</g>
+</g>
+<g data-site="TP1"><title>TP1 / 13 service</title>
+<rect x="25.352447" y="5.053727" width="2.0925509999999967" height="2.0925449999999994" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(26.398722499999998 6.0999995) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP1</text>
+</g>
+</g>
+</g>
+<g data-site="TP2"><title>TP2 / 13 service</title>
+<rect x="27.892447" y="5.053727" width="2.0925510000000003" height="2.0925449999999994" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(28.9387225 6.0999995) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP2</text>
+</g>
+</g>
+</g>
+<g data-site="TP3"><title>TP3 / 13 service</title>
+<rect x="30.432447" y="5.053727" width="2.0925509999999967" height="2.0925449999999994" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(31.478722499999996 6.0999995) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP3</text>
+</g>
+</g>
+</g>
+<g data-site="TP4"><title>TP4 / 13 service</title>
+<rect x="25.352447" y="7.593727" width="2.0925509999999967" height="2.0925450000000003" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(26.398722499999998 8.6399995) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP4</text>
+</g>
+</g>
+</g>
+<g data-site="TP5"><title>TP5 / 13 service</title>
+<rect x="27.892447" y="7.593727" width="2.0925510000000003" height="2.0925450000000003" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(28.9387225 8.6399995) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP5</text>
+</g>
+</g>
+</g>
+<g data-site="TP6"><title>TP6 / 13 service</title>
+<rect x="30.432447" y="7.593727" width="2.0925509999999967" height="2.0925450000000003" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(31.478722499999996 8.6399995) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP6</text>
+</g>
+</g>
+</g>
+<g data-site="TP7"><title>TP7 / 13 service</title>
+<rect x="25.352447" y="10.133727" width="2.0925509999999967" height="2.0925449999999994" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(26.398722499999998 11.179999500000001) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP7</text>
+</g>
+</g>
+</g>
+<g data-site="TP8"><title>TP8 / 13 service</title>
+<rect x="27.892447" y="10.133727" width="2.0925510000000003" height="2.0925449999999994" fill="#d3d9df" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(28.9387225 11.179999500000001) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">TP8</text>
+</g>
+</g>
+</g>
+<g data-site="U1"><title>U1 / 01 game core</title>
+<rect x="8.705" y="7.005" width="8.290000000000001" height="8.29" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(12.850000000000001 11.149999999999999) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U1</text>
+</g>
+</g>
+</g>
+<g data-site="U101"><title>U101 / 12 load regulator</title>
+<rect x="7.455" y="20.055" width="2.49" height="2.09" fill="#f2d060" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(8.7 21.1) scale(1)">
+<g>
+<text x="0" y="0.2506185" font-size="0.7594500000000001" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U101</text>
+</g>
+</g>
+</g>
+<g data-site="U103"><title>U103 / 09 controller + sense</title>
+<rect x="16.555" y="31.905" width="10.490000000000002" height="7.490000000000002" fill="#baa8e9" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(21.8 35.650000000000006) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U103</text>
+</g>
+</g>
+</g>
+<g data-site="U117"><title>U117 / 09 controller + sense</title>
+<rect x="8.255" y="27.705" width="7.889999999999999" height="5.789999999999999" fill="#baa8e9" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(12.2 30.599999999999998) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U117</text>
+</g>
+</g>
+</g>
+<g data-site="U7"><title>U7 / 10 serial link</title>
+<rect x="12.425" y="34.525" width="2.59" height="4.649999999999999" fill="#eca984" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(13.72 36.849999999999994) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">U7</text>
+</g>
+</g>
+</g>
+<g data-site="Y1"><title>Y1 / 01 game core</title>
+<rect x="20.805" y="9.855" width="3.59" height="4.289999999999999" fill="#9ddfcd" rx="0.1" stroke="none" stroke-width="0.1" />
+<g transform="translate(22.6 12.0) scale(1)">
+<g>
+<text x="0" y="0.2805" font-size="0.85" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#1a212c">Y1</text>
+</g>
+</g>
+</g>
+<path d="M9.8 5.875 L15.975 5.875" stroke="#f7fcfa" stroke-width=".1" stroke-dasharray=".24 .14"/>
+<path d="M32.58 17.275 L29.66 17.275" stroke="#f7fcfa" stroke-width=".1" stroke-dasharray=".24 .14"/>
+<path d="M26.4 6.1 L31.48 6.1" stroke="#f7fcfa" stroke-width=".1" stroke-dasharray=".24 .14"/>
+<circle cx="13.505" cy="5.875" r="0.145" fill="#cb4631" stroke="white" stroke-width="0.04"/>
+<circle cx="9.8" cy="5.875" r="0.145" fill="#cb4631" stroke="white" stroke-width="0.04"/>
+<circle cx="11.035" cy="5.875" r="0.145" fill="#cb4631" stroke="white" stroke-width="0.04"/>
+<circle cx="12.27" cy="5.875" r="0.145" fill="#cb4631" stroke="white" stroke-width="0.04"/>
+<circle cx="32.58" cy="17.025" r="0.145" fill="#cb4631" stroke="white" stroke-width="0.04"/>
+<circle cx="29.66" cy="16.65" r="0.145" fill="#cb4631" stroke="white" stroke-width="0.04"/>
+<circle cx="15.975" cy="5.875" r="0.145" fill="#cb4631" stroke="white" stroke-width="0.04"/>
+<circle cx="14.74" cy="5.875" r="0.145" fill="#cb4631" stroke="white" stroke-width="0.04"/>
+</g>
+<g transform="translate(64 559) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0" font-size="19" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#596571">REAR</text>
+</g>
+</g>
+<g transform="translate(64 1340) scale(1)">
+<g transform="rotate(-90)">
+<text x="0" y="0" font-size="19" font-weight="700" font-family="DejaVu Sans Mono" text-anchor="middle" fill="#596571">FRONT</text>
+</g>
+</g>
+<path d="M68,950 L1564,950" stroke="#c3cfc9" fill="none" stroke-width="1.25"/>
+<path d="M68,1724 L1564,1724" stroke="#c3cfc9" fill="none" stroke-width="1.25"/>
+<rect x="80" y="1754" width="22" height="22" fill="#9ddfcd" rx="3" stroke="none" stroke-width="0.1" />
+<text x="114" y="1772" font-size="18" font-weight="400" font-family="DejaVu Sans" text-anchor="start" fill="#273342">01 game core</text>
+<rect x="390" y="1754" width="22" height="22" fill="#a0c9ea" rx="3" stroke="none" stroke-width="0.1" />
+<text x="424" y="1772" font-size="18" font-weight="400" font-family="DejaVu Sans" text-anchor="start" fill="#273342">02 ribbon + card</text>
+<rect x="700" y="1754" width="22" height="22" fill="#ecbb7e" rx="3" stroke="none" stroke-width="0.1" />
+<text x="734" y="1772" font-size="18" font-weight="400" font-family="DejaVu Sans" text-anchor="start" fill="#273342">03 game supply</text>
+<rect x="1010" y="1754" width="22" height="22" fill="#e5a3b5" rx="3" stroke="none" stroke-width="0.1" />
+<text x="1044" y="1772" font-size="18" font-weight="400" font-family="DejaVu Sans" text-anchor="start" fill="#273342">04 controls</text>
+<rect x="1320" y="1754" width="22" height="22" fill="#ceb3ef" rx="3" stroke="none" stroke-width="0.1" />
+<text x="1354" y="1772" font-size="18" font-weight="400" font-family="DejaVu Sans" text-anchor="start" fill="#273342">05 audio</text>
+<rect x="80" y="1804" width="22" height="22" fill="#bfda87" rx="3" stroke="none" stroke-width="0.1" />
+<text x="114" y="1822" font-size="18" font-weight="400" font-family="DejaVu Sans" text-anchor="start" fill="#273342">06 usb-c</text>
+<rect x="390" y="1804" width="22" height="22" fill="#e8d78e" rx="3" stroke="none" stroke-width="0.1" />
+<text x="424" y="1822" font-size="18" font-weight="400" font-family="DejaVu Sans" text-anchor="start" fill="#273342">07 charger + pack</text>
+<rect x="700" y="1804" width="22" height="22" fill="#8cc8d3" rx="3" stroke="none" stroke-width="0.1" />
+<text x="734" y="1822" font-size="18" font-weight="400" font-family="DejaVu Sans" text-anchor="start" fill="#273342">08 controller supply</text>
+<rect x="1010" y="1804" width="22" height="22" fill="#baa8e9" rx="3" stroke="none" stroke-width="0.1" />
+<text x="1044" y="1822" font-size="18" font-weight="400" font-family="DejaVu Sans" text-anchor="start" fill="#273342">09 controller + sense</text>
+<rect x="1320" y="1804" width="22" height="22" fill="#eca984" rx="3" stroke="none" stroke-width="0.1" />
+<text x="1354" y="1822" font-size="18" font-weight="400" font-family="DejaVu Sans" text-anchor="start" fill="#273342">10 serial link</text>
+<rect x="80" y="1854" width="22" height="22" fill="#e6c3aa" rx="3" stroke="none" stroke-width="0.1" />
+<text x="114" y="1872" font-size="18" font-weight="400" font-family="DejaVu Sans" text-anchor="start" fill="#273342">11 air + light</text>
+<rect x="390" y="1854" width="22" height="22" fill="#f2d060" rx="3" stroke="none" stroke-width="0.1" />
+<text x="424" y="1872" font-size="18" font-weight="400" font-family="DejaVu Sans" text-anchor="start" fill="#273342">12 load regulator</text>
+<rect x="700" y="1854" width="22" height="22" fill="#d3d9df" rx="3" stroke="none" stroke-width="0.1" />
+<text x="734" y="1872" font-size="18" font-weight="400" font-family="DejaVu Sans" text-anchor="start" fill="#273342">13 service</text>
+</svg>

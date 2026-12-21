@@ -1,0 +1,12 @@
+ref,signal,access,front_x,top_y,rear_x,datum
+SW1,game,"slide, right side",32.05,36.85,2.45,housing origin
+SW2,up,front,8.7,42.8,25.8,stem axis
+SW3,down,front,8.7,52.1,25.8,stem axis
+SW4,left,front,4.05,47.45,30.45,stem axis
+SW5,right,front,13.35,47.45,21.15,stem axis
+SW6,A,front,29.45,45.4,5.05,stem axis
+SW7,B,front,21.65,49.65,12.85,stem axis
+SW8,select / menu,"left, push inward",1.65,9.25,32.85,"part origin, tip at x=-0.30"
+SW9,start / menu,"left, push inward",1.65,17.5,32.85,"part origin, tip at x=-0.30"
+SW10,boot,"rear tool, diameter 1.2",30.95,11.05,3.55,stem axis
+SW11,reset,"rear tool, diameter 1.2",30.95,18.15,3.55,stem axis

@@ -1,0 +1,49 @@
+variant,line,datum,offset_range_mm,gap_range_mm,gaps_mm,refs
+origin,core north,y,0.0,0.05,0.7 0.75 0.75 0.7 0.7,C11 C12 C17 C10 R7 C9
+origin,usb series,x,0.0,,0.72,R9 R10
+origin,card edge,bottom,0.025,,1.53,C31 C32
+origin,ribbon,y,0.9,8.35,1.8 1.2 1.25 9.55,C24 C30 R19 R20 R22
+origin,backlight,y,0.02,,1.65,R21 Q1
+origin,game input,x,0.15,,1.0,C18 C19
+origin,game feedback,x,0.0,,1.05,R17 R18
+origin,audio control,x,0.0,,1.0,R8 C25
+origin,port sense,y,0.0,,1.6,R13 R14
+origin,port defaults,y,1.25,,-1.0,R15 R16
+origin,charger,y,0.05,1.65,1.6 3.25,R112 R111 C110
+origin,controller,y,0.0,,0.85,C106 C108
+origin,controller supply,x,0.0,,4.75,C113 C115
+origin,cart,x,0.0,,1.15,P101 P102
+origin,service 1,y,0.0,0.0,1.54095 1.54095,TP1 TP2 TP3
+origin,service 2,x,0.0,0.0,1.39089 1.39089 1.39089,TP101 TP103 TP105 TP107
+a,core north,y,0.0,0.0,0.735 0.735 0.735 0.735 0.735,C11 C12 C17 C10 R7 C9
+a,usb series,x,0.0,,0.72,R9 R10
+a,card edge,bottom,0.0,,1.42,C31 C32
+a,ribbon,y,0.0,8.4,1.8 1.2 1.2 9.6,C24 C30 R19 R20 R22
+a,backlight,y,0.0,,1.65,R21 Q1
+a,game input,x,0.0,,1.0,C18 C19
+a,game feedback,x,0.0,,1.05,R17 R18
+a,audio control,x,0.0,,1.0,R8 C25
+a,port sense,y,0.0,,1.6,R13 R14
+a,port defaults,y,1.25,,-1.0,R15 R16
+a,charger,y,0.0,1.65,1.6 3.25,R112 R111 C110
+a,controller,y,0.0,,0.85,C106 C108
+a,controller supply,x,0.0,,4.75,C113 C115
+a,cart,x,0.0,,0.9,P101 P102
+a,service 1,y,0.0,0.0,1.54095 1.54095,TP1 TP2 TP3
+a,service 2,x,0.0,0.0,1.39089 1.39089 1.39089,TP101 TP103 TP105 TP107
+b,core north,y,0.0,0.0,0.735 0.735 0.735 0.735 0.735,C11 C12 C17 C10 R7 C9
+b,usb series,x,0.0,,0.72,R9 R10
+b,card edge,bottom,0.0,,1.42,C31 C32
+b,ribbon,y,0.0,8.4,1.8 1.2 1.2 9.6,C24 C30 R19 R20 R22
+b,backlight,y,0.0,,1.65,R21 Q1
+b,game input,x,0.0,,1.0,C18 C19
+b,game feedback,x,0.0,,1.05,R17 R18
+b,audio control,x,0.0,,1.0,R8 C25
+b,port sense,y,0.0,,1.3,R13 R14
+b,port defaults,y,0.0,,1.3,R15 R16
+b,charger,y,0.0,1.65,1.6 3.25,R112 R111 C110
+b,controller,y,0.0,,0.85,C106 C108
+b,controller supply,x,0.0,,4.75,C113 C115
+b,cart,x,0.0,,0.82,P101 P102
+b,service 1,y,0.0,0.0,1.54095 1.54095,TP1 TP2 TP3
+b,service 2,x,0.0,0.0,1.39089 1.39089 1.39089,TP101 TP103 TP105 TP107

@@ -1,0 +1,27 @@
+{
+  "origin": {
+    "cap_to_pad_xy_sum_mm": 49.84735,
+    "external_polyline_sum_mm": 157.8519,
+    "external_mOhm": 8.34775
+  },
+  "a": {
+    "cap_to_pad_xy_sum_mm": 22.06811,
+    "external_polyline_sum_mm": 100.086,
+    "external_mOhm": 5.29289
+  },
+  "b": {
+    "cap_to_pad_xy_sum_mm": 2.17298,
+    "external_polyline_sum_mm": 112.6018,
+    "external_mOhm": 5.95477,
+    "cart": {
+      "sum_surface_mm": 9.94252,
+      "trial_35um_mOhm": 2.72078,
+      "trial_18um_mOhm": 5.2904
+    },
+    "pack": {
+      "sum_surface_mm": 13.90086,
+      "trial_35um_mOhm": 5.37834,
+      "trial_18um_mOhm": 10.45789
+    }
+  }
+}

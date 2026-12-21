@@ -1,5 +1,11 @@
 # gameyboy-cart · 2c · Pocket integration
 
+[2c.04 placement review](layout/stage-2c/pocket-04/README.md) · [compare](layout/stage-2c/pocket-04/compare.png) · [cart power](layout/stage-2c/pocket-04/power.png) · [rear section](layout/stage-2c/pocket-04/section.png) · [actual size](layout/stage-2c/pocket-04/scale.pdf) · [KiCad](layout/stage-2c/pocket-04/Pocket.kicad_pro)
+
+Review b before routing. The cart pads sit behind `C102`. The pressure sensor stays at the top. Check the 26.95 mm rear depth to the trial socket and the external leads. Keep the 2c.01 electrical, panel, fold and pack holds. Keep the cell and heater disconnected. Run `MEASURE_STEP=1 bash layout/stage-2c/pocket-04/verify.sh`.
+
+## 2c.03 · compact comparison
+
 [2c.03 compact placement](layout/stage-2c/pocket-03/README.md) · [actual size](layout/stage-2c/pocket-03/scale.pdf) · [controls](layout/stage-2c/pocket-03/fit.png) · [both faces](layout/stage-2c/pocket-03/boards.png) · [KiCad](layout/stage-2c/pocket-03/Pocket.kicad_pro) · [STEP](layout/stage-2c/pocket-03/Pocket-2c03-review.step)
 
 Use 2c.03 for the 34.50 × 56.73 mm trial. Select and start sit on the left. Two rear case pinholes give access to boot and reset. Check the panel fingers, fold, pack and rear clearances before routing. Keep the cell and heater disconnected. Run `MEASURE_STEP=1 bash layout/stage-2c/pocket-03/verify.sh`.
