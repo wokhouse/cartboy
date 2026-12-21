@@ -1,0 +1,136 @@
+ref,sheet,fit,qty,value,mpn,code,maker,footprint,purpose,origin
+C1,1,fit,1,15p,0402CG150J500NT,C1548,FH (Guangdong Fenghua Advanced Tech),Capacitor_SMD:C_0402_1005Metric,Crystal input load,game:C1
+C2,1,fit,1,15p,0402CG150J500NT,C1548,FH (Guangdong Fenghua Advanced Tech),Capacitor_SMD:C_0402_1005Metric,Crystal return load,game:C2
+R1,1,fit,1,1k,0402WGF1001TCE,C11702,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,Crystal drive limit,game:R1
+R3,1,fit,1,1k,0402WGF1001TCE,C11702,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,Limit boot strap current,game:R3
+R4,1,fit,1,10k,0402WGF1002TCE,C25744,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,Reset pull-up,game:R4
+TP1,1,bare,0,GND,,,,TestPoint:TestPoint_Pad_D1.0mm,Service contact only,game:TP1
+TP2,1,bare,0,SYS_3V3,,,,TestPoint:TestPoint_Pad_D1.0mm,Service contact only,game:TP2
+TP3,1,bare,0,SWCLK,,,,TestPoint:TestPoint_Pad_D1.0mm,Service contact only,game:TP3
+TP4,1,bare,0,SWDIO,,,,TestPoint:TestPoint_Pad_D1.0mm,Service contact only,game:TP4
+TP5,1,bare,0,RUN_N,,,,TestPoint:TestPoint_Pad_D1.0mm,Service contact only,game:TP5
+TP6,1,bare,0,BOOT_N,,,,TestPoint:TestPoint_Pad_D1.0mm,Service contact only,game:TP6
+U1,1,fit,1,RP2354A,RP2354A,C41378174,Raspberry Pi,Package_DFN_QFN:QFN-60-1EP_7x7mm_P0.4mm_EP3.4x3.4mm,Processor and 2 MB stacked flash,game:U1
+Y1,1,fit,1,12 MHz,ABM8-272-T3,C20625731,Abracon LLC,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,"12 MHz, 10 pF specified load",game:Y1
+C10,2,fit,1,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U1.38 bypass,game:C10
+C11,2,fit,1,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U1.45 bypass,game:C11
+C12,2,fit,1,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U1.44 bypass,game:C12
+C13,2,fit,1,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U1.53 bypass,game:C13
+C14,2,fit,1,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U1.54 bypass,game:C14
+C15,2,fit,1,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U1.6 bypass,game:C15
+C16,2,fit,1,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U1.23 bypass,game:C16
+C17,2,fit,1,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U1.39 bypass,game:C17
+C18,2,fit,1,10u,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,Capacitor_SMD:C_0805_2012Metric,U2 VIN reservoir,game:C18
+C19,2,fit,1,10u,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,Capacitor_SMD:C_0805_2012Metric,U2 VIN reservoir,game:C19
+C20,2,fit,1,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U2.1 control bypass,game:C20
+C21,2,fit,1,22u,CL32B226KAJNNNE,C309062,Samsung Electro-Mechanics,Capacitor_SMD:C_1210_3225Metric,U2 output bank,game:C21
+C22,2,fit,1,22u,CL32B226KAJNNNE,C309062,Samsung Electro-Mechanics,Capacitor_SMD:C_1210_3225Metric,U2 output bank,game:C22
+C23,2,fit,1,22u,CL32B226KAJNNNE,C309062,Samsung Electro-Mechanics,Capacitor_SMD:C_1210_3225Metric,U2 output bank,game:C23
+C3,2,fit,1,4.7u,GRM155R60J475ME47D,C82453,Murata Electronics,Capacitor_SMD:C_0402_1005Metric,U1.49 VREG input,game:C3
+C4,2,fit,1,4.7u,GRM155R60J475ME47D,C82453,Murata Electronics,Capacitor_SMD:C_0402_1005Metric,U1.46 analogue filter,game:C4
+C5,2,fit,1,4.7u,GRM155R60J475ME47D,C82453,Murata Electronics,Capacitor_SMD:C_0402_1005Metric,L1 output at U1.50,game:C5
+C6,2,fit,1,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U1.1 bypass,game:C6
+C7,2,fit,1,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U1.11 bypass,game:C7
+C8,2,fit,1,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U1.20 bypass,game:C8
+C9,2,fit,1,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U1.30 bypass,game:C9
+L1,2,fit,1,3.3 uH,AOTA-B201610S3R3-101-T,C42411119,Abracon LLC,Pocket:AOTA_B201610,"Core converter, dot at pin 1 on the 1.1 V side",game:L1
+L2,2,fit,1,1.5 uH,XFL4020-152MEC,C3033018,Coilcraft,Inductor_SMD:L_Coilcraft_XxL4020,Buck-boost energy storage,game:L2
+R17,2,fit,1,976k,RT0805BRD07976KL,C865713,YAGEO,Resistor_SMD:R_0805_2012Metric,0.1% high leg,game:R17
+R18,2,fit,1,180k,RT0805BRD07180KL,C865232,YAGEO,Resistor_SMD:R_0805_2012Metric,0.1% low leg,game:R18
+R2,2,fit,1,33R,0402WGF330JTCE,C25105,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,Filter core regulator bias,game:R2
+R5,2,fit,1,100k,0603WAF1003T5E,C25803,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0603_1608Metric,Off bias at open switch,game:R5
+SW1,2,fit,1,POWER,PCM12SMTR,C221841,C&K,Button_Switch_SMD:SW_SPDT_PCM12,Game enable only. R5 pulls down when off.,game:SW1
+U2,2,fit,1,TPS63020DSJR,TPS63020DSJR,C15483,Texas Instruments,Pocket:DSJ0014,"3.211 V nominal, forced PWM",game:U2
+C24,3,fit,1,10u,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,Capacitor_SMD:C_0805_2012Metric,Flex supply reservoir,game:C24
+C25,3,fit,1,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U3 high-frequency bypass,game:C25
+C26,3,fit,1,10u,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,Capacitor_SMD:C_0805_2012Metric,U3 audio reservoir,game:C26
+C30,3,fit,1,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,Panel bypass,game:C30
+J2,3,fit,1,HC / 30P,HC-FPC-0.5-30P-FH20,C19273934,Hong Cheng,Pocket:HC_FPC_0.5_30P_FH20,"ER-TFT1.54-3. Bottom contacts. Check uncut tail, stop and exposed face before assembly.",game:J2
+J3,3,fit,1,PicoBlade 2P,533980271,C122410,MOLEX,Connector_Molex:Molex_PicoBlade_53398-0271_1x02-1MP_P1.25mm_Vertical,"Floating bridge output to Adafruit 4227, 8 ohm speaker",game:J3
+Q1,3,fit,1,AO3400A,AO3400A,C20917,Alpha & Omega Semicon,Package_TO_SOT_SMD:SOT-23,GP29 backlight switch. R21 holds off at reset.,game:Q1
+R19,3,fit,1,10k,0402WGF1002TCE,C25744,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,Deselect panel at reset,game:R19
+R20,3,fit,1,10k,0402WGF1002TCE,C25744,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,Release panel reset,game:R20
+R21,3,fit,1,10k,0402WGF1002TCE,C25744,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,Disable light at reset,game:R21
+R22,3,fit,1,10R,0402WGF100JTCE,C25077,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,10 ohm 1 percent. Limit the backlight on the game rail.,game:R22
+R6,3,fit,1,33R,0402WGF330JTCE,C25105,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,GP18 shared clock and write strobe,game:R6
+R7,3,fit,1,33R,0402WGF330JTCE,C25105,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,GP19 shared MOSI and LCD D0,game:R7
+R8,3,fit,1,1k,0402WGF1001TCE,C11702,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,Mute bias during reset,game:R8
+U3,3,fit,1,MAX98357AETE+T,MAX98357AETE+T,C910544,Analog Devices Inc./Maxim Integrated,Package_DFN_QFN:TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm,"Left slot, 6 dB gain, low for shutdown",game:U3
+C33,4,fit,1,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U7 SYS_3V3 bypass,link:-
+C34,4,fit,1,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U7 CTRL_3V3 bypass,link:-
+RN1,4,fit,1,4 x 10k,TC164-FR-0710KL,C874126,YAGEO,Pocket:TC164,"Four isolated pulls, opposite pairs",game:RN1
+RN2,4,fit,1,4 x 10k,TC164-FR-0710KL,C874126,YAGEO,Pocket:TC164,"Four isolated pulls, opposite pairs",game:RN2
+SW2,4,fit,1,UP,B3U-1000P,C231329,Omron Electronics,Button_Switch_SMD:SW_B3U-1000P_Pocket,"Face control, press to ground",game:SW2
+SW3,4,fit,1,DOWN,B3U-1000P,C231329,Omron Electronics,Button_Switch_SMD:SW_B3U-1000P_Pocket,"Face control, press to ground",game:SW3
+SW4,4,fit,1,LEFT,B3U-1000P,C231329,Omron Electronics,Button_Switch_SMD:SW_B3U-1000P_Pocket,"Face control, press to ground",game:SW4
+SW5,4,fit,1,RIGHT,B3U-1000P,C231329,Omron Electronics,Button_Switch_SMD:SW_B3U-1000P_Pocket,"Face control, press to ground",game:SW5
+SW6,4,fit,1,A,B3U-1000P,C231329,Omron Electronics,Button_Switch_SMD:SW_B3U-1000P_Pocket,"Face control, press to ground",game:SW6
+SW7,4,fit,1,B,B3U-1000P,C231329,Omron Electronics,Button_Switch_SMD:SW_B3U-1000P_Pocket,"Face control, press to ground",game:SW7
+SW8,4,fit,1,SELECT,B3U-3000P,C963349,Omron Electronics,Button_Switch_SMD:SW_B3U-3000P_Pocket,"Left edge, lateral press",game:SW8
+SW9,4,fit,1,START,B3U-3000P,C963349,Omron Electronics,Button_Switch_SMD:SW_B3U-3000P_Pocket,"Left edge, lateral press",game:SW9
+TP7,4,bare,0,AUX_TX,,,,TestPoint:TestPoint_Pad_D1.0mm,Monitor only: game UART1 TX,game:TP7
+TP8,4,bare,0,AUX_RX,,,,TestPoint:TestPoint_Pad_D1.0mm,Monitor only: game UART1 RX,game:TP8
+U7,4,fit,1,TXU0202DCUR,TXU0202DCUR,C5186957,Texas Instruments,Pocket:DCU0008A,Full duplex across switched and resident supplies. Not a safety channel.,link:-
+C27,5,fit,1,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,Port filter,game:C27
+C28,5,fit,1,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U4 bypass,game:C28
+C29,5,fit,1,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,U5 bypass,game:C29
+D1,5,fit,1,USBLC6-2SC6,USBLC6-2SC6,C7519,STMicroelectronics,Package_TO_SOT_SMD:SOT-23-6,Data and bus transient suppressor near J4,game:D1
+J4,5,fit,1,TYPE-C-31-M-12,TYPE-C-31-M-12,C165948,Korean Hroparts Elec,Pocket:HRO_31M12,Single USB-C port. Data to U1. VBUS to U105 and Q101. CC to RN111 and U117.,game:J4
+R10,5,fit,1,27R,0402WGF270JTCE,C25100,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,D+ termination,game:R10
+R13,5,fit,1,91k,0402WGF9102TCE,C4147,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,USB sense high leg,game:R13
+R14,5,fit,1,10k,0402WGF1002TCE,C25744,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,USB sense low leg,game:R14
+R15,5,fit,1,4k7,0402WGF4701TCE,C25900,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,Port disconnected by default,game:R15
+R16,5,fit,1,4k7,0402WGF4701TCE,C25900,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,GP1 logic pull-up,game:R16
+R9,5,fit,1,27R,0402WGF270JTCE,C25100,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,D- termination,game:R9
+SW10,5,fit,1,BOOTSEL,B3U-1000P,C231329,Omron Electronics,Button_Switch_SMD:SW_B3U-1000P_Pocket,Recessed tool access only,game:SW10
+SW11,5,fit,1,RESET,B3U-1000P,C231329,Omron Electronics,Button_Switch_SMD:SW_B3U-1000P_Pocket,Recessed tool access only,game:SW11
+U4,5,fit,1,FSUSB42MUX,FSUSB42MUX,C11355,onsemi,Pocket:FSUSB42_MU,"Disconnect the data pair without VBUS, including ROM boot",game:U4
+U5,5,fit,1,TLV6700,TLV6700DDCR,C2868382,Texas Instruments,Package_TO_SOT_SMD:SOT-23-6,"Separate port gate and host sense, both from the local rail",game:U5
+C31,6,fit,1,100n,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Capacitor_SMD:C_0402_1005Metric,Card bypass,game:C31
+C32,6,fit,1,10u,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,Capacitor_SMD:C_0805_2012Metric,Card reservoir,game:C32
+J5,6,fit,1,1040310811,1040310811,C585350,MOLEX,Connector_Card:microSD_HC_Molex_104031-0811,"microSD push-pull, SPI. Detect unused.",game:J5
+R23,6,fit,1,10k,0402WGF1002TCE,C25744,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0402_1005Metric,Deselect card during boot,game:R23
+RN3,6,fit,1,4 x 10k,TC164-FR-0710KL,C874126,YAGEO,Pocket:TC164,Idle levels DAT2 / DAT0 / CMD / DAT1,game:RN3
+C107,7,fit,1,4.7µF,CL21A475KAQNNNE,C1779,Samsung Electro-Mechanics,Trial65:C_0805,U117 bypass,control:C7
+C110,7,fit,1,4.7µF,CL21A475KAQNNNE,C1779,Samsung Electro-Mechanics,Trial65:C_0805,Local charger input capacitor in addition to C27 at the data clamp.,control:C10
+C111,7,fit,1,10µF,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,Trial65:C_0805,U105 system reservoir,control:C11
+C112,7,fit,1,4.7µF,CL21A475KAQNNNE,C1779,Samsung Electro-Mechanics,Trial65:C_0805,local BAT bypass,control:C12
+C113,7,fit,1,10µF,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,Trial65:C_0805,Local logic converter input reservoir.,control:C13
+C114,7,fit,1,100nF,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Trial65:C_0402,Logic analog supply bypass.,control:C14
+C115,7,fit,1,10µF,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,Trial65:C_0805,local logic output filter,control:C15
+J102,7,fit,1,BM03B-AUHKS-GA-TB(LF)(SN),BM03B-AUHKS-GA-TB(LF)(SN),C594377,JST,Trial65:JST_AUH_03,"Pack positive, thermistor and return. Harness external.",control:J2
+L102,7,fit,1,1.5µH,FXL0630-1R5-M,C167217,cjiang (Changjiang Microelectronics Tech),Trial65:FXL0630,logic converter inductor,control:L2
+Q101,7,fit,1,AO6800,AO6800,C112133,Alpha & Omega Semicon,Trial65:AO_TSOP6,G1 sinks active-low charge enable. USB voltage on G2 clamps the common pulse path.,control:Q1
+R111,7,fit,1,130kΩ,0603WAF1303T5E,C22795,UNI-ROYAL(Uniroyal Elec),Trial65:R_0603,Table 6-1: ILIM500 and 4.1 V termination setting.,control:R11
+R112,7,fit,1,820Ω,0603WAF8200T5E,C23253,UNI-ROYAL(Uniroyal Elec),Trial65:R_0603,Fast charge setting. Check DPM headroom under concurrent controller load.,control:R12
+RN104,7,fit,1,4x10k,TC164-FR-0710KL,C874126,YAGEO,Trial65:Array_TC164,Default CE high and gate low. Divide pack voltage before U117.,control:RN4
+RN111,7,fit,1,4x5.1k,YC164-FR-075K1L,C711414,YAGEO,Trial65:Array_YC164,"Two CC terminations, bus lower leg and switched pack sense load.",control:RN11
+RN113,7,fit,1,4x100k,4D03WGF1003T5E,C173315,UNI-ROYAL(Uniroyal Elec),Trial65:Array_4D03,Drain both CC inputs and thermistor readback while isolated. Bus upper leg.,control:RN13
+U105,7,fit,1,BQ25185DLHR,BQ25185DLHR,C19725033,Texas Instruments,Trial65:DLH0010A,Control supply path and charger only. No game load on SYS.,control:U5
+U106,7,fit,1,TPS63031DSKR,TPS63031DSKR,C15516,Texas Instruments,Trial65:DSK0010A,Fixed 3.3 V from SYS. PS/SYNC high.,control:U6
+U117,7,fit,1,TMUX1511PWR,TMUX1511PWR,C2866750,Texas Instruments,Trial65:PW0014A,"Connect CC, pack and thermistor to the ADC only after logic startup.",control:U17
+C101,8,fit,1,10µF,CL21A106KAYNNNE,C15850,Samsung Electro-Mechanics,Trial65:C_0805,Local U101 input reservoir,control:C1
+C102,8,fit,1,22µF,CL32B226KAJNNNE,C309062,Samsung Electro-Mechanics,Trial65:C_1210,Load reservoir after L101.,control:C2
+C104,8,fit,1,4.7nF,GRM1885C1H472JA01D,C85980,Murata Electronics,Trial65:C_0603,Feed-forward across R101.,control:C4
+C106,8,fit,1,100nF,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Trial65:C_0402,U103 bypass,control:C6
+C108,8,fit,1,100nF,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Trial65:C_0402,reset filter,control:C8
+C109,8,fit,1,100nF,CL05B104KO5NNNC,C1525,Samsung Electro-Mechanics,Trial65:C_0402,U104 bypass,control:C9
+D101,8,fit,1,19-337/R6GHBHC-A01/2T,19-337/R6GHBHC-A01/2T,C264519,Everlight Elec,Trial65:Everlight_19-337,Status indicator. Keep an optical path to the top light pipe.,control:D1
+L101,8,fit,1,470nH,TFM201610ALC-R47MTAA,C2045043,TDK,Trial65:TFM201610ALC,Convert switching pulses to filtered output current.,control:L1
+P101,8,bare,0,OUT,,,,Trial65:Lead,External load land. Disconnected.,control:P1
+P102,8,bare,0,GND,,,,Trial65:Lead,External load land. Disconnected.,control:P2
+R101,8,fit,1,10.2kΩ,RT0603BRD0710K2L,C515735,YAGEO,Trial65:R_0603,Upper feedback leg. Select a and b before the pulse.,control:R1
+R104,8,fit,1,2.67kΩ,RT0603BRD072K67L,C861303,YAGEO,Trial65:R_0603,Common feedback return.,control:R4
+RN102,8,fit,1,4x10k,TC164-FR-0710KL,C874126,YAGEO,Trial65:Array_TC164,Boot and sample enable default low. Both charger status lines have 10 kΩ pull-ups.,control:RN2
+RN103,8,fit,1,4x1k,4D03WGF1001T5E,C425239,UNI-ROYAL(Uniroyal Elec),Trial65:Array_4D03,RGB series elements and controller current limiting into the USB clamp.,control:RN3
+RN109,8,fit,1,4x100k,4D03WGF1003T5E,C173315,UNI-ROYAL(Uniroyal Elec),Trial65:Array_4D03,Two independent preset legs. Default EN and pressure low.,control:RN9
+TP101,8,bare,0,GND,,,,Trial65:Probe,Monitor or service pad,control:TP01
+TP102,8,bare,0,CTRL_3V3,,,,Trial65:Probe,Monitor or service pad,control:TP02
+TP103,8,bare,0,DIO,,,,Trial65:Probe,Monitor or service pad,control:TP03
+TP104,8,bare,0,CLK,,,,Trial65:Probe,Monitor or service pad,control:TP04
+TP105,8,bare,0,RESET,,,,Trial65:Probe,Monitor or service pad,control:TP05
+TP106,8,bare,0,CTRL_TX,,,,Trial65:Probe,Monitor or service pad,control:TP06
+TP107,8,bare,0,CTRL_RX,,,,Trial65:Probe,Monitor or service pad,control:TP07
+U101,8,fit,1,TPS62826DMQR,TPS62826DMQR,C2073319,Texas Instruments,Trial65:DMQ0006A,Regulate the load from PACK. PG is not current feedback.,control:U1
+U103,8,fit,1,CH32X035G8R6,CH32X035G8R6,C49118551,WCH(Jiangsu Qin Heng),Trial65:QSOP28_G8R6,System-menu requests on USART1. Read PG with internal pull-up. Never use PA13 as a key.,control:U3
+U104,8,fit,1,YLLCGQ-01-2718-DA1,YLLCGQ-01-2718-DA1,C49230424,YTL,Trial65:YTL_2718_trial,Pressure input. TM open per pin table pending confirmation.,control:U4

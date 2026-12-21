@@ -1,0 +1,424 @@
+{
+  "clearance": {
+    "AB": [
+      1.88282,
+      "two swept disks"
+    ],
+    "actions": [
+      0.48132,
+      "port"
+    ],
+    "board_to_panel": [
+      0.55,
+      "nominal model"
+    ],
+    "boot_reset": [
+      2.73027,
+      "C24"
+    ],
+    "boss_to_flex": [
+      13.15315,
+      "ribbon lane in plan"
+    ],
+    "cable": [
+      1.485,
+      "J102"
+    ],
+    "card": [
+      0.65,
+      "slider"
+    ],
+    "cart_pack_depth": [
+      1.75,
+      "gauge only"
+    ],
+    "cross": [
+      0.86,
+      "RN1"
+    ],
+    "front_port": [
+      0.48132,
+      "keys"
+    ],
+    "front_seat_to_via": [
+      0.23,
+      "2.20 OD trial seal"
+    ],
+    "latch_tool": [
+      0.04123,
+      "J4"
+    ],
+    "menu_both": [
+      4.25,
+      "side actuators"
+    ],
+    "menu_pair": [
+      1.44959,
+      "R16"
+    ],
+    "minimum_insert_wall": [
+      1.7,
+      "radial as modeled"
+    ],
+    "nominal_shank_radial": [
+      0.2,
+      "no misalignment or tolerance"
+    ],
+    "panel_to_light_channel": [
+      1.55,
+      "height up to 1.5"
+    ],
+    "pipe": [
+      0.55,
+      "heads"
+    ],
+    "probe_TP1": [
+      1.59,
+      "TP4"
+    ],
+    "probe_TP101": [
+      0.88299,
+      "U103"
+    ],
+    "probe_TP102": [
+      1.515,
+      "TP106"
+    ],
+    "probe_TP103": [
+      1.27197,
+      "C106"
+    ],
+    "probe_TP104": [
+      1.10144,
+      "boss"
+    ],
+    "probe_TP105": [
+      1.16,
+      "C108"
+    ],
+    "probe_TP106": [
+      1.515,
+      "TP105"
+    ],
+    "probe_TP107": [
+      1.515,
+      "TP102"
+    ],
+    "probe_TP2": [
+      0.97336,
+      "boss"
+    ],
+    "probe_TP3": [
+      1.59,
+      "TP6"
+    ],
+    "probe_TP4": [
+      1.59,
+      "TP7"
+    ],
+    "probe_TP5": [
+      1.59,
+      "TP6"
+    ],
+    "probe_TP6": [
+      1.59,
+      "TP3"
+    ],
+    "probe_TP7": [
+      1.59,
+      "TP4"
+    ],
+    "probe_TP8": [
+      1.59,
+      "TP3"
+    ],
+    "probe_under_boss": [
+      0.14752,
+      "0.90 fixture pins only, before carrier"
+    ],
+    "rear_port": [
+      0.42,
+      "L102"
+    ],
+    "rear_port_to_courtyard": [
+      0.125,
+      "L102"
+    ],
+    "screw_engagement_min_nominal_length": [
+      2.55,
+      "M3x6"
+    ],
+    "screw_to_pocket_floor_min": [
+      1.6,
+      "no washer"
+    ],
+    "screw_under_panel": [
+      1.05,
+      "top two heads"
+    ],
+    "slider": [
+      0.65,
+      "card"
+    ],
+    "socket_to_riser": [
+      1.0,
+      "last coupling not modeled"
+    ],
+    "socket_to_tray": [
+      10.2,
+      "projection"
+    ],
+    "speaker_pack": [
+      3.8,
+      "projection"
+    ],
+    "speaker_socket": [
+      1.0,
+      "projection"
+    ],
+    "speaker_to_riser": [
+      3.84,
+      "projection"
+    ],
+    "speaker_under": [
+      5.688,
+      "body only"
+    ],
+    "tools_to_carrier": [
+      3.75,
+      "projected"
+    ],
+    "tray_under": [
+      4.04,
+      "body only"
+    ]
+  },
+  "flush_boss_control": -0.55513,
+  "mounts": {
+    "H1": {
+      "B_Cu": 0.18834,
+      "B_Mask": 0.31863,
+      "B_Paste": 0.31863,
+      "F_Cu": 0.08836,
+      "F_Mask": 0.53492,
+      "F_Paste": 0.53492,
+      "In1_Cu": 0.25047,
+      "In2_Cu": 0.25046,
+      "boss": 0.35,
+      "boss_to_tray_or_speaker": 0.4,
+      "case": 0.35,
+      "driver": 1.73588,
+      "head": 0.48588,
+      "limiting_refs": [
+        "R2",
+        "C19",
+        "C18"
+      ],
+      "rim": 1.04998,
+      "spacer": 0.29487,
+      "sweep": 2.15
+    },
+    "H2": {
+      "B_Cu": 0.95909,
+      "B_Mask": 4.61676,
+      "B_Paste": 4.61676,
+      "F_Cu": 0.45,
+      "F_Mask": 0.92251,
+      "F_Paste": 7.0113,
+      "In1_Cu": 0.25046,
+      "In2_Cu": 3.02494,
+      "boss": 3.15,
+      "boss_to_tray_or_speaker": 1.25,
+      "case": 0.35,
+      "driver": 1.9686,
+      "head": 0.7186,
+      "limiting_refs": [
+        "TP2",
+        "SW10",
+        "SW10"
+      ],
+      "rim": 1.04998,
+      "spacer": 4.2,
+      "sweep": 28.77081
+    },
+    "H3": {
+      "B_Cu": 0.18836,
+      "B_Mask": 1.42,
+      "B_Paste": 1.42,
+      "F_Cu": 0.08835,
+      "F_Mask": 0.98224,
+      "F_Paste": 0.98224,
+      "In1_Cu": 0.25046,
+      "In2_Cu": 0.25046,
+      "boss": 0.37,
+      "boss_to_tray_or_speaker": 15.65,
+      "case": 0.35,
+      "driver": 2.23224,
+      "head": 0.98224,
+      "limiting_refs": [
+        "SW3",
+        "L102",
+        "L102"
+      ],
+      "rim": 1.04998,
+      "spacer": 1.42,
+      "sweep": 0.26
+    },
+    "H4": {
+      "B_Cu": 0.18835,
+      "B_Mask": 1.07255,
+      "B_Paste": 3.91286,
+      "F_Cu": 0.08835,
+      "F_Mask": 4.55267,
+      "F_Paste": 4.55267,
+      "In1_Cu": 0.25046,
+      "In2_Cu": 0.25046,
+      "boss": 1.6,
+      "boss_to_tray_or_speaker": 0.4,
+      "case": 0.35,
+      "driver": 5.40634,
+      "head": 4.15634,
+      "limiting_refs": [
+        "SW6",
+        "TP104",
+        "TP101"
+      ],
+      "rim": 1.04998,
+      "spacer": 1.065,
+      "sweep": 2.21098
+    }
+  },
+  "order": "HOLD",
+  "revision": "2c.14",
+  "ribbon": {
+    "samples": 1920,
+    "seated_peak_bound": 41.13033,
+    "slack_reserve": 9.76967,
+    "south": 38.40959,
+    "to_bore": 14.74041,
+    "to_rear_reserve": 12.49041
+  },
+  "sample_verified": false,
+  "stack": {
+    "cart_xy": [
+      10.25,
+      -17.5,
+      20.75,
+      44.4
+    ],
+    "case_without_walls_rear": 27.95,
+    "pack_height": 7.7,
+    "pack_z": 7.25,
+    "rear_cart_axis": 21.95,
+    "socket_xy": [
+      9.5,
+      44.4,
+      21.5,
+      52.4
+    ]
+  },
+  "wire": {
+    "P101": [
+      [
+        4.86,
+        16.4,
+        0
+      ],
+      [
+        4.86,
+        16.4,
+        4.45
+      ],
+      [
+        8.0,
+        16.4,
+        4.45
+      ],
+      [
+        8.0,
+        35.4,
+        4.45
+      ],
+      [
+        8.75,
+        45.8,
+        10.5
+      ],
+      [
+        13.55,
+        53.4,
+        13.85
+      ],
+      [
+        13.55,
+        54.75,
+        21.95
+      ],
+      [
+        13.55,
+        52.4,
+        21.95
+      ]
+    ],
+    "P102": [
+      [
+        4.86,
+        12.8,
+        0
+      ],
+      [
+        4.86,
+        12.8,
+        4.45
+      ],
+      [
+        10.3,
+        12.8,
+        4.45
+      ],
+      [
+        10.3,
+        35.4,
+        4.45
+      ],
+      [
+        19.95,
+        46.65,
+        10.5
+      ],
+      [
+        20.3,
+        53.4,
+        13.85
+      ],
+      [
+        20.3,
+        54.75,
+        21.95
+      ],
+      [
+        17.45,
+        54.75,
+        21.95
+      ],
+      [
+        17.45,
+        52.4,
+        21.95
+      ]
+    ],
+    "air_min": 0.80834,
+    "clearance": 0.45,
+    "lead_lengths": [
+      58.79965,
+      69.45442
+    ],
+    "limited_by": [
+      "P101",
+      2,
+      "pack mate"
+    ],
+    "old_riser_control": -0.7,
+    "peer_gap": 0.89404
+  }
+}

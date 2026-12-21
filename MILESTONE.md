@@ -1,5 +1,11 @@
 # gameyboy-cart · 2c · Pocket integration
 
+## 2c.14 · concentric mounting corners and assembly review · order on hold
+
+[KiCad](layout/stage-2c/pocket-14/Pocket.kicad_pro) · [both faces](layout/stage-2c/check-14/review.png) · [five-page assembly guide](layout/stage-2c/check-14/assembly.pdf) · [case dimensions and gauge](layout/stage-2c/check-14/enclosure.pdf) · [populated STEP](layout/stage-2c/pocket-14/Pocket-2c14-review.step) · [review and open decisions](layout/stage-2c/check-14/README.md).
+
+34.50 × 56.50 mm, R2.75 at all four Ø3.40 holes. Same 29 × 51 mm pattern and component positions. [2c.13](layout/stage-2c/check-13/README.md) corrects the two USB resistor order codes and L102 model axis, and adds control, service and orientation markings. Use the new parts list only. Review the SW1 anchors, core regulator, U3 lands and remaining supplier, flex and power holds before freeze. Run `bash layout/stage-2c/check-14/verify.sh`. No order or power release.
+
 ## 2c.12 · M3 mounts and centerline pressure port · enclosure review
 
 [KiCad project](layout/stage-2c/pocket-12/Pocket.kicad_pro) · [both faces](layout/stage-2c/check-12/review.png) · [dimensioned drawings + 1:1 gauge](layout/stage-2c/check-12/enclosure.pdf) · [populated STEP](layout/stage-2c/pocket-12/Pocket-2c12-review.step) · [mount overlay](layout/stage-2c/pocket-12/Pocket-2c12-mounts.step) · [coordinates](layout/stage-2c/check-12/interfaces.csv) · [checks and open questions](layout/stage-2c/check-12/README.md).

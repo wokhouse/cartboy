@@ -1,0 +1,193 @@
+{
+  "cut": {
+    "moves": {
+      "C109": [
+        17.08,
+        49.65
+      ],
+      "C111": [
+        10.05,
+        46.55
+      ],
+      "C113": [
+        12.5,
+        42.85
+      ],
+      "C114": [
+        14.63,
+        43.95
+      ],
+      "C115": [
+        15.72,
+        46.55
+      ],
+      "C19": [
+        3.65,
+        7.34
+      ],
+      "D101": [
+        7.8,
+        1.64
+      ],
+      "L102": [
+        11.22,
+        52.35
+      ],
+      "R5": [
+        7.6,
+        1.42
+      ],
+      "TP101": [
+        29.8,
+        48.41
+      ],
+      "TP102": [
+        22.18,
+        53.49
+      ],
+      "TP3": [
+        31.48,
+        11.18
+      ],
+      "U104": [
+        17.25,
+        52.81
+      ],
+      "U106": [
+        12.85,
+        46.6
+      ]
+    },
+    "nearest_court": [
+      0.035,
+      "J4"
+    ],
+    "nearest_mechanical_hole": [
+      0.775025,
+      "J4"
+    ],
+    "nearest_pad_box": [
+      0.525,
+      "C110",
+      "1"
+    ],
+    "switch_court_to_tip": 1.005,
+    "tracks_vias_only": [
+      0.52,
+      "B",
+      0
+    ]
+  },
+  "extended": {
+    "court_hits": 0,
+    "court_min": [
+      0.040469,
+      "U4"
+    ],
+    "fixed_nominal_rim": -1.15565,
+    "front_bend_from_root": [
+      0.376684,
+      3.440782
+    ],
+    "front_lead_in": [
+      0.376684,
+      1.084587
+    ],
+    "mid_y": [
+      37.526684,
+      38.234587
+    ],
+    "model_and_pad_hits": 0,
+    "model_and_pad_min": [
+      0.078542,
+      "C28"
+    ],
+    "reach_from_center": [
+      11.012327,
+      11.012327
+    ],
+    "rear_bend_from_root": [
+      7.282878,
+      13.846976
+    ],
+    "rim": 0.240413,
+    "samples": 960,
+    "straight_crossing_from_root": [
+      4.482878,
+      10.290782
+    ],
+    "travel": 3.5,
+    "x_range": [
+      6.237673,
+      28.262327
+    ]
+  },
+  "loose": {
+    "court_hits": 0,
+    "court_min": [
+      0.261351,
+      "C28"
+    ],
+    "fixed_nominal_rim": -0.75565,
+    "front_bend_from_root": [
+      0.376684,
+      3.440782
+    ],
+    "front_lead_in": [
+      0.376684,
+      1.084587
+    ],
+    "mid_y": [
+      37.526684,
+      38.234587
+    ],
+    "model_and_pad_hits": 0,
+    "model_and_pad_min": [
+      0.355481,
+      "C28"
+    ],
+    "reach_from_center": [
+      11.012327,
+      11.012327
+    ],
+    "rear_bend_from_root": [
+      7.282878,
+      13.046976
+    ],
+    "rim": 0.240413,
+    "samples": 960,
+    "straight_crossing_from_root": [
+      4.482878,
+      9.490782
+    ],
+    "travel": 2.7,
+    "x_range": [
+      6.237673,
+      28.262327
+    ]
+  },
+  "neighbors": {
+    "constant_strip_exclusion_begins_at": {
+      "body_and_lands": {
+        "toward_1": {
+          "J3": 10.85
+        },
+        "toward_30": {
+          "J102": 11.265,
+          "J4": 9.79
+        }
+      },
+      "court": {
+        "toward_1": {
+          "J3": 10.305,
+          "SW11": 11.255
+        },
+        "toward_30": {
+          "J102": 10.715,
+          "J4": 8.785
+        }
+      }
+    },
+    "extended_U3_court_gap": 0.052758
+  }
+}

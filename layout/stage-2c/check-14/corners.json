@@ -1,0 +1,51 @@
+{
+  "H1_trace_mm": {
+    "corrected": 0.52,
+    "unmodified": 0.358074
+  },
+  "In1_under_L1_mm2": [
+    1.6,
+    1.6
+  ],
+  "LX_segments_over_In1": 6,
+  "centers": {
+    "H1": {
+      "center_delta_um": 0,
+      "drill": 3.4,
+      "nominal_web": 1.05,
+      "radius": 2.75,
+      "x": 2.75,
+      "y": 2.75
+    },
+    "H2": {
+      "center_delta_um": 0,
+      "drill": 3.4,
+      "nominal_web": 1.05,
+      "radius": 2.75,
+      "x": 31.75,
+      "y": 2.75
+    },
+    "H3": {
+      "center_delta_um": 0,
+      "drill": 3.4,
+      "nominal_web": 1.05,
+      "radius": 2.75,
+      "x": 2.75,
+      "y": 53.75
+    },
+    "H4": {
+      "center_delta_um": 0,
+      "drill": 3.4,
+      "nominal_web": 1.05,
+      "radius": 2.75,
+      "x": 31.75,
+      "y": 53.75
+    }
+  },
+  "outer_copper_mm": {
+    "B": 0.5005,
+    "F": 0.5005,
+    "In1": 0.5005,
+    "In2": 0.5005
+  }
+}
