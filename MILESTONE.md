@@ -1,5 +1,11 @@
 # gameyboy-cart · 2c · Pocket integration
 
+## 2c.10 · display socket trial · order on hold
+
+[KiCad project](layout/stage-2c/pocket-10/Pocket.kicad_pro) · [rear placement review](layout/stage-2c/check-10/join.png) · [flat-sample gauge](layout/stage-2c/check-10/gauge.pdf) · [fit and routing evidence](layout/stage-2c/check-10/README.md) · [updated questions, unsent](layout/stage-2c/check-10/questions.md).
+
+J2 now uses the Hong Cheng `HC-FPC-0.5-30P-FH20` footprint for the panel's nominal 0.30 mm fingers. The wider shoulder is still undimensioned. Check the untrimmed panel before committing the slot. No other components moved. Use the 2c.10 contact, insertion and stencil checks, not the older FH12 assumptions. Retain the other 2c.08 holds. No assembly or power. Replay `bash layout/stage-2c/check-10/verify.sh`.
+
 ## 2c.09 · rounded outer corners
 
 [KiCad project](layout/stage-2c/pocket-09/Pocket.kicad_pro) · [front, back and corner comparison](layout/stage-2c/pocket-09/corners.png) · [profile checks](layout/stage-2c/check-09/README.md). All four corners now have a 1.20 mm radius. Same overall dimensions, ribbon slot, part positions and routing. The 2c.08 order and power holds remain in effect.
