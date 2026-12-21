@@ -1,0 +1,53 @@
+{
+  "copper": {
+    "B": 1089.03989,
+    "F": 1145.810918,
+    "In1": 328.8124,
+    "In2": 810.1568,
+    "length": 3373.820007,
+    "non45": 46,
+    "segments": 2060,
+    "under_0.15": 98,
+    "vias": 311
+  },
+  "films": {
+    "B": {
+      "min_via_bore_to_mask_opening": 0.25202,
+      "min_via_bore_to_paste": 0.25202,
+      "paste_flashes": 276
+    },
+    "F": {
+      "min_via_bore_to_mask_opening": 0.25368,
+      "min_via_bore_to_paste": 0.25368,
+      "paste_flashes": 284
+    },
+    "In1_pack_ground_mm2": 826.2403,
+    "common_In1_return": true,
+    "link_projection_on_adjacent_In2_mm": {
+      "LINK_N": {
+        "GND": 26.4989,
+        "LINK_N": 0.1515,
+        "clearance": 0.3264
+      },
+      "LINK_P": {
+        "GND": 26.6101,
+        "LINK_P": 0.1538,
+        "clearance": 0.3503
+      }
+    },
+    "local_cart_return": true,
+    "local_plus_game_return": true,
+    "nets": 128,
+    "pads": 557,
+    "physical_connections": 128,
+    "projected_outside_pack_ground_mm": {
+      "LINK_N": 12.7908,
+      "LINK_P": 11.5892,
+      "USB_DM": 0.0,
+      "USB_DP": 0.0
+    },
+    "terminals": 544,
+    "via_barrels": 311
+  },
+  "revision": "2c.09"
+}

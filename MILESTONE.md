@@ -1,5 +1,9 @@
 # gameyboy-cart · 2c · Pocket integration
 
+## 2c.09 · rounded outer corners
+
+[KiCad project](layout/stage-2c/pocket-09/Pocket.kicad_pro) · [front, back and corner comparison](layout/stage-2c/pocket-09/corners.png) · [profile checks](layout/stage-2c/check-09/README.md). All four corners now have a 1.20 mm radius. Same overall dimensions, ribbon slot, part positions and routing. The 2c.08 order and power holds remain in effect.
+
 ## 2c.08 · manufacturing checkpoint · order on hold
 
 Open the [new board](layout/stage-2c/pocket-08/Pocket.kicad_pro) · [front](layout/stage-2c/pocket-08/front.png) · [back](layout/stage-2c/pocket-08/back.png) · [evidence and decision](layout/stage-2c/check-08/README.md) · [unsent questions](layout/stage-2c/check-08/questions.md).
