@@ -1,5 +1,11 @@
 # gameyboy-cart · 2c · Pocket integration
 
+## 2c.12 · M3 mounts and centerline pressure port · enclosure review
+
+[KiCad project](layout/stage-2c/pocket-12/Pocket.kicad_pro) · [both faces](layout/stage-2c/check-12/review.png) · [dimensioned drawings + 1:1 gauge](layout/stage-2c/check-12/enclosure.pdf) · [populated STEP](layout/stage-2c/pocket-12/Pocket-2c12-review.step) · [mount overlay](layout/stage-2c/pocket-12/Pocket-2c12-mounts.step) · [coordinates](layout/stage-2c/check-12/interfaces.csv) · [checks and open questions](layout/stage-2c/check-12/README.md).
+
+Same board outline and controls. Four Ø3.40 clearances on a 29 × 51 mm pattern. Drive M3 × 6 low heads from the front before fitting the display. Use 1.80 mm insulating spacers ahead of the rear insert posts; a flush post interferes at H1. The U104 board bore is (17.25, 53.40), not the rear lid opening. The real ribbon, pressure path, printed fit, assembly and electrical checks remain open. Hold order and power. Replay `bash layout/stage-2c/check-12/verify.sh`.
+
 ## 2c.11 · straight ribbon return · order on hold
 
 [KiCad project](layout/stage-2c/pocket-11/Pocket.kicad_pro) · [aligned views](layout/stage-2c/check-11/axis.png) · [flat-panel gauge](layout/stage-2c/check-11/gauge.pdf) · [routing and fit checks](layout/stage-2c/check-11/README.md).
