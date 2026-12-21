@@ -1,0 +1,32 @@
+[
+  {
+    "leg": "pack",
+    "layer": "In2.Cu",
+    "pin": "C18.1",
+    "end": [
+      5.3,
+      4.7,
+      6.7,
+      5.3
+    ],
+    "inner_width": 2.0,
+    "tap_width": 2.0,
+    "tap_mm": 1.12446,
+    "inner_mm": 18.43909
+  },
+  {
+    "leg": "negative",
+    "layer": "In1.Cu",
+    "pin": "C19.2",
+    "end": [
+      2.9,
+      8.9,
+      3.5,
+      10.3
+    ],
+    "inner_width": 2.0,
+    "tap_width": 2.0,
+    "tap_mm": 1.64283,
+    "inner_mm": 17.42642
+  }
+]

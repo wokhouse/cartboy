@@ -1,0 +1,3 @@
+# Keep the native STEP byte streams intact, including vendor line endings.
+Shapes/*.step binary
+*.step binary

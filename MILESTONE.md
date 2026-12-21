@@ -1,5 +1,11 @@
 # gameyboy-cart · 2c · Pocket integration
 
+[2c.05 · matched bezel](layout/stage-2c/pocket-05/README.md) · [face](layout/stage-2c/pocket-05/look.png) · [boards](layout/stage-2c/pocket-05/compare.png) · [ribbon](layout/stage-2c/pocket-05/section.png) · [power](layout/stage-2c/pocket-05/power.png) · [actual size](layout/stage-2c/pocket-05/scale.pdf) · [KiCad](layout/stage-2c/pocket-05/Pocket.kicad_pro)
+
+Review the 4.88 mm bezel, lower sensor and moved pack connector. This trial adds a south ribbon slot. Check the full tail profile, insertion, finger and stencil widths, slot strength, service access and pressure seal before routing. The 2c.01 supply and electrical holds still apply. Keep the battery and heater disconnected. Replay with `MEASURE_STEP=1 bash layout/stage-2c/pocket-05/verify.sh`.
+
+## 2c.04 · uncut comparison
+
 [2c.04 placement review](layout/stage-2c/pocket-04/README.md) · [compare](layout/stage-2c/pocket-04/compare.png) · [cart power](layout/stage-2c/pocket-04/power.png) · [rear section](layout/stage-2c/pocket-04/section.png) · [actual size](layout/stage-2c/pocket-04/scale.pdf) · [KiCad](layout/stage-2c/pocket-04/Pocket.kicad_pro)
 
 Review b before routing. The cart pads sit behind `C102`. The pressure sensor stays at the top. Check the 26.95 mm rear depth to the trial socket and the external leads. Keep the 2c.01 electrical, panel, fold and pack holds. Keep the cell and heater disconnected. Run `MEASURE_STEP=1 bash layout/stage-2c/pocket-04/verify.sh`.

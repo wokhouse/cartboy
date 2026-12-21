@@ -1,0 +1,5 @@
+leg,width_mm,surface_mm,pad_mm,face,closest,window_mm
+out,2.0,4.40647,0.3,F,SW9.1,0.31
+return,2.0,4.73678,0.346143,B,P101.1,0.31
+pack,1.8,4.76425,0.21,F,C29.2,0.515
+negative,1.0,9.25603,0.298107,B,J102.2,0.275

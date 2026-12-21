@@ -1,0 +1,246 @@
+{
+  "access": {
+    "action pair": [
+      1.88282,
+      "B"
+    ],
+    "action vs edge": [
+      1.55,
+      "edge"
+    ],
+    "action vs parts": [
+      0.2192,
+      "RN102"
+    ],
+    "air": [
+      0.095,
+      "RN104"
+    ],
+    "card approach": [
+      0.705,
+      "SW1"
+    ],
+    "cross vs edge": [
+      1.01,
+      "edge"
+    ],
+    "cross vs keys": [
+      1.76,
+      "B"
+    ],
+    "cross vs panel": [
+      4.11,
+      "panel"
+    ],
+    "cross vs parts": [
+      0.215,
+      "RN1"
+    ],
+    "cross vs shoulder": [
+      1.11,
+      "root"
+    ],
+    "cross vs vent": [
+      0.58,
+      "vent"
+    ],
+    "flex entry": [
+      0.105,
+      "J2"
+    ],
+    "front root": [
+      0.99,
+      "vent"
+    ],
+    "front shoulder seat": [
+      2.14,
+      "U7"
+    ],
+    "game approach": [
+      1.91448,
+      "J5"
+    ],
+    "light": [
+      2.54497,
+      "R2"
+    ],
+    "load leads": [
+      0.105,
+      "J102"
+    ],
+    "menu pair": [
+      4.25,
+      "start"
+    ],
+    "menu vs parts": [
+      1.13923,
+      "R16"
+    ],
+    "menu vs plug": [
+      3.45,
+      "plug"
+    ],
+    "optical exit": [
+      0.855,
+      "mask"
+    ],
+    "pack vs audio": [
+      0.955,
+      "J3"
+    ],
+    "pack vs speaker": [
+      3.8,
+      "speaker"
+    ],
+    "pad field vs speaker": [
+      25.48926,
+      "speaker"
+    ],
+    "pinholes": [
+      5.9,
+      "reset"
+    ],
+    "pinholes vs parts": [
+      1.485,
+      "Q1"
+    ],
+    "pinholes vs tray": [
+      3.75,
+      "tray"
+    ],
+    "ribbon vs leads": [
+      1.99,
+      "air"
+    ],
+    "sd vs game": [
+      0.65,
+      "slide"
+    ],
+    "slot vs moving controls": [
+      1.11,
+      "keys"
+    ],
+    "usb approach": [
+      0.935,
+      "J102"
+    ],
+    "vent": [
+      0.99,
+      "root"
+    ]
+  },
+  "action_pitch": 8.88271,
+  "area": 1919.38536,
+  "areas": {
+    "B": {
+      "bodies_and_lands": 647.98069,
+      "clearance_boxes": 944.85615,
+      "fits": 52
+    },
+    "F": {
+      "bodies_and_lands": 508.10257,
+      "clearance_boxes": 766.22801,
+      "fits": 66
+    }
+  },
+  "cap_diameter": 6.6,
+  "contact_margin": -0.02,
+  "control_pitch": 8.25,
+  "cross_span": 14.4,
+  "diagonal_bound": 0.49,
+  "drills": 9,
+  "gap_across_drill": [
+    0.555,
+    "J4",
+    "U5"
+  ],
+  "gap_across_shell": [
+    0.405,
+    "J4.16",
+    "U5"
+  ],
+  "gap_body_land": [
+    0.58,
+    "R10",
+    "R9"
+  ],
+  "gap_box": [
+    0.1,
+    "C16",
+    "U1"
+  ],
+  "gap_edge": [
+    0.62,
+    "SW1",
+    ""
+  ],
+  "gap_normal": [
+    0.2,
+    "J2.1",
+    "J2.2"
+  ],
+  "height": 56.733333,
+  "inside_setback": 34,
+  "land_count": 563,
+  "leadless_body": {
+    "U101": [
+      1.075,
+      "C101"
+    ],
+    "U105": [
+      1.16,
+      "C111"
+    ],
+    "U106": [
+      1.125,
+      "C113"
+    ]
+  },
+  "model_x_span": [
+    -0.5,
+    35.18
+  ],
+  "nets": 128,
+  "numbered": 557,
+  "opens": 421,
+  "pad_1": [
+    24.5,
+    15.7
+  ],
+  "pad_30": [
+    10.0,
+    15.7
+  ],
+  "panel_reserve": [
+    0.75,
+    [
+      "C102"
+    ],
+    57
+  ],
+  "panel_side": 1.49,
+  "pcb_thickness": 1.6,
+  "rear_pack_reserve": [
+    3.04,
+    [
+      "J4"
+    ],
+    28
+  ],
+  "rear_speaker_reserve": [
+    4.688,
+    [
+      "U103"
+    ],
+    3
+  ],
+  "service_pitch": 7.1,
+  "shared_nets": 106,
+  "speaker_lead_chord": 9.0,
+  "tail_range": [
+    37.36866294244097,
+    38.093722842645406
+  ],
+  "tool_radius_room": 0.2,
+  "width": 34.5
+}
