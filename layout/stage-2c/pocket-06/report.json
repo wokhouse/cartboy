@@ -1,0 +1,77 @@
+{
+  "copper": {
+    "B": 1054.260517,
+    "F": 1073.125775,
+    "In1": 401.334881,
+    "In2": 905.821353,
+    "length": 3434.542526,
+    "non45": 147,
+    "segments": 2766,
+    "under_0.15": 245,
+    "vias": 315
+  },
+  "films": {
+    "B": {
+      "min_via_bore_to_mask_opening": 0.25202,
+      "min_via_bore_to_paste": 0.25202,
+      "paste_flashes": 276
+    },
+    "F": {
+      "min_via_bore_to_mask_opening": 0.25368,
+      "min_via_bore_to_paste": 0.25368,
+      "paste_flashes": 284
+    },
+    "In1_pack_ground_mm2": 1258.1861,
+    "common_In1_return": false,
+    "link_projection_on_adjacent_In2_mm": {
+      "LINK_N": {
+        "BLUE_A": 0.16,
+        "BUCK_EN": 0.2263,
+        "CC2_ADC": 0.16,
+        "GATE": 0.2263,
+        "KEY_B": 0.2263,
+        "KEY_DOWN": 0.2263,
+        "KEY_LEFT": 0.16,
+        "KEY_RIGHT": 0.16,
+        "KEY_SELECT": 0.2263,
+        "LINK_N": 0.15,
+        "PACK": 12.3763,
+        "PG": 0.2263,
+        "SYS_3V3": 5.1096,
+        "TS_ADC": 0.1731,
+        "clearance": 11.252
+      },
+      "LINK_P": {
+        "BLUE_A": 0.16,
+        "BUCK_EN": 0.1931,
+        "CC2_ADC": 0.16,
+        "GATE": 0.2263,
+        "KEY_B": 0.2263,
+        "KEY_DOWN": 0.2263,
+        "KEY_LEFT": 0.16,
+        "KEY_RIGHT": 0.16,
+        "KEY_SELECT": 0.2263,
+        "LINK_P": 0.15,
+        "PACK": 12.4799,
+        "PG": 0.2263,
+        "SYS_3V3": 6.4922,
+        "TS_ADC": 0.3863,
+        "clearance": 11.8264
+      }
+    },
+    "local_cart_return": false,
+    "local_plus_game_return": false,
+    "nets": 128,
+    "pads": 557,
+    "physical_connections": 128,
+    "projected_outside_pack_ground_mm": {
+      "LINK_N": 13.552,
+      "LINK_P": 11.7477,
+      "USB_DM": 0.0,
+      "USB_DP": 0.0
+    },
+    "terminals": 544,
+    "via_barrels": 315
+  },
+  "revision": "2c.06"
+}

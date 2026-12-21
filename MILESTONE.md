@@ -1,5 +1,13 @@
 # gameyboy-cart · 2c · Pocket integration
 
+## 2c.07 · routed review
+
+Open [2c.07](layout/stage-2c/pocket-07/Pocket.kicad_pro) for review. [Front and back](layout/stage-2c/pocket-07/assembled.png) · [outer copper](layout/stage-2c/pocket-07/copper.png) · [inner copper](layout/stage-2c/pocket-07/inner.png) · [compare the passes](layout/stage-2c/route-review/compare.png) · [checks and limits](layout/stage-2c/route-review/README.md)
+
+Both [2c.06](layout/stage-2c/pocket-06/Pocket.kicad_pro) and 2c.07 route all 128 nets with the same parts and placement. The second pass restores the local ground return and removes 782 segments. Both move `J2` south 1.035 mm relative to 2c.05. The original tag stays intact. This is a routing checkpoint, not a build release. Check the real ribbon, USB return and electrical holds before hardware. Keep the battery and heater disconnected.
+
+Run `bash layout/stage-2c/route-review/verify.sh` to reproduce both boards.
+
 ## 2c.05 · frozen placement
 
 [Front and back](layout/stage-2c/pocket-05-renders/both.png) · [front](layout/stage-2c/pocket-05-renders/front.png) · [back](layout/stage-2c/pocket-05-renders/back.png) · [KiCad](layout/stage-2c/pocket-05/Pocket.kicad_pro) · [STEP](layout/stage-2c/pocket-05/Pocket-2c05-review.step) · [actual size](layout/stage-2c/pocket-05/scale.pdf)
