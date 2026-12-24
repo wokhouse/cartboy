@@ -1,0 +1,143 @@
+ref,side,outer_gap_mm,margin_mm,check
+C1,F,5.59,3.09,nominal pass
+C10,F,9.58,7.08,nominal pass
+C101,B,9.22,6.72,nominal pass
+C102,B,4.065,1.565,nominal pass
+C104,B,4.6,2.1,nominal pass
+C106,F,16.29,13.79,nominal pass
+C107,B,3.67,1.17,nominal pass
+C108,F,16.29,13.79,nominal pass
+C109,B,4.88,2.38,nominal pass
+C11,F,9.1,6.6,nominal pass
+C110,F,11.435,8.935,nominal pass
+C111,F,13.95,11.45,nominal pass
+C112,F,14.975,12.475,nominal pass
+C113,F,5.48,2.98,nominal pass
+C114,B,2.68,0.18,nominal pass
+C115,B,3.65,1.15,nominal pass
+C116,F,8.52,6.02,nominal pass
+C117,F,14.09,11.59,nominal pass
+C118,F,15.88,13.38,nominal pass
+C119,F,7.05,4.55,nominal pass
+C12,F,10.4,7.9,nominal pass
+C120,F,3.84,1.34,nominal pass
+C13,F,15.45,12.95,nominal pass
+C14,F,14.13,11.63,nominal pass
+C15,F,10.05,7.55,nominal pass
+C16,F,7.46,4.96,nominal pass
+C17,F,9.1,6.6,nominal pass
+C18,B,12.26,9.76,nominal pass
+C19,B,10.285,7.785,nominal pass
+C2,F,5.94,3.44,nominal pass
+C20,B,6.26,3.76,nominal pass
+C21,B,2.57,0.07,nominal pass
+C22,B,2.57,0.07,nominal pass
+C23,B,2.57,0.07,nominal pass
+C24,B,6.865,4.365,nominal pass
+C25,B,12.0,9.5,nominal pass
+C26,B,13.565,11.065,nominal pass
+C27,F,3.3,0.8,nominal pass
+C28,F,14.41,11.91,nominal pass
+C29,F,5.72,3.22,nominal pass
+C3,F,16.44,13.94,nominal pass
+C30,B,9.37,6.87,nominal pass
+C31,F,2.66,0.16,nominal pass
+C32,F,2.665,0.165,nominal pass
+C33,B,6.09,3.59,nominal pass
+C34,B,6.09,3.59,nominal pass
+C4,F,10.45,7.95,nominal pass
+C5,F,14.84,12.34,nominal pass
+C6,F,10.05,7.55,nominal pass
+C7,F,10.05,7.55,nominal pass
+C8,F,7.46,4.96,nominal pass
+C9,F,7.5,5.0,nominal pass
+D1,F,5.15,2.65,nominal pass
+D101,F,0.84,-1.66,review
+D102,F,13.92,11.42,nominal pass
+J102,B,0.04,-2.46,review
+J2,B,7.55,5.05,nominal pass
+J3,B,3.17,0.67,nominal pass
+J4,B,-0.5,-3.0,review
+J5,B,1.75,-0.75,review
+L1,F,12.85,10.35,nominal pass
+L101,B,7.36,4.86,nominal pass
+L102,B,2.65,0.15,nominal pass
+L2,B,7.08,4.58,nominal pass
+Q1,F,4.98,2.48,nominal pass
+Q101,B,8.57,6.07,nominal pass
+Q102,F,3.57,1.07,nominal pass
+Q103,F,1.05,-1.45,review
+R1,F,5.315,2.815,nominal pass
+R10,F,16.18,13.68,nominal pass
+R101,B,4.6,2.1,nominal pass
+R104,B,8.05,5.55,nominal pass
+R111,F,10.42,7.92,nominal pass
+R112,F,8.88,6.38,nominal pass
+R113,F,8.495,5.995,nominal pass
+R114,F,13.675,11.175,nominal pass
+R115,F,15.795,13.295,nominal pass
+R116,F,9.395,6.895,nominal pass
+R117,F,11.705,9.205,nominal pass
+R118,F,8.95,6.45,nominal pass
+R119,F,14.145,11.645,nominal pass
+R120,F,13.655,11.155,nominal pass
+R121,F,1.15,-1.35,review
+R122,F,1.15,-1.35,review
+R123,F,12.94,10.44,nominal pass
+R124,F,2.48,-0.02,review
+R13,B,9.415,6.915,nominal pass
+R14,B,11.09,8.59,nominal pass
+R15,B,7.305,4.805,nominal pass
+R16,B,4.51,2.01,nominal pass
+R17,B,2.94,0.44,nominal pass
+R18,B,4.775,2.275,nominal pass
+R19,B,5.78,3.28,nominal pass
+R2,F,8.325,5.825,nominal pass
+R20,B,1.59,-0.91,review
+R21,B,11.09,8.59,nominal pass
+R22,B,12.535,10.035,nominal pass
+R23,B,3.205,0.705,nominal pass
+R3,B,11.785,9.285,nominal pass
+R4,B,14.525,12.025,nominal pass
+R5,B,8.6375,6.1375,nominal pass
+R6,F,9.075,6.575,nominal pass
+R7,F,9.075,6.575,nominal pass
+R8,B,12.025,9.525,nominal pass
+R9,F,16.61,14.11,nominal pass
+RN1,B,0.75,-1.75,review
+RN102,B,2.76,0.26,nominal pass
+RN103,F,9.97,7.47,nominal pass
+RN104,B,7.9,5.4,nominal pass
+RN109,B,10.75,8.25,nominal pass
+RN111,F,4.06,1.56,nominal pass
+RN113,F,4.06,1.56,nominal pass
+RN2,B,0.75,-1.75,review
+RN3,B,4.86,2.36,nominal pass
+SW1,F,-0.78,-3.28,review
+SW10,B,2.05,-0.45,review
+SW11,B,2.05,-0.45,review
+SW2,F,7.2,4.7,nominal pass
+SW3,F,3.15,0.65,nominal pass
+SW4,F,2.8,0.3,nominal pass
+SW5,F,7.55,5.05,nominal pass
+SW6,F,3.55,1.05,nominal pass
+SW7,F,5.6,3.1,nominal pass
+SW8,F,-0.3,-2.8,review
+SW9,F,-0.3,-2.8,review
+U1,F,10.15,7.65,nominal pass
+U101,B,7.79,5.29,nominal pass
+U103,F,10.14,7.64,nominal pass
+U104,B,2.905,0.405,nominal pass
+U105,F,11.34,8.84,nominal pass
+U106,B,4.54,2.04,nominal pass
+U117,B,1.05,-1.45,review
+U118,F,10.84,8.34,nominal pass
+U119,F,8.545,6.045,nominal pass
+U120,F,8.07,5.57,nominal pass
+U121,F,14.975,12.475,nominal pass
+U2,B,7.58,5.08,nominal pass
+U3,B,13.605,11.105,nominal pass
+U4,F,10.18,7.68,nominal pass
+U5,F,5.42,2.92,nominal pass
+U7,B,3.19,0.69,nominal pass
+Y1,F,5.67,3.17,nominal pass

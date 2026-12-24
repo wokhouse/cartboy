@@ -1,0 +1,5 @@
+draw BUCK_EN/ISO 11 01 01 00
+CC1 CE_N forced low, CE_GATE withdrawn: renewals after 200 scans = 0
+preheat BUCK_EN/ISO 11 01 01 00
+CC2 CE_N forced low, CE_GATE withdrawn: renewals after 200 scans = 0
+guard and resident review: PASS; captured samples only, not a load test

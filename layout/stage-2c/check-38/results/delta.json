@@ -1,0 +1,19 @@
+{
+  "changed_plot": "F.Silkscreen",
+  "front_guide": {
+    "center_mm": [
+      15.7,
+      52.81
+    ],
+    "gap_to_drill_mm": 1.62,
+    "gap_to_other_ink_mm": 0.1798,
+    "gap_to_seat_mm": 0.07,
+    "inner_diameter_mm": 3.74,
+    "outer_diameter_mm": 4.08,
+    "stroke_mm": 0.17
+  },
+  "removed_crosses": 7,
+  "removed_rays": 9,
+  "unchanged_plots": 14,
+  "unchanged_sites": 162
+}

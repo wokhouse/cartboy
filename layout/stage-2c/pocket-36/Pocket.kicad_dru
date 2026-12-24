@@ -1,0 +1,9 @@
+(version 1)
+(rule "Pocket: board hole clearance"
+  (constraint hole_clearance (min 0.25mm)))
+(rule "HRO: exact outer ground tails to two unplated locating holes, check fabrication before release"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('J4') && B.memberOfFootprint('J4') && A.Pad_Type == 'NPTH, mechanical' && (B.Pad_Number == '1' || B.Pad_Number == '12')")
+  (constraint hole_clearance (min 0.23mm)))
+(rule "2c.32: preserve pad separation on the finer routing process"
+ (condition "A.Type == 'Pad' && B.Type == 'Pad'")
+ (constraint clearance (min 0.16mm)))

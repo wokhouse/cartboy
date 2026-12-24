@@ -1,0 +1,40 @@
+{
+  "39R": {
+    "TT_pairs": 11,
+    "TT_rows": 11,
+    "TV_pairs": 9,
+    "TV_rows": 9,
+    "VV_pairs": 15,
+    "VV_rows": 39,
+    "in_drill": 6,
+    "min_mm": 0.002843,
+    "overlap": 12
+  },
+  "40R": {
+    "TT_pairs": 0,
+    "TT_rows": 0,
+    "TV_pairs": 3,
+    "TV_rows": 3,
+    "VV_pairs": 11,
+    "VV_rows": 27,
+    "in_drill": 0,
+    "min_mm": 0.12,
+    "overlap": 0
+  },
+  "position_changes": [
+    "C113"
+  ],
+  "replayed_barrels": 486,
+  "status": "HOLD",
+  "unbacked_mm": {
+    "B": {
+      "beyond_own_exits_mm": 11.66424,
+      "raw_unbacked_mm": 108.75274
+    },
+    "F": {
+      "beyond_own_exits_mm": 23.13396,
+      "raw_unbacked_mm": 147.68261
+    }
+  },
+  "usb_sections": 8
+}

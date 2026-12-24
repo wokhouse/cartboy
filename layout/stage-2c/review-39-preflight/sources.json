@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://x.com/michaelskywal/status/2136121216729510228?s=46",
+      "title": "Michael W. · 14 things to ask your AI agent before you order the PCB",
+      "accessed": "2026-12-24",
+      "quotes": [
+        {
+          "text": "14 things to ask your AI agent before you order the PCB",
+          "added": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "url": "https://api.fxtwitter.com/michaelskywal/status/2136121216729510228",
+      "title": "FxTwitter · full article text",
+      "accessed": "2026-12-24",
+      "quotes": [
+        {
+          "text": "These are the questions I'd ask on every board.",
+          "added": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "url": "https://jlcpcb.com/capabilities",
+      "title": "PCB Manufacturing & Assembly Capabilities - JLCPCB",
+      "accessed": "2026-12-24",
+      "quotes": [
+        {
+          "text": "Multilayer: 0.09 / 0.09 mm",
+          "added": "2026-12-24"
+        },
+        {
+          "text": "Same-net track spacing | 0.25mm",
+          "added": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "url": "https://jlcpcb.com/help/article/terms-and-conditions-of-jlcpcb-assembly-service",
+      "title": "Terms and Conditions of JLCPCB Assembly Service",
+      "accessed": "2026-12-24",
+      "quotes": [
+        {
+          "text": "The distance between the body of the components and the edge of the board must be equal or greater than 2.5mm.",
+          "added": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "url": "https://jlcpcb.com/help/article/instructions-for-ordering",
+      "title": "Step-by-Step Ordering Guide | JLCPCB PCB Manufacturing",
+      "accessed": "2026-12-24",
+      "quotes": [
+        {
+          "text": "General requirements: minimum plated slot width is 0.5mm.",
+          "added": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "url": "https://jlcpcb.com/partdetail/YTL-YLLCGQ_01_2718DA1/C49230424",
+      "title": "YLLCGQ-01-2718-DA1",
+      "accessed": "2026-12-24",
+      "quotes": [
+        {
+          "text": "SMD-4P,2.7x1.8mm Differential Pressure Sensor ROHS.",
+          "added": "2026-12-24"
+        },
+        {
+          "text": "Assembly Type Wave Soldering",
+          "added": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "url": "https://www.ti.com/lit/ds/symlink/tps63031.pdf",
+      "title": "",
+      "accessed": "2026-12-24",
+      "quotes": [
+        {
+          "text": "The input capacitor, output capacitor, and the inductor must be placed as close as possible to the IC.",
+          "added": "2026-12-24"
+        },
+        {
+          "text": "VIN 5 IN Supply voltage for power stage",
+          "added": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "url": "https://www.ti.com/lit/ds/symlink/tps63020.pdf",
+      "title": "",
+      "accessed": "2026-12-24",
+      "quotes": [
+        {
+          "text": "The recommended nominal output capacitors are three times 22 µF.",
+          "added": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "url": "https://www.ti.com/lit/ds/symlink/bq25185.pdf",
+      "title": "",
+      "accessed": "2026-12-24",
+      "quotes": [
+        {
+          "text": "130 ILIM500 4.1",
+          "added": "2026-12-24"
+        },
+        {
+          "text": "SYS regulation voltage VIN = 5V, VBATREG ≤ 4.3V 4.5 V",
+          "added": "2026-12-24"
+        },
+        {
+          "text": "Charging occurs through the internal battery MOSFET.",
+          "added": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "url": "https://www.ti.com/lit/ds/symlink/tps22965.pdf",
+      "title": "",
+      "accessed": "2026-12-24",
+      "quotes": [
+        {
+          "text": "When the switch is disabled, a discharge resistor is connected between VOUT and GND.",
+          "added": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "url": "https://www.ti.com/lit/ds/symlink/tps62826.pdf",
+      "title": "",
+      "accessed": "2026-12-24",
+      "quotes": [
+        {
+          "text": "Power Supply Removal VIN < 0.7V",
+          "added": "2026-12-24"
+        },
+        {
+          "text": "The PG pin goes high impedance when the output voltage has reached the nominal value.",
+          "added": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "url": "https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf",
+      "title": "",
+      "accessed": "2026-12-24",
+      "quotes": [
+        {
+          "text": "QSPI chip select / USB BOOTSEL",
+          "added": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "url": "https://www.ti.com/lit/ds/symlink/txu0202.pdf",
+      "title": "",
+      "accessed": "2026-12-24",
+      "quotes": [
+        {
+          "text": "Pull to GND to place all outputs in high-impedance mode.",
+          "added": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "url": "https://www.ti.com/lit/ds/symlink/tps22919.pdf",
+      "title": "",
+      "accessed": "2026-12-24",
+      "quotes": [
+        {
+          "text": "Active high switch control input. Do not leave floating.",
+          "added": "2026-12-24"
+        }
+      ]
+    }
+  ]
+}

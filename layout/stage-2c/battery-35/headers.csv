@@ -1,0 +1,6 @@
+mpn,code,maker,process,stock_search,stock_detail,observed_PT,five_consumed,six_screened,USD_each_at_six,USD_for_six,notes,url
+BM03B-AUHKS-GA-TB(LF)(SN),C594377,JST,SMT Assembly,307,307,2026-12-23T17:59:08-08:00,5,6,0.7717,4.6302,"AUH reference only; verify wire gauge, contact, thermistor and completed pack",https://jlcpcb.com/partdetail/JST-BM03B_AUHKS_GA_TB_LF_SN/C594377
+B2B-PH-SM4-TB(LF)(SN),C160352,JST,SMT Assembly,105119,105119,2026-12-23T17:59:14-08:00,5,6,0.2049,1.2294,"2-pin PH, no separate sensor contact; 2 A with AWG24",https://jlcpcb.com/partdetail/JST-B2B_PH_SM4_TB_LF_SN/C160352
+B3B-PH-SM4-TB(LF)(SN),C160353,JST,SMT Assembly,5559,5559,2026-12-23T17:59:20-08:00,5,6,0.2503,1.5018,"3-pin PH, temperature lead possible; same 2 A restriction",https://jlcpcb.com/partdetail/JST-B3B_PH_SM4_TB_LF_SN/C160353
+874370343,C505026,MOLEX,SMT Assembly,989,989,2026-12-23T17:59:24-08:00,5,6,0.222,1.332,"Pico-Spox vertical: family of AKY1899 plug, 3 A with AWG24; reject",https://jlcpcb.com/partdetail/MOLEX-874370343/C505026
+436500300,C503478,MOLEX,Wave Soldering,3875,3875,2026-12-23T17:59:36-08:00,5,6,0.5406,3.2436,"Micro-Fit family, board change, through-hole. Example pack too large. Not an AUH swap.",https://jlcpcb.com/partdetail/MOLEX-436500300/C503478

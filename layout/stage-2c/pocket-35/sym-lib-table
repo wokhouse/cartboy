@@ -1,0 +1,10 @@
+(sym_lib_table
+	(version 7)
+	(lib
+		(name "Pocket")
+		(type "KiCad")
+		(uri "${KIPRJMOD}/Pocket.kicad_sym")
+		(options "")
+		(descr "Pocket review")
+	)
+)

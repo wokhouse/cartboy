@@ -1,4 +1,10 @@
-# gameyboy-cart · 2c · Pocket integration
+# CARTBOY · 2c · Pocket integration
+
+## 2c.40 · copper cleanup and UPDI ground · review only
+
+[KiCad](layout/stage-2c/pocket-40/Pocket.kicad_pro) · [Copper comparison](layout/stage-2c/check-40/copper.png) · [Both faces](layout/stage-2c/check-40/proof.png) · [Part locator](layout/stage-2c/check-40/locator.svg) · [Measurements and holds](layout/stage-2c/check-40/README.md)
+
+Use 40R for the current layout, 39R for the control and .36 for the unchanged circuit and inherited gates. The plotted same-net track screen is clear. C113 moved to the front opposite U106. The G opening near TP108 is a paste-free contact, not a numbered pad. Check under-panel clearance, fixture access, the revised stencil and factory exceptions before committing. Run `bash layout/stage-2c/check-40/verify.sh` from the project root. No upload, order, build or power release.
 
 ## 2c.14 · concentric mounting corners and assembly review · order on hold
 

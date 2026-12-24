@@ -1,0 +1,24 @@
+{
+  "changed_plots": [
+    ".gbo",
+    ".gto"
+  ],
+  "changes": {
+    "raised": 156,
+    "reoriented": 45,
+    "repositioned": 145
+  },
+  "distance_mm": 16.6874,
+  "furthest_reference": "J102",
+  "preserved_graphics": 757,
+  "unchanged_nonsilk_plots": 13,
+  "unchanged_sites": 162,
+  "width_increased": [
+    "L1",
+    "L101",
+    "L102",
+    "L2",
+    "SW3",
+    "SW7"
+  ]
+}
