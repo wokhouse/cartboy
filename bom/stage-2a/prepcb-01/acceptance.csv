@@ -1,9 +1,0 @@
-id,criterion,result,reason
-01,scope,hold,12 rows allocated but independent functions remain unresolved
-02,simplicity,partial,all 9 sites mapped; shared gate minimization depends on real circuit
-03,completeness,fail,unknowns and no schematic or verified footprints
-04,envelope,partial,desk limits only; no heated cartridge evidence or dynamic guarantees
-05,protection,fail,retention interruption temperature and contact proof absent
-06,access,partial,contacts specified not physically validated
-07,sourcing,hold,11 unpriced positions plus unknown bundles; sensor process deferred; no spare timer
-08,accounting,partial,priced subset with tier scenarios only; not full assembly quote

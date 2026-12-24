@@ -1,5 +1,0 @@
-(fp_lib_table (version 7)
-  (lib (name "Trial65")(type "KiCad")(uri "${KIPRJMOD}/../../../layout/stage-2a/lean-08/Trial65.pretty")(options "")(descr "Shared trial footprints from 08E"))
-  (lib (name "Resistor_SMD")(type "KiCad")(uri "${KICAD10_FOOTPRINT_DIR}/Resistor_SMD.pretty")(options "")(descr "KiCad 10 convex array trial"))
-  (lib (name "Capacitor_SMD")(type "KiCad")(uri "${KICAD10_FOOTPRINT_DIR}/Capacitor_SMD.pretty")(options "")(descr "KiCad 10 1210 trial"))
-)

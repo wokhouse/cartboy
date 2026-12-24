@@ -1,7 +1,0 @@
-arm-opens.csv total 70 neither driver nor pull 0 no pull during high impedance 0
-signal / driven / bias / test point on receiver island ARM_A False True False 5
-signal / driven / bias / test point on receiver island ARM_A False True True 3
-signal / driven / bias / test point on receiver island ARM_A True True True 13
-signal / driven / bias / test point on receiver island ARM_B False True True 19
-signal / driven / bias / test point on receiver island ARM_B True True False 15
-signal / driven / bias / test point on receiver island ARM_B True True True 15

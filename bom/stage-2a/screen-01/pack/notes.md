@@ -1,5 +1,0 @@
-hold. archived codes only (dec 17–18 2026 pt). R2 references: bom/stage-1-r2/core-bom.csv. audit and power: bom/component-screen-01. common: bom/controller-choice-01. no live assembly check.
-
-require finished single-pouch limits across sizes: charge voltage/current including tolerances, precharge, cold/hot start and restart, continuous and pulse discharge versus duration/duty, aged sag, protector delays and recovery. no capacity or dimensions selected. verify both conductors and crimps against worst simultaneous load and fault energy. board fuse cannot clear upstream lead shorts. thermal owns all NTC conditioning including TS/MR; nominal 10k alone insufficient.
-
-A releases CE on veto. B independently removes charger input even with CE shorted. with switch welded verify A alone stops cell current including detection pulses. neither channel proven. check shared NTC/return faults, alternate feeds, stored input energy, dead-pack bootstrap and timer reset on input cycling. require no automatic fault retry. USB lane owns source limits and cable detection upstream; budget parallel current. expose CE, switched IN, BAT and SYS to test lane. no powered validation.

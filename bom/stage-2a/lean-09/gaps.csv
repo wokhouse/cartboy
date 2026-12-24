@@ -1,5 +1,0 @@
-version,sampled,start,gap,restored,restored_V,mode
-select,0,11,00,10,0.0,4
-select,1,11,00,00,0.0,5
-mcu,0,11,01,11,2.061615,4
-mcu,1,11,01,00,0.0,5

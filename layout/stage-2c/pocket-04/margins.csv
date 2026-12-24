@@ -1,5 +1,0 @@
-leg,width_mm,surface_mm,pad_mm,face,closest,window_mm
-out,1.8,5.2527,0.206345,F,R23.2,0.28
-return,1.8,4.68982,0.201966,F,RN3.1,0.27
-pack,1.0,4.955,0.208699,F,C101.2,0.24
-negative,1.5,8.94586,0.261825,B,J102.2,0.7

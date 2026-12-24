@@ -1,7 +1,0 @@
-shared prototype comparison: 62 positions once per controller (58 bench, 4 held), including 44 passives. not a complete circuit. seven gap rows are unquantified, not savings. SW1 and RGB with three resistors are test UI only; RN1 also biases charger and port flags.
-
-bom/component-screen-01/audit/positions.csv supplies exact 1s references, packages and dated detail snapshots, not live inventory. bom/stage-1-r1/assembly-stock.json archived USD tiers pooled by common code × five boards: $6.7712 per board across 58 priced positions before fees, losses or cross-lane pooling. power/verification.md retains BQ25185 and TPS63031. thermal/findings.md retains three board sites; none measures the pouch. sensor/findings.md: U5 assembly and sustained response open. use 1s R9, not r1.
-
-count U17/C29/R40 once for shared supervision. charge includes U19/U25 and bypasses; output owns remaining interlock logic including TEMP_A/B and REQUEST_A generation, OK pull-ups, draw conditioning, timeout, retained faults and interruption. reconcile mixed U19 before summing. Q1 sees powered bus only; R44 is not a detector. inhibit draw and preheat throughout occupancy. no credit for charge gates alone against CE faults.
-
-product-decisions.md: game loss/reset must preserve lock and never start heat. serial support remains open; no native data assumed. no build approval.

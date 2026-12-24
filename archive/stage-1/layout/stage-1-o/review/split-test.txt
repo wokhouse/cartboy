@@ -1,8 +1,0 @@
-shared cuts 0 []
-nonzero 0
-matched open-joint counterexample; no hardware safety credit; cuts checked 266
-0 1 local branches left 0 loss mm2 0.008
-0 2 local branches left 0 loss mm2 0.008
-1 1 local branches left 2 loss mm2 0.007318
-1 2 local branches left 2 loss mm2 0.007318
-same-net opening at x=61.25 mm 0.08

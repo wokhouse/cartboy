@@ -1,7 +1,0 @@
-prefer B. zero verified placements saved. selection only. snapshot subtotal per board at five: $0.3272 controller + $0.0021 provisional bypass = $0.3293 before gaps and fees. factory/findings.md: 125/125 search/detail, placement only. assume shared 3.3 V, internal clock/reset and bare fixture pads provisionally; verify supply limits, startup, recovery and bypass. manual pp8/10/139 identify SOP16-2; p121 is M10, not support evidence.
-
-optimistic final budget: 2 battery/output analog, 2 selector, 2 serial (requests in, accepted state/refusals out), draw, cable, combined thermal status, fault, request and rearm = 12. assuming two supply and two reserved service pins leaves at most 12. separate reset, additional observations or commands break that allocation. prototype button can reuse absent game interface provisionally. verify simultaneous mux, timing during sampling/cancel and unpowered peer behavior. no hardware serial assumed.
-
-manual p7: “CSU32M10/CSU32M11是一款带12-bit ADC的8 位CMOS单芯片RISC MCU，内置 2K×16位MTP程 序存储器，104字节SRAM。  内置2K×16位程序存储器 MTP  内置128字节 EEPROM  104字节数据存储器（SRAM）”. require linked code, peak RAM including serial buffers, interrupt context and stack depth; fit unproved. default locked after reset; link loss cannot unlock or start heating. no tool readiness credit.
-
-factory/findings.md: comparator, current source, ADC, PWM and watchdog are features, not demonstrated replacements. retain sensing, regulation, puff switch, thermal and cable vetoes, independent timeout, fault memory and physical interruption.

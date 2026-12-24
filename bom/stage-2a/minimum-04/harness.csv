@@ -1,4 +1,0 @@
-pin,net,mate,contact,AWG,insulation_OD_mm,contact_limit_A,wire_requirement
-1,pack,AUHR-03V-H,SAUH-001G-M0.2,22,0.98–1.16,5,protected positive
-2,ts,AUHR-03V-H,SACH-003G-P0.2,28,0.50–0.63,1,10 kΩ ±1% B3435 thermistor to protected negative
-3,0,AUHR-03V-H,SAUH-001G-M0.2,22,0.98–1.16,5,protected negative

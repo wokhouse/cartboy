@@ -1,4 +1,0 @@
-undriven source, no internal bias; external path missing [('ARM_A', 'U20.13'), ('ARM_A', 'R61.1'), ('ARM_A', 'R61.2'), ('ARM_A', 'R61'), ('ARM_B', 'U23.13'), ('ARM_B', 'R30.1'), ('ARM_B', 'R30.2'), ('ARM_B', 'R30')]
-pad retains its pull while input loses it [('ARM_A', 'U20.13'), ('ARM_B', 'U23.13')]
-no voltage, current, or restart inferred
-REJECT: a joint or resistor open can remove the external default or reference

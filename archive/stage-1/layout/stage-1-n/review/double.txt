@@ -1,8 +1,0 @@
-13824 distinct input histories per model
-('1m', 'ineligible') {'00': 12042, '11': 1034}
-('1m', 'no edge') {'00': 374}
-('1m', 'with edge') {'11': 374}
-('1n', 'ineligible') {'00': 13076}
-('1n', 'no edge') {'00': 374}
-('1n', 'with edge') {'11': 374}
-invalid 1n starts 0 []

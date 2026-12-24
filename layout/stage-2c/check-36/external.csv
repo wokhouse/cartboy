@@ -1,3 +1,0 @@
-ref,qty,manufacturer,order_code,board_interface,role,disposition,url
-BT1,1,Adafruit,1578,J102,Protected 1S 500 mAh 3.7 V original PH lead,selected for design only,https://www.adafruit.com/product/1578
-RT1,1,SEMITEC,103JT-025,J103,10k film NTC on pouch with original tin plated leads,mechanical and thermal qualification open,https://www.semitec-global.com/uploads/2022/01/P9-JT-Thermistor.pdf

@@ -1,3 +1,0 @@
-changed only U41 y coordinate and its leads. No net, pin, via or rear routing change. Front rows: [27, 109, 110, 125, 191, 226, 245, 261, 348, 462, 468, 473, 515, 516, 519]
-trial U28-U41 gap / stricter recommendation / nominal margin mm 0.95 1.016 -0.066
-1n U28-U41 gap / stricter recommendation / nominal margin mm 1.15 1.016 0.134

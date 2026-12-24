@@ -1,8 +1,0 @@
-# 2c.40 local change boundary · 24 Dec 2026 PT
-
-12:15 · 39R review replay reproduced the control; six cleanup tests failed on it. No external actions. Preserve all prior holds. Review only.
-
-* Rebuild clock/temperature and data forks, remove contained segments and drilled-away stubs. Join adjacent same-signal copper deliberately or separate it. Target zero open same-net track witnesses below 0.25 mm and zero open track/via or via/via witnesses below an internal 0.09 mm screen. Retain the deliberate power/return arrays, all other circuits and stops. No new rules.
-* The rear VIN pin faces L102. R16, C114, C115 and the switch-node copper bound its other sides. Compare an 0805 on the front against the distant rear site. Use the existing incoming SYS barrel and PGND barrel, direct wide links, and route the LED/key escapes around the capacitor. Check both actual drilled paths; do not infer inductance from shorter chords. Keep all other placements fixed. Check front height and two-pass retention before assembly.
-* Q103.2 is a populated joint, not a reliable dedicated probe seat. Expose a local circle in continuous front ground at (1.86,37.65) beside UPDI, without adding a via, part, paste or schematic terminal. Require copper coverage plus margin, label, open access and a ground path. Keep the artwork; only service text, C113 and raised revision may change.
-* Recheck the six drilled layers, mask/paste, numbering, placements, controls, local returns, USB, wall-open and interlock regressions, title, strokes and ink clearance, with 39R as control. Preserve independent SYS/BAT inspection and PG proof requirements. No release, build, power or supplier authorization.

@@ -1,2 +1,0 @@
-R61.2 mm x,y down 51.85 50.33 ground land stranded True other land centers []
-R30.2 mm x,y down 57.7 59.66 ground land stranded True other land centers []

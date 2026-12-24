@@ -1,9 +1,0 @@
-1k U2.2 closest stroke lies on its own entry. Opening-to-stroke / void portion mm: (0.04500000000000171, 0.011862915010155461)
-1k pairs 265 at .150: 0 isolated or different nets: 0
-1k mask web, separate copper gap, track screening, via-to-copper, via-to-opening minima: [(0.15, 'U2.1'), (0.145, 'U2.1'), (0.045, 'U2.2'), (0.325, 'U2.6'), (0.3, 'U2.6')]
-1k local openings with bore clearance under .35: [('U2.6', '0.300000', '0.325000')]
-1l pairs 265 at .150: 24 isolated or different nets: 22
-1l mask web, separate copper gap, track screening, via-to-copper, via-to-opening minima: [(0.11, 'U2.1'), (0.13, 'U2.1'), (0.135165, 'U2.15'), (0.3, 'U2.6'), (0.28, 'U2.6')]
-1l local openings with bore clearance under .35: [('U2.6', '0.280000', '0.300000'), ('U3.5', '0.330000', '0.350000'), ('U3.10', '0.340768', '0.360412')]
-width, expansion, nominal three-rule pass: [(200, 25, False), (249, 20, False), (250, 20, True), (250, 25, True), (250, 26, False), (251, 20, False), (300, -50, False)]
-These are geometry checks, not evidence of an approved stencil or accepted board.

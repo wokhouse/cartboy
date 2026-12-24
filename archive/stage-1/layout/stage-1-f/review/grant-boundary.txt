@@ -1,5 +1,0 @@
-six-sample suffixes after release, ARM held, healthy inputs, no timer events: 4096
-not renewed off 3312
-not renewed restart 0
-renewed off 440
-renewed restart 344

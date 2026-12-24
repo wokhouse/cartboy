@@ -1,9 +1,0 @@
-id,subject,pages_pdf,url,sha256
-1,"CH32X035 V2.3 G8R6: pads/shorts/lot, PVD, leakage, drive",13 17 19 24 26 27,https://file.wch.cn/download/file?id=443,a3f2a0f66cfc75368ed5d71b44cfba0d18170efe1a3295bc90a8b647a4913aba
-2,"CH32X035 application manual V2.0: VDD reference, watchdog, GPIO, ADC15, CMP inputs",5 23 63 64 73 85 199 200,https://file.wch.cn/download/file?id=445,16613cebdfcff40c108ecfe54a27975c1f0f8a84bd4b0d8f2770ac85e0ff5fce
-3,"TPS62827A SLVSEF9I: FB accuracy, divider and eqs. 4/5",5 12,https://www.ti.com/lit/ds/symlink/tps62827a.pdf,8a309f2a40486a380242d3f178eb4bda3ef4dca3deca647fa82f763d14866f63
-4,"TLV755P SBVS320D: DBV, accuracy, dropout, order suffix",3 5 6 28,https://www.ti.com/lit/ds/symlink/tlv755p.pdf,45404def9a9117803716726ee36e84a4d53d93bc1e430b5c26859c97bc323438
-5,TPS2116 SLVSFG1A: source truth table,10,https://www.ti.com/lit/ds/symlink/tps2116.pdf,5babd88afb84e2e65c9c0da23b75f85758c0c730e34102a0fb746ac9573ed1d5
-6,TPS63031 SLVS696D: forced-mode limits,5,https://www.ti.com/lit/ds/symlink/tps63031.pdf,7332b6b39605281419571ff4564e6bda5217dbaa2458b77b130bb81956d20a54
-7,SN74HCS74 SCLS782D: logic limits and table 8-1,5 10,https://www.ti.com/lit/ds/symlink/sn74hcs74.pdf,eac261a31ca71eed79dd051ed66a03bbd5d837f88087023fd864a3599cfa95fa
-8,TPS22917 SLVSDW8B: DBV pin table and test conditions,4 5 6 7,https://www.ti.com/lit/ds/symlink/tps22917.pdf,9e428109074d48937f40f0d93237440cfaef04f8fa2d7852ae61d8fa7728ddf3

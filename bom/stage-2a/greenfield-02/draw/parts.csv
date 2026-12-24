@@ -1,6 +1,0 @@
-gap,action,role,mpn,jlc,qty,status,source
-12,reuse,logic puff switch,YLLCGQ-01-2718-DA1,C49230424,1,hold,"bom/stage-2a/greenfield-01/bom.csv:30; bom/stage-2a/screen-01/catalog/notes.md:5,15 (archived 2026-12-18 PT; live unknown); YTL pp.2–5"
-12,reuse,sensor bypass,CL05B104KO5NNNC,C1525,1,candidate,bom/stage-2a/greenfield-01/bom.csv:31; YTL p.3 100 nF VDD.3 to GND.4
-12,reuse,GATE idle bias,0603WAF1002T5E,C25804,1,hold,bom/stage-2a/greenfield-01/bom.csv:32; conditional 10 kΩ receiver pulldown; WCH v2.3 table 3-13; bom/component-screen-01/sensor/findings.md:51–56
-12,add,TP_GATE,-,-,1,pad,bom/stage-2a/simplification-02/inventory.csv:178; bare GATE probe only; reuse V33 supply probe and GND supply probe
-12,gap,"puff signal conditioning, polarity and default-off validation",?,?,?,hold,"bom/stage-2a/greenfield-01/bom.csv:78; bom/stage-2a/screen-01/register.csv:59; extra conditioning/isolation unresolved, see notes.md"

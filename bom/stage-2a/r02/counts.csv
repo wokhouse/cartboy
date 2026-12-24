@@ -1,7 +1,0 @@
-step,semis,nonpassives,placements,non_USD,parts_USD,priced,missing,codes,over_target,review
-0,5,9,28,6.2183,6.7285,28,0,19,non_USD,-
-1,5,9,29,6.2183,6.7505,29,0,19,non_USD,-
-2,6,10,35,6.9670,7.5279,35,0,22,non_USD,-
-3,13,18,58,11.0400,11.6466,56,2,34,semis nonpassives placements non_USD parts_USD,non_USD
-4,15,22,73,12.9669,13.6192,71,2,41,semis nonpassives placements non_USD parts_USD,nonpassives placements non_USD parts_USD
-5,23,31,112,18.7428,19.9536,103,9,50,semis nonpassives placements non_USD parts_USD,semis nonpassives placements non_USD parts_USD

@@ -1,6 +1,0 @@
-ARM plated barrels 14 metal islands 43
-planar runs 126 runs without eligible sample 48 distinct strip cuts 78
-barrel screened 14 shared breaks 0
-strip screened 78 shared breaks 0
-connected inside y-down mm -1.0 49.5 U20.13 U32.1
-connected inside y-down mm 50.5 85.0 U23.13 U33.1

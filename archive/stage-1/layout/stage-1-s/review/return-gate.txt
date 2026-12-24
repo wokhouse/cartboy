@@ -1,2 +1,0 @@
-R61.2 mm x,y down 51.85 50.33 ground land stranded False other land centers ['C34.2', 'R44.2']
-R30.2 mm x,y down 57.7 59.66 ground land stranded False other land centers ['RN2.4', 'RN2.2', 'C30.2', 'C31.2', 'C37.2', 'U37.7']

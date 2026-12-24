@@ -1,9 +1,0 @@
-maker rectangles checked in board coordinates 118
-rejected: maker span/center error
-exposed pad openings {'U2': {'apertures': 4, 'coverage_percent': 77.8547}, 'U3': {'apertures': 1, 'coverage_percent': 86.8889}, 'U4': {'apertures': 2, 'coverage_percent': 83.8083}, 'U10': {'apertures': 1, 'coverage_percent': 87.4}, 'U11': {'apertures': 1, 'coverage_percent': 87.4}, 'U27': {'apertures': 1, 'coverage_percent': 87.4}, 'U28': {'apertures': 1, 'coverage_percent': 87.4}, 'U38': {'apertures': 1, 'coverage_percent': 87.4}}
-exposed pad openings {'U2': {'apertures': 4, 'coverage_percent': 77.8547}, 'U3': {'apertures': 4, 'coverage_percent': 57.76}, 'U4': {'apertures': 2, 'coverage_percent': 83.8083}, 'U10': {'apertures': 1, 'coverage_percent': 87.4}, 'U11': {'apertures': 1, 'coverage_percent': 87.4}, 'U27': {'apertures': 1, 'coverage_percent': 87.4}, 'U28': {'apertures': 1, 'coverage_percent': 87.4}, 'U38': {'apertures': 1, 'coverage_percent': 87.4}}
-rejected: 'U3'
-{'front_features': 1357, 'marks': 47, 'minimum_pen_mm': 0.15, 'thin_strokes': 0, 'ink_over_drills': 0, 'mask_gap_mm': 0.0, 'fiducial_keepout_edge_mm': [4.004815, 4.004815, 4.004815]}
-rejected: mask or fiducial clearance
-{'front_features': 1357, 'marks': 47, 'minimum_pen_mm': 0.15, 'thin_strokes': 0, 'ink_over_drills': 0, 'mask_gap_mm': 0.185, 'fiducial_keepout_edge_mm': [4.004815, 4.004815, 4.004815]}
-intact legend restored
